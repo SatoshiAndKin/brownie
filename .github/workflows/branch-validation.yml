@@ -16,7 +16,7 @@ jobs:
     if: github.repository == 'SatoshiAndKin/brownie'
     runs-on:
       group: ski-ci-public-tests
-      labels: ski-kvm-public-tests-large
+      labels: ski-kvm-public-shell-small
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v6
