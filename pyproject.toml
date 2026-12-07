@@ -1,6 +1,6 @@
 [build-system]
 requires = [
-  "setuptools",
+  "setuptools>=84.1.0",
   "wheel",
   "packaging>=24.2,<25",
   "mypy[mypyc]==1.19.0",
@@ -74,7 +74,7 @@ test = [
   "eth-retry==0.3.5",
   "pytest-cov==2.10.1",
   "pytest-mock==3.3.1",
-  "setuptools==80.9.0; python_version >= '3.12'",
+  "setuptools>=84.1.0; python_version >= '3.12'",
 ]
 lint = [
   "black>=20.8b1",
