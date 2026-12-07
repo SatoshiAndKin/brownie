@@ -60,3 +60,48 @@ jobs:
         pr-branch-strategy: update
         trigger-branch-name: ${{ github.head_ref || github.ref_name }}
         commit-message: "chore: compile C files for source control"
+
+  python-315-wheel:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+    - uses: actions/checkout@v6
+    - uses: astral-sh/setup-uv@v7
+      with:
+        version: '0.13.4'
+        python-version: '3.15'
+    - name: Build and install the Python 3.15 wheel
+      run: |
+        uv build --wheel --python 3.15 --out-dir "${RUNNER_TEMP}/brownie-wheel"
+        uv venv --python 3.15 "${RUNNER_TEMP}/brownie-315"
+        uv export --locked --python "$(cat .python-version)" --only-group test --no-hashes \
+          --output-file "${RUNNER_TEMP}/brownie-test-requirements.txt"
+        uv pip install --python "${RUNNER_TEMP}/brownie-315/bin/python" \
+          "${RUNNER_TEMP}/brownie-wheel/"*.whl -r "${RUNNER_TEMP}/brownie-test-requirements.txt"
+    - name: Validate installed extensions and run focused tests
+      working-directory: ${{ runner.temp }}
+      env:
+        PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+      run: |
+        brownie_python="${RUNNER_TEMP}/brownie-315/bin/python"
+        "$brownie_python" -I - <<'PYTHON'
+        import importlib
+        from importlib.machinery import ExtensionFileLoader
+
+        for name in (
+            "brownie.convert.normalize",
+            "brownie.network.event",
+            "brownie.network.middlewares.caching",
+            "brownie.project.compiler.solidity",
+        ):
+            module = importlib.import_module(name)
+            assert isinstance(module.__loader__, ExtensionFileLoader), module.__file__
+            print(name, module.__file__)
+        PYTHON
+        "$brownie_python" -I -m pytest -p pytest_cov.plugin --import-mode=importlib \
+          --confcutdir="$GITHUB_WORKSPACE/tests/offline" \
+          "$GITHUB_WORKSPACE/tests/offline/test_bytecode_cache.py" -q
+        "$brownie_python" -I -m pytest -p pytest_cov.plugin --import-mode=importlib \
+          --confcutdir="$GITHUB_WORKSPACE/tests/utils" \
+          "$GITHUB_WORKSPACE/tests/utils/test_color.py" -k 'pretty_sequence or pretty_dict' -q
