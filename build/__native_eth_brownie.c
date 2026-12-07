@@ -175565,7 +175565,6 @@ static PyMethodDef vypermodule_methods[] = {
     {"_convert_src", (PyCFunction)CPyPy_vyper____convert_src, METH_FASTCALL | METH_KEYWORDS, PyDoc_STR("_convert_src(src)\n--\n\n") /* docstring */},
     {"_find_node_by_offset", (PyCFunction)CPyPy_vyper____find_node_by_offset, METH_FASTCALL | METH_KEYWORDS, PyDoc_STR("_find_node_by_offset(ast_json, offset)\n--\n\n") /* docstring */},
     {"_get_statement_nodes", (PyCFunction)CPyPy_vyper____get_statement_nodes, METH_FASTCALL | METH_KEYWORDS, PyDoc_STR("_get_statement_nodes(ast_json)\n--\n\n") /* docstring */},
-    {"_convert_to_semver", (PyCFunction)CPyPy_vyper____convert_to_semver, METH_FASTCALL | METH_KEYWORDS, PyDoc_STR("_convert_to_semver(versions)\n--\n\n") /* docstring */},
     {NULL, NULL, 0, NULL}
 };
 
@@ -176536,353 +176535,441 @@ fail: ;
 
 tuple_T2OO CPyDef_vyper____get_vyper_version_list(void) {
     PyObject *cpy_r_r0;
-    char cpy_r_r1;
-    PyObject *cpy_r_r2;
+    PyObject *cpy_r_r1;
+    char cpy_r_r2;
     PyObject *cpy_r_r3;
     PyObject *cpy_r_r4;
     PyObject *cpy_r_r5;
     PyObject *cpy_r_r6;
-    PyObject *cpy_r_r7;
-    PyObject *cpy_r_r8;
-    PyObject *cpy_r_r9;
+    int32_t cpy_r_r7;
+    char cpy_r_r8;
+    char cpy_r_r9;
     PyObject *cpy_r_r10;
-    char cpy_r_r11;
-    PyObject **cpy_r_r13;
+    PyObject *cpy_r_r11;
+    PyObject *cpy_r_r12;
+    PyObject *cpy_r_r13;
     PyObject *cpy_r_r14;
-    int32_t cpy_r_r15;
+    PyObject *cpy_r_r15;
     char cpy_r_r16;
-    char cpy_r_r17;
-    char cpy_r_r18;
-    int32_t cpy_r_r19;
-    char cpy_r_r20;
-    PyObject *cpy_r_r21;
-    PyObject *cpy_r_r22;
-    PyObject *cpy_r_r23;
-    PyObject *cpy_r_r24;
-    PyObject *cpy_r_r25;
-    char cpy_r_r26;
+    PyObject **cpy_r_r18;
+    PyObject *cpy_r_r19;
+    int32_t cpy_r_r20;
+    char cpy_r_r21;
+    char cpy_r_r22;
+    char cpy_r_r23;
+    int32_t cpy_r_r24;
+    char cpy_r_r25;
+    PyObject *cpy_r_r26;
     PyObject *cpy_r_r27;
-    char cpy_r_r28;
+    PyObject *cpy_r_r28;
     PyObject *cpy_r_r29;
     PyObject *cpy_r_r30;
-    PyObject *cpy_r_r31;
+    char cpy_r_r31;
     PyObject *cpy_r_r32;
     PyObject *cpy_r_r33;
-    int32_t cpy_r_r34;
-    char cpy_r_r35;
-    tuple_T3OOO cpy_r_r36;
+    char cpy_r_r34;
+    PyObject *cpy_r_r35;
+    PyObject *cpy_r_r36;
     PyObject *cpy_r_r37;
     PyObject *cpy_r_r38;
-    PyObject *cpy_r_r39;
+    int32_t cpy_r_r39;
     char cpy_r_r40;
-    CPyPtr cpy_r_r41;
-    int64_t cpy_r_r42;
-    CPyTagged cpy_r_r43;
-    char cpy_r_r44;
-    PyObject *cpy_r_r45;
-    PyObject *cpy_r_r46;
+    char cpy_r_r41;
+    PyObject *cpy_r_r42;
+    PyObject *cpy_r_r43;
+    int32_t cpy_r_r44;
+    char cpy_r_r45;
+    tuple_T3OOO cpy_r_r46;
     PyObject *cpy_r_r47;
     PyObject *cpy_r_r48;
-    PyObject **cpy_r_r50;
-    PyObject *cpy_r_r51;
-    PyObject *cpy_r_r52;
-    PyObject *cpy_r_r53;
-    int32_t cpy_r_r54;
-    char cpy_r_r55;
-    char cpy_r_r56;
+    PyObject *cpy_r_r49;
+    char cpy_r_r50;
+    CPyPtr cpy_r_r51;
+    int64_t cpy_r_r52;
+    CPyTagged cpy_r_r53;
+    char cpy_r_r54;
+    PyObject *cpy_r_r55;
+    PyObject *cpy_r_r56;
     PyObject *cpy_r_r57;
     PyObject *cpy_r_r58;
-    PyObject *cpy_r_r59;
-    PyObject *cpy_r_r60;
-    tuple_T2OO cpy_r_r61;
-    tuple_T2OO cpy_r_r62;
-    cpy_r_r0 = CPyStatic_vyper____get_installed_vyper_versions;
-    if (likely(cpy_r_r0 != NULL)) goto CPyL3;
-    PyErr_SetString(PyExc_NameError, "value for final name \"_get_installed_vyper_versions\" was not set");
-    cpy_r_r1 = 0;
-    if (unlikely(!cpy_r_r1)) {
+    PyObject **cpy_r_r60;
+    PyObject *cpy_r_r61;
+    PyObject *cpy_r_r62;
+    PyObject *cpy_r_r63;
+    int32_t cpy_r_r64;
+    char cpy_r_r65;
+    char cpy_r_r66;
+    PyObject *cpy_r_r67;
+    PyObject *cpy_r_r68;
+    PyObject *cpy_r_r69;
+    PyObject *cpy_r_r70;
+    tuple_T2OO cpy_r_r71;
+    tuple_T2OO cpy_r_r72;
+    cpy_r_r0 = PyList_New(0);
+    if (unlikely(cpy_r_r0 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL41;
+        goto CPyL49;
+    }
+    cpy_r_r1 = CPyStatic_vyper____get_installed_vyper_versions;
+    if (unlikely(cpy_r_r1 == NULL)) {
+        goto CPyL50;
+    } else
+        goto CPyL4;
+CPyL2: ;
+    PyErr_SetString(PyExc_NameError, "value for final name \"_get_installed_vyper_versions\" was not set");
+    cpy_r_r2 = 0;
+    if (unlikely(!cpy_r_r2)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL49;
     }
     CPy_Unreachable();
-CPyL3: ;
-    cpy_r_r2 = PyObject_Vectorcall(cpy_r_r0, 0, 0, 0);
-    if (unlikely(cpy_r_r2 == NULL)) {
+CPyL4: ;
+    cpy_r_r3 = PyObject_Vectorcall(cpy_r_r1, 0, 0, 0);
+    if (unlikely(cpy_r_r3 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL41;
+        goto CPyL51;
     }
-    if (likely(PyList_Check(cpy_r_r2)))
-        cpy_r_r3 = cpy_r_r2;
-    else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 113, CPyStatic_vyper___globals, "list", cpy_r_r2);
-        goto CPyL41;
-    }
-    cpy_r_r4 = CPyDef_vyper____convert_to_semver(cpy_r_r3);
-    CPy_DECREF_NO_IMM(cpy_r_r3);
+    cpy_r_r4 = PyObject_GetIter(cpy_r_r3);
+    CPy_DECREF(cpy_r_r3);
     if (unlikely(cpy_r_r4 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL41;
+        goto CPyL51;
     }
-    cpy_r_r5 = CPyStatic_vyper___globals;
-    cpy_r_r6 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper' */
-    cpy_r_r7 = CPyDict_GetItem(cpy_r_r5, cpy_r_r6);
-    if (unlikely(cpy_r_r7 == NULL)) {
+CPyL6: ;
+    cpy_r_r5 = PyIter_Next(cpy_r_r4);
+    if (cpy_r_r5 == NULL) goto CPyL52;
+    cpy_r_r6 = CPyDef_brownie___utils____to_vyper_semver(cpy_r_r5);
+    CPy_DECREF(cpy_r_r5);
+    if (unlikely(cpy_r_r6 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
+        goto CPyL53;
     }
-    cpy_r_r8 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__version__' */
-    cpy_r_r9 = CPyObject_GetAttr(cpy_r_r7, cpy_r_r8);
-    CPy_DECREF(cpy_r_r7);
-    if (unlikely(cpy_r_r9 == NULL)) {
+    cpy_r_r7 = PyList_Append(cpy_r_r0, cpy_r_r6);
+    CPy_DECREF(cpy_r_r6);
+    cpy_r_r8 = cpy_r_r7 >= 0;
+    if (unlikely(!cpy_r_r8)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-    cpy_r_r10 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r10 == NULL)) {
-        goto CPyL43;
+        goto CPyL53;
     } else
-        goto CPyL11;
+        goto CPyL6;
 CPyL9: ;
-    PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r11 = 0;
-    if (unlikely(!cpy_r_r11)) {
+    cpy_r_r9 = CPy_NoErrOccurred();
+    if (unlikely(!cpy_r_r9)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL41;
+        goto CPyL51;
+    }
+    cpy_r_r10 = CPyStatic_vyper___globals;
+    cpy_r_r11 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper' */
+    cpy_r_r12 = CPyDict_GetItem(cpy_r_r10, cpy_r_r11);
+    if (unlikely(cpy_r_r12 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL54;
+    }
+    cpy_r_r13 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__version__' */
+    cpy_r_r14 = CPyObject_GetAttr(cpy_r_r12, cpy_r_r13);
+    CPy_DECREF(cpy_r_r12);
+    if (unlikely(cpy_r_r14 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL54;
+    }
+    cpy_r_r15 = CPyStatic__c_constants___Version;
+    if (unlikely(cpy_r_r15 == NULL)) {
+        goto CPyL55;
+    } else
+        goto CPyL15;
+CPyL13: ;
+    PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
+    cpy_r_r16 = 0;
+    if (unlikely(!cpy_r_r16)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL49;
     }
     CPy_Unreachable();
-CPyL11: ;
-    PyObject *cpy_r_r12[1] = {cpy_r_r9};
-    cpy_r_r13 = (PyObject **)&cpy_r_r12;
-    cpy_r_r14 = PyObject_Vectorcall(cpy_r_r10, cpy_r_r13, 1, 0);
-    if (unlikely(cpy_r_r14 == NULL)) {
+CPyL15: ;
+    PyObject *cpy_r_r17[1] = {cpy_r_r14};
+    cpy_r_r18 = (PyObject **)&cpy_r_r17;
+    cpy_r_r19 = PyObject_Vectorcall(cpy_r_r15, cpy_r_r18, 1, 0);
+    if (unlikely(cpy_r_r19 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL56;
+    }
+    CPy_DECREF(cpy_r_r14);
+    cpy_r_r20 = PySequence_Contains(cpy_r_r0, cpy_r_r19);
+    cpy_r_r21 = cpy_r_r20 >= 0;
+    if (unlikely(!cpy_r_r21)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL57;
+    }
+    cpy_r_r22 = cpy_r_r20;
+    cpy_r_r23 = cpy_r_r22 ^ 1;
+    if (!cpy_r_r23) goto CPyL58;
+    cpy_r_r24 = PyList_Append(cpy_r_r0, cpy_r_r19);
+    CPy_DECREF(cpy_r_r19);
+    cpy_r_r25 = cpy_r_r24 >= 0;
+    if (unlikely(!cpy_r_r25)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL54;
+    }
+CPyL19: ;
+    cpy_r_r26 = CPyStatic_vyper___globals;
+    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
+    cpy_r_r28 = CPyDict_GetItem(cpy_r_r26, cpy_r_r27);
+    if (unlikely(cpy_r_r28 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL54;
+    }
+    if (PyList_Check(cpy_r_r28))
+        cpy_r_r29 = cpy_r_r28;
+    else {
+        cpy_r_r29 = NULL;
+    }
+    if (cpy_r_r29 != NULL) goto __LL982;
+    if (cpy_r_r28 == Py_None)
+        cpy_r_r29 = cpy_r_r28;
+    else {
+        cpy_r_r29 = NULL;
+    }
+    if (cpy_r_r29 != NULL) goto __LL982;
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 117, CPyStatic_vyper___globals, "list or None", cpy_r_r28);
+    goto CPyL59;
+__LL982: ;
+    cpy_r_r30 = (PyObject *)&_Py_NoneStruct;
+    cpy_r_r31 = cpy_r_r29 == cpy_r_r30;
+    CPy_DECREF(cpy_r_r28);
+    if (!cpy_r_r31) goto CPyL46;
+    cpy_r_r32 = PyList_New(0);
+    if (unlikely(cpy_r_r32 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL33;
+    }
+    cpy_r_r33 = CPyStatic_vyper____get_installable_vyper_versions;
+    if (unlikely(cpy_r_r33 == NULL)) {
+        goto CPyL60;
+    } else
+        goto CPyL26;
+CPyL24: ;
+    PyErr_SetString(PyExc_NameError, "value for final name \"_get_installable_vyper_versions\" was not set");
+    cpy_r_r34 = 0;
+    if (unlikely(!cpy_r_r34)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL33;
+    } else
+        goto CPyL61;
+CPyL25: ;
+    CPy_Unreachable();
+CPyL26: ;
+    cpy_r_r35 = PyObject_Vectorcall(cpy_r_r33, 0, 0, 0);
+    if (unlikely(cpy_r_r35 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL62;
+    }
+    cpy_r_r36 = PyObject_GetIter(cpy_r_r35);
+    CPy_DECREF(cpy_r_r35);
+    if (unlikely(cpy_r_r36 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL62;
+    }
+CPyL28: ;
+    cpy_r_r37 = PyIter_Next(cpy_r_r36);
+    if (cpy_r_r37 == NULL) goto CPyL63;
+    cpy_r_r38 = CPyDef_brownie___utils____to_vyper_semver(cpy_r_r37);
+    CPy_DECREF(cpy_r_r37);
+    if (unlikely(cpy_r_r38 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL64;
+    }
+    cpy_r_r39 = PyList_Append(cpy_r_r32, cpy_r_r38);
+    CPy_DECREF(cpy_r_r38);
+    cpy_r_r40 = cpy_r_r39 >= 0;
+    if (unlikely(!cpy_r_r40)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL64;
+    } else
+        goto CPyL28;
+CPyL31: ;
+    cpy_r_r41 = CPy_NoErrOccurred();
+    if (unlikely(!cpy_r_r41)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL62;
+    }
+    cpy_r_r42 = CPyStatic_vyper___globals;
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
+    cpy_r_r44 = CPyDict_SetItem(cpy_r_r42, cpy_r_r43, cpy_r_r32);
+    CPy_DECREF_NO_IMM(cpy_r_r32);
+    cpy_r_r45 = cpy_r_r44 >= 0;
+    if (unlikely(!cpy_r_r45)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+    } else
+        goto CPyL46;
+CPyL33: ;
+    cpy_r_r46 = CPy_CatchError();
+    cpy_r_r47 = CPyStatic_vyper___globals;
+    cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ConnectionError' */
+    cpy_r_r49 = CPyDict_GetItem(cpy_r_r47, cpy_r_r48);
+    if (unlikely(cpy_r_r49 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL65;
+    }
+    cpy_r_r50 = CPy_ExceptionMatches(cpy_r_r49);
+    CPy_DecRef(cpy_r_r49);
+    if (!cpy_r_r50) goto CPyL66;
+    cpy_r_r51 = (CPyPtr)&((PyVarObject *)cpy_r_r0)->ob_size;
+    cpy_r_r52 = *(int64_t *)cpy_r_r51;
+    cpy_r_r53 = cpy_r_r52 << 1;
+    cpy_r_r54 = cpy_r_r53 != 0;
+    if (cpy_r_r54) {
+        goto CPyL40;
+    } else
+        goto CPyL67;
+CPyL36: ;
+    cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Vyper not installed and cannot connect to GitHub' */
+    cpy_r_r56 = CPyStatic_vyper___globals;
+    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ConnectionError' */
+    cpy_r_r58 = CPyDict_GetItem(cpy_r_r56, cpy_r_r57);
+    if (unlikely(cpy_r_r58 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL44;
     }
-    CPy_DECREF(cpy_r_r9);
-    cpy_r_r15 = PySequence_Contains(cpy_r_r4, cpy_r_r14);
-    cpy_r_r16 = cpy_r_r15 >= 0;
-    if (unlikely(!cpy_r_r16)) {
+    PyObject *cpy_r_r59[1] = {cpy_r_r55};
+    cpy_r_r60 = (PyObject **)&cpy_r_r59;
+    cpy_r_r61 = PyObject_Vectorcall(cpy_r_r58, cpy_r_r60, 1, 0);
+    CPy_DecRef(cpy_r_r58);
+    if (unlikely(cpy_r_r61 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL45;
+        goto CPyL44;
     }
-    cpy_r_r17 = cpy_r_r15;
-    cpy_r_r18 = cpy_r_r17 ^ 1;
-    if (!cpy_r_r18) goto CPyL46;
-    cpy_r_r19 = PyList_Append(cpy_r_r4, cpy_r_r14);
-    CPy_DECREF(cpy_r_r14);
-    cpy_r_r20 = cpy_r_r19 >= 0;
-    if (unlikely(!cpy_r_r20)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-CPyL15: ;
-    cpy_r_r21 = CPyStatic_vyper___globals;
-    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
-    cpy_r_r23 = CPyDict_GetItem(cpy_r_r21, cpy_r_r22);
-    if (unlikely(cpy_r_r23 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-    if (PyList_Check(cpy_r_r23))
-        cpy_r_r24 = cpy_r_r23;
-    else {
-        cpy_r_r24 = NULL;
-    }
-    if (cpy_r_r24 != NULL) goto __LL982;
-    if (cpy_r_r23 == Py_None)
-        cpy_r_r24 = cpy_r_r23;
-    else {
-        cpy_r_r24 = NULL;
-    }
-    if (cpy_r_r24 != NULL) goto __LL982;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 117, CPyStatic_vyper___globals, "list or None", cpy_r_r23);
-    goto CPyL47;
-__LL982: ;
-    cpy_r_r25 = (PyObject *)&_Py_NoneStruct;
-    cpy_r_r26 = cpy_r_r24 == cpy_r_r25;
-    CPy_DECREF(cpy_r_r23);
-    if (!cpy_r_r26) goto CPyL38;
-    cpy_r_r27 = CPyStatic_vyper____get_installable_vyper_versions;
-    if (likely(cpy_r_r27 != NULL)) goto CPyL21;
-    PyErr_SetString(PyExc_NameError, "value for final name \"_get_installable_vyper_versions\" was not set");
-    cpy_r_r28 = 0;
-    if (unlikely(!cpy_r_r28)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL25;
-    } else
-        goto CPyL48;
-CPyL20: ;
-    CPy_Unreachable();
-CPyL21: ;
-    cpy_r_r29 = PyObject_Vectorcall(cpy_r_r27, 0, 0, 0);
-    if (unlikely(cpy_r_r29 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL25;
-    }
-    if (likely(PyList_Check(cpy_r_r29)))
-        cpy_r_r30 = cpy_r_r29;
-    else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 119, CPyStatic_vyper___globals, "list", cpy_r_r29);
-        goto CPyL25;
-    }
-    cpy_r_r31 = CPyDef_vyper____convert_to_semver(cpy_r_r30);
-    CPy_DECREF_NO_IMM(cpy_r_r30);
-    if (unlikely(cpy_r_r31 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL25;
-    }
-    cpy_r_r32 = CPyStatic_vyper___globals;
-    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
-    cpy_r_r34 = CPyDict_SetItem(cpy_r_r32, cpy_r_r33, cpy_r_r31);
-    CPy_DECREF_NO_IMM(cpy_r_r31);
-    cpy_r_r35 = cpy_r_r34 >= 0;
-    if (unlikely(!cpy_r_r35)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-    } else
-        goto CPyL38;
-CPyL25: ;
-    cpy_r_r36 = CPy_CatchError();
-    cpy_r_r37 = CPyStatic_vyper___globals;
-    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ConnectionError' */
-    cpy_r_r39 = CPyDict_GetItem(cpy_r_r37, cpy_r_r38);
-    if (unlikely(cpy_r_r39 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL49;
-    }
-    cpy_r_r40 = CPy_ExceptionMatches(cpy_r_r39);
-    CPy_DecRef(cpy_r_r39);
-    if (!cpy_r_r40) goto CPyL50;
-    cpy_r_r41 = (CPyPtr)&((PyVarObject *)cpy_r_r4)->ob_size;
-    cpy_r_r42 = *(int64_t *)cpy_r_r41;
-    cpy_r_r43 = cpy_r_r42 << 1;
-    cpy_r_r44 = cpy_r_r43 != 0;
-    if (cpy_r_r44) {
-        goto CPyL32;
-    } else
-        goto CPyL51;
-CPyL28: ;
-    cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Vyper not installed and cannot connect to GitHub' */
-    cpy_r_r46 = CPyStatic_vyper___globals;
-    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ConnectionError' */
-    cpy_r_r48 = CPyDict_GetItem(cpy_r_r46, cpy_r_r47);
-    if (unlikely(cpy_r_r48 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL36;
-    }
-    PyObject *cpy_r_r49[1] = {cpy_r_r45};
-    cpy_r_r50 = (PyObject **)&cpy_r_r49;
-    cpy_r_r51 = PyObject_Vectorcall(cpy_r_r48, cpy_r_r50, 1, 0);
-    CPy_DecRef(cpy_r_r48);
-    if (unlikely(cpy_r_r51 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL36;
-    }
-    CPy_Raise(cpy_r_r51);
-    CPy_DecRef(cpy_r_r51);
+    CPy_Raise(cpy_r_r61);
+    CPy_DecRef(cpy_r_r61);
     if (unlikely(!0)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL36;
+        goto CPyL44;
     } else
-        goto CPyL52;
-CPyL31: ;
+        goto CPyL68;
+CPyL39: ;
     CPy_Unreachable();
-CPyL32: ;
-    cpy_r_r52 = CPyStatic_vyper___globals;
-    cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
-    cpy_r_r54 = CPyDict_SetItem(cpy_r_r52, cpy_r_r53, cpy_r_r4);
-    cpy_r_r55 = cpy_r_r54 >= 0;
-    if (unlikely(!cpy_r_r55)) {
+CPyL40: ;
+    cpy_r_r62 = CPyStatic_vyper___globals;
+    cpy_r_r63 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
+    cpy_r_r64 = CPyDict_SetItem(cpy_r_r62, cpy_r_r63, cpy_r_r0);
+    cpy_r_r65 = cpy_r_r64 >= 0;
+    if (unlikely(!cpy_r_r65)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL49;
+        goto CPyL65;
     } else
-        goto CPyL35;
-CPyL33: ;
+        goto CPyL43;
+CPyL41: ;
     CPy_Reraise();
     if (!0) {
-        goto CPyL36;
+        goto CPyL44;
     } else
-        goto CPyL53;
-CPyL34: ;
-    CPy_Unreachable();
-CPyL35: ;
-    CPy_RestoreExcInfo(cpy_r_r36);
-    CPy_DecRef(cpy_r_r36.f0);
-    CPy_DecRef(cpy_r_r36.f1);
-    CPy_DecRef(cpy_r_r36.f2);
-    goto CPyL38;
-CPyL36: ;
-    CPy_RestoreExcInfo(cpy_r_r36);
-    CPy_DecRef(cpy_r_r36.f0);
-    CPy_DecRef(cpy_r_r36.f1);
-    CPy_DecRef(cpy_r_r36.f2);
-    cpy_r_r56 = CPy_KeepPropagating();
-    if (!cpy_r_r56) goto CPyL41;
-    CPy_Unreachable();
-CPyL38: ;
-    cpy_r_r57 = CPyStatic_vyper___globals;
-    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
-    cpy_r_r59 = CPyDict_GetItem(cpy_r_r57, cpy_r_r58);
-    if (unlikely(cpy_r_r59 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-    if (likely(PyList_Check(cpy_r_r59)))
-        cpy_r_r60 = cpy_r_r59;
-    else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 124, CPyStatic_vyper___globals, "list", cpy_r_r59);
-        goto CPyL42;
-    }
-    cpy_r_r61.f0 = cpy_r_r60;
-    cpy_r_r61.f1 = cpy_r_r4;
-    return cpy_r_r61;
-CPyL41: ;
-    tuple_T2OO __tmp983 = { NULL, NULL };
-    cpy_r_r62 = __tmp983;
-    return cpy_r_r62;
+        goto CPyL69;
 CPyL42: ;
-    CPy_DecRef(cpy_r_r4);
-    goto CPyL41;
+    CPy_Unreachable();
 CPyL43: ;
-    CPy_DecRef(cpy_r_r4);
-    CPy_DecRef(cpy_r_r9);
-    goto CPyL9;
+    CPy_RestoreExcInfo(cpy_r_r46);
+    CPy_DecRef(cpy_r_r46.f0);
+    CPy_DecRef(cpy_r_r46.f1);
+    CPy_DecRef(cpy_r_r46.f2);
+    goto CPyL46;
 CPyL44: ;
-    CPy_DecRef(cpy_r_r4);
-    CPy_DecRef(cpy_r_r9);
-    goto CPyL41;
-CPyL45: ;
-    CPy_DecRef(cpy_r_r4);
-    CPy_DecRef(cpy_r_r14);
-    goto CPyL41;
+    CPy_RestoreExcInfo(cpy_r_r46);
+    CPy_DecRef(cpy_r_r46.f0);
+    CPy_DecRef(cpy_r_r46.f1);
+    CPy_DecRef(cpy_r_r46.f2);
+    cpy_r_r66 = CPy_KeepPropagating();
+    if (!cpy_r_r66) goto CPyL49;
+    CPy_Unreachable();
 CPyL46: ;
-    CPy_DECREF(cpy_r_r14);
-    goto CPyL15;
-CPyL47: ;
-    CPy_DecRef(cpy_r_r4);
-    CPy_DecRef(cpy_r_r23);
-    goto CPyL41;
-CPyL48: ;
-    CPy_DecRef(cpy_r_r4);
-    goto CPyL20;
+    cpy_r_r67 = CPyStatic_vyper___globals;
+    cpy_r_r68 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
+    cpy_r_r69 = CPyDict_GetItem(cpy_r_r67, cpy_r_r68);
+    if (unlikely(cpy_r_r69 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL54;
+    }
+    if (likely(PyList_Check(cpy_r_r69)))
+        cpy_r_r70 = cpy_r_r69;
+    else {
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 126, CPyStatic_vyper___globals, "list", cpy_r_r69);
+        goto CPyL54;
+    }
+    cpy_r_r71.f0 = cpy_r_r70;
+    cpy_r_r71.f1 = cpy_r_r0;
+    return cpy_r_r71;
 CPyL49: ;
-    CPy_DecRef(cpy_r_r4);
-    goto CPyL36;
+    tuple_T2OO __tmp983 = { NULL, NULL };
+    cpy_r_r72 = __tmp983;
+    return cpy_r_r72;
 CPyL50: ;
-    CPy_DecRef(cpy_r_r4);
-    goto CPyL33;
+    CPy_DecRef(cpy_r_r0);
+    goto CPyL2;
 CPyL51: ;
-    CPy_DecRef(cpy_r_r4);
-    goto CPyL28;
+    CPy_DecRef(cpy_r_r0);
+    goto CPyL49;
 CPyL52: ;
-    CPy_DecRef(cpy_r_r36.f0);
-    CPy_DecRef(cpy_r_r36.f1);
-    CPy_DecRef(cpy_r_r36.f2);
-    goto CPyL31;
+    CPy_DECREF(cpy_r_r4);
+    goto CPyL9;
 CPyL53: ;
-    CPy_DecRef(cpy_r_r36.f0);
-    CPy_DecRef(cpy_r_r36.f1);
-    CPy_DecRef(cpy_r_r36.f2);
-    goto CPyL34;
+    CPy_DecRef(cpy_r_r0);
+    CPy_DecRef(cpy_r_r4);
+    goto CPyL49;
+CPyL54: ;
+    CPy_DecRef(cpy_r_r0);
+    goto CPyL49;
+CPyL55: ;
+    CPy_DecRef(cpy_r_r0);
+    CPy_DecRef(cpy_r_r14);
+    goto CPyL13;
+CPyL56: ;
+    CPy_DecRef(cpy_r_r0);
+    CPy_DecRef(cpy_r_r14);
+    goto CPyL49;
+CPyL57: ;
+    CPy_DecRef(cpy_r_r0);
+    CPy_DecRef(cpy_r_r19);
+    goto CPyL49;
+CPyL58: ;
+    CPy_DECREF(cpy_r_r19);
+    goto CPyL19;
+CPyL59: ;
+    CPy_DecRef(cpy_r_r0);
+    CPy_DecRef(cpy_r_r28);
+    goto CPyL49;
+CPyL60: ;
+    CPy_DecRef(cpy_r_r32);
+    goto CPyL24;
+CPyL61: ;
+    CPy_DecRef(cpy_r_r0);
+    goto CPyL25;
+CPyL62: ;
+    CPy_DecRef(cpy_r_r32);
+    goto CPyL33;
+CPyL63: ;
+    CPy_DECREF(cpy_r_r36);
+    goto CPyL31;
+CPyL64: ;
+    CPy_DecRef(cpy_r_r32);
+    CPy_DecRef(cpy_r_r36);
+    goto CPyL33;
+CPyL65: ;
+    CPy_DecRef(cpy_r_r0);
+    goto CPyL44;
+CPyL66: ;
+    CPy_DecRef(cpy_r_r0);
+    goto CPyL41;
+CPyL67: ;
+    CPy_DecRef(cpy_r_r0);
+    goto CPyL36;
+CPyL68: ;
+    CPy_DecRef(cpy_r_r46.f0);
+    CPy_DecRef(cpy_r_r46.f1);
+    CPy_DecRef(cpy_r_r46.f2);
+    goto CPyL39;
+CPyL69: ;
+    CPy_DecRef(cpy_r_r46.f0);
+    CPy_DecRef(cpy_r_r46.f1);
+    CPy_DecRef(cpy_r_r46.f2);
+    goto CPyL42;
 }
 
 PyObject *CPyPy_vyper____get_vyper_version_list(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames) {
@@ -177202,13 +177289,13 @@ CPyL11: ;
     if (likely(PyUnicode_Check(cpy_r_r14)))
         cpy_r_r16 = cpy_r_r14;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 159, CPyStatic_vyper___globals, "str", cpy_r_r14);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 161, CPyStatic_vyper___globals, "str", cpy_r_r14);
         goto CPyL95;
     }
     if (likely(PyUnicode_Check(cpy_r_r15)))
         cpy_r_r17 = cpy_r_r15;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 159, CPyStatic_vyper___globals, "str", cpy_r_r15);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 161, CPyStatic_vyper___globals, "str", cpy_r_r15);
         goto CPyL96;
     }
     cpy_r_path = cpy_r_r16;
@@ -177604,7 +177691,7 @@ CPyL79: ;
     if (likely(PyUnicode_Check(cpy_r_r127)))
         cpy_r_r129 = cpy_r_r127;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 193, CPyStatic_vyper___globals, "str", cpy_r_r127);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 195, CPyStatic_vyper___globals, "str", cpy_r_r127);
         goto CPyL129;
     }
     cpy_r_path = cpy_r_r129;
@@ -177633,7 +177720,7 @@ CPyL79: ;
     if (likely(PyList_Check(cpy_r_r135)))
         cpy_r_r136 = cpy_r_r135;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 195, CPyStatic_vyper___globals, "list", cpy_r_r135);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 197, CPyStatic_vyper___globals, "list", cpy_r_r135);
         goto CPyL131;
     }
     cpy_r_r137 = PyList_Append(cpy_r_r136, cpy_r_path);
@@ -178144,13 +178231,13 @@ CPyL8: ;
     if (likely(PyUnicode_Check(cpy_r_r7)))
         cpy_r_r9 = cpy_r_r7;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 220, CPyStatic_vyper___globals, "str", cpy_r_r7);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 222, CPyStatic_vyper___globals, "str", cpy_r_r7);
         goto CPyL83;
     }
     if (likely(PyUnicode_Check(cpy_r_r8)))
         cpy_r_r10 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 220, CPyStatic_vyper___globals, "str", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 222, CPyStatic_vyper___globals, "str", cpy_r_r8);
         goto CPyL84;
     }
     cpy_r_r11 = CPyDef_sources___get_vyper_pragma_spec(cpy_r_r10, cpy_r_r9);
@@ -178949,7 +179036,7 @@ CPyL16: ;
     if (likely(PyDict_Check(cpy_r_r29)))
         cpy_r_r30 = cpy_r_r29;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 265, CPyStatic_vyper___globals, "dict", cpy_r_r29);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "dict", cpy_r_r29);
         goto CPyL80;
     }
     cpy_r_r31 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'outputSelection' */
@@ -178962,7 +179049,7 @@ CPyL16: ;
     if (likely(PyDict_Check(cpy_r_r32)))
         cpy_r_r33 = cpy_r_r32;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 265, CPyStatic_vyper___globals, "dict", cpy_r_r32);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "dict", cpy_r_r32);
         goto CPyL80;
     }
     cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '*' */
@@ -178975,7 +179062,7 @@ CPyL16: ;
     if (likely(PyDict_Check(cpy_r_r35)))
         cpy_r_r36 = cpy_r_r35;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 265, CPyStatic_vyper___globals, "dict", cpy_r_r35);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "dict", cpy_r_r35);
         goto CPyL80;
     }
     cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '*' */
@@ -178988,7 +179075,7 @@ CPyL16: ;
     if (likely(PyList_Check(cpy_r_r38)))
         cpy_r_r39 = cpy_r_r38;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 265, CPyStatic_vyper___globals, "list", cpy_r_r38);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "list", cpy_r_r38);
         goto CPyL80;
     }
     cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'userdoc' */
@@ -179016,7 +179103,7 @@ CPyL29: ;
     if (likely(PyUnicode_Check(cpy_r_r45)))
         cpy_r_r46 = cpy_r_r45;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 266, CPyStatic_vyper___globals, "str", cpy_r_r45);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 268, CPyStatic_vyper___globals, "str", cpy_r_r45);
         goto CPyL87;
     }
     cpy_r_r47 = PySequence_Contains(cpy_r_r39, cpy_r_r46);
@@ -179116,7 +179203,7 @@ CPyL44: ;
     if (likely(PyDict_Check(cpy_r_r73)))
         cpy_r_r74 = cpy_r_r73;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 271, CPyStatic_vyper___globals, "dict", cpy_r_r73);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 273, CPyStatic_vyper___globals, "dict", cpy_r_r73);
         goto CPyL48;
     }
     return cpy_r_r74;
@@ -179180,7 +179267,7 @@ CPyL57: ;
     if (likely(PyUnicode_Check(cpy_r_version)))
         cpy_r_r88 = cpy_r_version;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 279, CPyStatic_vyper___globals, "str", cpy_r_version);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 281, CPyStatic_vyper___globals, "str", cpy_r_version);
         goto CPyL97;
     }
     cpy_r_r89 = CPyStatic_vyper____vvm_compile_standard;
@@ -179210,7 +179297,7 @@ CPyL62: ;
     if (likely(PyDict_Check(cpy_r_r94)))
         cpy_r_r95 = cpy_r_r94;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 279, CPyStatic_vyper___globals, "dict", cpy_r_r94);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 281, CPyStatic_vyper___globals, "dict", cpy_r_r94);
         goto CPyL65;
     }
     return cpy_r_r95;
@@ -179506,7 +179593,7 @@ PyObject *CPyDef_vyper____get_unique_build_json(PyObject *cpy_r_output_evm, PyOb
     if (likely(PyDict_Check(cpy_r_ast_json)))
         cpy_r_r1 = cpy_r_ast_json;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 292, CPyStatic_vyper___globals, "dict", cpy_r_ast_json);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "dict", cpy_r_ast_json);
         goto CPyL30;
     }
     cpy_r_r2 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'body' */
@@ -179523,7 +179610,7 @@ CPyL4: ;
     if (likely(PyList_Check(cpy_r_ast_json)))
         cpy_r_r5 = cpy_r_ast_json;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 292, CPyStatic_vyper___globals, "list", cpy_r_ast_json);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "list", cpy_r_ast_json);
         goto CPyL30;
     }
     cpy_r_r4 = cpy_r_r5;
@@ -179531,7 +179618,7 @@ CPyL6: ;
     if (likely(PyList_Check(cpy_r_r4)))
         cpy_r_r6 = cpy_r_r4;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 292, CPyStatic_vyper___globals, "list", cpy_r_r4);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "list", cpy_r_r4);
         goto CPyL30;
     }
     cpy_r_r7 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'deployedBytecode' */
@@ -179543,7 +179630,7 @@ CPyL6: ;
     if (likely(PyDict_Check(cpy_r_r8)))
         cpy_r_r9 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 293, CPyStatic_vyper___globals, "dict", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 295, CPyStatic_vyper___globals, "dict", cpy_r_r8);
         goto CPyL31;
     }
     cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'sourceMap' */
@@ -179571,13 +179658,13 @@ CPyL6: ;
         cpy_r_r14 = NULL;
     }
     if (cpy_r_r14 != NULL) goto __LL989;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "union[str, dict]", cpy_r_r11);
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 296, CPyStatic_vyper___globals, "union[str, dict]", cpy_r_r11);
     goto CPyL34;
 __LL989: ;
     if (likely(PyUnicode_Check(cpy_r_r13)))
         cpy_r_r15 = cpy_r_r13;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "str", cpy_r_r13);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 296, CPyStatic_vyper___globals, "str", cpy_r_r13);
         goto CPyL35;
     }
     cpy_r_r16 = CPyDef_vyper____generate_coverage_data(cpy_r_r14, cpy_r_r15, cpy_r_contract_name, cpy_r_r6);
@@ -179602,7 +179689,7 @@ __LL989: ;
     if (likely(PyDict_Check(cpy_r_r24)))
         cpy_r_r25 = cpy_r_r24;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 300, CPyStatic_vyper___globals, "dict", cpy_r_r24);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 302, CPyStatic_vyper___globals, "dict", cpy_r_r24);
         goto CPyL36;
     }
     cpy_r_r26 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'object' */
@@ -179615,7 +179702,7 @@ __LL989: ;
     if (likely(PyUnicode_Check(cpy_r_r27)))
         cpy_r_r28 = cpy_r_r27;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 301, CPyStatic_vyper___globals, "str", cpy_r_r27);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 303, CPyStatic_vyper___globals, "str", cpy_r_r27);
         goto CPyL36;
     }
     cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'allSourcePaths' */
@@ -179666,7 +179753,7 @@ CPyL23: ;
     if (likely(PyUnicode_Check(cpy_r_r43)))
         cpy_r_r44 = cpy_r_r43;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 307, CPyStatic_vyper___globals, "str", cpy_r_r43);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 309, CPyStatic_vyper___globals, "str", cpy_r_r43);
         goto CPyL38;
     }
     cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'coverageMap' */
@@ -179961,7 +180048,7 @@ CPyL2: ;
     if (likely(PyDict_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_dependencies", 318, CPyStatic_vyper___globals, "dict", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_dependencies", 320, CPyStatic_vyper___globals, "dict", cpy_r_r9);
         goto CPyL28;
     }
     cpy_r_r11 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -180168,7 +180255,7 @@ char CPyDef_vyper____is_revert_jump(PyObject *cpy_r_pc_list, CPyTagged cpy_r_rev
     if (likely(PyDict_Check(cpy_r_r0)))
         cpy_r_r1 = cpy_r_r0;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 328, CPyStatic_vyper___globals, "dict", cpy_r_r0);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "dict", cpy_r_r0);
         goto CPyL17;
     }
     cpy_r_r2 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -180181,7 +180268,7 @@ char CPyDef_vyper____is_revert_jump(PyObject *cpy_r_pc_list, CPyTagged cpy_r_rev
     if (likely(PyUnicode_Check(cpy_r_r3)))
         cpy_r_r4 = cpy_r_r3;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 328, CPyStatic_vyper___globals, "str", cpy_r_r3);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "str", cpy_r_r3);
         goto CPyL17;
     }
     cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'JUMPI' */
@@ -180199,7 +180286,7 @@ CPyL6: ;
     if (likely(PyDict_Check(cpy_r_r8)))
         cpy_r_r9 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 328, CPyStatic_vyper___globals, "dict", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "dict", cpy_r_r8);
         goto CPyL17;
     }
     cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'value' */
@@ -180213,7 +180300,7 @@ CPyL6: ;
     if (likely(PyUnicode_Check(cpy_r_r12)))
         cpy_r_r13 = cpy_r_r12;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 328, CPyStatic_vyper___globals, "str", cpy_r_r12);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "str", cpy_r_r12);
         goto CPyL17;
     }
     cpy_r_r14 = CPyLong_FromStrWithBase(cpy_r_r13, 32);
@@ -180903,7 +180990,7 @@ CPyL17: ;
     if (likely(PyDict_Check(cpy_r_r28)))
         cpy_r_r29 = cpy_r_r28;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 344, CPyStatic_vyper___globals, "dict", cpy_r_r28);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 346, CPyStatic_vyper___globals, "dict", cpy_r_r28);
         goto CPyL304;
     }
     cpy_r_r30 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -180915,7 +181002,7 @@ CPyL17: ;
     if (likely(PyUnicode_Check(cpy_r_r31)))
         cpy_r_r32 = cpy_r_r31;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 344, CPyStatic_vyper___globals, "str", cpy_r_r31);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 346, CPyStatic_vyper___globals, "str", cpy_r_r31);
         goto CPyL305;
     }
     cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'FunctionDef' */
@@ -180954,7 +181041,7 @@ CPyL26: ;
     if (likely(PyDict_Check(cpy_r_r47)))
         cpy_r_r48 = cpy_r_r47;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 345, CPyStatic_vyper___globals, "dict", cpy_r_r47);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "dict", cpy_r_r47);
         goto CPyL308;
     }
     cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'name' */
@@ -180966,7 +181053,7 @@ CPyL26: ;
     if (likely(PyUnicode_Check(cpy_r_r50)))
         cpy_r_r51 = cpy_r_r50;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 345, CPyStatic_vyper___globals, "str", cpy_r_r50);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "str", cpy_r_r50);
         goto CPyL309;
     }
     cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -180979,7 +181066,7 @@ CPyL26: ;
     if (likely(PyUnicode_Check(cpy_r_r53)))
         cpy_r_r54 = cpy_r_r53;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 345, CPyStatic_vyper___globals, "str", cpy_r_r53);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "str", cpy_r_r53);
         goto CPyL310;
     }
     cpy_r_r55 = CPyDef_vyper____convert_src(cpy_r_r54);
@@ -181033,7 +181120,7 @@ CPyL38: ;
     if (likely(PyDict_Check(cpy_r_r70)))
         cpy_r_r71 = cpy_r_r70;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 346, CPyStatic_vyper___globals, "dict", cpy_r_r70);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 348, CPyStatic_vyper___globals, "dict", cpy_r_r70);
         goto CPyL314;
     }
     cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -181046,7 +181133,7 @@ CPyL38: ;
     if (likely(PyUnicode_Check(cpy_r_r73)))
         cpy_r_r74 = cpy_r_r73;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 346, CPyStatic_vyper___globals, "str", cpy_r_r73);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 348, CPyStatic_vyper___globals, "str", cpy_r_r73);
         goto CPyL314;
     }
     cpy_r_r75 = CPyDef_vyper____convert_src(cpy_r_r74);
@@ -181100,7 +181187,7 @@ CPyL45: ;
     if (likely(PyUnicode_Check(cpy_r_r84)))
         cpy_r_r85 = cpy_r_r84;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 355, CPyStatic_vyper___globals, "str", cpy_r_r84);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 357, CPyStatic_vyper___globals, "str", cpy_r_r84);
         goto CPyL318;
     }
     cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'JUMPDEST' */
@@ -181116,7 +181203,7 @@ CPyL45: ;
     if (likely(PyUnicode_Check(cpy_r_r89)))
         cpy_r_r90 = cpy_r_r89;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 355, CPyStatic_vyper___globals, "str", cpy_r_r89);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 357, CPyStatic_vyper___globals, "str", cpy_r_r89);
         goto CPyL318;
     }
     cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'REVERT' */
@@ -181144,7 +181231,7 @@ CPyL56: ;
     if (likely(PyUnicode_Check(cpy_r_r96)))
         cpy_r_r97 = cpy_r_r96;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 360, CPyStatic_vyper___globals, "str", cpy_r_r96);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 362, CPyStatic_vyper___globals, "str", cpy_r_r96);
         goto CPyL323;
     }
     CPy_INCREF(cpy_r_r97);
@@ -181162,7 +181249,7 @@ CPyL56: ;
     if (likely(PyUnicode_Check(cpy_r_r101)))
         cpy_r_r102 = cpy_r_r101;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 360, CPyStatic_vyper___globals, "str", cpy_r_r101);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 362, CPyStatic_vyper___globals, "str", cpy_r_r101);
         goto CPyL325;
     }
     cpy_r_r103 = CPyLong_FromStr(cpy_r_r102);
@@ -181324,7 +181411,7 @@ __LL1004: ;
     if (likely(PyUnicode_Check(cpy_r_r133)))
         cpy_r_r134 = cpy_r_r133;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 367, CPyStatic_vyper___globals, "str", cpy_r_r133);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 369, CPyStatic_vyper___globals, "str", cpy_r_r133);
         goto CPyL329;
     }
     cpy_r_r135 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -181377,7 +181464,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r152)))
         cpy_r_r153 = cpy_r_r152;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 375, CPyStatic_vyper___globals, "str", cpy_r_r152);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 377, CPyStatic_vyper___globals, "str", cpy_r_r152);
         goto CPyL333;
     }
     cpy_r_r154 = CPyStr_GetSlice(cpy_r_r153, 0, 4);
@@ -181389,7 +181476,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r154)))
         cpy_r_r155 = cpy_r_r154;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 375, CPyStatic_vyper___globals, "str", cpy_r_r154);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 377, CPyStatic_vyper___globals, "str", cpy_r_r154);
         goto CPyL333;
     }
     cpy_r_r156 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0x' */
@@ -181407,7 +181494,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r161)))
         cpy_r_r162 = cpy_r_r161;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 376, CPyStatic_vyper___globals, "str", cpy_r_r161);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 378, CPyStatic_vyper___globals, "str", cpy_r_r161);
         goto CPyL333;
     }
     cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'value' */
@@ -181426,7 +181513,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r166)))
         cpy_r_r167 = cpy_r_r166;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 377, CPyStatic_vyper___globals, "str", cpy_r_r166);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 379, CPyStatic_vyper___globals, "str", cpy_r_r166);
         goto CPyL333;
     }
     cpy_r_r168 = CPyLong_FromStr(cpy_r_r167);
@@ -181469,7 +181556,7 @@ CPyL94: ;
     if (likely(PyDict_Check(cpy_r_r176)))
         cpy_r_r177 = cpy_r_r176;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 381, CPyStatic_vyper___globals, "dict", cpy_r_r176);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 383, CPyStatic_vyper___globals, "dict", cpy_r_r176);
         goto CPyL335;
     }
     cpy_r_r178 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -181482,7 +181569,7 @@ CPyL94: ;
     if (likely(PyUnicode_Check(cpy_r_r179)))
         cpy_r_r180 = cpy_r_r179;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 381, CPyStatic_vyper___globals, "str", cpy_r_r179);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 383, CPyStatic_vyper___globals, "str", cpy_r_r179);
         goto CPyL335;
     }
     cpy_r_r181 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -181506,7 +181593,7 @@ CPyL101: ;
     if (likely(PyDict_Check(cpy_r_r189)))
         cpy_r_r190 = cpy_r_r189;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 383, CPyStatic_vyper___globals, "dict", cpy_r_r189);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 385, CPyStatic_vyper___globals, "dict", cpy_r_r189);
         goto CPyL335;
     }
     cpy_r_r191 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -181519,7 +181606,7 @@ CPyL101: ;
     if (likely(PyUnicode_Check(cpy_r_r192)))
         cpy_r_r193 = cpy_r_r192;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 383, CPyStatic_vyper___globals, "str", cpy_r_r192);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 385, CPyStatic_vyper___globals, "str", cpy_r_r192);
         goto CPyL335;
     }
     cpy_r_r194 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -181534,7 +181621,7 @@ CPyL101: ;
     if (likely(PyList_Check(cpy_r_r196)))
         cpy_r_r197 = cpy_r_r196;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 384, CPyStatic_vyper___globals, "list", cpy_r_r196);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 386, CPyStatic_vyper___globals, "list", cpy_r_r196);
         goto CPyL335;
     }
     cpy_r_r198 = CPyDef_vyper____is_revert_jump(cpy_r_r197, cpy_r_revert_pc);
@@ -181565,7 +181652,7 @@ CPyL111: ;
     if (likely(PyDict_Check(cpy_r_r205)))
         cpy_r_r206 = cpy_r_r205;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 391, CPyStatic_vyper___globals, "dict", cpy_r_r205);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 393, CPyStatic_vyper___globals, "dict", cpy_r_r205);
         goto CPyL337;
     }
     cpy_r_r207 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0' */
@@ -181655,7 +181742,7 @@ CPyL119: ;
     if (likely(PyDict_Check(cpy_r_r234)))
         cpy_r_r235 = cpy_r_r234;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 402, CPyStatic_vyper___globals, "dict", cpy_r_r234);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 404, CPyStatic_vyper___globals, "dict", cpy_r_r234);
         goto CPyL173;
     }
     cpy_r_r236 = PyDict_Contains(cpy_r_r235, cpy_r_r233);
@@ -181675,7 +181762,7 @@ CPyL119: ;
     if (likely(PyDict_Check(cpy_r_r239)))
         cpy_r_r240 = cpy_r_r239;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 402, CPyStatic_vyper___globals, "dict", cpy_r_r239);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 404, CPyStatic_vyper___globals, "dict", cpy_r_r239);
         goto CPyL173;
     }
     cpy_r_r241 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'offset' */
@@ -181781,7 +181868,7 @@ CPyL139: ;
     if (likely(PyDict_Check(cpy_r_r258)))
         cpy_r_r259 = cpy_r_r258;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 403, CPyStatic_vyper___globals, "dict", cpy_r_r258);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 405, CPyStatic_vyper___globals, "dict", cpy_r_r258);
         goto CPyL173;
     }
     cpy_r_r260 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'fn' */
@@ -181803,7 +181890,7 @@ CPyL139: ;
         cpy_r_r262 = NULL;
     }
     if (cpy_r_r262 != NULL) goto __LL1025;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 403, CPyStatic_vyper___globals, "str or None", cpy_r_r261);
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 405, CPyStatic_vyper___globals, "str or None", cpy_r_r261);
     goto CPyL173;
 __LL1025: ;
     CPy_INCREF(cpy_r_r262);
@@ -181841,7 +181928,7 @@ CPyL145: ;
     if (likely(PyUnicode_Check(cpy_r_r272)))
         cpy_r_r274 = cpy_r_r272;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 406, CPyStatic_vyper___globals, "str", cpy_r_r272);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 408, CPyStatic_vyper___globals, "str", cpy_r_r272);
         goto CPyL345;
     }
     PyObject *__tmp1026;
@@ -182038,7 +182125,7 @@ CPyL166: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r293 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 410, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 412, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL360;
     }
     cpy_r_r294 = CPyDict_SetDefaultWithEmptyDatatype(cpy_r_r80, cpy_r_r293, 2);
@@ -182050,7 +182137,7 @@ CPyL166: ;
     if (likely(PyDict_Check(cpy_r_r294)))
         cpy_r_r295 = cpy_r_r294;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 410, CPyStatic_vyper___globals, "dict", cpy_r_r294);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 412, CPyStatic_vyper___globals, "dict", cpy_r_r294);
         goto CPyL360;
     }
     CPyTagged_INCREF(cpy_r_count);
@@ -182176,7 +182263,7 @@ CPyL186: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r328 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 423, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 425, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL368;
     }
     cpy_r_r329 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -182189,7 +182276,7 @@ CPyL186: ;
     if (likely(PyUnicode_Check(cpy_r_r330)))
         cpy_r_r331 = cpy_r_r330;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 423, CPyStatic_vyper___globals, "str", cpy_r_r330);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 425, CPyStatic_vyper___globals, "str", cpy_r_r330);
         goto CPyL368;
     }
     cpy_r_r332 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'REVERT' */
@@ -182203,7 +182290,7 @@ CPyL186: ;
     if (likely(PyList_Check(cpy_r_r334)))
         cpy_r_r335 = cpy_r_r334;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 424, CPyStatic_vyper___globals, "list", cpy_r_r334);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 426, CPyStatic_vyper___globals, "list", cpy_r_r334);
         goto CPyL370;
     }
     cpy_r_r336 = CPyDef_vyper____is_revert_jump(cpy_r_r335, cpy_r_revert_pc);
@@ -182235,7 +182322,7 @@ CPyL197: ;
     if (likely(PyDict_Check(cpy_r_r341)))
         cpy_r_r342 = cpy_r_r341;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 427, CPyStatic_vyper___globals, "dict", cpy_r_r341);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 429, CPyStatic_vyper___globals, "dict", cpy_r_r341);
         goto CPyL335;
     }
     cpy_r_r343 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -182248,7 +182335,7 @@ CPyL197: ;
     if (likely(PyUnicode_Check(cpy_r_r344)))
         cpy_r_r345 = cpy_r_r344;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 427, CPyStatic_vyper___globals, "str", cpy_r_r344);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 429, CPyStatic_vyper___globals, "str", cpy_r_r344);
         goto CPyL335;
     }
     cpy_r_r346 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -182268,7 +182355,7 @@ CPyL203: ;
     if (likely(PyDict_Check(cpy_r_r350)))
         cpy_r_r351 = cpy_r_r350;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 428, CPyStatic_vyper___globals, "dict", cpy_r_r350);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 430, CPyStatic_vyper___globals, "dict", cpy_r_r350);
         goto CPyL337;
     }
     cpy_r_r352 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -182281,7 +182368,7 @@ CPyL203: ;
     if (likely(PyUnicode_Check(cpy_r_r353)))
         cpy_r_r354 = cpy_r_r353;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 428, CPyStatic_vyper___globals, "str", cpy_r_r353);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 430, CPyStatic_vyper___globals, "str", cpy_r_r353);
         goto CPyL337;
     }
     cpy_r_r355 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -182333,7 +182420,7 @@ CPyL216: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r371 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 434, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 436, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL337;
     }
     cpy_r_r372 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -182346,7 +182433,7 @@ CPyL216: ;
     if (likely(PyDict_Check(cpy_r_r373)))
         cpy_r_r374 = cpy_r_r373;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 434, CPyStatic_vyper___globals, "dict", cpy_r_r373);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 436, CPyStatic_vyper___globals, "dict", cpy_r_r373);
         goto CPyL337;
     }
     cpy_r_r375 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -182359,7 +182446,7 @@ CPyL216: ;
     if (likely(PyUnicode_Check(cpy_r_r376)))
         cpy_r_r377 = cpy_r_r376;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 435, CPyStatic_vyper___globals, "str", cpy_r_r376);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 437, CPyStatic_vyper___globals, "str", cpy_r_r376);
         goto CPyL337;
     }
     cpy_r_r378 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Sub' */
@@ -182440,7 +182527,7 @@ CPyL232: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r406 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 448, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 450, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL381;
     }
     cpy_r_r407 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'value' */
@@ -182453,7 +182540,7 @@ CPyL232: ;
     if (likely(PyDict_Check(cpy_r_r408)))
         cpy_r_r409 = cpy_r_r408;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 448, CPyStatic_vyper___globals, "dict", cpy_r_r408);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 450, CPyStatic_vyper___globals, "dict", cpy_r_r408);
         goto CPyL381;
     }
     cpy_r_r410 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'func' */
@@ -182524,13 +182611,13 @@ CPyL242: ;
         cpy_r_r429 = NULL;
     }
     if (cpy_r_r429 != NULL) goto __LL1045;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 452, CPyStatic_vyper___globals, "str or None", cpy_r_r428);
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 454, CPyStatic_vyper___globals, "str or None", cpy_r_r428);
     goto CPyL381;
 __LL1045: ;
     if (likely(cpy_r_r429 != Py_None))
         cpy_r_r430 = cpy_r_r429;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 452, CPyStatic_vyper___globals, "str", cpy_r_r429);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 454, CPyStatic_vyper___globals, "str", cpy_r_r429);
         goto CPyL381;
     }
     cpy_r_this_fn = cpy_r_r430;
@@ -182538,7 +182625,7 @@ __LL1045: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r431 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 453, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL384;
     }
     cpy_r_r432 = CPyDict_SetDefaultWithEmptyDatatype(cpy_r_r81, cpy_r_r431, 2);
@@ -182560,7 +182647,7 @@ CPyL249: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r435 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL388;
     }
     cpy_r_r436 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'test' */
@@ -182573,7 +182660,7 @@ CPyL249: ;
     if (likely(PyDict_Check(cpy_r_r437)))
         cpy_r_r438 = cpy_r_r437;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "dict", cpy_r_r437);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "dict", cpy_r_r437);
         goto CPyL388;
     }
     cpy_r_r439 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -182586,7 +182673,7 @@ CPyL249: ;
     if (likely(PyUnicode_Check(cpy_r_r440)))
         cpy_r_r441 = cpy_r_r440;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "str", cpy_r_r440);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "str", cpy_r_r440);
         goto CPyL388;
     }
     cpy_r_r442 = CPyDef_vyper____convert_src(cpy_r_r441);
@@ -182676,7 +182763,7 @@ __LL1050: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r448 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL389;
     }
     cpy_r_r449 = CPyDict_GetItem(cpy_r_r81, cpy_r_r448);
@@ -182688,7 +182775,7 @@ __LL1050: ;
     if (likely(PyDict_Check(cpy_r_r449)))
         cpy_r_r450 = cpy_r_r449;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "dict", cpy_r_r449);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "dict", cpy_r_r449);
         goto CPyL389;
     }
     CPyTagged_INCREF(cpy_r_count);
@@ -182795,7 +182882,7 @@ __LL1064: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r460 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 459, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL390;
     }
     cpy_r_r461 = CPyDict_GetItem(cpy_r_r81, cpy_r_r460);
@@ -182807,7 +182894,7 @@ __LL1064: ;
     if (likely(PyDict_Check(cpy_r_r461)))
         cpy_r_r462 = cpy_r_r461;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "dict", cpy_r_r461);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 459, CPyStatic_vyper___globals, "dict", cpy_r_r461);
         goto CPyL390;
     }
     CPyTagged_INCREF(cpy_r_count);
@@ -182845,7 +182932,7 @@ CPyL268: ;
     if (likely(PyDict_Check(cpy_r_r468)))
         cpy_r_r469 = cpy_r_r468;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 460, CPyStatic_vyper___globals, "dict", cpy_r_r468);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 462, CPyStatic_vyper___globals, "dict", cpy_r_r468);
         goto CPyL391;
     }
     cpy_r_r470 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0' */
@@ -182864,7 +182951,7 @@ CPyL268: ;
     if (likely(PyDict_Check(cpy_r_r474)))
         cpy_r_r475 = cpy_r_r474;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 462, CPyStatic_vyper___globals, "dict", cpy_r_r474);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 464, CPyStatic_vyper___globals, "dict", cpy_r_r474);
         goto CPyL392;
     }
     cpy_r_r476 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -182877,7 +182964,7 @@ CPyL268: ;
     if (likely(PyUnicode_Check(cpy_r_r477)))
         cpy_r_r478 = cpy_r_r477;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 462, CPyStatic_vyper___globals, "str", cpy_r_r477);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 464, CPyStatic_vyper___globals, "str", cpy_r_r477);
         goto CPyL392;
     }
     cpy_r_r479 = CPyDef_vyper____convert_src(cpy_r_r478);
@@ -182954,7 +183041,7 @@ CPyL284: ;
     if (likely(PyDict_Check(cpy_r_r501)))
         cpy_r_r502 = cpy_r_r501;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 466, CPyStatic_vyper___globals, "dict", cpy_r_r501);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 468, CPyStatic_vyper___globals, "dict", cpy_r_r501);
         goto CPyL397;
     }
     cpy_r_r503 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pc' */
@@ -183994,7 +184081,7 @@ CPyL3: ;
     if (likely(PyList_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 474, CPyStatic_vyper___globals, "list", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 476, CPyStatic_vyper___globals, "list", cpy_r_r9);
         goto CPyL15;
     }
     cpy_r_r11 = CPyList_GetItemShort(cpy_r_r10, 0);
@@ -184005,7 +184092,7 @@ CPyL3: ;
     if (likely(PyUnicode_Check(cpy_r_r11)))
         cpy_r_r12 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 475, CPyStatic_vyper___globals, "str", cpy_r_r11);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 477, CPyStatic_vyper___globals, "str", cpy_r_r11);
         goto CPyL16;
     }
     cpy_r_r13 = CPyLong_FromStr(cpy_r_r12);
@@ -184033,7 +184120,7 @@ CPyL3: ;
     if (likely(PyUnicode_Check(cpy_r_r15)))
         cpy_r_r16 = cpy_r_r15;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 476, CPyStatic_vyper___globals, "str", cpy_r_r15);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 478, CPyStatic_vyper___globals, "str", cpy_r_r15);
         goto CPyL17;
     }
     cpy_r_r17 = CPyLong_FromStr(cpy_r_r16);
@@ -184193,7 +184280,7 @@ CPyL1: ;
     if (likely(PyDict_Check(cpy_r_r8)))
         cpy_r_r9 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 481, CPyStatic_vyper___globals, "dict", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 483, CPyStatic_vyper___globals, "dict", cpy_r_r8);
         goto CPyL50;
     }
     cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -184205,7 +184292,7 @@ CPyL1: ;
     if (likely(PyUnicode_Check(cpy_r_r11)))
         cpy_r_r12 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 482, CPyStatic_vyper___globals, "str", cpy_r_r11);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 484, CPyStatic_vyper___globals, "str", cpy_r_r11);
         goto CPyL51;
     }
     cpy_r_r13 = CPyDef_vyper____convert_src(cpy_r_r12);
@@ -184294,7 +184381,7 @@ CPyL21: ;
     if (likely(PyDict_Check(cpy_r_r36)))
         cpy_r_r39 = cpy_r_r36;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 488, CPyStatic_vyper___globals, "dict", cpy_r_r36);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 490, CPyStatic_vyper___globals, "dict", cpy_r_r36);
         goto CPyL58;
     }
     cpy_r_r40 = PyDict_Contains(cpy_r_r39, cpy_r_r38);
@@ -184309,7 +184396,7 @@ CPyL21: ;
     if (likely(PyDict_Check(cpy_r_r36)))
         cpy_r_r43 = cpy_r_r36;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 489, CPyStatic_vyper___globals, "dict", cpy_r_r36);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 491, CPyStatic_vyper___globals, "dict", cpy_r_r36);
         goto CPyL59;
     }
     cpy_r_r44 = PyList_Append(cpy_r_r29, cpy_r_r43);
@@ -184353,7 +184440,7 @@ CPyL31: ;
     if (likely(PyList_Check(cpy_r_r54)))
         cpy_r_r56 = cpy_r_r54;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 492, CPyStatic_vyper___globals, "list", cpy_r_r54);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 494, CPyStatic_vyper___globals, "list", cpy_r_r54);
         goto CPyL62;
     }
     cpy_r_r57 = CPyList_Extend(cpy_r_r29, cpy_r_r56);
@@ -184411,7 +184498,7 @@ CPyL40: ;
     if (likely(PyList_Check(cpy_r_r67)))
         cpy_r_r68 = cpy_r_r67;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 496, CPyStatic_vyper___globals, "list", cpy_r_r67);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 498, CPyStatic_vyper___globals, "list", cpy_r_r67);
         goto CPyL50;
     }
     cpy_r_r69 = CPyDef_vyper____find_node_by_offset(cpy_r_r68, cpy_r_offset);
@@ -184428,7 +184515,7 @@ CPyL45: ;
     if (likely(cpy_r_result != Py_None))
         cpy_r_r72 = cpy_r_result;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 498, CPyStatic_vyper___globals, "dict", cpy_r_result);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 500, CPyStatic_vyper___globals, "dict", cpy_r_result);
         goto CPyL50;
     }
     return cpy_r_r72;
@@ -184637,7 +184724,7 @@ CPyL2: ;
     if (likely(PyDict_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 504, CPyStatic_vyper___globals, "dict", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 506, CPyStatic_vyper___globals, "dict", cpy_r_r9);
         goto CPyL23;
     }
     cpy_r_r11 = PyList_New(0);
@@ -184666,7 +184753,7 @@ CPyL6: ;
     if (likely(PyList_Check(cpy_r_r18)))
         cpy_r_r20 = cpy_r_r18;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 505, CPyStatic_vyper___globals, "list", cpy_r_r18);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 507, CPyStatic_vyper___globals, "list", cpy_r_r18);
         goto CPyL28;
     }
     cpy_r_r21 = 0;
@@ -184811,478 +184898,6 @@ fail: ;
     return NULL;
 }
 
-PyObject *CPyDef_vyper____convert_to_semver(PyObject *cpy_r_versions) {
-    CPyPtr cpy_r_r0;
-    int64_t cpy_r_r1;
-    PyObject *cpy_r_r2;
-    int64_t cpy_r_r3;
-    CPyPtr cpy_r_r4;
-    int64_t cpy_r_r5;
-    char cpy_r_r6;
-    CPyPtr cpy_r_r7;
-    CPyPtr cpy_r_r8;
-    int64_t cpy_r_r9;
-    CPyPtr cpy_r_r10;
-    PyObject *cpy_r_r11;
-    PyObject *cpy_r_r12;
-    PyObject *cpy_r_r13;
-    CPyTagged cpy_r_r14;
-    PyObject *cpy_r_r15;
-    PyObject *cpy_r_r16;
-    CPyTagged cpy_r_r17;
-    PyObject *cpy_r_r18;
-    PyObject *cpy_r_r19;
-    CPyTagged cpy_r_r20;
-    PyObject *cpy_r_r21;
-    PyObject *cpy_r_r22;
-    PyObject *cpy_r_r23;
-    PyObject *cpy_r_r24;
-    char cpy_r_r25;
-    tuple_T2OI cpy_r_r26;
-    PyObject *cpy_r_r27;
-    int32_t cpy_r_r28;
-    char cpy_r_r29;
-    char cpy_r_r30;
-    PyObject *cpy_r_r31;
-    PyObject *cpy_r_r32;
-    PyObject *cpy_r_r33;
-    tuple_T2OI cpy_r_r34;
-    PyObject *cpy_r_r35;
-    CPyTagged cpy_r_r36;
-    PyObject *cpy_r_r37;
-    PyObject *cpy_r_r38;
-    PyObject *cpy_r_r39;
-    int64_t cpy_r_r40;
-    char cpy_r_r41;
-    PyObject *cpy_r_r42;
-    PyObject *cpy_r_r43;
-    PyObject *cpy_r_r44;
-    int64_t cpy_r_r45;
-    PyObject *cpy_r_r46;
-    PyObject *cpy_r_r47;
-    PyObject *cpy_r_r48;
-    PyObject *cpy_r_r49;
-    char cpy_r_r50;
-    PyObject *cpy_r_r51;
-    PyObject *cpy_r_r52;
-    PyObject *cpy_r_r53;
-    PyObject **cpy_r_r55;
-    PyObject *cpy_r_r56;
-    PyObject *cpy_r_r57;
-    int64_t cpy_r_r58;
-    PyObject *cpy_r_r59;
-    cpy_r_r0 = (CPyPtr)&((PyVarObject *)cpy_r_versions)->ob_size;
-    cpy_r_r1 = *(int64_t *)cpy_r_r0;
-    cpy_r_r2 = PyList_New(cpy_r_r1);
-    if (unlikely(cpy_r_r2 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL35;
-    }
-    cpy_r_r3 = 0;
-CPyL2: ;
-    cpy_r_r4 = (CPyPtr)&((PyVarObject *)cpy_r_versions)->ob_size;
-    cpy_r_r5 = *(int64_t *)cpy_r_r4;
-    cpy_r_r6 = cpy_r_r3 < cpy_r_r5;
-    if (!cpy_r_r6) goto CPyL34;
-    cpy_r_r7 = (CPyPtr)&((PyListObject *)cpy_r_versions)->ob_item;
-    cpy_r_r8 = *(CPyPtr *)cpy_r_r7;
-    cpy_r_r9 = cpy_r_r3 * 8;
-    cpy_r_r10 = cpy_r_r8 + cpy_r_r9;
-    cpy_r_r11 = *(PyObject * *)cpy_r_r10;
-    CPy_INCREF(cpy_r_r11);
-    cpy_r_r12 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'major' */
-    cpy_r_r13 = CPyObject_GetAttr(cpy_r_r11, cpy_r_r12);
-    if (unlikely(cpy_r_r13 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL36;
-    }
-    if (likely(PyLong_Check(cpy_r_r13)))
-        cpy_r_r14 = CPyTagged_FromObject(cpy_r_r13);
-    else {
-        CPy_TypeError("int", cpy_r_r13); cpy_r_r14 = CPY_INT_TAG;
-    }
-    CPy_DECREF(cpy_r_r13);
-    if (unlikely(cpy_r_r14 == CPY_INT_TAG)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL36;
-    }
-    cpy_r_r15 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'minor' */
-    cpy_r_r16 = CPyObject_GetAttr(cpy_r_r11, cpy_r_r15);
-    if (unlikely(cpy_r_r16 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL37;
-    }
-    if (likely(PyLong_Check(cpy_r_r16)))
-        cpy_r_r17 = CPyTagged_FromObject(cpy_r_r16);
-    else {
-        CPy_TypeError("int", cpy_r_r16); cpy_r_r17 = CPY_INT_TAG;
-    }
-    CPy_DECREF(cpy_r_r16);
-    if (unlikely(cpy_r_r17 == CPY_INT_TAG)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL37;
-    }
-    cpy_r_r18 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'micro' */
-    cpy_r_r19 = CPyObject_GetAttr(cpy_r_r11, cpy_r_r18);
-    if (unlikely(cpy_r_r19 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL38;
-    }
-    if (likely(PyLong_Check(cpy_r_r19)))
-        cpy_r_r20 = CPyTagged_FromObject(cpy_r_r19);
-    else {
-        CPy_TypeError("int", cpy_r_r19); cpy_r_r20 = CPY_INT_TAG;
-    }
-    CPy_DECREF(cpy_r_r19);
-    if (unlikely(cpy_r_r20 == CPY_INT_TAG)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL38;
-    }
-    cpy_r_r21 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pre' */
-    cpy_r_r22 = CPyObject_GetAttr(cpy_r_r11, cpy_r_r21);
-    if (unlikely(cpy_r_r22 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL39;
-    }
-    if (unlikely(!(PyTuple_Check(cpy_r_r22) && PyTuple_GET_SIZE(cpy_r_r22) == 2))) {
-        cpy_r_r23 = NULL;
-        goto __LL1099;
-    }
-    if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r22, 0))))
-        cpy_r_r23 = PyTuple_GET_ITEM(cpy_r_r22, 0);
-    else {
-        cpy_r_r23 = NULL;
-    }
-    if (cpy_r_r23 == NULL) goto __LL1099;
-    if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r22, 1))))
-        cpy_r_r23 = PyTuple_GET_ITEM(cpy_r_r22, 1);
-    else {
-        cpy_r_r23 = NULL;
-    }
-    if (cpy_r_r23 == NULL) goto __LL1099;
-    cpy_r_r23 = cpy_r_r22;
-__LL1099: ;
-    if (cpy_r_r23 != NULL) goto __LL1098;
-    if (cpy_r_r22 == Py_None)
-        cpy_r_r23 = cpy_r_r22;
-    else {
-        cpy_r_r23 = NULL;
-    }
-    if (cpy_r_r23 != NULL) goto __LL1098;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", 527, CPyStatic_vyper___globals, "tuple[str, int] or None", cpy_r_r22);
-    goto CPyL39;
-__LL1098: ;
-    cpy_r_r24 = (PyObject *)&_Py_NoneStruct;
-    cpy_r_r25 = cpy_r_r23 != cpy_r_r24;
-    if (!cpy_r_r25) goto CPyL40;
-    PyObject *__tmp1100;
-    if (unlikely(!(PyTuple_Check(cpy_r_r23) && PyTuple_GET_SIZE(cpy_r_r23) == 2))) {
-        __tmp1100 = NULL;
-        goto __LL1101;
-    }
-    if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r23, 0))))
-        __tmp1100 = PyTuple_GET_ITEM(cpy_r_r23, 0);
-    else {
-        __tmp1100 = NULL;
-    }
-    if (__tmp1100 == NULL) goto __LL1101;
-    if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r23, 1))))
-        __tmp1100 = PyTuple_GET_ITEM(cpy_r_r23, 1);
-    else {
-        __tmp1100 = NULL;
-    }
-    if (__tmp1100 == NULL) goto __LL1101;
-    __tmp1100 = cpy_r_r23;
-__LL1101: ;
-    if (unlikely(__tmp1100 == NULL)) {
-        CPy_TypeError("tuple[str, int]", cpy_r_r23); cpy_r_r26 = (tuple_T2OI) { NULL, CPY_INT_TAG };
-    } else {
-        PyObject *__tmp1102 = PyTuple_GET_ITEM(cpy_r_r23, 0);
-        CPy_INCREF(__tmp1102);
-        PyObject *__tmp1103;
-        if (likely(PyUnicode_Check(__tmp1102)))
-            __tmp1103 = __tmp1102;
-        else {
-            CPy_TypeError("str", __tmp1102); 
-            __tmp1103 = NULL;
-        }
-        cpy_r_r26.f0 = __tmp1103;
-        PyObject *__tmp1104 = PyTuple_GET_ITEM(cpy_r_r23, 1);
-        CPyTagged __tmp1105;
-        if (likely(PyLong_Check(__tmp1104)))
-            __tmp1105 = CPyTagged_FromObject(__tmp1104);
-        else {
-            CPy_TypeError("int", __tmp1104); __tmp1105 = CPY_INT_TAG;
-        }
-        cpy_r_r26.f1 = __tmp1105;
-    }
-    CPy_DECREF(cpy_r_r23);
-    if (unlikely(cpy_r_r26.f0 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL39;
-    }
-    cpy_r_r27 = PyTuple_New(2);
-    if (unlikely(cpy_r_r27 == NULL))
-        CPyError_OutOfMemory();
-    PyObject *__tmp1106 = cpy_r_r26.f0;
-    PyTuple_SET_ITEM(cpy_r_r27, 0, __tmp1106);
-    PyObject *__tmp1107 = CPyTagged_StealAsObject(cpy_r_r26.f1);
-    PyTuple_SET_ITEM(cpy_r_r27, 1, __tmp1107);
-    cpy_r_r28 = PyObject_IsTrue(cpy_r_r27);
-    CPy_DECREF(cpy_r_r27);
-    cpy_r_r29 = cpy_r_r28 >= 0;
-    if (unlikely(!cpy_r_r29)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL39;
-    }
-    cpy_r_r30 = cpy_r_r28;
-    if (!cpy_r_r30) goto CPyL41;
-    cpy_r_r31 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '' */
-    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pre' */
-    cpy_r_r33 = CPyObject_GetAttr(cpy_r_r11, cpy_r_r32);
-    CPy_DECREF(cpy_r_r11);
-    if (unlikely(cpy_r_r33 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-    PyObject *__tmp1108;
-    if (unlikely(!(PyTuple_Check(cpy_r_r33) && PyTuple_GET_SIZE(cpy_r_r33) == 2))) {
-        __tmp1108 = NULL;
-        goto __LL1109;
-    }
-    if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r33, 0))))
-        __tmp1108 = PyTuple_GET_ITEM(cpy_r_r33, 0);
-    else {
-        __tmp1108 = NULL;
-    }
-    if (__tmp1108 == NULL) goto __LL1109;
-    if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r33, 1))))
-        __tmp1108 = PyTuple_GET_ITEM(cpy_r_r33, 1);
-    else {
-        __tmp1108 = NULL;
-    }
-    if (__tmp1108 == NULL) goto __LL1109;
-    __tmp1108 = cpy_r_r33;
-__LL1109: ;
-    if (unlikely(__tmp1108 == NULL)) {
-        CPy_TypeError("tuple[str, int]", cpy_r_r33); cpy_r_r34 = (tuple_T2OI) { NULL, CPY_INT_TAG };
-    } else {
-        PyObject *__tmp1110 = PyTuple_GET_ITEM(cpy_r_r33, 0);
-        CPy_INCREF(__tmp1110);
-        PyObject *__tmp1111;
-        if (likely(PyUnicode_Check(__tmp1110)))
-            __tmp1111 = __tmp1110;
-        else {
-            CPy_TypeError("str", __tmp1110); 
-            __tmp1111 = NULL;
-        }
-        cpy_r_r34.f0 = __tmp1111;
-        PyObject *__tmp1112 = PyTuple_GET_ITEM(cpy_r_r33, 1);
-        CPyTagged __tmp1113;
-        if (likely(PyLong_Check(__tmp1112)))
-            __tmp1113 = CPyTagged_FromObject(__tmp1112);
-        else {
-            CPy_TypeError("int", __tmp1112); __tmp1113 = CPY_INT_TAG;
-        }
-        cpy_r_r34.f1 = __tmp1113;
-    }
-    CPy_DECREF(cpy_r_r33);
-    if (unlikely(cpy_r_r34.f0 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-    cpy_r_r35 = cpy_r_r34.f0;
-    CPy_INCREF(cpy_r_r35);
-    cpy_r_r36 = cpy_r_r34.f1;
-    CPyTagged_INCREF(cpy_r_r36);
-    CPy_DECREF(cpy_r_r34.f0);
-    CPyTagged_DECREF(cpy_r_r34.f1);
-    cpy_r_r37 = CPyTagged_StealAsObject(cpy_r_r36);
-    cpy_r_r38 = PyTuple_Pack(2, cpy_r_r35, cpy_r_r37);
-    CPy_DECREF(cpy_r_r35);
-    CPy_DECREF(cpy_r_r37);
-    if (unlikely(cpy_r_r38 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-    cpy_r_r39 = PyList_New(2);
-    if (unlikely(cpy_r_r39 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL43;
-    }
-    cpy_r_r40 = 0;
-    goto CPyL21;
-CPyL20: ;
-    cpy_r_r41 = cpy_r_r40 < 2;
-    if (!cpy_r_r41) goto CPyL44;
-CPyL21: ;
-    cpy_r_r42 = CPySequenceTuple_GetItemUnsafe(cpy_r_r38, cpy_r_r40);
-    if (PyUnicode_Check(cpy_r_r42))
-        cpy_r_r43 = cpy_r_r42;
-    else {
-        cpy_r_r43 = NULL;
-    }
-    if (cpy_r_r43 != NULL) goto __LL1114;
-    if (PyLong_Check(cpy_r_r42))
-        cpy_r_r43 = cpy_r_r42;
-    else {
-        cpy_r_r43 = NULL;
-    }
-    if (cpy_r_r43 != NULL) goto __LL1114;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", 527, CPyStatic_vyper___globals, "union[str, int]", cpy_r_r42);
-    goto CPyL45;
-__LL1114: ;
-    cpy_r_r44 = PyObject_Str(cpy_r_r43);
-    CPy_DECREF(cpy_r_r43);
-    if (unlikely(cpy_r_r44 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL45;
-    }
-    CPyList_SetItemUnsafe(cpy_r_r39, cpy_r_r40, cpy_r_r44);
-    cpy_r_r45 = cpy_r_r40 + 1;
-    cpy_r_r40 = cpy_r_r45;
-    goto CPyL20;
-CPyL25: ;
-    cpy_r_r46 = PyUnicode_Join(cpy_r_r31, cpy_r_r39);
-    CPy_DECREF_NO_IMM(cpy_r_r39);
-    if (unlikely(cpy_r_r46 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL42;
-    }
-    cpy_r_r47 = cpy_r_r46;
-    goto CPyL28;
-CPyL27: ;
-    cpy_r_r48 = Py_None;
-    cpy_r_r47 = cpy_r_r48;
-CPyL28: ;
-    cpy_r_r49 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r49 == NULL)) {
-        goto CPyL46;
-    } else
-        goto CPyL31;
-CPyL29: ;
-    PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r50 = 0;
-    if (unlikely(!cpy_r_r50)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL35;
-    }
-    CPy_Unreachable();
-CPyL31: ;
-    cpy_r_r51 = CPyTagged_StealAsObject(cpy_r_r14);
-    cpy_r_r52 = CPyTagged_StealAsObject(cpy_r_r17);
-    cpy_r_r53 = CPyTagged_StealAsObject(cpy_r_r20);
-    PyObject *cpy_r_r54[4] = {cpy_r_r51, cpy_r_r52, cpy_r_r53, cpy_r_r47};
-    cpy_r_r55 = (PyObject **)&cpy_r_r54;
-    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('major', 'minor', 'patch', 'prerelease') */
-    cpy_r_r57 = PyObject_Vectorcall(cpy_r_r49, cpy_r_r55, 0, cpy_r_r56);
-    if (unlikely(cpy_r_r57 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL47;
-    }
-    CPy_DECREF(cpy_r_r51);
-    CPy_DECREF(cpy_r_r52);
-    CPy_DECREF(cpy_r_r53);
-    CPy_DECREF(cpy_r_r47);
-    CPyList_SetItemUnsafe(cpy_r_r2, cpy_r_r3, cpy_r_r57);
-    cpy_r_r58 = cpy_r_r3 + 1;
-    cpy_r_r3 = cpy_r_r58;
-    goto CPyL2;
-CPyL34: ;
-    return cpy_r_r2;
-CPyL35: ;
-    cpy_r_r59 = NULL;
-    return cpy_r_r59;
-CPyL36: ;
-    CPy_DecRef(cpy_r_r2);
-    CPy_DecRef(cpy_r_r11);
-    goto CPyL35;
-CPyL37: ;
-    CPy_DecRef(cpy_r_r2);
-    CPy_DecRef(cpy_r_r11);
-    CPyTagged_DecRef(cpy_r_r14);
-    goto CPyL35;
-CPyL38: ;
-    CPy_DecRef(cpy_r_r2);
-    CPy_DecRef(cpy_r_r11);
-    CPyTagged_DecRef(cpy_r_r14);
-    CPyTagged_DecRef(cpy_r_r17);
-    goto CPyL35;
-CPyL39: ;
-    CPy_DecRef(cpy_r_r2);
-    CPy_DecRef(cpy_r_r11);
-    CPyTagged_DecRef(cpy_r_r14);
-    CPyTagged_DecRef(cpy_r_r17);
-    CPyTagged_DecRef(cpy_r_r20);
-    goto CPyL35;
-CPyL40: ;
-    CPy_DECREF(cpy_r_r11);
-    CPy_DECREF(cpy_r_r23);
-    goto CPyL27;
-CPyL41: ;
-    CPy_DECREF(cpy_r_r11);
-    goto CPyL27;
-CPyL42: ;
-    CPy_DecRef(cpy_r_r2);
-    CPyTagged_DecRef(cpy_r_r14);
-    CPyTagged_DecRef(cpy_r_r17);
-    CPyTagged_DecRef(cpy_r_r20);
-    goto CPyL35;
-CPyL43: ;
-    CPy_DecRef(cpy_r_r2);
-    CPyTagged_DecRef(cpy_r_r14);
-    CPyTagged_DecRef(cpy_r_r17);
-    CPyTagged_DecRef(cpy_r_r20);
-    CPy_DecRef(cpy_r_r38);
-    goto CPyL35;
-CPyL44: ;
-    CPy_DECREF(cpy_r_r38);
-    goto CPyL25;
-CPyL45: ;
-    CPy_DecRef(cpy_r_r2);
-    CPyTagged_DecRef(cpy_r_r14);
-    CPyTagged_DecRef(cpy_r_r17);
-    CPyTagged_DecRef(cpy_r_r20);
-    CPy_DecRef(cpy_r_r38);
-    CPy_DecRef(cpy_r_r39);
-    goto CPyL35;
-CPyL46: ;
-    CPy_DecRef(cpy_r_r2);
-    CPyTagged_DecRef(cpy_r_r14);
-    CPyTagged_DecRef(cpy_r_r17);
-    CPyTagged_DecRef(cpy_r_r20);
-    CPy_DecRef(cpy_r_r47);
-    goto CPyL29;
-CPyL47: ;
-    CPy_DecRef(cpy_r_r2);
-    CPy_DecRef(cpy_r_r47);
-    CPy_DecRef(cpy_r_r51);
-    CPy_DecRef(cpy_r_r52);
-    CPy_DecRef(cpy_r_r53);
-    goto CPyL35;
-}
-
-PyObject *CPyPy_vyper____convert_to_semver(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames) {
-    static const char * const kwlist[] = {"versions", 0};
-    static CPyArg_Parser parser = {"O:_convert_to_semver", kwlist, 0};
-    PyObject *obj_versions;
-    if (!CPyArg_ParseStackAndKeywordsOneArg(args, nargs, kwnames, &parser, &obj_versions)) {
-        return NULL;
-    }
-    PyObject *arg_versions;
-    if (likely(PyList_Check(obj_versions)))
-        arg_versions = obj_versions;
-    else {
-        CPy_TypeError("list", obj_versions); 
-        goto fail;
-    }
-    PyObject *retval = CPyDef_vyper____convert_to_semver(arg_versions);
-    return retval;
-fail: ;
-    CPy_AddTraceback("brownie/project/compiler/vyper.py", "_convert_to_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-    return NULL;
-}
-
 char CPyDef_vyper_____top_level__(void) {
     PyObject *cpy_r_r0;
     PyObject *cpy_r_r1;
@@ -185359,118 +184974,118 @@ char CPyDef_vyper_____top_level__(void) {
     PyObject *cpy_r_r76;
     PyObject *cpy_r_r77;
     PyObject *cpy_r_r78;
-    PyObject *cpy_r_r79;
-    PyObject **cpy_r_r81;
+    PyObject **cpy_r_r80;
+    PyObject *cpy_r_r81;
     PyObject *cpy_r_r82;
     PyObject *cpy_r_r83;
-    PyObject *cpy_r_r84;
-    int32_t cpy_r_r85;
-    char cpy_r_r86;
-    PyObject *cpy_r_r87;
-    char cpy_r_r88;
+    int32_t cpy_r_r84;
+    char cpy_r_r85;
+    PyObject *cpy_r_r86;
+    char cpy_r_r87;
+    PyObject *cpy_r_r88;
     PyObject *cpy_r_r89;
-    PyObject *cpy_r_r90;
-    PyObject **cpy_r_r92;
+    PyObject **cpy_r_r91;
+    PyObject *cpy_r_r92;
     PyObject *cpy_r_r93;
     PyObject *cpy_r_r94;
     PyObject *cpy_r_r95;
     PyObject *cpy_r_r96;
     PyObject *cpy_r_r97;
     PyObject *cpy_r_r98;
-    PyObject *cpy_r_r99;
-    int32_t cpy_r_r100;
-    char cpy_r_r101;
-    PyObject *cpy_r_r102;
-    char cpy_r_r103;
+    int32_t cpy_r_r99;
+    char cpy_r_r100;
+    PyObject *cpy_r_r101;
+    char cpy_r_r102;
+    PyObject *cpy_r_r103;
     PyObject *cpy_r_r104;
-    PyObject *cpy_r_r105;
-    PyObject **cpy_r_r107;
+    PyObject **cpy_r_r106;
+    PyObject *cpy_r_r107;
     PyObject *cpy_r_r108;
-    PyObject *cpy_r_r109;
-    char cpy_r_r110;
+    char cpy_r_r109;
+    PyObject *cpy_r_r110;
     PyObject *cpy_r_r111;
     PyObject *cpy_r_r112;
     PyObject *cpy_r_r113;
-    PyObject *cpy_r_r114;
-    PyObject **cpy_r_r116;
+    PyObject **cpy_r_r115;
+    PyObject *cpy_r_r116;
     PyObject *cpy_r_r117;
-    PyObject *cpy_r_r118;
-    PyObject **cpy_r_r120;
+    PyObject **cpy_r_r119;
+    PyObject *cpy_r_r120;
     PyObject *cpy_r_r121;
-    PyObject *cpy_r_r122;
-    char cpy_r_r123;
-    PyObject *cpy_r_r124;
-    char cpy_r_r125;
-    PyObject *cpy_r_r126;
-    PyObject **cpy_r_r128;
+    char cpy_r_r122;
+    PyObject *cpy_r_r123;
+    char cpy_r_r124;
+    PyObject *cpy_r_r125;
+    PyObject **cpy_r_r127;
+    PyObject *cpy_r_r128;
     PyObject *cpy_r_r129;
     PyObject *cpy_r_r130;
     PyObject *cpy_r_r131;
-    PyObject *cpy_r_r132;
-    int32_t cpy_r_r133;
-    char cpy_r_r134;
+    int32_t cpy_r_r132;
+    char cpy_r_r133;
+    PyObject *cpy_r_r134;
     PyObject *cpy_r_r135;
     PyObject *cpy_r_r136;
     PyObject *cpy_r_r137;
     PyObject *cpy_r_r138;
     PyObject *cpy_r_r139;
-    PyObject *cpy_r_r140;
-    char cpy_r_r141;
-    PyObject **cpy_r_r143;
+    char cpy_r_r140;
+    PyObject **cpy_r_r142;
+    PyObject *cpy_r_r143;
     PyObject *cpy_r_r144;
     PyObject *cpy_r_r145;
-    PyObject *cpy_r_r146;
-    int32_t cpy_r_r147;
-    char cpy_r_r148;
+    int32_t cpy_r_r146;
+    char cpy_r_r147;
+    PyObject *cpy_r_r148;
     PyObject *cpy_r_r149;
     PyObject *cpy_r_r150;
-    PyObject *cpy_r_r151;
-    char cpy_r_r152;
-    PyObject **cpy_r_r154;
-    PyObject *cpy_r_r155;
-    tuple_T2OO cpy_r_r156;
+    char cpy_r_r151;
+    PyObject **cpy_r_r153;
+    PyObject *cpy_r_r154;
+    tuple_T2OO cpy_r_r155;
+    PyObject *cpy_r_r156;
     PyObject *cpy_r_r157;
     PyObject *cpy_r_r158;
-    PyObject *cpy_r_r159;
-    char cpy_r_r160;
-    PyObject **cpy_r_r162;
-    PyObject *cpy_r_r163;
-    tuple_T2OO cpy_r_r164;
+    char cpy_r_r159;
+    PyObject **cpy_r_r161;
+    PyObject *cpy_r_r162;
+    tuple_T2OO cpy_r_r163;
+    PyObject *cpy_r_r164;
     PyObject *cpy_r_r165;
     PyObject *cpy_r_r166;
-    PyObject *cpy_r_r167;
-    char cpy_r_r168;
-    PyObject **cpy_r_r170;
-    PyObject *cpy_r_r171;
-    tuple_T2OO cpy_r_r172;
+    char cpy_r_r167;
+    PyObject **cpy_r_r169;
+    PyObject *cpy_r_r170;
+    tuple_T2OO cpy_r_r171;
+    PyObject *cpy_r_r172;
     PyObject *cpy_r_r173;
     PyObject *cpy_r_r174;
-    PyObject *cpy_r_r175;
-    char cpy_r_r176;
-    PyObject **cpy_r_r178;
-    PyObject *cpy_r_r179;
-    tuple_T2OO cpy_r_r180;
+    char cpy_r_r175;
+    PyObject **cpy_r_r177;
+    PyObject *cpy_r_r178;
+    tuple_T2OO cpy_r_r179;
+    PyObject *cpy_r_r180;
     PyObject *cpy_r_r181;
     PyObject *cpy_r_r182;
-    PyObject *cpy_r_r183;
-    char cpy_r_r184;
-    PyObject **cpy_r_r186;
-    PyObject *cpy_r_r187;
-    tuple_T2OO cpy_r_r188;
+    char cpy_r_r183;
+    PyObject **cpy_r_r185;
+    PyObject *cpy_r_r186;
+    tuple_T2OO cpy_r_r187;
+    PyObject *cpy_r_r188;
     PyObject *cpy_r_r189;
     PyObject *cpy_r_r190;
-    PyObject *cpy_r_r191;
-    char cpy_r_r192;
-    PyObject **cpy_r_r194;
-    PyObject *cpy_r_r195;
-    tuple_T2OO cpy_r_r196;
+    char cpy_r_r191;
+    PyObject **cpy_r_r193;
+    PyObject *cpy_r_r194;
+    tuple_T2OO cpy_r_r195;
+    PyObject *cpy_r_r196;
     PyObject *cpy_r_r197;
     PyObject *cpy_r_r198;
-    PyObject *cpy_r_r199;
-    char cpy_r_r200;
-    PyObject **cpy_r_r202;
-    PyObject *cpy_r_r203;
-    tuple_T2OO cpy_r_r204;
+    char cpy_r_r199;
+    PyObject **cpy_r_r201;
+    PyObject *cpy_r_r202;
+    tuple_T2OO cpy_r_r203;
+    PyObject *cpy_r_r204;
     PyObject *cpy_r_r205;
     PyObject *cpy_r_r206;
     PyObject *cpy_r_r207;
@@ -185478,7 +185093,7 @@ char CPyDef_vyper_____top_level__(void) {
     PyObject *cpy_r_r209;
     PyObject *cpy_r_r210;
     PyObject *cpy_r_r211;
-    PyObject *cpy_r_r212;
+    CPyPtr cpy_r_r212;
     CPyPtr cpy_r_r213;
     CPyPtr cpy_r_r214;
     CPyPtr cpy_r_r215;
@@ -185486,57 +185101,56 @@ char CPyDef_vyper_____top_level__(void) {
     CPyPtr cpy_r_r217;
     CPyPtr cpy_r_r218;
     CPyPtr cpy_r_r219;
-    CPyPtr cpy_r_r220;
+    PyObject *cpy_r_r220;
     PyObject *cpy_r_r221;
-    PyObject *cpy_r_r222;
-    int32_t cpy_r_r223;
-    char cpy_r_r224;
+    int32_t cpy_r_r222;
+    char cpy_r_r223;
+    PyObject *cpy_r_r224;
     PyObject *cpy_r_r225;
     PyObject *cpy_r_r226;
     PyObject *cpy_r_r227;
     PyObject *cpy_r_r228;
     PyObject *cpy_r_r229;
     PyObject *cpy_r_r230;
-    PyObject *cpy_r_r231;
-    int32_t cpy_r_r232;
-    char cpy_r_r233;
+    int32_t cpy_r_r231;
+    char cpy_r_r232;
+    PyObject *cpy_r_r233;
     PyObject *cpy_r_r234;
     PyObject *cpy_r_r235;
     PyObject *cpy_r_r236;
     PyObject *cpy_r_r237;
     PyObject *cpy_r_r238;
     PyObject *cpy_r_r239;
-    PyObject *cpy_r_r240;
-    int32_t cpy_r_r241;
-    char cpy_r_r242;
+    int32_t cpy_r_r240;
+    char cpy_r_r241;
+    PyObject *cpy_r_r242;
     PyObject *cpy_r_r243;
     PyObject *cpy_r_r244;
     PyObject *cpy_r_r245;
     PyObject *cpy_r_r246;
     PyObject *cpy_r_r247;
     PyObject *cpy_r_r248;
-    PyObject *cpy_r_r249;
-    int32_t cpy_r_r250;
-    char cpy_r_r251;
+    int32_t cpy_r_r249;
+    char cpy_r_r250;
+    PyObject *cpy_r_r251;
     PyObject *cpy_r_r252;
     PyObject *cpy_r_r253;
     PyObject *cpy_r_r254;
     PyObject *cpy_r_r255;
     PyObject *cpy_r_r256;
     PyObject *cpy_r_r257;
-    PyObject *cpy_r_r258;
-    int32_t cpy_r_r259;
-    char cpy_r_r260;
+    int32_t cpy_r_r258;
+    char cpy_r_r259;
+    PyObject *cpy_r_r260;
     PyObject *cpy_r_r261;
     PyObject *cpy_r_r262;
     PyObject *cpy_r_r263;
     PyObject *cpy_r_r264;
     PyObject *cpy_r_r265;
     PyObject *cpy_r_r266;
-    PyObject *cpy_r_r267;
-    int32_t cpy_r_r268;
+    int32_t cpy_r_r267;
+    char cpy_r_r268;
     char cpy_r_r269;
-    char cpy_r_r270;
     cpy_r_r0 = CPyModule_builtins;
     cpy_r_r1 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r2 = cpy_r_r0 != cpy_r_r1;
@@ -185599,865 +185213,864 @@ CPyL3: ;
     CPyModule_eth_typing = cpy_r_r34;
     CPy_INCREF(CPyModule_eth_typing);
     CPy_DECREF(cpy_r_r34);
-    cpy_r_r35 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Version',) */
-    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('PVersion',) */
-    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'packaging.version' */
-    cpy_r_r38 = CPyStatic_vyper___globals;
-    cpy_r_r39 = CPyImport_ImportFromMany(cpy_r_r37, cpy_r_r35, cpy_r_r36, cpy_r_r38);
-    if (unlikely(cpy_r_r39 == NULL)) {
+    cpy_r_r35 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('ConnectionError',) */
+    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'requests.exceptions' */
+    cpy_r_r37 = CPyStatic_vyper___globals;
+    cpy_r_r38 = CPyImport_ImportFromMany(cpy_r_r36, cpy_r_r35, cpy_r_r35, cpy_r_r37);
+    if (unlikely(cpy_r_r38 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_packaging___version = cpy_r_r39;
-    CPy_INCREF(CPyModule_packaging___version);
-    CPy_DECREF(cpy_r_r39);
-    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('ConnectionError',) */
-    cpy_r_r41 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'requests.exceptions' */
-    cpy_r_r42 = CPyStatic_vyper___globals;
-    cpy_r_r43 = CPyImport_ImportFromMany(cpy_r_r41, cpy_r_r40, cpy_r_r40, cpy_r_r42);
-    if (unlikely(cpy_r_r43 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL98;
-    }
-    CPyModule_requests___exceptions = cpy_r_r43;
+    CPyModule_requests___exceptions = cpy_r_r38;
     CPy_INCREF(CPyModule_requests___exceptions);
-    CPy_DECREF(cpy_r_r43);
-    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('vyper_json',) */
-    cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper.cli' */
-    cpy_r_r46 = CPyStatic_vyper___globals;
-    cpy_r_r47 = CPyImport_ImportFromMany(cpy_r_r45, cpy_r_r44, cpy_r_r44, cpy_r_r46);
-    if (unlikely(cpy_r_r47 == NULL)) {
+    CPy_DECREF(cpy_r_r38);
+    cpy_r_r39 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('vyper_json',) */
+    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper.cli' */
+    cpy_r_r41 = CPyStatic_vyper___globals;
+    cpy_r_r42 = CPyImport_ImportFromMany(cpy_r_r40, cpy_r_r39, cpy_r_r39, cpy_r_r41);
+    if (unlikely(cpy_r_r42 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_vyper___cli = cpy_r_r47;
+    CPyModule_vyper___cli = cpy_r_r42;
     CPy_INCREF(CPyModule_vyper___cli);
-    CPy_DECREF(cpy_r_r47);
-    cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('VyperException',) */
-    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper.exceptions' */
-    cpy_r_r50 = CPyStatic_vyper___globals;
-    cpy_r_r51 = CPyImport_ImportFromMany(cpy_r_r49, cpy_r_r48, cpy_r_r48, cpy_r_r50);
-    if (unlikely(cpy_r_r51 == NULL)) {
+    CPy_DECREF(cpy_r_r42);
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('VyperException',) */
+    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper.exceptions' */
+    cpy_r_r45 = CPyStatic_vyper___globals;
+    cpy_r_r46 = CPyImport_ImportFromMany(cpy_r_r44, cpy_r_r43, cpy_r_r43, cpy_r_r45);
+    if (unlikely(cpy_r_r46 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_vyper___exceptions = cpy_r_r51;
+    CPyModule_vyper___exceptions = cpy_r_r46;
     CPy_INCREF(CPyModule_vyper___exceptions);
-    CPy_DECREF(cpy_r_r51);
-    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Version', 'deque', 'sha1') */
-    cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
-    cpy_r_r54 = CPyStatic_vyper___globals;
-    cpy_r_r55 = CPyImport_ImportFromMany(cpy_r_r53, cpy_r_r52, cpy_r_r52, cpy_r_r54);
-    if (unlikely(cpy_r_r55 == NULL)) {
+    CPy_DECREF(cpy_r_r46);
+    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Version', 'deque', 'sha1') */
+    cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
+    cpy_r_r49 = CPyStatic_vyper___globals;
+    cpy_r_r50 = CPyImport_ImportFromMany(cpy_r_r48, cpy_r_r47, cpy_r_r47, cpy_r_r49);
+    if (unlikely(cpy_r_r50 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_brownie____c_constants = cpy_r_r55;
+    CPyModule_brownie____c_constants = cpy_r_r50;
     CPy_INCREF(CPyModule_brownie____c_constants);
-    CPy_DECREF(cpy_r_r55);
-    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('CompilerError', 'IncompatibleVyperVersion') */
-    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.exceptions' */
-    cpy_r_r58 = CPyStatic_vyper___globals;
-    cpy_r_r59 = CPyImport_ImportFromMany(cpy_r_r57, cpy_r_r56, cpy_r_r56, cpy_r_r58);
-    if (unlikely(cpy_r_r59 == NULL)) {
+    CPy_DECREF(cpy_r_r50);
+    cpy_r_r51 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('CompilerError', 'IncompatibleVyperVersion') */
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.exceptions' */
+    cpy_r_r53 = CPyStatic_vyper___globals;
+    cpy_r_r54 = CPyImport_ImportFromMany(cpy_r_r52, cpy_r_r51, cpy_r_r51, cpy_r_r53);
+    if (unlikely(cpy_r_r54 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_brownie___exceptions = cpy_r_r59;
+    CPyModule_brownie___exceptions = cpy_r_r54;
     CPy_INCREF(CPyModule_brownie___exceptions);
-    CPy_DECREF(cpy_r_r59);
-    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('sources',) */
-    cpy_r_r61 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
-    cpy_r_r62 = CPyStatic_vyper___globals;
-    cpy_r_r63 = CPyImport_ImportFromMany(cpy_r_r61, cpy_r_r60, cpy_r_r60, cpy_r_r62);
-    if (unlikely(cpy_r_r63 == NULL)) {
+    CPy_DECREF(cpy_r_r54);
+    cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('sources',) */
+    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
+    cpy_r_r57 = CPyStatic_vyper___globals;
+    cpy_r_r58 = CPyImport_ImportFromMany(cpy_r_r56, cpy_r_r55, cpy_r_r55, cpy_r_r57);
+    if (unlikely(cpy_r_r58 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_brownie___project = cpy_r_r63;
+    CPyModule_brownie___project = cpy_r_r58;
     CPy_INCREF(CPyModule_brownie___project);
-    CPy_DECREF(cpy_r_r63);
-    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('VersionList', 'VersionSpec', 'expand_source_map') */
-    cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.utils' */
-    cpy_r_r66 = CPyStatic_vyper___globals;
-    cpy_r_r67 = CPyImport_ImportFromMany(cpy_r_r65, cpy_r_r64, cpy_r_r64, cpy_r_r66);
-    if (unlikely(cpy_r_r67 == NULL)) {
+    CPy_DECREF(cpy_r_r58);
+    cpy_r_r59 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('VersionList', 'VersionSpec', 'expand_source_map') */
+    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.utils' */
+    cpy_r_r61 = CPyStatic_vyper___globals;
+    cpy_r_r62 = CPyImport_ImportFromMany(cpy_r_r60, cpy_r_r59, cpy_r_r59, cpy_r_r61);
+    if (unlikely(cpy_r_r62 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_brownie___project___compiler___utils = cpy_r_r67;
+    CPyModule_brownie___project___compiler___utils = cpy_r_r62;
     CPy_INCREF(CPyModule_brownie___project___compiler___utils);
-    CPy_DECREF(cpy_r_r67);
-    cpy_r_r68 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('is_inside_offset',) */
-    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.sources' */
-    cpy_r_r70 = CPyStatic_vyper___globals;
-    cpy_r_r71 = CPyImport_ImportFromMany(cpy_r_r69, cpy_r_r68, cpy_r_r68, cpy_r_r70);
-    if (unlikely(cpy_r_r71 == NULL)) {
+    CPy_DECREF(cpy_r_r62);
+    cpy_r_r63 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('is_inside_offset',) */
+    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.sources' */
+    cpy_r_r65 = CPyStatic_vyper___globals;
+    cpy_r_r66 = CPyImport_ImportFromMany(cpy_r_r64, cpy_r_r63, cpy_r_r63, cpy_r_r65);
+    if (unlikely(cpy_r_r66 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_brownie___project___sources = cpy_r_r71;
+    CPyModule_brownie___project___sources = cpy_r_r66;
     CPy_INCREF(CPyModule_brownie___project___sources);
-    CPy_DECREF(cpy_r_r71);
-    cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Branches', 'BranchMap', 'ContractName',
+    CPy_DECREF(cpy_r_r66);
+    cpy_r_r67 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Branches', 'BranchMap', 'ContractName',
                                      'InputJsonVyper', 'Offset', 'PcList', 'PCMap',
                                      'ProgramCounter', 'StatementMap', 'Statements',
                                      'VyperAstJson', 'VyperAstNode', 'VyperBuildJson') */
-    cpy_r_r73 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
-    cpy_r_r74 = CPyStatic_vyper___globals;
-    cpy_r_r75 = CPyImport_ImportFromMany(cpy_r_r73, cpy_r_r72, cpy_r_r72, cpy_r_r74);
-    if (unlikely(cpy_r_r75 == NULL)) {
+    cpy_r_r68 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
+    cpy_r_r69 = CPyStatic_vyper___globals;
+    cpy_r_r70 = CPyImport_ImportFromMany(cpy_r_r68, cpy_r_r67, cpy_r_r67, cpy_r_r69);
+    if (unlikely(cpy_r_r70 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyModule_brownie___typing = cpy_r_r75;
+    CPyModule_brownie___typing = cpy_r_r70;
     CPy_INCREF(CPyModule_brownie___typing);
-    CPy_DECREF(cpy_r_r75);
-    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
-    cpy_r_r77 = CPyModule_logging;
-    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'getLogger' */
-    cpy_r_r79 = CPyObject_GetAttr(cpy_r_r77, cpy_r_r78);
-    if (unlikely(cpy_r_r79 == NULL)) {
+    CPy_DECREF(cpy_r_r70);
+    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('_to_vyper_semver',) */
+    cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
+    cpy_r_r73 = CPyStatic_vyper___globals;
+    cpy_r_r74 = CPyImport_ImportFromMany(cpy_r_r72, cpy_r_r71, cpy_r_r71, cpy_r_r73);
+    if (unlikely(cpy_r_r74 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    PyObject *cpy_r_r80[1] = {cpy_r_r76};
-    cpy_r_r81 = (PyObject **)&cpy_r_r80;
-    cpy_r_r82 = PyObject_Vectorcall(cpy_r_r79, cpy_r_r81, 1, 0);
-    CPy_DECREF(cpy_r_r79);
-    if (unlikely(cpy_r_r82 == NULL)) {
+    CPyModule_brownie___utils = cpy_r_r74;
+    CPy_INCREF(CPyModule_brownie___utils);
+    CPy_DECREF(cpy_r_r74);
+    cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
+    cpy_r_r76 = CPyModule_logging;
+    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'getLogger' */
+    cpy_r_r78 = CPyObject_GetAttr(cpy_r_r76, cpy_r_r77);
+    if (unlikely(cpy_r_r78 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyStatic_vyper___vvm_logger = cpy_r_r82;
+    PyObject *cpy_r_r79[1] = {cpy_r_r75};
+    cpy_r_r80 = (PyObject **)&cpy_r_r79;
+    cpy_r_r81 = PyObject_Vectorcall(cpy_r_r78, cpy_r_r80, 1, 0);
+    CPy_DECREF(cpy_r_r78);
+    if (unlikely(cpy_r_r81 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL98;
+    }
+    CPyStatic_vyper___vvm_logger = cpy_r_r81;
     CPy_INCREF(CPyStatic_vyper___vvm_logger);
-    cpy_r_r83 = CPyStatic_vyper___globals;
-    cpy_r_r84 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm_logger' */
-    cpy_r_r85 = CPyDict_SetItem(cpy_r_r83, cpy_r_r84, cpy_r_r82);
-    CPy_DECREF(cpy_r_r82);
-    cpy_r_r86 = cpy_r_r85 >= 0;
-    if (unlikely(!cpy_r_r86)) {
+    cpy_r_r82 = CPyStatic_vyper___globals;
+    cpy_r_r83 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm_logger' */
+    cpy_r_r84 = CPyDict_SetItem(cpy_r_r82, cpy_r_r83, cpy_r_r81);
+    CPy_DECREF(cpy_r_r81);
+    cpy_r_r85 = cpy_r_r84 >= 0;
+    if (unlikely(!cpy_r_r85)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r87 = CPyStatic_vyper___vvm_logger;
-    if (likely(cpy_r_r87 != NULL)) goto CPyL23;
+    cpy_r_r86 = CPyStatic_vyper___vvm_logger;
+    if (likely(cpy_r_r86 != NULL)) goto CPyL23;
     PyErr_SetString(PyExc_NameError, "value for final name \"vvm_logger\" was not set");
-    cpy_r_r88 = 0;
-    if (unlikely(!cpy_r_r88)) {
+    cpy_r_r87 = 0;
+    if (unlikely(!cpy_r_r87)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL23: ;
-    cpy_r_r89 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'setLevel' */
-    cpy_r_r90 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 10 */
-    PyObject *cpy_r_r91[2] = {cpy_r_r87, cpy_r_r90};
-    cpy_r_r92 = (PyObject **)&cpy_r_r91;
-    cpy_r_r93 = PyObject_VectorcallMethod(cpy_r_r89, cpy_r_r92, 9223372036854775810ULL, 0);
-    if (unlikely(cpy_r_r93 == NULL)) {
+    cpy_r_r88 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'setLevel' */
+    cpy_r_r89 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 10 */
+    PyObject *cpy_r_r90[2] = {cpy_r_r86, cpy_r_r89};
+    cpy_r_r91 = (PyObject **)&cpy_r_r90;
+    cpy_r_r92 = PyObject_VectorcallMethod(cpy_r_r88, cpy_r_r91, 9223372036854775810ULL, 0);
+    if (unlikely(cpy_r_r92 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     } else
         goto CPyL99;
 CPyL24: ;
-    cpy_r_r94 = CPyModule_logging;
-    cpy_r_r95 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'StreamHandler' */
-    cpy_r_r96 = CPyObject_GetAttr(cpy_r_r94, cpy_r_r95);
+    cpy_r_r93 = CPyModule_logging;
+    cpy_r_r94 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'StreamHandler' */
+    cpy_r_r95 = CPyObject_GetAttr(cpy_r_r93, cpy_r_r94);
+    if (unlikely(cpy_r_r95 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL98;
+    }
+    cpy_r_r96 = PyObject_Vectorcall(cpy_r_r95, 0, 0, 0);
+    CPy_DECREF(cpy_r_r95);
     if (unlikely(cpy_r_r96 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r97 = PyObject_Vectorcall(cpy_r_r96, 0, 0, 0);
-    CPy_DECREF(cpy_r_r96);
-    if (unlikely(cpy_r_r97 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL98;
-    }
-    CPyStatic_vyper___sh = cpy_r_r97;
+    CPyStatic_vyper___sh = cpy_r_r96;
     CPy_INCREF(CPyStatic_vyper___sh);
-    cpy_r_r98 = CPyStatic_vyper___globals;
-    cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'sh' */
-    cpy_r_r100 = CPyDict_SetItem(cpy_r_r98, cpy_r_r99, cpy_r_r97);
-    CPy_DECREF(cpy_r_r97);
-    cpy_r_r101 = cpy_r_r100 >= 0;
-    if (unlikely(!cpy_r_r101)) {
+    cpy_r_r97 = CPyStatic_vyper___globals;
+    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'sh' */
+    cpy_r_r99 = CPyDict_SetItem(cpy_r_r97, cpy_r_r98, cpy_r_r96);
+    CPy_DECREF(cpy_r_r96);
+    cpy_r_r100 = cpy_r_r99 >= 0;
+    if (unlikely(!cpy_r_r100)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r102 = CPyStatic_vyper___sh;
-    if (likely(cpy_r_r102 != NULL)) goto CPyL30;
+    cpy_r_r101 = CPyStatic_vyper___sh;
+    if (likely(cpy_r_r101 != NULL)) goto CPyL30;
     PyErr_SetString(PyExc_NameError, "value for final name \"sh\" was not set");
-    cpy_r_r103 = 0;
-    if (unlikely(!cpy_r_r103)) {
+    cpy_r_r102 = 0;
+    if (unlikely(!cpy_r_r102)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL30: ;
-    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'setLevel' */
-    cpy_r_r105 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 10 */
-    PyObject *cpy_r_r106[2] = {cpy_r_r102, cpy_r_r105};
-    cpy_r_r107 = (PyObject **)&cpy_r_r106;
-    cpy_r_r108 = PyObject_VectorcallMethod(cpy_r_r104, cpy_r_r107, 9223372036854775810ULL, 0);
-    if (unlikely(cpy_r_r108 == NULL)) {
+    cpy_r_r103 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'setLevel' */
+    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 10 */
+    PyObject *cpy_r_r105[2] = {cpy_r_r101, cpy_r_r104};
+    cpy_r_r106 = (PyObject **)&cpy_r_r105;
+    cpy_r_r107 = PyObject_VectorcallMethod(cpy_r_r103, cpy_r_r106, 9223372036854775810ULL, 0);
+    if (unlikely(cpy_r_r107 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     } else
         goto CPyL100;
 CPyL31: ;
-    cpy_r_r109 = CPyStatic_vyper___sh;
-    if (likely(cpy_r_r109 != NULL)) goto CPyL34;
+    cpy_r_r108 = CPyStatic_vyper___sh;
+    if (likely(cpy_r_r108 != NULL)) goto CPyL34;
     PyErr_SetString(PyExc_NameError, "value for final name \"sh\" was not set");
-    cpy_r_r110 = 0;
-    if (unlikely(!cpy_r_r110)) {
+    cpy_r_r109 = 0;
+    if (unlikely(!cpy_r_r109)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL34: ;
-    cpy_r_r111 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '%(message)s' */
-    cpy_r_r112 = CPyModule_logging;
-    cpy_r_r113 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Formatter' */
-    cpy_r_r114 = CPyObject_GetAttr(cpy_r_r112, cpy_r_r113);
-    if (unlikely(cpy_r_r114 == NULL)) {
+    cpy_r_r110 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '%(message)s' */
+    cpy_r_r111 = CPyModule_logging;
+    cpy_r_r112 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Formatter' */
+    cpy_r_r113 = CPyObject_GetAttr(cpy_r_r111, cpy_r_r112);
+    if (unlikely(cpy_r_r113 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    PyObject *cpy_r_r115[1] = {cpy_r_r111};
-    cpy_r_r116 = (PyObject **)&cpy_r_r115;
-    cpy_r_r117 = PyObject_Vectorcall(cpy_r_r114, cpy_r_r116, 1, 0);
-    CPy_DECREF(cpy_r_r114);
-    if (unlikely(cpy_r_r117 == NULL)) {
+    PyObject *cpy_r_r114[1] = {cpy_r_r110};
+    cpy_r_r115 = (PyObject **)&cpy_r_r114;
+    cpy_r_r116 = PyObject_Vectorcall(cpy_r_r113, cpy_r_r115, 1, 0);
+    CPy_DECREF(cpy_r_r113);
+    if (unlikely(cpy_r_r116 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r118 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'setFormatter' */
-    PyObject *cpy_r_r119[2] = {cpy_r_r109, cpy_r_r117};
-    cpy_r_r120 = (PyObject **)&cpy_r_r119;
-    cpy_r_r121 = PyObject_VectorcallMethod(cpy_r_r118, cpy_r_r120, 9223372036854775810ULL, 0);
-    if (unlikely(cpy_r_r121 == NULL)) {
+    cpy_r_r117 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'setFormatter' */
+    PyObject *cpy_r_r118[2] = {cpy_r_r108, cpy_r_r116};
+    cpy_r_r119 = (PyObject **)&cpy_r_r118;
+    cpy_r_r120 = PyObject_VectorcallMethod(cpy_r_r117, cpy_r_r119, 9223372036854775810ULL, 0);
+    if (unlikely(cpy_r_r120 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL101;
     } else
         goto CPyL102;
 CPyL37: ;
-    CPy_DECREF(cpy_r_r117);
-    cpy_r_r122 = CPyStatic_vyper___vvm_logger;
-    if (likely(cpy_r_r122 != NULL)) goto CPyL40;
+    CPy_DECREF(cpy_r_r116);
+    cpy_r_r121 = CPyStatic_vyper___vvm_logger;
+    if (likely(cpy_r_r121 != NULL)) goto CPyL40;
     PyErr_SetString(PyExc_NameError, "value for final name \"vvm_logger\" was not set");
-    cpy_r_r123 = 0;
-    if (unlikely(!cpy_r_r123)) {
+    cpy_r_r122 = 0;
+    if (unlikely(!cpy_r_r122)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL40: ;
-    cpy_r_r124 = CPyStatic_vyper___sh;
-    if (likely(cpy_r_r124 != NULL)) goto CPyL43;
+    cpy_r_r123 = CPyStatic_vyper___sh;
+    if (likely(cpy_r_r123 != NULL)) goto CPyL43;
     PyErr_SetString(PyExc_NameError, "value for final name \"sh\" was not set");
-    cpy_r_r125 = 0;
-    if (unlikely(!cpy_r_r125)) {
+    cpy_r_r124 = 0;
+    if (unlikely(!cpy_r_r124)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL43: ;
-    cpy_r_r126 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'addHandler' */
-    PyObject *cpy_r_r127[2] = {cpy_r_r122, cpy_r_r124};
-    cpy_r_r128 = (PyObject **)&cpy_r_r127;
-    cpy_r_r129 = PyObject_VectorcallMethod(cpy_r_r126, cpy_r_r128, 9223372036854775810ULL, 0);
-    if (unlikely(cpy_r_r129 == NULL)) {
+    cpy_r_r125 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'addHandler' */
+    PyObject *cpy_r_r126[2] = {cpy_r_r121, cpy_r_r123};
+    cpy_r_r127 = (PyObject **)&cpy_r_r126;
+    cpy_r_r128 = PyObject_VectorcallMethod(cpy_r_r125, cpy_r_r127, 9223372036854775810ULL, 0);
+    if (unlikely(cpy_r_r128 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     } else
         goto CPyL103;
 CPyL44: ;
-    cpy_r_r130 = CPyStatic_vyper___globals;
-    cpy_r_r131 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
-    cpy_r_r132 = Py_None;
-    cpy_r_r133 = CPyDict_SetItem(cpy_r_r130, cpy_r_r131, cpy_r_r132);
-    cpy_r_r134 = cpy_r_r133 >= 0;
-    if (unlikely(!cpy_r_r134)) {
+    cpy_r_r129 = CPyStatic_vyper___globals;
+    cpy_r_r130 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AVAILABLE_VYPER_VERSIONS' */
+    cpy_r_r131 = Py_None;
+    cpy_r_r132 = CPyDict_SetItem(cpy_r_r129, cpy_r_r130, cpy_r_r131);
+    cpy_r_r133 = cpy_r_r132 >= 0;
+    if (unlikely(!cpy_r_r133)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r135 = CPyStatic_vyper___globals;
-    cpy_r_r136 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper' */
-    cpy_r_r137 = CPyDict_GetItem(cpy_r_r135, cpy_r_r136);
-    if (unlikely(cpy_r_r137 == NULL)) {
+    cpy_r_r134 = CPyStatic_vyper___globals;
+    cpy_r_r135 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vyper' */
+    cpy_r_r136 = CPyDict_GetItem(cpy_r_r134, cpy_r_r135);
+    if (unlikely(cpy_r_r136 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r138 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__version__' */
-    cpy_r_r139 = CPyObject_GetAttr(cpy_r_r137, cpy_r_r138);
-    CPy_DECREF(cpy_r_r137);
+    cpy_r_r137 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__version__' */
+    cpy_r_r138 = CPyObject_GetAttr(cpy_r_r136, cpy_r_r137);
+    CPy_DECREF(cpy_r_r136);
+    if (unlikely(cpy_r_r138 == NULL)) {
+        CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
+        goto CPyL98;
+    }
+    cpy_r_r139 = CPyStatic__c_constants___Version;
     if (unlikely(cpy_r_r139 == NULL)) {
-        CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
-        goto CPyL98;
-    }
-    cpy_r_r140 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r140 == NULL)) {
         goto CPyL104;
     } else
         goto CPyL50;
 CPyL48: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r141 = 0;
-    if (unlikely(!cpy_r_r141)) {
+    cpy_r_r140 = 0;
+    if (unlikely(!cpy_r_r140)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL50: ;
-    PyObject *cpy_r_r142[1] = {cpy_r_r139};
-    cpy_r_r143 = (PyObject **)&cpy_r_r142;
-    cpy_r_r144 = PyObject_Vectorcall(cpy_r_r140, cpy_r_r143, 1, 0);
-    if (unlikely(cpy_r_r144 == NULL)) {
+    PyObject *cpy_r_r141[1] = {cpy_r_r138};
+    cpy_r_r142 = (PyObject **)&cpy_r_r141;
+    cpy_r_r143 = PyObject_Vectorcall(cpy_r_r139, cpy_r_r142, 1, 0);
+    if (unlikely(cpy_r_r143 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL105;
     }
-    CPy_DECREF(cpy_r_r139);
-    cpy_r_r145 = CPyStatic_vyper___globals;
-    cpy_r_r146 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_active_version' */
-    cpy_r_r147 = CPyDict_SetItem(cpy_r_r145, cpy_r_r146, cpy_r_r144);
-    CPy_DECREF(cpy_r_r144);
-    cpy_r_r148 = cpy_r_r147 >= 0;
-    if (unlikely(!cpy_r_r148)) {
+    CPy_DECREF(cpy_r_r138);
+    cpy_r_r144 = CPyStatic_vyper___globals;
+    cpy_r_r145 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_active_version' */
+    cpy_r_r146 = CPyDict_SetItem(cpy_r_r144, cpy_r_r145, cpy_r_r143);
+    CPy_DECREF(cpy_r_r143);
+    cpy_r_r147 = cpy_r_r146 >= 0;
+    if (unlikely(!cpy_r_r147)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r149 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'prague' */
-    cpy_r_r150 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.4.3' */
-    cpy_r_r151 = CPyStatic__c_constants___Version;
-    if (likely(cpy_r_r151 != NULL)) goto CPyL55;
+    cpy_r_r148 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'prague' */
+    cpy_r_r149 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.4.3' */
+    cpy_r_r150 = CPyStatic__c_constants___Version;
+    if (likely(cpy_r_r150 != NULL)) goto CPyL55;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r152 = 0;
-    if (unlikely(!cpy_r_r152)) {
+    cpy_r_r151 = 0;
+    if (unlikely(!cpy_r_r151)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL55: ;
-    PyObject *cpy_r_r153[1] = {cpy_r_r150};
-    cpy_r_r154 = (PyObject **)&cpy_r_r153;
-    cpy_r_r155 = PyObject_Vectorcall(cpy_r_r151, cpy_r_r154, 1, 0);
-    if (unlikely(cpy_r_r155 == NULL)) {
+    PyObject *cpy_r_r152[1] = {cpy_r_r149};
+    cpy_r_r153 = (PyObject **)&cpy_r_r152;
+    cpy_r_r154 = PyObject_Vectorcall(cpy_r_r150, cpy_r_r153, 1, 0);
+    if (unlikely(cpy_r_r154 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPy_INCREF(cpy_r_r149);
-    cpy_r_r156.f0 = cpy_r_r149;
-    cpy_r_r156.f1 = cpy_r_r155;
-    cpy_r_r157 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'cancun' */
-    cpy_r_r158 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.4.0' */
-    cpy_r_r159 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r159 == NULL)) {
+    CPy_INCREF(cpy_r_r148);
+    cpy_r_r155.f0 = cpy_r_r148;
+    cpy_r_r155.f1 = cpy_r_r154;
+    cpy_r_r156 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'cancun' */
+    cpy_r_r157 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.4.0' */
+    cpy_r_r158 = CPyStatic__c_constants___Version;
+    if (unlikely(cpy_r_r158 == NULL)) {
         goto CPyL106;
     } else
         goto CPyL59;
 CPyL57: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r160 = 0;
-    if (unlikely(!cpy_r_r160)) {
+    cpy_r_r159 = 0;
+    if (unlikely(!cpy_r_r159)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL59: ;
-    PyObject *cpy_r_r161[1] = {cpy_r_r158};
-    cpy_r_r162 = (PyObject **)&cpy_r_r161;
-    cpy_r_r163 = PyObject_Vectorcall(cpy_r_r159, cpy_r_r162, 1, 0);
-    if (unlikely(cpy_r_r163 == NULL)) {
+    PyObject *cpy_r_r160[1] = {cpy_r_r157};
+    cpy_r_r161 = (PyObject **)&cpy_r_r160;
+    cpy_r_r162 = PyObject_Vectorcall(cpy_r_r158, cpy_r_r161, 1, 0);
+    if (unlikely(cpy_r_r162 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL107;
     }
-    CPy_INCREF(cpy_r_r157);
-    cpy_r_r164.f0 = cpy_r_r157;
-    cpy_r_r164.f1 = cpy_r_r163;
-    cpy_r_r165 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'shanghai' */
-    cpy_r_r166 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.3.9' */
-    cpy_r_r167 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r167 == NULL)) {
+    CPy_INCREF(cpy_r_r156);
+    cpy_r_r163.f0 = cpy_r_r156;
+    cpy_r_r163.f1 = cpy_r_r162;
+    cpy_r_r164 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'shanghai' */
+    cpy_r_r165 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.3.9' */
+    cpy_r_r166 = CPyStatic__c_constants___Version;
+    if (unlikely(cpy_r_r166 == NULL)) {
         goto CPyL108;
     } else
         goto CPyL63;
 CPyL61: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r168 = 0;
-    if (unlikely(!cpy_r_r168)) {
+    cpy_r_r167 = 0;
+    if (unlikely(!cpy_r_r167)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL63: ;
-    PyObject *cpy_r_r169[1] = {cpy_r_r166};
-    cpy_r_r170 = (PyObject **)&cpy_r_r169;
-    cpy_r_r171 = PyObject_Vectorcall(cpy_r_r167, cpy_r_r170, 1, 0);
-    if (unlikely(cpy_r_r171 == NULL)) {
+    PyObject *cpy_r_r168[1] = {cpy_r_r165};
+    cpy_r_r169 = (PyObject **)&cpy_r_r168;
+    cpy_r_r170 = PyObject_Vectorcall(cpy_r_r166, cpy_r_r169, 1, 0);
+    if (unlikely(cpy_r_r170 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL109;
     }
-    CPy_INCREF(cpy_r_r165);
-    cpy_r_r172.f0 = cpy_r_r165;
-    cpy_r_r172.f1 = cpy_r_r171;
-    cpy_r_r173 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'paris' */
-    cpy_r_r174 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.3.7' */
-    cpy_r_r175 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r175 == NULL)) {
+    CPy_INCREF(cpy_r_r164);
+    cpy_r_r171.f0 = cpy_r_r164;
+    cpy_r_r171.f1 = cpy_r_r170;
+    cpy_r_r172 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'paris' */
+    cpy_r_r173 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.3.7' */
+    cpy_r_r174 = CPyStatic__c_constants___Version;
+    if (unlikely(cpy_r_r174 == NULL)) {
         goto CPyL110;
     } else
         goto CPyL67;
 CPyL65: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r176 = 0;
-    if (unlikely(!cpy_r_r176)) {
+    cpy_r_r175 = 0;
+    if (unlikely(!cpy_r_r175)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL67: ;
-    PyObject *cpy_r_r177[1] = {cpy_r_r174};
-    cpy_r_r178 = (PyObject **)&cpy_r_r177;
-    cpy_r_r179 = PyObject_Vectorcall(cpy_r_r175, cpy_r_r178, 1, 0);
-    if (unlikely(cpy_r_r179 == NULL)) {
+    PyObject *cpy_r_r176[1] = {cpy_r_r173};
+    cpy_r_r177 = (PyObject **)&cpy_r_r176;
+    cpy_r_r178 = PyObject_Vectorcall(cpy_r_r174, cpy_r_r177, 1, 0);
+    if (unlikely(cpy_r_r178 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL111;
     }
-    CPy_INCREF(cpy_r_r173);
-    cpy_r_r180.f0 = cpy_r_r173;
-    cpy_r_r180.f1 = cpy_r_r179;
-    cpy_r_r181 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'berlin' */
-    cpy_r_r182 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.2.12' */
-    cpy_r_r183 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r183 == NULL)) {
+    CPy_INCREF(cpy_r_r172);
+    cpy_r_r179.f0 = cpy_r_r172;
+    cpy_r_r179.f1 = cpy_r_r178;
+    cpy_r_r180 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'berlin' */
+    cpy_r_r181 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.2.12' */
+    cpy_r_r182 = CPyStatic__c_constants___Version;
+    if (unlikely(cpy_r_r182 == NULL)) {
         goto CPyL112;
     } else
         goto CPyL71;
 CPyL69: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r184 = 0;
-    if (unlikely(!cpy_r_r184)) {
+    cpy_r_r183 = 0;
+    if (unlikely(!cpy_r_r183)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL71: ;
-    PyObject *cpy_r_r185[1] = {cpy_r_r182};
-    cpy_r_r186 = (PyObject **)&cpy_r_r185;
-    cpy_r_r187 = PyObject_Vectorcall(cpy_r_r183, cpy_r_r186, 1, 0);
-    if (unlikely(cpy_r_r187 == NULL)) {
+    PyObject *cpy_r_r184[1] = {cpy_r_r181};
+    cpy_r_r185 = (PyObject **)&cpy_r_r184;
+    cpy_r_r186 = PyObject_Vectorcall(cpy_r_r182, cpy_r_r185, 1, 0);
+    if (unlikely(cpy_r_r186 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL113;
     }
-    CPy_INCREF(cpy_r_r181);
-    cpy_r_r188.f0 = cpy_r_r181;
-    cpy_r_r188.f1 = cpy_r_r187;
-    cpy_r_r189 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'istanbul' */
-    cpy_r_r190 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.1.0-beta.17' */
-    cpy_r_r191 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r191 == NULL)) {
+    CPy_INCREF(cpy_r_r180);
+    cpy_r_r187.f0 = cpy_r_r180;
+    cpy_r_r187.f1 = cpy_r_r186;
+    cpy_r_r188 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'istanbul' */
+    cpy_r_r189 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.1.0-beta.17' */
+    cpy_r_r190 = CPyStatic__c_constants___Version;
+    if (unlikely(cpy_r_r190 == NULL)) {
         goto CPyL114;
     } else
         goto CPyL75;
 CPyL73: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r192 = 0;
-    if (unlikely(!cpy_r_r192)) {
+    cpy_r_r191 = 0;
+    if (unlikely(!cpy_r_r191)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL75: ;
-    PyObject *cpy_r_r193[1] = {cpy_r_r190};
-    cpy_r_r194 = (PyObject **)&cpy_r_r193;
-    cpy_r_r195 = PyObject_Vectorcall(cpy_r_r191, cpy_r_r194, 1, 0);
-    if (unlikely(cpy_r_r195 == NULL)) {
+    PyObject *cpy_r_r192[1] = {cpy_r_r189};
+    cpy_r_r193 = (PyObject **)&cpy_r_r192;
+    cpy_r_r194 = PyObject_Vectorcall(cpy_r_r190, cpy_r_r193, 1, 0);
+    if (unlikely(cpy_r_r194 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL115;
     }
-    CPy_INCREF(cpy_r_r189);
-    cpy_r_r196.f0 = cpy_r_r189;
-    cpy_r_r196.f1 = cpy_r_r195;
-    cpy_r_r197 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'petersburg' */
-    cpy_r_r198 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.1.0-beta.16' */
-    cpy_r_r199 = CPyStatic__c_constants___Version;
-    if (unlikely(cpy_r_r199 == NULL)) {
+    CPy_INCREF(cpy_r_r188);
+    cpy_r_r195.f0 = cpy_r_r188;
+    cpy_r_r195.f1 = cpy_r_r194;
+    cpy_r_r196 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'petersburg' */
+    cpy_r_r197 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0.1.0-beta.16' */
+    cpy_r_r198 = CPyStatic__c_constants___Version;
+    if (unlikely(cpy_r_r198 == NULL)) {
         goto CPyL116;
     } else
         goto CPyL79;
 CPyL77: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"Version\" was not set");
-    cpy_r_r200 = 0;
-    if (unlikely(!cpy_r_r200)) {
+    cpy_r_r199 = 0;
+    if (unlikely(!cpy_r_r199)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     CPy_Unreachable();
 CPyL79: ;
-    PyObject *cpy_r_r201[1] = {cpy_r_r198};
-    cpy_r_r202 = (PyObject **)&cpy_r_r201;
-    cpy_r_r203 = PyObject_Vectorcall(cpy_r_r199, cpy_r_r202, 1, 0);
-    if (unlikely(cpy_r_r203 == NULL)) {
+    PyObject *cpy_r_r200[1] = {cpy_r_r197};
+    cpy_r_r201 = (PyObject **)&cpy_r_r200;
+    cpy_r_r202 = PyObject_Vectorcall(cpy_r_r198, cpy_r_r201, 1, 0);
+    if (unlikely(cpy_r_r202 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL117;
     }
-    CPy_INCREF(cpy_r_r197);
-    cpy_r_r204.f0 = cpy_r_r197;
-    cpy_r_r204.f1 = cpy_r_r203;
-    cpy_r_r205 = PyList_New(7);
-    if (unlikely(cpy_r_r205 == NULL)) {
+    CPy_INCREF(cpy_r_r196);
+    cpy_r_r203.f0 = cpy_r_r196;
+    cpy_r_r203.f1 = cpy_r_r202;
+    cpy_r_r204 = PyList_New(7);
+    if (unlikely(cpy_r_r204 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL118;
     }
+    cpy_r_r205 = PyTuple_New(2);
+    if (unlikely(cpy_r_r205 == NULL))
+        CPyError_OutOfMemory();
+    PyObject *__tmp1098 = cpy_r_r155.f0;
+    PyTuple_SET_ITEM(cpy_r_r205, 0, __tmp1098);
+    PyObject *__tmp1099 = cpy_r_r155.f1;
+    PyTuple_SET_ITEM(cpy_r_r205, 1, __tmp1099);
     cpy_r_r206 = PyTuple_New(2);
     if (unlikely(cpy_r_r206 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1115 = cpy_r_r156.f0;
-    PyTuple_SET_ITEM(cpy_r_r206, 0, __tmp1115);
-    PyObject *__tmp1116 = cpy_r_r156.f1;
-    PyTuple_SET_ITEM(cpy_r_r206, 1, __tmp1116);
+    PyObject *__tmp1100 = cpy_r_r163.f0;
+    PyTuple_SET_ITEM(cpy_r_r206, 0, __tmp1100);
+    PyObject *__tmp1101 = cpy_r_r163.f1;
+    PyTuple_SET_ITEM(cpy_r_r206, 1, __tmp1101);
     cpy_r_r207 = PyTuple_New(2);
     if (unlikely(cpy_r_r207 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1117 = cpy_r_r164.f0;
-    PyTuple_SET_ITEM(cpy_r_r207, 0, __tmp1117);
-    PyObject *__tmp1118 = cpy_r_r164.f1;
-    PyTuple_SET_ITEM(cpy_r_r207, 1, __tmp1118);
+    PyObject *__tmp1102 = cpy_r_r171.f0;
+    PyTuple_SET_ITEM(cpy_r_r207, 0, __tmp1102);
+    PyObject *__tmp1103 = cpy_r_r171.f1;
+    PyTuple_SET_ITEM(cpy_r_r207, 1, __tmp1103);
     cpy_r_r208 = PyTuple_New(2);
     if (unlikely(cpy_r_r208 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1119 = cpy_r_r172.f0;
-    PyTuple_SET_ITEM(cpy_r_r208, 0, __tmp1119);
-    PyObject *__tmp1120 = cpy_r_r172.f1;
-    PyTuple_SET_ITEM(cpy_r_r208, 1, __tmp1120);
+    PyObject *__tmp1104 = cpy_r_r179.f0;
+    PyTuple_SET_ITEM(cpy_r_r208, 0, __tmp1104);
+    PyObject *__tmp1105 = cpy_r_r179.f1;
+    PyTuple_SET_ITEM(cpy_r_r208, 1, __tmp1105);
     cpy_r_r209 = PyTuple_New(2);
     if (unlikely(cpy_r_r209 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1121 = cpy_r_r180.f0;
-    PyTuple_SET_ITEM(cpy_r_r209, 0, __tmp1121);
-    PyObject *__tmp1122 = cpy_r_r180.f1;
-    PyTuple_SET_ITEM(cpy_r_r209, 1, __tmp1122);
+    PyObject *__tmp1106 = cpy_r_r187.f0;
+    PyTuple_SET_ITEM(cpy_r_r209, 0, __tmp1106);
+    PyObject *__tmp1107 = cpy_r_r187.f1;
+    PyTuple_SET_ITEM(cpy_r_r209, 1, __tmp1107);
     cpy_r_r210 = PyTuple_New(2);
     if (unlikely(cpy_r_r210 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1123 = cpy_r_r188.f0;
-    PyTuple_SET_ITEM(cpy_r_r210, 0, __tmp1123);
-    PyObject *__tmp1124 = cpy_r_r188.f1;
-    PyTuple_SET_ITEM(cpy_r_r210, 1, __tmp1124);
+    PyObject *__tmp1108 = cpy_r_r195.f0;
+    PyTuple_SET_ITEM(cpy_r_r210, 0, __tmp1108);
+    PyObject *__tmp1109 = cpy_r_r195.f1;
+    PyTuple_SET_ITEM(cpy_r_r210, 1, __tmp1109);
     cpy_r_r211 = PyTuple_New(2);
     if (unlikely(cpy_r_r211 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1125 = cpy_r_r196.f0;
-    PyTuple_SET_ITEM(cpy_r_r211, 0, __tmp1125);
-    PyObject *__tmp1126 = cpy_r_r196.f1;
-    PyTuple_SET_ITEM(cpy_r_r211, 1, __tmp1126);
-    cpy_r_r212 = PyTuple_New(2);
-    if (unlikely(cpy_r_r212 == NULL))
-        CPyError_OutOfMemory();
-    PyObject *__tmp1127 = cpy_r_r204.f0;
-    PyTuple_SET_ITEM(cpy_r_r212, 0, __tmp1127);
-    PyObject *__tmp1128 = cpy_r_r204.f1;
-    PyTuple_SET_ITEM(cpy_r_r212, 1, __tmp1128);
-    cpy_r_r213 = (CPyPtr)&((PyListObject *)cpy_r_r205)->ob_item;
-    cpy_r_r214 = *(CPyPtr *)cpy_r_r213;
+    PyObject *__tmp1110 = cpy_r_r203.f0;
+    PyTuple_SET_ITEM(cpy_r_r211, 0, __tmp1110);
+    PyObject *__tmp1111 = cpy_r_r203.f1;
+    PyTuple_SET_ITEM(cpy_r_r211, 1, __tmp1111);
+    cpy_r_r212 = (CPyPtr)&((PyListObject *)cpy_r_r204)->ob_item;
+    cpy_r_r213 = *(CPyPtr *)cpy_r_r212;
+    *(PyObject * *)cpy_r_r213 = cpy_r_r205;
+    cpy_r_r214 = cpy_r_r213 + 8;
     *(PyObject * *)cpy_r_r214 = cpy_r_r206;
-    cpy_r_r215 = cpy_r_r214 + 8;
+    cpy_r_r215 = cpy_r_r213 + 16;
     *(PyObject * *)cpy_r_r215 = cpy_r_r207;
-    cpy_r_r216 = cpy_r_r214 + 16;
+    cpy_r_r216 = cpy_r_r213 + 24;
     *(PyObject * *)cpy_r_r216 = cpy_r_r208;
-    cpy_r_r217 = cpy_r_r214 + 24;
+    cpy_r_r217 = cpy_r_r213 + 32;
     *(PyObject * *)cpy_r_r217 = cpy_r_r209;
-    cpy_r_r218 = cpy_r_r214 + 32;
+    cpy_r_r218 = cpy_r_r213 + 40;
     *(PyObject * *)cpy_r_r218 = cpy_r_r210;
-    cpy_r_r219 = cpy_r_r214 + 40;
+    cpy_r_r219 = cpy_r_r213 + 48;
     *(PyObject * *)cpy_r_r219 = cpy_r_r211;
-    cpy_r_r220 = cpy_r_r214 + 48;
-    *(PyObject * *)cpy_r_r220 = cpy_r_r212;
-    CPyStatic_vyper___EVM_VERSION_MAPPING = cpy_r_r205;
+    CPyStatic_vyper___EVM_VERSION_MAPPING = cpy_r_r204;
     CPy_INCREF_NO_IMM(CPyStatic_vyper___EVM_VERSION_MAPPING);
-    cpy_r_r221 = CPyStatic_vyper___globals;
-    cpy_r_r222 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'EVM_VERSION_MAPPING' */
-    cpy_r_r223 = CPyDict_SetItem(cpy_r_r221, cpy_r_r222, cpy_r_r205);
-    CPy_DECREF_NO_IMM(cpy_r_r205);
-    cpy_r_r224 = cpy_r_r223 >= 0;
-    if (unlikely(!cpy_r_r224)) {
+    cpy_r_r220 = CPyStatic_vyper___globals;
+    cpy_r_r221 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'EVM_VERSION_MAPPING' */
+    cpy_r_r222 = CPyDict_SetItem(cpy_r_r220, cpy_r_r221, cpy_r_r204);
+    CPy_DECREF_NO_IMM(cpy_r_r204);
+    cpy_r_r223 = cpy_r_r222 >= 0;
+    if (unlikely(!cpy_r_r223)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r225 = CPyStatic_vyper___globals;
-    cpy_r_r226 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
-    cpy_r_r227 = CPyDict_GetItem(cpy_r_r225, cpy_r_r226);
-    if (unlikely(cpy_r_r227 == NULL)) {
+    cpy_r_r224 = CPyStatic_vyper___globals;
+    cpy_r_r225 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
+    cpy_r_r226 = CPyDict_GetItem(cpy_r_r224, cpy_r_r225);
+    if (unlikely(cpy_r_r226 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r228 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_installed_vyper_versions' */
-    cpy_r_r229 = CPyObject_GetAttr(cpy_r_r227, cpy_r_r228);
-    CPy_DECREF(cpy_r_r227);
-    if (unlikely(cpy_r_r229 == NULL)) {
+    cpy_r_r227 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_installed_vyper_versions' */
+    cpy_r_r228 = CPyObject_GetAttr(cpy_r_r226, cpy_r_r227);
+    CPy_DECREF(cpy_r_r226);
+    if (unlikely(cpy_r_r228 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyStatic_vyper____get_installed_vyper_versions = cpy_r_r229;
+    CPyStatic_vyper____get_installed_vyper_versions = cpy_r_r228;
     CPy_INCREF(CPyStatic_vyper____get_installed_vyper_versions);
-    cpy_r_r230 = CPyStatic_vyper___globals;
-    cpy_r_r231 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_get_installed_vyper_versions' */
-    cpy_r_r232 = CPyDict_SetItem(cpy_r_r230, cpy_r_r231, cpy_r_r229);
-    CPy_DECREF(cpy_r_r229);
-    cpy_r_r233 = cpy_r_r232 >= 0;
-    if (unlikely(!cpy_r_r233)) {
+    cpy_r_r229 = CPyStatic_vyper___globals;
+    cpy_r_r230 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_get_installed_vyper_versions' */
+    cpy_r_r231 = CPyDict_SetItem(cpy_r_r229, cpy_r_r230, cpy_r_r228);
+    CPy_DECREF(cpy_r_r228);
+    cpy_r_r232 = cpy_r_r231 >= 0;
+    if (unlikely(!cpy_r_r232)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r234 = CPyStatic_vyper___globals;
-    cpy_r_r235 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
-    cpy_r_r236 = CPyDict_GetItem(cpy_r_r234, cpy_r_r235);
-    if (unlikely(cpy_r_r236 == NULL)) {
+    cpy_r_r233 = CPyStatic_vyper___globals;
+    cpy_r_r234 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
+    cpy_r_r235 = CPyDict_GetItem(cpy_r_r233, cpy_r_r234);
+    if (unlikely(cpy_r_r235 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r237 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_installable_vyper_versions' */
-    cpy_r_r238 = CPyObject_GetAttr(cpy_r_r236, cpy_r_r237);
-    CPy_DECREF(cpy_r_r236);
-    if (unlikely(cpy_r_r238 == NULL)) {
+    cpy_r_r236 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_installable_vyper_versions' */
+    cpy_r_r237 = CPyObject_GetAttr(cpy_r_r235, cpy_r_r236);
+    CPy_DECREF(cpy_r_r235);
+    if (unlikely(cpy_r_r237 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyStatic_vyper____get_installable_vyper_versions = cpy_r_r238;
+    CPyStatic_vyper____get_installable_vyper_versions = cpy_r_r237;
     CPy_INCREF(CPyStatic_vyper____get_installable_vyper_versions);
-    cpy_r_r239 = CPyStatic_vyper___globals;
-    cpy_r_r240 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_get_installable_vyper_versions' */
-    cpy_r_r241 = CPyDict_SetItem(cpy_r_r239, cpy_r_r240, cpy_r_r238);
-    CPy_DECREF(cpy_r_r238);
-    cpy_r_r242 = cpy_r_r241 >= 0;
-    if (unlikely(!cpy_r_r242)) {
+    cpy_r_r238 = CPyStatic_vyper___globals;
+    cpy_r_r239 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_get_installable_vyper_versions' */
+    cpy_r_r240 = CPyDict_SetItem(cpy_r_r238, cpy_r_r239, cpy_r_r237);
+    CPy_DECREF(cpy_r_r237);
+    cpy_r_r241 = cpy_r_r240 >= 0;
+    if (unlikely(!cpy_r_r241)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r243 = CPyStatic_vyper___globals;
-    cpy_r_r244 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
-    cpy_r_r245 = CPyDict_GetItem(cpy_r_r243, cpy_r_r244);
-    if (unlikely(cpy_r_r245 == NULL)) {
+    cpy_r_r242 = CPyStatic_vyper___globals;
+    cpy_r_r243 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
+    cpy_r_r244 = CPyDict_GetItem(cpy_r_r242, cpy_r_r243);
+    if (unlikely(cpy_r_r244 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r246 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'set_vyper_version' */
-    cpy_r_r247 = CPyObject_GetAttr(cpy_r_r245, cpy_r_r246);
-    CPy_DECREF(cpy_r_r245);
-    if (unlikely(cpy_r_r247 == NULL)) {
+    cpy_r_r245 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'set_vyper_version' */
+    cpy_r_r246 = CPyObject_GetAttr(cpy_r_r244, cpy_r_r245);
+    CPy_DECREF(cpy_r_r244);
+    if (unlikely(cpy_r_r246 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyStatic_vyper____vvm_set_vyper_version = cpy_r_r247;
+    CPyStatic_vyper____vvm_set_vyper_version = cpy_r_r246;
     CPy_INCREF(CPyStatic_vyper____vvm_set_vyper_version);
-    cpy_r_r248 = CPyStatic_vyper___globals;
-    cpy_r_r249 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_vvm_set_vyper_version' */
-    cpy_r_r250 = CPyDict_SetItem(cpy_r_r248, cpy_r_r249, cpy_r_r247);
-    CPy_DECREF(cpy_r_r247);
-    cpy_r_r251 = cpy_r_r250 >= 0;
-    if (unlikely(!cpy_r_r251)) {
+    cpy_r_r247 = CPyStatic_vyper___globals;
+    cpy_r_r248 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_vvm_set_vyper_version' */
+    cpy_r_r249 = CPyDict_SetItem(cpy_r_r247, cpy_r_r248, cpy_r_r246);
+    CPy_DECREF(cpy_r_r246);
+    cpy_r_r250 = cpy_r_r249 >= 0;
+    if (unlikely(!cpy_r_r250)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r252 = CPyStatic_vyper___globals;
-    cpy_r_r253 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
-    cpy_r_r254 = CPyDict_GetItem(cpy_r_r252, cpy_r_r253);
-    if (unlikely(cpy_r_r254 == NULL)) {
+    cpy_r_r251 = CPyStatic_vyper___globals;
+    cpy_r_r252 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
+    cpy_r_r253 = CPyDict_GetItem(cpy_r_r251, cpy_r_r252);
+    if (unlikely(cpy_r_r253 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r255 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'install_vyper' */
-    cpy_r_r256 = CPyObject_GetAttr(cpy_r_r254, cpy_r_r255);
-    CPy_DECREF(cpy_r_r254);
-    if (unlikely(cpy_r_r256 == NULL)) {
+    cpy_r_r254 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'install_vyper' */
+    cpy_r_r255 = CPyObject_GetAttr(cpy_r_r253, cpy_r_r254);
+    CPy_DECREF(cpy_r_r253);
+    if (unlikely(cpy_r_r255 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyStatic_vyper____vvm_install_vyper = cpy_r_r256;
+    CPyStatic_vyper____vvm_install_vyper = cpy_r_r255;
     CPy_INCREF(CPyStatic_vyper____vvm_install_vyper);
-    cpy_r_r257 = CPyStatic_vyper___globals;
-    cpy_r_r258 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_vvm_install_vyper' */
-    cpy_r_r259 = CPyDict_SetItem(cpy_r_r257, cpy_r_r258, cpy_r_r256);
-    CPy_DECREF(cpy_r_r256);
-    cpy_r_r260 = cpy_r_r259 >= 0;
-    if (unlikely(!cpy_r_r260)) {
+    cpy_r_r256 = CPyStatic_vyper___globals;
+    cpy_r_r257 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_vvm_install_vyper' */
+    cpy_r_r258 = CPyDict_SetItem(cpy_r_r256, cpy_r_r257, cpy_r_r255);
+    CPy_DECREF(cpy_r_r255);
+    cpy_r_r259 = cpy_r_r258 >= 0;
+    if (unlikely(!cpy_r_r259)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r261 = CPyStatic_vyper___globals;
-    cpy_r_r262 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
-    cpy_r_r263 = CPyDict_GetItem(cpy_r_r261, cpy_r_r262);
-    if (unlikely(cpy_r_r263 == NULL)) {
+    cpy_r_r260 = CPyStatic_vyper___globals;
+    cpy_r_r261 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'vvm' */
+    cpy_r_r262 = CPyDict_GetItem(cpy_r_r260, cpy_r_r261);
+    if (unlikely(cpy_r_r262 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    cpy_r_r264 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'compile_standard' */
-    cpy_r_r265 = CPyObject_GetAttr(cpy_r_r263, cpy_r_r264);
-    CPy_DECREF(cpy_r_r263);
-    if (unlikely(cpy_r_r265 == NULL)) {
+    cpy_r_r263 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'compile_standard' */
+    cpy_r_r264 = CPyObject_GetAttr(cpy_r_r262, cpy_r_r263);
+    CPy_DECREF(cpy_r_r262);
+    if (unlikely(cpy_r_r264 == NULL)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
-    CPyStatic_vyper____vvm_compile_standard = cpy_r_r265;
+    CPyStatic_vyper____vvm_compile_standard = cpy_r_r264;
     CPy_INCREF(CPyStatic_vyper____vvm_compile_standard);
-    cpy_r_r266 = CPyStatic_vyper___globals;
-    cpy_r_r267 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_vvm_compile_standard' */
-    cpy_r_r268 = CPyDict_SetItem(cpy_r_r266, cpy_r_r267, cpy_r_r265);
-    CPy_DECREF(cpy_r_r265);
-    cpy_r_r269 = cpy_r_r268 >= 0;
-    if (unlikely(!cpy_r_r269)) {
+    cpy_r_r265 = CPyStatic_vyper___globals;
+    cpy_r_r266 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_vvm_compile_standard' */
+    cpy_r_r267 = CPyDict_SetItem(cpy_r_r265, cpy_r_r266, cpy_r_r264);
+    CPy_DECREF(cpy_r_r264);
+    cpy_r_r268 = cpy_r_r267 >= 0;
+    if (unlikely(!cpy_r_r268)) {
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL98;
     }
     return 1;
 CPyL98: ;
-    cpy_r_r270 = 2;
-    return cpy_r_r270;
+    cpy_r_r269 = 2;
+    return cpy_r_r269;
 CPyL99: ;
-    CPy_DECREF(cpy_r_r93);
+    CPy_DECREF(cpy_r_r92);
     goto CPyL24;
 CPyL100: ;
-    CPy_DECREF(cpy_r_r108);
+    CPy_DECREF(cpy_r_r107);
     goto CPyL31;
 CPyL101: ;
-    CPy_DecRef(cpy_r_r117);
+    CPy_DecRef(cpy_r_r116);
     goto CPyL98;
 CPyL102: ;
-    CPy_DECREF(cpy_r_r121);
+    CPy_DECREF(cpy_r_r120);
     goto CPyL37;
 CPyL103: ;
-    CPy_DECREF(cpy_r_r129);
+    CPy_DECREF(cpy_r_r128);
     goto CPyL44;
 CPyL104: ;
-    CPy_DecRef(cpy_r_r139);
+    CPy_DecRef(cpy_r_r138);
     goto CPyL48;
 CPyL105: ;
-    CPy_DecRef(cpy_r_r139);
+    CPy_DecRef(cpy_r_r138);
     goto CPyL98;
 CPyL106: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
     goto CPyL57;
 CPyL107: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
     goto CPyL98;
 CPyL108: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
     goto CPyL61;
 CPyL109: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
     goto CPyL98;
 CPyL110: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
     goto CPyL65;
 CPyL111: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
     goto CPyL98;
 CPyL112: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
-    CPy_DecRef(cpy_r_r180.f0);
-    CPy_DecRef(cpy_r_r180.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
+    CPy_DecRef(cpy_r_r179.f0);
+    CPy_DecRef(cpy_r_r179.f1);
     goto CPyL69;
 CPyL113: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
-    CPy_DecRef(cpy_r_r180.f0);
-    CPy_DecRef(cpy_r_r180.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
+    CPy_DecRef(cpy_r_r179.f0);
+    CPy_DecRef(cpy_r_r179.f1);
     goto CPyL98;
 CPyL114: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
-    CPy_DecRef(cpy_r_r180.f0);
-    CPy_DecRef(cpy_r_r180.f1);
-    CPy_DecRef(cpy_r_r188.f0);
-    CPy_DecRef(cpy_r_r188.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
+    CPy_DecRef(cpy_r_r179.f0);
+    CPy_DecRef(cpy_r_r179.f1);
+    CPy_DecRef(cpy_r_r187.f0);
+    CPy_DecRef(cpy_r_r187.f1);
     goto CPyL73;
 CPyL115: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
-    CPy_DecRef(cpy_r_r180.f0);
-    CPy_DecRef(cpy_r_r180.f1);
-    CPy_DecRef(cpy_r_r188.f0);
-    CPy_DecRef(cpy_r_r188.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
+    CPy_DecRef(cpy_r_r179.f0);
+    CPy_DecRef(cpy_r_r179.f1);
+    CPy_DecRef(cpy_r_r187.f0);
+    CPy_DecRef(cpy_r_r187.f1);
     goto CPyL98;
 CPyL116: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
-    CPy_DecRef(cpy_r_r180.f0);
-    CPy_DecRef(cpy_r_r180.f1);
-    CPy_DecRef(cpy_r_r188.f0);
-    CPy_DecRef(cpy_r_r188.f1);
-    CPy_DecRef(cpy_r_r196.f0);
-    CPy_DecRef(cpy_r_r196.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
+    CPy_DecRef(cpy_r_r179.f0);
+    CPy_DecRef(cpy_r_r179.f1);
+    CPy_DecRef(cpy_r_r187.f0);
+    CPy_DecRef(cpy_r_r187.f1);
+    CPy_DecRef(cpy_r_r195.f0);
+    CPy_DecRef(cpy_r_r195.f1);
     goto CPyL77;
 CPyL117: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
-    CPy_DecRef(cpy_r_r180.f0);
-    CPy_DecRef(cpy_r_r180.f1);
-    CPy_DecRef(cpy_r_r188.f0);
-    CPy_DecRef(cpy_r_r188.f1);
-    CPy_DecRef(cpy_r_r196.f0);
-    CPy_DecRef(cpy_r_r196.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
+    CPy_DecRef(cpy_r_r179.f0);
+    CPy_DecRef(cpy_r_r179.f1);
+    CPy_DecRef(cpy_r_r187.f0);
+    CPy_DecRef(cpy_r_r187.f1);
+    CPy_DecRef(cpy_r_r195.f0);
+    CPy_DecRef(cpy_r_r195.f1);
     goto CPyL98;
 CPyL118: ;
-    CPy_DecRef(cpy_r_r156.f0);
-    CPy_DecRef(cpy_r_r156.f1);
-    CPy_DecRef(cpy_r_r164.f0);
-    CPy_DecRef(cpy_r_r164.f1);
-    CPy_DecRef(cpy_r_r172.f0);
-    CPy_DecRef(cpy_r_r172.f1);
-    CPy_DecRef(cpy_r_r180.f0);
-    CPy_DecRef(cpy_r_r180.f1);
-    CPy_DecRef(cpy_r_r188.f0);
-    CPy_DecRef(cpy_r_r188.f1);
-    CPy_DecRef(cpy_r_r196.f0);
-    CPy_DecRef(cpy_r_r196.f1);
-    CPy_DecRef(cpy_r_r204.f0);
-    CPy_DecRef(cpy_r_r204.f1);
+    CPy_DecRef(cpy_r_r155.f0);
+    CPy_DecRef(cpy_r_r155.f1);
+    CPy_DecRef(cpy_r_r163.f0);
+    CPy_DecRef(cpy_r_r163.f1);
+    CPy_DecRef(cpy_r_r171.f0);
+    CPy_DecRef(cpy_r_r171.f1);
+    CPy_DecRef(cpy_r_r179.f0);
+    CPy_DecRef(cpy_r_r179.f1);
+    CPy_DecRef(cpy_r_r187.f0);
+    CPy_DecRef(cpy_r_r187.f1);
+    CPy_DecRef(cpy_r_r195.f0);
+    CPy_DecRef(cpy_r_r195.f1);
+    CPy_DecRef(cpy_r_r203.f0);
+    CPy_DecRef(cpy_r_r203.f1);
     goto CPyL98;
 }
 
@@ -187205,16 +186818,16 @@ CPyL30: ;
     else {
         cpy_r_r48 = NULL;
     }
-    if (cpy_r_r48 != NULL) goto __LL1129;
+    if (cpy_r_r48 != NULL) goto __LL1112;
     if (PyUnicode_Check(cpy_r_r47))
         cpy_r_r48 = cpy_r_r47;
     else {
         cpy_r_r48 = NULL;
     }
-    if (cpy_r_r48 != NULL) goto __LL1129;
+    if (cpy_r_r48 != NULL) goto __LL1112;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_add_contract", 79, CPyStatic_build___globals, "union[int, str]", cpy_r_r47);
     goto CPyL104;
-__LL1129: ;
+__LL1112: ;
     cpy_r_r49 = (PyObject *)&PyLong_Type;
     PyObject *cpy_r_r50[1] = {cpy_r_r48};
     cpy_r_r51 = (PyObject **)&cpy_r_r50;
@@ -187872,23 +187485,23 @@ PyObject *CPyPy_build___Build____add_contract(PyObject *self, PyObject *const *a
     PyObject *arg_alias;
     if (obj_alias == NULL) {
         arg_alias = NULL;
-        goto __LL1130;
+        goto __LL1113;
     }
     if (PyUnicode_Check(obj_alias))
         arg_alias = obj_alias;
     else {
         arg_alias = NULL;
     }
-    if (arg_alias != NULL) goto __LL1130;
+    if (arg_alias != NULL) goto __LL1113;
     if (obj_alias == Py_None)
         arg_alias = obj_alias;
     else {
         arg_alias = NULL;
     }
-    if (arg_alias != NULL) goto __LL1130;
+    if (arg_alias != NULL) goto __LL1113;
     CPy_TypeError("str or None", obj_alias); 
     goto fail;
-__LL1130: ;
+__LL1113: ;
     char retval = CPyDef_build___Build____add_contract(arg_self, arg_build_json, arg_alias);
     if (retval == 2) {
         return NULL;
@@ -188170,16 +187783,16 @@ CPyL4: ;
     else {
         cpy_r_r13 = NULL;
     }
-    if (cpy_r_r13 != NULL) goto __LL1131;
+    if (cpy_r_r13 != NULL) goto __LL1114;
     if (PyUnicode_Check(cpy_r_r11))
         cpy_r_r13 = cpy_r_r11;
     else {
         cpy_r_r13 = NULL;
     }
-    if (cpy_r_r13 != NULL) goto __LL1131;
+    if (cpy_r_r13 != NULL) goto __LL1114;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_generate_revert_map", 102, CPyStatic_build___globals, "union[int, str]", cpy_r_r11);
     goto CPyL103;
-__LL1131: ;
+__LL1114: ;
     if (likely(PyDict_Check(cpy_r_r12)))
         cpy_r_r14 = cpy_r_r12;
     else {
@@ -188232,16 +187845,16 @@ CPyL15: ;
     else {
         cpy_r_r28 = NULL;
     }
-    if (cpy_r_r28 != NULL) goto __LL1132;
+    if (cpy_r_r28 != NULL) goto __LL1115;
     if (cpy_r_r27 == Py_None)
         cpy_r_r28 = cpy_r_r27;
     else {
         cpy_r_r28 = NULL;
     }
-    if (cpy_r_r28 != NULL) goto __LL1132;
+    if (cpy_r_r28 != NULL) goto __LL1115;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_generate_revert_map", 105, CPyStatic_build___globals, "str or None", cpy_r_r27);
     goto CPyL106;
-__LL1132: ;
+__LL1115: ;
     cpy_r_r29 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r30 = cpy_r_r28 == cpy_r_r29;
     if (cpy_r_r30) goto CPyL108;
@@ -188334,44 +187947,44 @@ CPyL31: ;
         CPy_AddTraceback("brownie/project/build.py", "_generate_revert_map", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
         goto CPyL113;
     }
-    PyObject *__tmp1133;
+    PyObject *__tmp1116;
     if (unlikely(!(PyTuple_Check(cpy_r_r56) && PyTuple_GET_SIZE(cpy_r_r56) == 2))) {
-        __tmp1133 = NULL;
-        goto __LL1134;
+        __tmp1116 = NULL;
+        goto __LL1117;
     }
     if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r56, 0))))
-        __tmp1133 = PyTuple_GET_ITEM(cpy_r_r56, 0);
+        __tmp1116 = PyTuple_GET_ITEM(cpy_r_r56, 0);
     else {
-        __tmp1133 = NULL;
+        __tmp1116 = NULL;
     }
-    if (__tmp1133 == NULL) goto __LL1134;
+    if (__tmp1116 == NULL) goto __LL1117;
     if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r56, 1))))
-        __tmp1133 = PyTuple_GET_ITEM(cpy_r_r56, 1);
+        __tmp1116 = PyTuple_GET_ITEM(cpy_r_r56, 1);
     else {
-        __tmp1133 = NULL;
+        __tmp1116 = NULL;
     }
-    if (__tmp1133 == NULL) goto __LL1134;
-    __tmp1133 = cpy_r_r56;
-__LL1134: ;
-    if (unlikely(__tmp1133 == NULL)) {
+    if (__tmp1116 == NULL) goto __LL1117;
+    __tmp1116 = cpy_r_r56;
+__LL1117: ;
+    if (unlikely(__tmp1116 == NULL)) {
         CPy_TypeError("tuple[int, int]", cpy_r_r56); cpy_r_r57 = (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG };
     } else {
-        PyObject *__tmp1135 = PyTuple_GET_ITEM(cpy_r_r56, 0);
-        CPyTagged __tmp1136;
-        if (likely(PyLong_Check(__tmp1135)))
-            __tmp1136 = CPyTagged_FromObject(__tmp1135);
+        PyObject *__tmp1118 = PyTuple_GET_ITEM(cpy_r_r56, 0);
+        CPyTagged __tmp1119;
+        if (likely(PyLong_Check(__tmp1118)))
+            __tmp1119 = CPyTagged_FromObject(__tmp1118);
         else {
-            CPy_TypeError("int", __tmp1135); __tmp1136 = CPY_INT_TAG;
+            CPy_TypeError("int", __tmp1118); __tmp1119 = CPY_INT_TAG;
         }
-        cpy_r_r57.f0 = __tmp1136;
-        PyObject *__tmp1137 = PyTuple_GET_ITEM(cpy_r_r56, 1);
-        CPyTagged __tmp1138;
-        if (likely(PyLong_Check(__tmp1137)))
-            __tmp1138 = CPyTagged_FromObject(__tmp1137);
+        cpy_r_r57.f0 = __tmp1119;
+        PyObject *__tmp1120 = PyTuple_GET_ITEM(cpy_r_r56, 1);
+        CPyTagged __tmp1121;
+        if (likely(PyLong_Check(__tmp1120)))
+            __tmp1121 = CPyTagged_FromObject(__tmp1120);
         else {
-            CPy_TypeError("int", __tmp1137); __tmp1138 = CPY_INT_TAG;
+            CPy_TypeError("int", __tmp1120); __tmp1121 = CPY_INT_TAG;
         }
-        cpy_r_r57.f1 = __tmp1138;
+        cpy_r_r57.f1 = __tmp1121;
     }
     CPy_DECREF(cpy_r_r56);
     if (unlikely(cpy_r_r57.f0 == CPY_INT_TAG)) {
@@ -188505,10 +188118,10 @@ CPyL47: ;
     cpy_r_r95 = PyTuple_New(2);
     if (unlikely(cpy_r_r95 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1139 = cpy_r_r94.f0;
-    PyTuple_SET_ITEM(cpy_r_r95, 0, __tmp1139);
-    PyObject *__tmp1140 = cpy_r_r94.f1;
-    PyTuple_SET_ITEM(cpy_r_r95, 1, __tmp1140);
+    PyObject *__tmp1122 = cpy_r_r94.f0;
+    PyTuple_SET_ITEM(cpy_r_r95, 0, __tmp1122);
+    PyObject *__tmp1123 = cpy_r_r94.f1;
+    PyTuple_SET_ITEM(cpy_r_r95, 1, __tmp1123);
     cpy_r_r96 = CPy_ExceptionMatches(cpy_r_r95);
     CPy_DecRef(cpy_r_r95);
     if (cpy_r_r96) {
@@ -188558,44 +188171,44 @@ CPyL58: ;
         CPy_AddTraceback("brownie/project/build.py", "_generate_revert_map", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
         goto CPyL121;
     }
-    PyObject *__tmp1141;
+    PyObject *__tmp1124;
     if (unlikely(!(PyTuple_Check(cpy_r_r104) && PyTuple_GET_SIZE(cpy_r_r104) == 2))) {
-        __tmp1141 = NULL;
-        goto __LL1142;
+        __tmp1124 = NULL;
+        goto __LL1125;
     }
     if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r104, 0))))
-        __tmp1141 = PyTuple_GET_ITEM(cpy_r_r104, 0);
+        __tmp1124 = PyTuple_GET_ITEM(cpy_r_r104, 0);
     else {
-        __tmp1141 = NULL;
+        __tmp1124 = NULL;
     }
-    if (__tmp1141 == NULL) goto __LL1142;
+    if (__tmp1124 == NULL) goto __LL1125;
     if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r104, 1))))
-        __tmp1141 = PyTuple_GET_ITEM(cpy_r_r104, 1);
+        __tmp1124 = PyTuple_GET_ITEM(cpy_r_r104, 1);
     else {
-        __tmp1141 = NULL;
+        __tmp1124 = NULL;
     }
-    if (__tmp1141 == NULL) goto __LL1142;
-    __tmp1141 = cpy_r_r104;
-__LL1142: ;
-    if (unlikely(__tmp1141 == NULL)) {
+    if (__tmp1124 == NULL) goto __LL1125;
+    __tmp1124 = cpy_r_r104;
+__LL1125: ;
+    if (unlikely(__tmp1124 == NULL)) {
         CPy_TypeError("tuple[int, int]", cpy_r_r104); cpy_r_r105 = (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG };
     } else {
-        PyObject *__tmp1143 = PyTuple_GET_ITEM(cpy_r_r104, 0);
-        CPyTagged __tmp1144;
-        if (likely(PyLong_Check(__tmp1143)))
-            __tmp1144 = CPyTagged_FromObject(__tmp1143);
+        PyObject *__tmp1126 = PyTuple_GET_ITEM(cpy_r_r104, 0);
+        CPyTagged __tmp1127;
+        if (likely(PyLong_Check(__tmp1126)))
+            __tmp1127 = CPyTagged_FromObject(__tmp1126);
         else {
-            CPy_TypeError("int", __tmp1143); __tmp1144 = CPY_INT_TAG;
+            CPy_TypeError("int", __tmp1126); __tmp1127 = CPY_INT_TAG;
         }
-        cpy_r_r105.f0 = __tmp1144;
-        PyObject *__tmp1145 = PyTuple_GET_ITEM(cpy_r_r104, 1);
-        CPyTagged __tmp1146;
-        if (likely(PyLong_Check(__tmp1145)))
-            __tmp1146 = CPyTagged_FromObject(__tmp1145);
+        cpy_r_r105.f0 = __tmp1127;
+        PyObject *__tmp1128 = PyTuple_GET_ITEM(cpy_r_r104, 1);
+        CPyTagged __tmp1129;
+        if (likely(PyLong_Check(__tmp1128)))
+            __tmp1129 = CPyTagged_FromObject(__tmp1128);
         else {
-            CPy_TypeError("int", __tmp1145); __tmp1146 = CPY_INT_TAG;
+            CPy_TypeError("int", __tmp1128); __tmp1129 = CPY_INT_TAG;
         }
-        cpy_r_r105.f1 = __tmp1146;
+        cpy_r_r105.f1 = __tmp1129;
     }
     CPy_DECREF(cpy_r_r104);
     if (unlikely(cpy_r_r105.f0 == CPY_INT_TAG)) {
@@ -188614,16 +188227,16 @@ __LL1142: ;
     else {
         cpy_r_r109 = NULL;
     }
-    if (cpy_r_r109 != NULL) goto __LL1147;
+    if (cpy_r_r109 != NULL) goto __LL1130;
     if (cpy_r_r108 == Py_None)
         cpy_r_r109 = cpy_r_r108;
     else {
         cpy_r_r109 = NULL;
     }
-    if (cpy_r_r109 != NULL) goto __LL1147;
+    if (cpy_r_r109 != NULL) goto __LL1130;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_generate_revert_map", 128, CPyStatic_build___globals, "str or None", cpy_r_r108);
     goto CPyL122;
-__LL1147: ;
+__LL1130: ;
     cpy_r_r110 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dev' */
     cpy_r_r111 = CPyDict_Get(cpy_r_r14, cpy_r_r110, cpy_r_msg);
     CPy_DECREF(cpy_r_r14);
@@ -188692,16 +188305,16 @@ CPyL72: ;
     else {
         cpy_r_r124 = NULL;
     }
-    if (cpy_r_r124 != NULL) goto __LL1148;
+    if (cpy_r_r124 != NULL) goto __LL1131;
     if (PyBool_Check(cpy_r_r123))
         cpy_r_r124 = cpy_r_r123;
     else {
         cpy_r_r124 = NULL;
     }
-    if (cpy_r_r124 != NULL) goto __LL1148;
+    if (cpy_r_r124 != NULL) goto __LL1131;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_generate_revert_map", 135, CPyStatic_build___globals, "union[tuple, bool]", cpy_r_r123);
     goto CPyL125;
-__LL1148: ;
+__LL1131: ;
     cpy_r_r125 = PyObject_IsTrue(cpy_r_r124);
     CPy_DECREF(cpy_r_r124);
     cpy_r_r126 = cpy_r_r125 >= 0;
@@ -188720,165 +188333,165 @@ __LL1148: ;
     cpy_r_r128 = PyTuple_New(5);
     if (unlikely(cpy_r_r128 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1149 = cpy_r_r114.f0;
-    PyTuple_SET_ITEM(cpy_r_r128, 0, __tmp1149);
-    PyObject *__tmp1150 = PyTuple_New(2);
-    if (unlikely(__tmp1150 == NULL))
+    PyObject *__tmp1132 = cpy_r_r114.f0;
+    PyTuple_SET_ITEM(cpy_r_r128, 0, __tmp1132);
+    PyObject *__tmp1133 = PyTuple_New(2);
+    if (unlikely(__tmp1133 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1151 = CPyTagged_StealAsObject(cpy_r_r114.f1.f0);
-    PyTuple_SET_ITEM(__tmp1150, 0, __tmp1151);
-    PyObject *__tmp1152 = CPyTagged_StealAsObject(cpy_r_r114.f1.f1);
-    PyTuple_SET_ITEM(__tmp1150, 1, __tmp1152);
-    PyTuple_SET_ITEM(cpy_r_r128, 1, __tmp1150);
-    PyObject *__tmp1153 = cpy_r_r114.f2;
-    PyTuple_SET_ITEM(cpy_r_r128, 2, __tmp1153);
-    PyObject *__tmp1154 = cpy_r_r114.f3;
-    PyTuple_SET_ITEM(cpy_r_r128, 3, __tmp1154);
-    PyObject *__tmp1155 = cpy_r_r114.f4;
-    PyTuple_SET_ITEM(cpy_r_r128, 4, __tmp1155);
+    PyObject *__tmp1134 = CPyTagged_StealAsObject(cpy_r_r114.f1.f0);
+    PyTuple_SET_ITEM(__tmp1133, 0, __tmp1134);
+    PyObject *__tmp1135 = CPyTagged_StealAsObject(cpy_r_r114.f1.f1);
+    PyTuple_SET_ITEM(__tmp1133, 1, __tmp1135);
+    PyTuple_SET_ITEM(cpy_r_r128, 1, __tmp1133);
+    PyObject *__tmp1136 = cpy_r_r114.f2;
+    PyTuple_SET_ITEM(cpy_r_r128, 2, __tmp1136);
+    PyObject *__tmp1137 = cpy_r_r114.f3;
+    PyTuple_SET_ITEM(cpy_r_r128, 3, __tmp1137);
+    PyObject *__tmp1138 = cpy_r_r114.f4;
+    PyTuple_SET_ITEM(cpy_r_r128, 4, __tmp1138);
     cpy_r_r129 = CPySequenceTuple_GetSlice(cpy_r_r128, 0, -2);
     CPy_DECREF(cpy_r_r128);
     if (unlikely(cpy_r_r129 == NULL)) {
         CPy_AddTraceback("brownie/project/build.py", "_generate_revert_map", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
         goto CPyL125;
     }
-    PyObject *__tmp1156;
+    PyObject *__tmp1139;
     if (unlikely(!(PyTuple_Check(cpy_r_r129) && PyTuple_GET_SIZE(cpy_r_r129) == 4))) {
-        __tmp1156 = NULL;
-        goto __LL1157;
+        __tmp1139 = NULL;
+        goto __LL1140;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r129, 0))))
-        __tmp1156 = PyTuple_GET_ITEM(cpy_r_r129, 0);
+        __tmp1139 = PyTuple_GET_ITEM(cpy_r_r129, 0);
     else {
-        __tmp1156 = NULL;
+        __tmp1139 = NULL;
     }
-    if (__tmp1156 == NULL) goto __LL1157;
+    if (__tmp1139 == NULL) goto __LL1140;
     if (unlikely(!(PyTuple_Check(PyTuple_GET_ITEM(cpy_r_r129, 1)) && PyTuple_GET_SIZE(PyTuple_GET_ITEM(cpy_r_r129, 1)) == 2))) {
-        __tmp1156 = NULL;
-        goto __LL1158;
+        __tmp1139 = NULL;
+        goto __LL1141;
     }
     if (likely(PyLong_Check(PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r129, 1), 0))))
-        __tmp1156 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r129, 1), 0);
+        __tmp1139 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r129, 1), 0);
     else {
-        __tmp1156 = NULL;
+        __tmp1139 = NULL;
     }
-    if (__tmp1156 == NULL) goto __LL1158;
+    if (__tmp1139 == NULL) goto __LL1141;
     if (likely(PyLong_Check(PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r129, 1), 1))))
-        __tmp1156 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r129, 1), 1);
+        __tmp1139 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r129, 1), 1);
     else {
-        __tmp1156 = NULL;
+        __tmp1139 = NULL;
     }
-    if (__tmp1156 == NULL) goto __LL1158;
-    __tmp1156 = PyTuple_GET_ITEM(cpy_r_r129, 1);
-__LL1158: ;
-    if (__tmp1156 == NULL) goto __LL1157;
+    if (__tmp1139 == NULL) goto __LL1141;
+    __tmp1139 = PyTuple_GET_ITEM(cpy_r_r129, 1);
+__LL1141: ;
+    if (__tmp1139 == NULL) goto __LL1140;
     if (PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r129, 2)))
-        __tmp1156 = PyTuple_GET_ITEM(cpy_r_r129, 2);
+        __tmp1139 = PyTuple_GET_ITEM(cpy_r_r129, 2);
     else {
-        __tmp1156 = NULL;
+        __tmp1139 = NULL;
     }
-    if (__tmp1156 != NULL) goto __LL1159;
+    if (__tmp1139 != NULL) goto __LL1142;
     if (PyTuple_GET_ITEM(cpy_r_r129, 2) == Py_None)
-        __tmp1156 = PyTuple_GET_ITEM(cpy_r_r129, 2);
+        __tmp1139 = PyTuple_GET_ITEM(cpy_r_r129, 2);
     else {
-        __tmp1156 = NULL;
+        __tmp1139 = NULL;
     }
-    if (__tmp1156 != NULL) goto __LL1159;
-    __tmp1156 = NULL;
-__LL1159: ;
-    if (__tmp1156 == NULL) goto __LL1157;
+    if (__tmp1139 != NULL) goto __LL1142;
+    __tmp1139 = NULL;
+__LL1142: ;
+    if (__tmp1139 == NULL) goto __LL1140;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r129, 3))))
-        __tmp1156 = PyTuple_GET_ITEM(cpy_r_r129, 3);
+        __tmp1139 = PyTuple_GET_ITEM(cpy_r_r129, 3);
     else {
-        __tmp1156 = NULL;
+        __tmp1139 = NULL;
     }
-    if (__tmp1156 == NULL) goto __LL1157;
-    __tmp1156 = cpy_r_r129;
-__LL1157: ;
-    if (unlikely(__tmp1156 == NULL)) {
+    if (__tmp1139 == NULL) goto __LL1140;
+    __tmp1139 = cpy_r_r129;
+__LL1140: ;
+    if (unlikely(__tmp1139 == NULL)) {
         CPy_TypeError("tuple[str, tuple[int, int], union[str, None], str]", cpy_r_r129); cpy_r_r130 = (tuple_T4OT2IIOO) { NULL, { CPY_INT_TAG, CPY_INT_TAG }, NULL, NULL };
     } else {
-        PyObject *__tmp1160 = PyTuple_GET_ITEM(cpy_r_r129, 0);
-        CPy_INCREF(__tmp1160);
-        PyObject *__tmp1161;
-        if (likely(PyUnicode_Check(__tmp1160)))
-            __tmp1161 = __tmp1160;
+        PyObject *__tmp1143 = PyTuple_GET_ITEM(cpy_r_r129, 0);
+        CPy_INCREF(__tmp1143);
+        PyObject *__tmp1144;
+        if (likely(PyUnicode_Check(__tmp1143)))
+            __tmp1144 = __tmp1143;
         else {
-            CPy_TypeError("str", __tmp1160); 
-            __tmp1161 = NULL;
+            CPy_TypeError("str", __tmp1143); 
+            __tmp1144 = NULL;
         }
-        cpy_r_r130.f0 = __tmp1161;
-        PyObject *__tmp1162 = PyTuple_GET_ITEM(cpy_r_r129, 1);
-        tuple_T2II __tmp1163;
-        PyObject *__tmp1164;
-        if (unlikely(!(PyTuple_Check(__tmp1162) && PyTuple_GET_SIZE(__tmp1162) == 2))) {
-            __tmp1164 = NULL;
-            goto __LL1165;
+        cpy_r_r130.f0 = __tmp1144;
+        PyObject *__tmp1145 = PyTuple_GET_ITEM(cpy_r_r129, 1);
+        tuple_T2II __tmp1146;
+        PyObject *__tmp1147;
+        if (unlikely(!(PyTuple_Check(__tmp1145) && PyTuple_GET_SIZE(__tmp1145) == 2))) {
+            __tmp1147 = NULL;
+            goto __LL1148;
         }
-        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1162, 0))))
-            __tmp1164 = PyTuple_GET_ITEM(__tmp1162, 0);
+        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1145, 0))))
+            __tmp1147 = PyTuple_GET_ITEM(__tmp1145, 0);
         else {
-            __tmp1164 = NULL;
+            __tmp1147 = NULL;
         }
-        if (__tmp1164 == NULL) goto __LL1165;
-        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1162, 1))))
-            __tmp1164 = PyTuple_GET_ITEM(__tmp1162, 1);
+        if (__tmp1147 == NULL) goto __LL1148;
+        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1145, 1))))
+            __tmp1147 = PyTuple_GET_ITEM(__tmp1145, 1);
         else {
-            __tmp1164 = NULL;
+            __tmp1147 = NULL;
         }
-        if (__tmp1164 == NULL) goto __LL1165;
-        __tmp1164 = __tmp1162;
-__LL1165: ;
-        if (unlikely(__tmp1164 == NULL)) {
-            CPy_TypeError("tuple[int, int]", __tmp1162); __tmp1163 = (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG };
+        if (__tmp1147 == NULL) goto __LL1148;
+        __tmp1147 = __tmp1145;
+__LL1148: ;
+        if (unlikely(__tmp1147 == NULL)) {
+            CPy_TypeError("tuple[int, int]", __tmp1145); __tmp1146 = (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG };
         } else {
-            PyObject *__tmp1166 = PyTuple_GET_ITEM(__tmp1162, 0);
-            CPyTagged __tmp1167;
-            if (likely(PyLong_Check(__tmp1166)))
-                __tmp1167 = CPyTagged_FromObject(__tmp1166);
+            PyObject *__tmp1149 = PyTuple_GET_ITEM(__tmp1145, 0);
+            CPyTagged __tmp1150;
+            if (likely(PyLong_Check(__tmp1149)))
+                __tmp1150 = CPyTagged_FromObject(__tmp1149);
             else {
-                CPy_TypeError("int", __tmp1166); __tmp1167 = CPY_INT_TAG;
+                CPy_TypeError("int", __tmp1149); __tmp1150 = CPY_INT_TAG;
             }
-            __tmp1163.f0 = __tmp1167;
-            PyObject *__tmp1168 = PyTuple_GET_ITEM(__tmp1162, 1);
-            CPyTagged __tmp1169;
-            if (likely(PyLong_Check(__tmp1168)))
-                __tmp1169 = CPyTagged_FromObject(__tmp1168);
+            __tmp1146.f0 = __tmp1150;
+            PyObject *__tmp1151 = PyTuple_GET_ITEM(__tmp1145, 1);
+            CPyTagged __tmp1152;
+            if (likely(PyLong_Check(__tmp1151)))
+                __tmp1152 = CPyTagged_FromObject(__tmp1151);
             else {
-                CPy_TypeError("int", __tmp1168); __tmp1169 = CPY_INT_TAG;
+                CPy_TypeError("int", __tmp1151); __tmp1152 = CPY_INT_TAG;
             }
-            __tmp1163.f1 = __tmp1169;
+            __tmp1146.f1 = __tmp1152;
         }
-        cpy_r_r130.f1 = __tmp1163;
-        PyObject *__tmp1170 = PyTuple_GET_ITEM(cpy_r_r129, 2);
-        CPy_INCREF(__tmp1170);
-        PyObject *__tmp1171;
-        if (PyUnicode_Check(__tmp1170))
-            __tmp1171 = __tmp1170;
+        cpy_r_r130.f1 = __tmp1146;
+        PyObject *__tmp1153 = PyTuple_GET_ITEM(cpy_r_r129, 2);
+        CPy_INCREF(__tmp1153);
+        PyObject *__tmp1154;
+        if (PyUnicode_Check(__tmp1153))
+            __tmp1154 = __tmp1153;
         else {
-            __tmp1171 = NULL;
+            __tmp1154 = NULL;
         }
-        if (__tmp1171 != NULL) goto __LL1172;
-        if (__tmp1170 == Py_None)
-            __tmp1171 = __tmp1170;
+        if (__tmp1154 != NULL) goto __LL1155;
+        if (__tmp1153 == Py_None)
+            __tmp1154 = __tmp1153;
         else {
-            __tmp1171 = NULL;
+            __tmp1154 = NULL;
         }
-        if (__tmp1171 != NULL) goto __LL1172;
-        CPy_TypeError("str or None", __tmp1170); 
-        __tmp1171 = NULL;
-__LL1172: ;
-        cpy_r_r130.f2 = __tmp1171;
-        PyObject *__tmp1173 = PyTuple_GET_ITEM(cpy_r_r129, 3);
-        CPy_INCREF(__tmp1173);
-        PyObject *__tmp1174;
-        if (likely(PyUnicode_Check(__tmp1173)))
-            __tmp1174 = __tmp1173;
+        if (__tmp1154 != NULL) goto __LL1155;
+        CPy_TypeError("str or None", __tmp1153); 
+        __tmp1154 = NULL;
+__LL1155: ;
+        cpy_r_r130.f2 = __tmp1154;
+        PyObject *__tmp1156 = PyTuple_GET_ITEM(cpy_r_r129, 3);
+        CPy_INCREF(__tmp1156);
+        PyObject *__tmp1157;
+        if (likely(PyUnicode_Check(__tmp1156)))
+            __tmp1157 = __tmp1156;
         else {
-            CPy_TypeError("str", __tmp1173); 
-            __tmp1174 = NULL;
+            CPy_TypeError("str", __tmp1156); 
+            __tmp1157 = NULL;
         }
-        cpy_r_r130.f3 = __tmp1174;
+        cpy_r_r130.f3 = __tmp1157;
     }
     CPy_DECREF(cpy_r_r129);
     if (unlikely(cpy_r_r130.f0 == NULL)) {
@@ -188909,16 +188522,16 @@ CPyL81: ;
     else {
         cpy_r_r134 = NULL;
     }
-    if (cpy_r_r134 != NULL) goto __LL1175;
+    if (cpy_r_r134 != NULL) goto __LL1158;
     if (PyBool_Check(cpy_r_r133))
         cpy_r_r134 = cpy_r_r133;
     else {
         cpy_r_r134 = NULL;
     }
-    if (cpy_r_r134 != NULL) goto __LL1175;
+    if (cpy_r_r134 != NULL) goto __LL1158;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_generate_revert_map", 135, CPyStatic_build___globals, "union[tuple, bool]", cpy_r_r133);
     goto CPyL129;
-__LL1175: ;
+__LL1158: ;
     cpy_r_r135 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r136 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r137 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* -1 */
@@ -188939,20 +188552,20 @@ __LL1175: ;
     cpy_r_r142 = PyTuple_New(4);
     if (unlikely(cpy_r_r142 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1176 = cpy_r_r130.f0;
-    PyTuple_SET_ITEM(cpy_r_r142, 0, __tmp1176);
-    PyObject *__tmp1177 = PyTuple_New(2);
-    if (unlikely(__tmp1177 == NULL))
+    PyObject *__tmp1159 = cpy_r_r130.f0;
+    PyTuple_SET_ITEM(cpy_r_r142, 0, __tmp1159);
+    PyObject *__tmp1160 = PyTuple_New(2);
+    if (unlikely(__tmp1160 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1178 = CPyTagged_StealAsObject(cpy_r_r130.f1.f0);
-    PyTuple_SET_ITEM(__tmp1177, 0, __tmp1178);
-    PyObject *__tmp1179 = CPyTagged_StealAsObject(cpy_r_r130.f1.f1);
-    PyTuple_SET_ITEM(__tmp1177, 1, __tmp1179);
-    PyTuple_SET_ITEM(cpy_r_r142, 1, __tmp1177);
-    PyObject *__tmp1180 = cpy_r_r130.f2;
-    PyTuple_SET_ITEM(cpy_r_r142, 2, __tmp1180);
-    PyObject *__tmp1181 = cpy_r_r130.f3;
-    PyTuple_SET_ITEM(cpy_r_r142, 3, __tmp1181);
+    PyObject *__tmp1161 = CPyTagged_StealAsObject(cpy_r_r130.f1.f0);
+    PyTuple_SET_ITEM(__tmp1160, 0, __tmp1161);
+    PyObject *__tmp1162 = CPyTagged_StealAsObject(cpy_r_r130.f1.f1);
+    PyTuple_SET_ITEM(__tmp1160, 1, __tmp1162);
+    PyTuple_SET_ITEM(cpy_r_r142, 1, __tmp1160);
+    PyObject *__tmp1163 = cpy_r_r130.f2;
+    PyTuple_SET_ITEM(cpy_r_r142, 2, __tmp1163);
+    PyObject *__tmp1164 = cpy_r_r130.f3;
+    PyTuple_SET_ITEM(cpy_r_r142, 3, __tmp1164);
     cpy_r_r143 = PyObject_RichCompare(cpy_r_r142, cpy_r_r141, 2);
     CPy_DECREF(cpy_r_r142);
     CPy_DECREF(cpy_r_r141);
@@ -188987,22 +188600,22 @@ CPyL92: ;
     cpy_r_r149 = PyTuple_New(5);
     if (unlikely(cpy_r_r149 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1182 = cpy_r_r114.f0;
-    PyTuple_SET_ITEM(cpy_r_r149, 0, __tmp1182);
-    PyObject *__tmp1183 = PyTuple_New(2);
-    if (unlikely(__tmp1183 == NULL))
+    PyObject *__tmp1165 = cpy_r_r114.f0;
+    PyTuple_SET_ITEM(cpy_r_r149, 0, __tmp1165);
+    PyObject *__tmp1166 = PyTuple_New(2);
+    if (unlikely(__tmp1166 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1184 = CPyTagged_StealAsObject(cpy_r_r114.f1.f0);
-    PyTuple_SET_ITEM(__tmp1183, 0, __tmp1184);
-    PyObject *__tmp1185 = CPyTagged_StealAsObject(cpy_r_r114.f1.f1);
-    PyTuple_SET_ITEM(__tmp1183, 1, __tmp1185);
-    PyTuple_SET_ITEM(cpy_r_r149, 1, __tmp1183);
-    PyObject *__tmp1186 = cpy_r_r114.f2;
-    PyTuple_SET_ITEM(cpy_r_r149, 2, __tmp1186);
-    PyObject *__tmp1187 = cpy_r_r114.f3;
-    PyTuple_SET_ITEM(cpy_r_r149, 3, __tmp1187);
-    PyObject *__tmp1188 = cpy_r_r114.f4;
-    PyTuple_SET_ITEM(cpy_r_r149, 4, __tmp1188);
+    PyObject *__tmp1167 = CPyTagged_StealAsObject(cpy_r_r114.f1.f0);
+    PyTuple_SET_ITEM(__tmp1166, 0, __tmp1167);
+    PyObject *__tmp1168 = CPyTagged_StealAsObject(cpy_r_r114.f1.f1);
+    PyTuple_SET_ITEM(__tmp1166, 1, __tmp1168);
+    PyTuple_SET_ITEM(cpy_r_r149, 1, __tmp1166);
+    PyObject *__tmp1169 = cpy_r_r114.f2;
+    PyTuple_SET_ITEM(cpy_r_r149, 2, __tmp1169);
+    PyObject *__tmp1170 = cpy_r_r114.f3;
+    PyTuple_SET_ITEM(cpy_r_r149, 3, __tmp1170);
+    PyObject *__tmp1171 = cpy_r_r114.f4;
+    PyTuple_SET_ITEM(cpy_r_r149, 4, __tmp1171);
     cpy_r_r150 = CPyDict_SetItem(cpy_r_r147, cpy_r_r13, cpy_r_r149);
     CPy_DECREF(cpy_r_r13);
     CPy_DECREF(cpy_r_r149);
@@ -189712,48 +189325,48 @@ CPyL11: ;
     cpy_r_r18 = cpy_r_r16 + cpy_r_r17;
     cpy_r_r19 = *(PyObject * *)cpy_r_r18;
     CPy_INCREF(cpy_r_r19);
-    PyObject *__tmp1189;
+    PyObject *__tmp1172;
     if (unlikely(!(PyTuple_Check(cpy_r_r19) && PyTuple_GET_SIZE(cpy_r_r19) == 2))) {
-        __tmp1189 = NULL;
-        goto __LL1190;
+        __tmp1172 = NULL;
+        goto __LL1173;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r19, 0))))
-        __tmp1189 = PyTuple_GET_ITEM(cpy_r_r19, 0);
+        __tmp1172 = PyTuple_GET_ITEM(cpy_r_r19, 0);
     else {
-        __tmp1189 = NULL;
+        __tmp1172 = NULL;
     }
-    if (__tmp1189 == NULL) goto __LL1190;
+    if (__tmp1172 == NULL) goto __LL1173;
     if (likely(PyDict_Check(PyTuple_GET_ITEM(cpy_r_r19, 1))))
-        __tmp1189 = PyTuple_GET_ITEM(cpy_r_r19, 1);
+        __tmp1172 = PyTuple_GET_ITEM(cpy_r_r19, 1);
     else {
-        __tmp1189 = NULL;
+        __tmp1172 = NULL;
     }
-    if (__tmp1189 == NULL) goto __LL1190;
-    __tmp1189 = cpy_r_r19;
-__LL1190: ;
-    if (unlikely(__tmp1189 == NULL)) {
+    if (__tmp1172 == NULL) goto __LL1173;
+    __tmp1172 = cpy_r_r19;
+__LL1173: ;
+    if (unlikely(__tmp1172 == NULL)) {
         CPy_TypeError("tuple[str, dict]", cpy_r_r19); cpy_r_r20 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1191 = PyTuple_GET_ITEM(cpy_r_r19, 0);
-        CPy_INCREF(__tmp1191);
-        PyObject *__tmp1192;
-        if (likely(PyUnicode_Check(__tmp1191)))
-            __tmp1192 = __tmp1191;
+        PyObject *__tmp1174 = PyTuple_GET_ITEM(cpy_r_r19, 0);
+        CPy_INCREF(__tmp1174);
+        PyObject *__tmp1175;
+        if (likely(PyUnicode_Check(__tmp1174)))
+            __tmp1175 = __tmp1174;
         else {
-            CPy_TypeError("str", __tmp1191); 
-            __tmp1192 = NULL;
+            CPy_TypeError("str", __tmp1174); 
+            __tmp1175 = NULL;
         }
-        cpy_r_r20.f0 = __tmp1192;
-        PyObject *__tmp1193 = PyTuple_GET_ITEM(cpy_r_r19, 1);
-        CPy_INCREF(__tmp1193);
-        PyObject *__tmp1194;
-        if (likely(PyDict_Check(__tmp1193)))
-            __tmp1194 = __tmp1193;
+        cpy_r_r20.f0 = __tmp1175;
+        PyObject *__tmp1176 = PyTuple_GET_ITEM(cpy_r_r19, 1);
+        CPy_INCREF(__tmp1176);
+        PyObject *__tmp1177;
+        if (likely(PyDict_Check(__tmp1176)))
+            __tmp1177 = __tmp1176;
         else {
-            CPy_TypeError("dict", __tmp1193); 
-            __tmp1194 = NULL;
+            CPy_TypeError("dict", __tmp1176); 
+            __tmp1177 = NULL;
         }
-        cpy_r_r20.f1 = __tmp1194;
+        cpy_r_r20.f1 = __tmp1177;
     }
     CPy_DECREF(cpy_r_r19);
     if (unlikely(cpy_r_r20.f0 == NULL)) {
@@ -189801,10 +189414,10 @@ __LL1190: ;
     cpy_r_r29 = PyTuple_New(2);
     if (unlikely(cpy_r_r29 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1195 = cpy_r_r28.f0;
-    PyTuple_SET_ITEM(cpy_r_r29, 0, __tmp1195);
-    PyObject *__tmp1196 = cpy_r_r28.f1;
-    PyTuple_SET_ITEM(cpy_r_r29, 1, __tmp1196);
+    PyObject *__tmp1178 = cpy_r_r28.f0;
+    PyTuple_SET_ITEM(cpy_r_r29, 0, __tmp1178);
+    PyObject *__tmp1179 = cpy_r_r28.f1;
+    PyTuple_SET_ITEM(cpy_r_r29, 1, __tmp1179);
     cpy_r_r30 = PyList_Append(cpy_r_r10, cpy_r_r29);
     CPy_DECREF(cpy_r_r29);
     cpy_r_r31 = cpy_r_r30 >= 0;
@@ -189906,23 +189519,23 @@ PyObject *CPyPy_build___Build___items(PyObject *self, PyObject *const *args, siz
     PyObject *arg_path;
     if (obj_path == NULL) {
         arg_path = NULL;
-        goto __LL1197;
+        goto __LL1180;
     }
     if (PyUnicode_Check(obj_path))
         arg_path = obj_path;
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1197;
+    if (arg_path != NULL) goto __LL1180;
     if (obj_path == Py_None)
         arg_path = obj_path;
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1197;
+    if (arg_path != NULL) goto __LL1180;
     CPy_TypeError("str or None", obj_path); 
     goto fail;
-__LL1197: ;
+__LL1180: ;
     PyObject *retval = CPyDef_build___Build___items(arg_self, arg_path);
     return retval;
 fail: ;
@@ -190332,16 +189945,16 @@ CPyL9: ;
     else {
         cpy_r_r12 = NULL;
     }
-    if (cpy_r_r12 != NULL) goto __LL1198;
+    if (cpy_r_r12 != NULL) goto __LL1181;
     if (PyBool_Check(cpy_r_r11))
         cpy_r_r12 = cpy_r_r11;
     else {
         cpy_r_r12 = NULL;
     }
-    if (cpy_r_r12 != NULL) goto __LL1198;
+    if (cpy_r_r12 != NULL) goto __LL1181;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_get_dev_revert", 189, CPyStatic_build___globals, "union[tuple, bool]", cpy_r_r11);
     goto CPyL17;
-__LL1198: ;
+__LL1181: ;
     cpy_r_r13 = 0 ? Py_True : Py_False;
     cpy_r_r14 = cpy_r_r12 == cpy_r_r13;
     if (cpy_r_r14) {
@@ -190369,16 +189982,16 @@ CPyL13: ;
     else {
         cpy_r_r18 = NULL;
     }
-    if (cpy_r_r18 != NULL) goto __LL1199;
+    if (cpy_r_r18 != NULL) goto __LL1182;
     if (cpy_r_r17 == Py_None)
         cpy_r_r18 = cpy_r_r17;
     else {
         cpy_r_r18 = NULL;
     }
-    if (cpy_r_r18 != NULL) goto __LL1199;
+    if (cpy_r_r18 != NULL) goto __LL1182;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_get_dev_revert", 192, CPyStatic_build___globals, "str or None", cpy_r_r17);
     goto CPyL17;
-__LL1199: ;
+__LL1182: ;
     return cpy_r_r18;
 CPyL17: ;
     cpy_r_r19 = NULL;
@@ -190514,16 +190127,16 @@ CPyL10: ;
     else {
         cpy_r_r11 = NULL;
     }
-    if (cpy_r_r11 != NULL) goto __LL1200;
+    if (cpy_r_r11 != NULL) goto __LL1183;
     if (PyBool_Check(cpy_r_r10))
         cpy_r_r11 = cpy_r_r10;
     else {
         cpy_r_r11 = NULL;
     }
-    if (cpy_r_r11 != NULL) goto __LL1200;
+    if (cpy_r_r11 != NULL) goto __LL1183;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_get_error_source_from_pc", 200, CPyStatic_build___globals, "union[tuple, bool]", cpy_r_r10);
     goto CPyL28;
-__LL1200: ;
+__LL1183: ;
     cpy_r_r12 = 0 ? Py_True : Py_False;
     cpy_r_r13 = cpy_r_r11 == cpy_r_r12;
     CPy_DECREF(cpy_r_r11);
@@ -190536,77 +190149,77 @@ CPyL13: ;
     cpy_r_r15 = PyTuple_New(1);
     if (unlikely(cpy_r_r15 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1201 = Py_None;
-    CPy_INCREF(__tmp1201);
-    PyTuple_SET_ITEM(cpy_r_r15, 0, __tmp1201);
+    PyObject *__tmp1184 = Py_None;
+    CPy_INCREF(__tmp1184);
+    PyTuple_SET_ITEM(cpy_r_r15, 0, __tmp1184);
     cpy_r_r16 = CPySequence_Multiply(cpy_r_r15, 8);
     CPy_DECREF(cpy_r_r15);
     if (unlikely(cpy_r_r16 == NULL)) {
         CPy_AddTraceback("brownie/project/build.py", "_get_error_source_from_pc", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
         goto CPyL25;
     }
-    PyObject *__tmp1202;
+    PyObject *__tmp1185;
     if (unlikely(!(PyTuple_Check(cpy_r_r16) && PyTuple_GET_SIZE(cpy_r_r16) == 4))) {
-        __tmp1202 = NULL;
-        goto __LL1203;
+        __tmp1185 = NULL;
+        goto __LL1186;
     }
     if (likely(PyTuple_GET_ITEM(cpy_r_r16, 0) == Py_None))
-        __tmp1202 = PyTuple_GET_ITEM(cpy_r_r16, 0);
+        __tmp1185 = PyTuple_GET_ITEM(cpy_r_r16, 0);
     else {
-        __tmp1202 = NULL;
+        __tmp1185 = NULL;
     }
-    if (__tmp1202 == NULL) goto __LL1203;
+    if (__tmp1185 == NULL) goto __LL1186;
     if (likely(PyTuple_GET_ITEM(cpy_r_r16, 1) == Py_None))
-        __tmp1202 = PyTuple_GET_ITEM(cpy_r_r16, 1);
+        __tmp1185 = PyTuple_GET_ITEM(cpy_r_r16, 1);
     else {
-        __tmp1202 = NULL;
+        __tmp1185 = NULL;
     }
-    if (__tmp1202 == NULL) goto __LL1203;
+    if (__tmp1185 == NULL) goto __LL1186;
     if (likely(PyTuple_GET_ITEM(cpy_r_r16, 2) == Py_None))
-        __tmp1202 = PyTuple_GET_ITEM(cpy_r_r16, 2);
+        __tmp1185 = PyTuple_GET_ITEM(cpy_r_r16, 2);
     else {
-        __tmp1202 = NULL;
+        __tmp1185 = NULL;
     }
-    if (__tmp1202 == NULL) goto __LL1203;
+    if (__tmp1185 == NULL) goto __LL1186;
     if (likely(PyTuple_GET_ITEM(cpy_r_r16, 3) == Py_None))
-        __tmp1202 = PyTuple_GET_ITEM(cpy_r_r16, 3);
+        __tmp1185 = PyTuple_GET_ITEM(cpy_r_r16, 3);
     else {
-        __tmp1202 = NULL;
+        __tmp1185 = NULL;
     }
-    if (__tmp1202 == NULL) goto __LL1203;
-    __tmp1202 = cpy_r_r16;
-__LL1203: ;
-    if (unlikely(__tmp1202 == NULL)) {
+    if (__tmp1185 == NULL) goto __LL1186;
+    __tmp1185 = cpy_r_r16;
+__LL1186: ;
+    if (unlikely(__tmp1185 == NULL)) {
         CPy_TypeError("tuple[None, None, None, None]", cpy_r_r16); cpy_r_r17 = (tuple_T4CCCC) { 2, 2, 2, 2 };
     } else {
-        PyObject *__tmp1204 = PyTuple_GET_ITEM(cpy_r_r16, 0);
-        char __tmp1205;
-        if (unlikely(__tmp1204 != Py_None)) {
-            CPy_TypeError("None", __tmp1204); __tmp1205 = 2;
+        PyObject *__tmp1187 = PyTuple_GET_ITEM(cpy_r_r16, 0);
+        char __tmp1188;
+        if (unlikely(__tmp1187 != Py_None)) {
+            CPy_TypeError("None", __tmp1187); __tmp1188 = 2;
         } else
-            __tmp1205 = 1;
-        cpy_r_r17.f0 = __tmp1205;
-        PyObject *__tmp1206 = PyTuple_GET_ITEM(cpy_r_r16, 1);
-        char __tmp1207;
-        if (unlikely(__tmp1206 != Py_None)) {
-            CPy_TypeError("None", __tmp1206); __tmp1207 = 2;
+            __tmp1188 = 1;
+        cpy_r_r17.f0 = __tmp1188;
+        PyObject *__tmp1189 = PyTuple_GET_ITEM(cpy_r_r16, 1);
+        char __tmp1190;
+        if (unlikely(__tmp1189 != Py_None)) {
+            CPy_TypeError("None", __tmp1189); __tmp1190 = 2;
         } else
-            __tmp1207 = 1;
-        cpy_r_r17.f1 = __tmp1207;
-        PyObject *__tmp1208 = PyTuple_GET_ITEM(cpy_r_r16, 2);
-        char __tmp1209;
-        if (unlikely(__tmp1208 != Py_None)) {
-            CPy_TypeError("None", __tmp1208); __tmp1209 = 2;
+            __tmp1190 = 1;
+        cpy_r_r17.f1 = __tmp1190;
+        PyObject *__tmp1191 = PyTuple_GET_ITEM(cpy_r_r16, 2);
+        char __tmp1192;
+        if (unlikely(__tmp1191 != Py_None)) {
+            CPy_TypeError("None", __tmp1191); __tmp1192 = 2;
         } else
-            __tmp1209 = 1;
-        cpy_r_r17.f2 = __tmp1209;
-        PyObject *__tmp1210 = PyTuple_GET_ITEM(cpy_r_r16, 3);
-        char __tmp1211;
-        if (unlikely(__tmp1210 != Py_None)) {
-            CPy_TypeError("None", __tmp1210); __tmp1211 = 2;
+            __tmp1192 = 1;
+        cpy_r_r17.f2 = __tmp1192;
+        PyObject *__tmp1193 = PyTuple_GET_ITEM(cpy_r_r16, 3);
+        char __tmp1194;
+        if (unlikely(__tmp1193 != Py_None)) {
+            CPy_TypeError("None", __tmp1193); __tmp1194 = 2;
         } else
-            __tmp1211 = 1;
-        cpy_r_r17.f3 = __tmp1211;
+            __tmp1194 = 1;
+        cpy_r_r17.f3 = __tmp1194;
     }
     CPy_DECREF(cpy_r_r16);
     if (unlikely(cpy_r_r17.f0 == 2)) {
@@ -190654,151 +190267,151 @@ CPyL19: ;
     else {
         cpy_r_r31 = NULL;
     }
-    if (cpy_r_r31 != NULL) goto __LL1212;
+    if (cpy_r_r31 != NULL) goto __LL1195;
     if (PyBool_Check(cpy_r_r30))
         cpy_r_r31 = cpy_r_r30;
     else {
         cpy_r_r31 = NULL;
     }
-    if (cpy_r_r31 != NULL) goto __LL1212;
+    if (cpy_r_r31 != NULL) goto __LL1195;
     CPy_TypeErrorTraceback("brownie/project/build.py", "_get_error_source_from_pc", 202, CPyStatic_build___globals, "union[tuple, bool]", cpy_r_r30);
     goto CPyL28;
-__LL1212: ;
-    PyObject *__tmp1213;
+__LL1195: ;
+    PyObject *__tmp1196;
     if (unlikely(!(PyTuple_Check(cpy_r_r31) && PyTuple_GET_SIZE(cpy_r_r31) == 5))) {
-        __tmp1213 = NULL;
-        goto __LL1214;
+        __tmp1196 = NULL;
+        goto __LL1197;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r31, 0))))
-        __tmp1213 = PyTuple_GET_ITEM(cpy_r_r31, 0);
+        __tmp1196 = PyTuple_GET_ITEM(cpy_r_r31, 0);
     else {
-        __tmp1213 = NULL;
+        __tmp1196 = NULL;
     }
-    if (__tmp1213 == NULL) goto __LL1214;
+    if (__tmp1196 == NULL) goto __LL1197;
     if (unlikely(!(PyTuple_Check(PyTuple_GET_ITEM(cpy_r_r31, 1)) && PyTuple_GET_SIZE(PyTuple_GET_ITEM(cpy_r_r31, 1)) == 2))) {
-        __tmp1213 = NULL;
-        goto __LL1215;
+        __tmp1196 = NULL;
+        goto __LL1198;
     }
     if (likely(PyLong_Check(PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r31, 1), 0))))
-        __tmp1213 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r31, 1), 0);
+        __tmp1196 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r31, 1), 0);
     else {
-        __tmp1213 = NULL;
+        __tmp1196 = NULL;
     }
-    if (__tmp1213 == NULL) goto __LL1215;
+    if (__tmp1196 == NULL) goto __LL1198;
     if (likely(PyLong_Check(PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r31, 1), 1))))
-        __tmp1213 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r31, 1), 1);
+        __tmp1196 = PyTuple_GET_ITEM(PyTuple_GET_ITEM(cpy_r_r31, 1), 1);
     else {
-        __tmp1213 = NULL;
+        __tmp1196 = NULL;
     }
-    if (__tmp1213 == NULL) goto __LL1215;
-    __tmp1213 = PyTuple_GET_ITEM(cpy_r_r31, 1);
-__LL1215: ;
-    if (__tmp1213 == NULL) goto __LL1214;
+    if (__tmp1196 == NULL) goto __LL1198;
+    __tmp1196 = PyTuple_GET_ITEM(cpy_r_r31, 1);
+__LL1198: ;
+    if (__tmp1196 == NULL) goto __LL1197;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r31, 2))))
-        __tmp1213 = PyTuple_GET_ITEM(cpy_r_r31, 2);
+        __tmp1196 = PyTuple_GET_ITEM(cpy_r_r31, 2);
     else {
-        __tmp1213 = NULL;
+        __tmp1196 = NULL;
     }
-    if (__tmp1213 == NULL) goto __LL1214;
+    if (__tmp1196 == NULL) goto __LL1197;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r31, 3))))
-        __tmp1213 = PyTuple_GET_ITEM(cpy_r_r31, 3);
+        __tmp1196 = PyTuple_GET_ITEM(cpy_r_r31, 3);
     else {
-        __tmp1213 = NULL;
+        __tmp1196 = NULL;
     }
-    if (__tmp1213 == NULL) goto __LL1214;
+    if (__tmp1196 == NULL) goto __LL1197;
     if (likely(Py_TYPE(PyTuple_GET_ITEM(cpy_r_r31, 4)) == CPyType_sources___Sources))
-        __tmp1213 = PyTuple_GET_ITEM(cpy_r_r31, 4);
+        __tmp1196 = PyTuple_GET_ITEM(cpy_r_r31, 4);
     else {
-        __tmp1213 = NULL;
+        __tmp1196 = NULL;
     }
-    if (__tmp1213 == NULL) goto __LL1214;
-    __tmp1213 = cpy_r_r31;
-__LL1214: ;
-    if (unlikely(__tmp1213 == NULL)) {
+    if (__tmp1196 == NULL) goto __LL1197;
+    __tmp1196 = cpy_r_r31;
+__LL1197: ;
+    if (unlikely(__tmp1196 == NULL)) {
         CPy_TypeError("tuple[str, tuple[int, int], str, str, brownie.project.sources.Sources]", cpy_r_r31); cpy_r_r32 = (tuple_T5OT2IIOOO) { NULL, { CPY_INT_TAG, CPY_INT_TAG }, NULL, NULL, NULL };
     } else {
-        PyObject *__tmp1216 = PyTuple_GET_ITEM(cpy_r_r31, 0);
-        CPy_INCREF(__tmp1216);
-        PyObject *__tmp1217;
-        if (likely(PyUnicode_Check(__tmp1216)))
-            __tmp1217 = __tmp1216;
+        PyObject *__tmp1199 = PyTuple_GET_ITEM(cpy_r_r31, 0);
+        CPy_INCREF(__tmp1199);
+        PyObject *__tmp1200;
+        if (likely(PyUnicode_Check(__tmp1199)))
+            __tmp1200 = __tmp1199;
         else {
-            CPy_TypeError("str", __tmp1216); 
-            __tmp1217 = NULL;
+            CPy_TypeError("str", __tmp1199); 
+            __tmp1200 = NULL;
         }
-        cpy_r_r32.f0 = __tmp1217;
-        PyObject *__tmp1218 = PyTuple_GET_ITEM(cpy_r_r31, 1);
-        tuple_T2II __tmp1219;
-        PyObject *__tmp1220;
-        if (unlikely(!(PyTuple_Check(__tmp1218) && PyTuple_GET_SIZE(__tmp1218) == 2))) {
-            __tmp1220 = NULL;
-            goto __LL1221;
+        cpy_r_r32.f0 = __tmp1200;
+        PyObject *__tmp1201 = PyTuple_GET_ITEM(cpy_r_r31, 1);
+        tuple_T2II __tmp1202;
+        PyObject *__tmp1203;
+        if (unlikely(!(PyTuple_Check(__tmp1201) && PyTuple_GET_SIZE(__tmp1201) == 2))) {
+            __tmp1203 = NULL;
+            goto __LL1204;
         }
-        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1218, 0))))
-            __tmp1220 = PyTuple_GET_ITEM(__tmp1218, 0);
+        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1201, 0))))
+            __tmp1203 = PyTuple_GET_ITEM(__tmp1201, 0);
         else {
-            __tmp1220 = NULL;
+            __tmp1203 = NULL;
         }
-        if (__tmp1220 == NULL) goto __LL1221;
-        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1218, 1))))
-            __tmp1220 = PyTuple_GET_ITEM(__tmp1218, 1);
+        if (__tmp1203 == NULL) goto __LL1204;
+        if (likely(PyLong_Check(PyTuple_GET_ITEM(__tmp1201, 1))))
+            __tmp1203 = PyTuple_GET_ITEM(__tmp1201, 1);
         else {
-            __tmp1220 = NULL;
+            __tmp1203 = NULL;
         }
-        if (__tmp1220 == NULL) goto __LL1221;
-        __tmp1220 = __tmp1218;
-__LL1221: ;
-        if (unlikely(__tmp1220 == NULL)) {
-            CPy_TypeError("tuple[int, int]", __tmp1218); __tmp1219 = (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG };
+        if (__tmp1203 == NULL) goto __LL1204;
+        __tmp1203 = __tmp1201;
+__LL1204: ;
+        if (unlikely(__tmp1203 == NULL)) {
+            CPy_TypeError("tuple[int, int]", __tmp1201); __tmp1202 = (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG };
         } else {
-            PyObject *__tmp1222 = PyTuple_GET_ITEM(__tmp1218, 0);
-            CPyTagged __tmp1223;
-            if (likely(PyLong_Check(__tmp1222)))
-                __tmp1223 = CPyTagged_FromObject(__tmp1222);
+            PyObject *__tmp1205 = PyTuple_GET_ITEM(__tmp1201, 0);
+            CPyTagged __tmp1206;
+            if (likely(PyLong_Check(__tmp1205)))
+                __tmp1206 = CPyTagged_FromObject(__tmp1205);
             else {
-                CPy_TypeError("int", __tmp1222); __tmp1223 = CPY_INT_TAG;
+                CPy_TypeError("int", __tmp1205); __tmp1206 = CPY_INT_TAG;
             }
-            __tmp1219.f0 = __tmp1223;
-            PyObject *__tmp1224 = PyTuple_GET_ITEM(__tmp1218, 1);
-            CPyTagged __tmp1225;
-            if (likely(PyLong_Check(__tmp1224)))
-                __tmp1225 = CPyTagged_FromObject(__tmp1224);
+            __tmp1202.f0 = __tmp1206;
+            PyObject *__tmp1207 = PyTuple_GET_ITEM(__tmp1201, 1);
+            CPyTagged __tmp1208;
+            if (likely(PyLong_Check(__tmp1207)))
+                __tmp1208 = CPyTagged_FromObject(__tmp1207);
             else {
-                CPy_TypeError("int", __tmp1224); __tmp1225 = CPY_INT_TAG;
+                CPy_TypeError("int", __tmp1207); __tmp1208 = CPY_INT_TAG;
             }
-            __tmp1219.f1 = __tmp1225;
+            __tmp1202.f1 = __tmp1208;
         }
-        cpy_r_r32.f1 = __tmp1219;
-        PyObject *__tmp1226 = PyTuple_GET_ITEM(cpy_r_r31, 2);
-        CPy_INCREF(__tmp1226);
-        PyObject *__tmp1227;
-        if (likely(PyUnicode_Check(__tmp1226)))
-            __tmp1227 = __tmp1226;
+        cpy_r_r32.f1 = __tmp1202;
+        PyObject *__tmp1209 = PyTuple_GET_ITEM(cpy_r_r31, 2);
+        CPy_INCREF(__tmp1209);
+        PyObject *__tmp1210;
+        if (likely(PyUnicode_Check(__tmp1209)))
+            __tmp1210 = __tmp1209;
         else {
-            CPy_TypeError("str", __tmp1226); 
-            __tmp1227 = NULL;
+            CPy_TypeError("str", __tmp1209); 
+            __tmp1210 = NULL;
         }
-        cpy_r_r32.f2 = __tmp1227;
-        PyObject *__tmp1228 = PyTuple_GET_ITEM(cpy_r_r31, 3);
-        CPy_INCREF(__tmp1228);
-        PyObject *__tmp1229;
-        if (likely(PyUnicode_Check(__tmp1228)))
-            __tmp1229 = __tmp1228;
+        cpy_r_r32.f2 = __tmp1210;
+        PyObject *__tmp1211 = PyTuple_GET_ITEM(cpy_r_r31, 3);
+        CPy_INCREF(__tmp1211);
+        PyObject *__tmp1212;
+        if (likely(PyUnicode_Check(__tmp1211)))
+            __tmp1212 = __tmp1211;
         else {
-            CPy_TypeError("str", __tmp1228); 
-            __tmp1229 = NULL;
+            CPy_TypeError("str", __tmp1211); 
+            __tmp1212 = NULL;
         }
-        cpy_r_r32.f3 = __tmp1229;
-        PyObject *__tmp1230 = PyTuple_GET_ITEM(cpy_r_r31, 4);
-        CPy_INCREF(__tmp1230);
-        PyObject *__tmp1231;
-        if (likely(Py_TYPE(__tmp1230) == CPyType_sources___Sources))
-            __tmp1231 = __tmp1230;
+        cpy_r_r32.f3 = __tmp1212;
+        PyObject *__tmp1213 = PyTuple_GET_ITEM(cpy_r_r31, 4);
+        CPy_INCREF(__tmp1213);
+        PyObject *__tmp1214;
+        if (likely(Py_TYPE(__tmp1213) == CPyType_sources___Sources))
+            __tmp1214 = __tmp1213;
         else {
-            CPy_TypeError("brownie.project.sources.Sources", __tmp1230); 
-            __tmp1231 = NULL;
+            CPy_TypeError("brownie.project.sources.Sources", __tmp1213); 
+            __tmp1214 = NULL;
         }
-        cpy_r_r32.f4 = __tmp1231;
+        cpy_r_r32.f4 = __tmp1214;
     }
     CPy_DECREF(cpy_r_r31);
     if (unlikely(cpy_r_r32.f0 == NULL)) {
@@ -190862,8 +190475,8 @@ __LL1221: ;
     cpy_r_r47.f3 = cpy_r_r43;
     return cpy_r_r47;
 CPyL25: ;
-    tuple_T4OOOO __tmp1232 = { NULL, NULL, NULL, NULL };
-    cpy_r_r48 = __tmp1232;
+    tuple_T4OOOO __tmp1215 = { NULL, NULL, NULL, NULL };
+    cpy_r_r48 = __tmp1215;
     return cpy_r_r48;
 CPyL26: ;
     CPyTagged_INCREF(cpy_r_pad);
@@ -190931,14 +190544,14 @@ PyObject *CPyPy_build____get_error_source_from_pc(PyObject *self, PyObject *cons
     PyObject *retbox = PyTuple_New(4);
     if (unlikely(retbox == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1233 = retval.f0;
-    PyTuple_SET_ITEM(retbox, 0, __tmp1233);
-    PyObject *__tmp1234 = retval.f1;
-    PyTuple_SET_ITEM(retbox, 1, __tmp1234);
-    PyObject *__tmp1235 = retval.f2;
-    PyTuple_SET_ITEM(retbox, 2, __tmp1235);
-    PyObject *__tmp1236 = retval.f3;
-    PyTuple_SET_ITEM(retbox, 3, __tmp1236);
+    PyObject *__tmp1216 = retval.f0;
+    PyTuple_SET_ITEM(retbox, 0, __tmp1216);
+    PyObject *__tmp1217 = retval.f1;
+    PyTuple_SET_ITEM(retbox, 1, __tmp1217);
+    PyObject *__tmp1218 = retval.f2;
+    PyTuple_SET_ITEM(retbox, 2, __tmp1218);
+    PyObject *__tmp1219 = retval.f3;
+    PyTuple_SET_ITEM(retbox, 3, __tmp1219);
     return retbox;
 fail: ;
     CPy_AddTraceback("brownie/project/build.py", "_get_error_source_from_pc", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
@@ -191105,14 +190718,14 @@ CPyL3: ;
     cpy_r_r24 = PyTuple_New(4);
     if (unlikely(cpy_r_r24 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1237 = cpy_r_r21.f0;
-    PyTuple_SET_ITEM(cpy_r_r24, 0, __tmp1237);
-    PyObject *__tmp1238 = cpy_r_r21.f1;
-    PyTuple_SET_ITEM(cpy_r_r24, 1, __tmp1238);
-    PyObject *__tmp1239 = cpy_r_r21.f2;
-    PyTuple_SET_ITEM(cpy_r_r24, 2, __tmp1239);
-    PyObject *__tmp1240 = cpy_r_r21.f3;
-    PyTuple_SET_ITEM(cpy_r_r24, 3, __tmp1240);
+    PyObject *__tmp1220 = cpy_r_r21.f0;
+    PyTuple_SET_ITEM(cpy_r_r24, 0, __tmp1220);
+    PyObject *__tmp1221 = cpy_r_r21.f1;
+    PyTuple_SET_ITEM(cpy_r_r24, 1, __tmp1221);
+    PyObject *__tmp1222 = cpy_r_r21.f2;
+    PyTuple_SET_ITEM(cpy_r_r24, 2, __tmp1222);
+    PyObject *__tmp1223 = cpy_r_r21.f3;
+    PyTuple_SET_ITEM(cpy_r_r24, 3, __tmp1223);
     cpy_r_r25 = CPyDict_SetItem(cpy_r_r22, cpy_r_r23, cpy_r_r24);
     CPy_DECREF(cpy_r_r24);
     cpy_r_r26 = cpy_r_r25 >= 0;
@@ -191178,32 +190791,32 @@ CPyL3: ;
     cpy_r_r43 = PyTuple_New(13);
     if (unlikely(cpy_r_r43 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1241 = cpy_r_r40.f0;
-    PyTuple_SET_ITEM(cpy_r_r43, 0, __tmp1241);
-    PyObject *__tmp1242 = cpy_r_r40.f1;
-    PyTuple_SET_ITEM(cpy_r_r43, 1, __tmp1242);
-    PyObject *__tmp1243 = cpy_r_r40.f2;
-    PyTuple_SET_ITEM(cpy_r_r43, 2, __tmp1243);
-    PyObject *__tmp1244 = cpy_r_r40.f3;
-    PyTuple_SET_ITEM(cpy_r_r43, 3, __tmp1244);
-    PyObject *__tmp1245 = cpy_r_r40.f4;
-    PyTuple_SET_ITEM(cpy_r_r43, 4, __tmp1245);
-    PyObject *__tmp1246 = cpy_r_r40.f5;
-    PyTuple_SET_ITEM(cpy_r_r43, 5, __tmp1246);
-    PyObject *__tmp1247 = cpy_r_r40.f6;
-    PyTuple_SET_ITEM(cpy_r_r43, 6, __tmp1247);
-    PyObject *__tmp1248 = cpy_r_r40.f7;
-    PyTuple_SET_ITEM(cpy_r_r43, 7, __tmp1248);
-    PyObject *__tmp1249 = cpy_r_r40.f8;
-    PyTuple_SET_ITEM(cpy_r_r43, 8, __tmp1249);
-    PyObject *__tmp1250 = cpy_r_r40.f9;
-    PyTuple_SET_ITEM(cpy_r_r43, 9, __tmp1250);
-    PyObject *__tmp1251 = cpy_r_r40.f10;
-    PyTuple_SET_ITEM(cpy_r_r43, 10, __tmp1251);
-    PyObject *__tmp1252 = cpy_r_r40.f11;
-    PyTuple_SET_ITEM(cpy_r_r43, 11, __tmp1252);
-    PyObject *__tmp1253 = cpy_r_r40.f12;
-    PyTuple_SET_ITEM(cpy_r_r43, 12, __tmp1253);
+    PyObject *__tmp1224 = cpy_r_r40.f0;
+    PyTuple_SET_ITEM(cpy_r_r43, 0, __tmp1224);
+    PyObject *__tmp1225 = cpy_r_r40.f1;
+    PyTuple_SET_ITEM(cpy_r_r43, 1, __tmp1225);
+    PyObject *__tmp1226 = cpy_r_r40.f2;
+    PyTuple_SET_ITEM(cpy_r_r43, 2, __tmp1226);
+    PyObject *__tmp1227 = cpy_r_r40.f3;
+    PyTuple_SET_ITEM(cpy_r_r43, 3, __tmp1227);
+    PyObject *__tmp1228 = cpy_r_r40.f4;
+    PyTuple_SET_ITEM(cpy_r_r43, 4, __tmp1228);
+    PyObject *__tmp1229 = cpy_r_r40.f5;
+    PyTuple_SET_ITEM(cpy_r_r43, 5, __tmp1229);
+    PyObject *__tmp1230 = cpy_r_r40.f6;
+    PyTuple_SET_ITEM(cpy_r_r43, 6, __tmp1230);
+    PyObject *__tmp1231 = cpy_r_r40.f7;
+    PyTuple_SET_ITEM(cpy_r_r43, 7, __tmp1231);
+    PyObject *__tmp1232 = cpy_r_r40.f8;
+    PyTuple_SET_ITEM(cpy_r_r43, 8, __tmp1232);
+    PyObject *__tmp1233 = cpy_r_r40.f9;
+    PyTuple_SET_ITEM(cpy_r_r43, 9, __tmp1233);
+    PyObject *__tmp1234 = cpy_r_r40.f10;
+    PyTuple_SET_ITEM(cpy_r_r43, 10, __tmp1234);
+    PyObject *__tmp1235 = cpy_r_r40.f11;
+    PyTuple_SET_ITEM(cpy_r_r43, 11, __tmp1235);
+    PyObject *__tmp1236 = cpy_r_r40.f12;
+    PyTuple_SET_ITEM(cpy_r_r43, 12, __tmp1236);
     cpy_r_r44 = CPyDict_SetItem(cpy_r_r41, cpy_r_r42, cpy_r_r43);
     CPy_DECREF(cpy_r_r43);
     cpy_r_r45 = cpy_r_r44 >= 0;
@@ -191252,22 +190865,22 @@ CPyL11: ;
     cpy_r_r57 = PyTuple_New(8);
     if (unlikely(cpy_r_r57 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1254 = cpy_r_r54.f0;
-    PyTuple_SET_ITEM(cpy_r_r57, 0, __tmp1254);
-    PyObject *__tmp1255 = cpy_r_r54.f1;
-    PyTuple_SET_ITEM(cpy_r_r57, 1, __tmp1255);
-    PyObject *__tmp1256 = cpy_r_r54.f2;
-    PyTuple_SET_ITEM(cpy_r_r57, 2, __tmp1256);
-    PyObject *__tmp1257 = cpy_r_r54.f3;
-    PyTuple_SET_ITEM(cpy_r_r57, 3, __tmp1257);
-    PyObject *__tmp1258 = cpy_r_r54.f4;
-    PyTuple_SET_ITEM(cpy_r_r57, 4, __tmp1258);
-    PyObject *__tmp1259 = cpy_r_r54.f5;
-    PyTuple_SET_ITEM(cpy_r_r57, 5, __tmp1259);
-    PyObject *__tmp1260 = cpy_r_r54.f6;
-    PyTuple_SET_ITEM(cpy_r_r57, 6, __tmp1260);
-    PyObject *__tmp1261 = cpy_r_r54.f7;
-    PyTuple_SET_ITEM(cpy_r_r57, 7, __tmp1261);
+    PyObject *__tmp1237 = cpy_r_r54.f0;
+    PyTuple_SET_ITEM(cpy_r_r57, 0, __tmp1237);
+    PyObject *__tmp1238 = cpy_r_r54.f1;
+    PyTuple_SET_ITEM(cpy_r_r57, 1, __tmp1238);
+    PyObject *__tmp1239 = cpy_r_r54.f2;
+    PyTuple_SET_ITEM(cpy_r_r57, 2, __tmp1239);
+    PyObject *__tmp1240 = cpy_r_r54.f3;
+    PyTuple_SET_ITEM(cpy_r_r57, 3, __tmp1240);
+    PyObject *__tmp1241 = cpy_r_r54.f4;
+    PyTuple_SET_ITEM(cpy_r_r57, 4, __tmp1241);
+    PyObject *__tmp1242 = cpy_r_r54.f5;
+    PyTuple_SET_ITEM(cpy_r_r57, 5, __tmp1242);
+    PyObject *__tmp1243 = cpy_r_r54.f6;
+    PyTuple_SET_ITEM(cpy_r_r57, 6, __tmp1243);
+    PyObject *__tmp1244 = cpy_r_r54.f7;
+    PyTuple_SET_ITEM(cpy_r_r57, 7, __tmp1244);
     CPy_INCREF(cpy_r_r55.f0);
     CPy_INCREF(cpy_r_r55.f1);
     CPy_INCREF(cpy_r_r55.f2);
@@ -191284,32 +190897,32 @@ CPyL11: ;
     cpy_r_r58 = PyTuple_New(13);
     if (unlikely(cpy_r_r58 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1262 = cpy_r_r55.f0;
-    PyTuple_SET_ITEM(cpy_r_r58, 0, __tmp1262);
-    PyObject *__tmp1263 = cpy_r_r55.f1;
-    PyTuple_SET_ITEM(cpy_r_r58, 1, __tmp1263);
-    PyObject *__tmp1264 = cpy_r_r55.f2;
-    PyTuple_SET_ITEM(cpy_r_r58, 2, __tmp1264);
-    PyObject *__tmp1265 = cpy_r_r55.f3;
-    PyTuple_SET_ITEM(cpy_r_r58, 3, __tmp1265);
-    PyObject *__tmp1266 = cpy_r_r55.f4;
-    PyTuple_SET_ITEM(cpy_r_r58, 4, __tmp1266);
-    PyObject *__tmp1267 = cpy_r_r55.f5;
-    PyTuple_SET_ITEM(cpy_r_r58, 5, __tmp1267);
-    PyObject *__tmp1268 = cpy_r_r55.f6;
-    PyTuple_SET_ITEM(cpy_r_r58, 6, __tmp1268);
-    PyObject *__tmp1269 = cpy_r_r55.f7;
-    PyTuple_SET_ITEM(cpy_r_r58, 7, __tmp1269);
-    PyObject *__tmp1270 = cpy_r_r55.f8;
-    PyTuple_SET_ITEM(cpy_r_r58, 8, __tmp1270);
-    PyObject *__tmp1271 = cpy_r_r55.f9;
-    PyTuple_SET_ITEM(cpy_r_r58, 9, __tmp1271);
-    PyObject *__tmp1272 = cpy_r_r55.f10;
-    PyTuple_SET_ITEM(cpy_r_r58, 10, __tmp1272);
-    PyObject *__tmp1273 = cpy_r_r55.f11;
-    PyTuple_SET_ITEM(cpy_r_r58, 11, __tmp1273);
-    PyObject *__tmp1274 = cpy_r_r55.f12;
-    PyTuple_SET_ITEM(cpy_r_r58, 12, __tmp1274);
+    PyObject *__tmp1245 = cpy_r_r55.f0;
+    PyTuple_SET_ITEM(cpy_r_r58, 0, __tmp1245);
+    PyObject *__tmp1246 = cpy_r_r55.f1;
+    PyTuple_SET_ITEM(cpy_r_r58, 1, __tmp1246);
+    PyObject *__tmp1247 = cpy_r_r55.f2;
+    PyTuple_SET_ITEM(cpy_r_r58, 2, __tmp1247);
+    PyObject *__tmp1248 = cpy_r_r55.f3;
+    PyTuple_SET_ITEM(cpy_r_r58, 3, __tmp1248);
+    PyObject *__tmp1249 = cpy_r_r55.f4;
+    PyTuple_SET_ITEM(cpy_r_r58, 4, __tmp1249);
+    PyObject *__tmp1250 = cpy_r_r55.f5;
+    PyTuple_SET_ITEM(cpy_r_r58, 5, __tmp1250);
+    PyObject *__tmp1251 = cpy_r_r55.f6;
+    PyTuple_SET_ITEM(cpy_r_r58, 6, __tmp1251);
+    PyObject *__tmp1252 = cpy_r_r55.f7;
+    PyTuple_SET_ITEM(cpy_r_r58, 7, __tmp1252);
+    PyObject *__tmp1253 = cpy_r_r55.f8;
+    PyTuple_SET_ITEM(cpy_r_r58, 8, __tmp1253);
+    PyObject *__tmp1254 = cpy_r_r55.f9;
+    PyTuple_SET_ITEM(cpy_r_r58, 9, __tmp1254);
+    PyObject *__tmp1255 = cpy_r_r55.f10;
+    PyTuple_SET_ITEM(cpy_r_r58, 10, __tmp1255);
+    PyObject *__tmp1256 = cpy_r_r55.f11;
+    PyTuple_SET_ITEM(cpy_r_r58, 11, __tmp1256);
+    PyObject *__tmp1257 = cpy_r_r55.f12;
+    PyTuple_SET_ITEM(cpy_r_r58, 12, __tmp1257);
     cpy_r_r59 = PySequence_Concat(cpy_r_r57, cpy_r_r58);
     CPy_DECREF(cpy_r_r57);
     CPy_DECREF(cpy_r_r58);
@@ -191317,352 +190930,352 @@ CPyL11: ;
         CPy_AddTraceback("brownie/project/build.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
         goto CPyL22;
     }
-    PyObject *__tmp1275;
+    PyObject *__tmp1258;
     if (unlikely(!(PyTuple_Check(cpy_r_r59) && PyTuple_GET_SIZE(cpy_r_r59) == 21))) {
-        __tmp1275 = NULL;
-        goto __LL1276;
+        __tmp1258 = NULL;
+        goto __LL1259;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 0))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 0);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 0);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 1))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 1);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 1);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 2))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 2);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 2);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 3))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 3);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 3);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 4))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 4);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 4);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 5))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 5);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 5);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 6))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 6);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 6);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 7))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 7);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 7);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 8))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 8);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 8);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 9))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 9);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 9);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 10))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 10);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 10);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 11))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 11);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 11);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 12))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 12);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 12);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 13))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 13);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 13);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 14))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 14);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 14);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 15))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 15);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 15);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 16))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 16);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 16);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 17))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 17);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 17);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 18))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 18);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 18);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 19))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 19);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 19);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
+    if (__tmp1258 == NULL) goto __LL1259;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r59, 20))))
-        __tmp1275 = PyTuple_GET_ITEM(cpy_r_r59, 20);
+        __tmp1258 = PyTuple_GET_ITEM(cpy_r_r59, 20);
     else {
-        __tmp1275 = NULL;
+        __tmp1258 = NULL;
     }
-    if (__tmp1275 == NULL) goto __LL1276;
-    __tmp1275 = cpy_r_r59;
-__LL1276: ;
-    if (unlikely(__tmp1275 == NULL)) {
+    if (__tmp1258 == NULL) goto __LL1259;
+    __tmp1258 = cpy_r_r59;
+__LL1259: ;
+    if (unlikely(__tmp1258 == NULL)) {
         CPy_TypeError("tuple[str, str, str, str, str, str, str, str, str, str, str, str, str, str, str, str, str, str, str, str, str]", cpy_r_r59); cpy_r_r60 = (tuple_T21OOOOOOOOOOOOOOOOOOOOO) { NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL };
     } else {
-        PyObject *__tmp1277 = PyTuple_GET_ITEM(cpy_r_r59, 0);
-        CPy_INCREF(__tmp1277);
-        PyObject *__tmp1278;
-        if (likely(PyUnicode_Check(__tmp1277)))
-            __tmp1278 = __tmp1277;
+        PyObject *__tmp1260 = PyTuple_GET_ITEM(cpy_r_r59, 0);
+        CPy_INCREF(__tmp1260);
+        PyObject *__tmp1261;
+        if (likely(PyUnicode_Check(__tmp1260)))
+            __tmp1261 = __tmp1260;
         else {
-            CPy_TypeError("str", __tmp1277); 
-            __tmp1278 = NULL;
+            CPy_TypeError("str", __tmp1260); 
+            __tmp1261 = NULL;
         }
-        cpy_r_r60.f0 = __tmp1278;
-        PyObject *__tmp1279 = PyTuple_GET_ITEM(cpy_r_r59, 1);
-        CPy_INCREF(__tmp1279);
-        PyObject *__tmp1280;
-        if (likely(PyUnicode_Check(__tmp1279)))
-            __tmp1280 = __tmp1279;
+        cpy_r_r60.f0 = __tmp1261;
+        PyObject *__tmp1262 = PyTuple_GET_ITEM(cpy_r_r59, 1);
+        CPy_INCREF(__tmp1262);
+        PyObject *__tmp1263;
+        if (likely(PyUnicode_Check(__tmp1262)))
+            __tmp1263 = __tmp1262;
         else {
-            CPy_TypeError("str", __tmp1279); 
-            __tmp1280 = NULL;
+            CPy_TypeError("str", __tmp1262); 
+            __tmp1263 = NULL;
         }
-        cpy_r_r60.f1 = __tmp1280;
-        PyObject *__tmp1281 = PyTuple_GET_ITEM(cpy_r_r59, 2);
-        CPy_INCREF(__tmp1281);
-        PyObject *__tmp1282;
-        if (likely(PyUnicode_Check(__tmp1281)))
-            __tmp1282 = __tmp1281;
+        cpy_r_r60.f1 = __tmp1263;
+        PyObject *__tmp1264 = PyTuple_GET_ITEM(cpy_r_r59, 2);
+        CPy_INCREF(__tmp1264);
+        PyObject *__tmp1265;
+        if (likely(PyUnicode_Check(__tmp1264)))
+            __tmp1265 = __tmp1264;
         else {
-            CPy_TypeError("str", __tmp1281); 
-            __tmp1282 = NULL;
+            CPy_TypeError("str", __tmp1264); 
+            __tmp1265 = NULL;
         }
-        cpy_r_r60.f2 = __tmp1282;
-        PyObject *__tmp1283 = PyTuple_GET_ITEM(cpy_r_r59, 3);
-        CPy_INCREF(__tmp1283);
-        PyObject *__tmp1284;
-        if (likely(PyUnicode_Check(__tmp1283)))
-            __tmp1284 = __tmp1283;
+        cpy_r_r60.f2 = __tmp1265;
+        PyObject *__tmp1266 = PyTuple_GET_ITEM(cpy_r_r59, 3);
+        CPy_INCREF(__tmp1266);
+        PyObject *__tmp1267;
+        if (likely(PyUnicode_Check(__tmp1266)))
+            __tmp1267 = __tmp1266;
         else {
-            CPy_TypeError("str", __tmp1283); 
-            __tmp1284 = NULL;
+            CPy_TypeError("str", __tmp1266); 
+            __tmp1267 = NULL;
         }
-        cpy_r_r60.f3 = __tmp1284;
-        PyObject *__tmp1285 = PyTuple_GET_ITEM(cpy_r_r59, 4);
-        CPy_INCREF(__tmp1285);
-        PyObject *__tmp1286;
-        if (likely(PyUnicode_Check(__tmp1285)))
-            __tmp1286 = __tmp1285;
+        cpy_r_r60.f3 = __tmp1267;
+        PyObject *__tmp1268 = PyTuple_GET_ITEM(cpy_r_r59, 4);
+        CPy_INCREF(__tmp1268);
+        PyObject *__tmp1269;
+        if (likely(PyUnicode_Check(__tmp1268)))
+            __tmp1269 = __tmp1268;
         else {
-            CPy_TypeError("str", __tmp1285); 
-            __tmp1286 = NULL;
+            CPy_TypeError("str", __tmp1268); 
+            __tmp1269 = NULL;
         }
-        cpy_r_r60.f4 = __tmp1286;
-        PyObject *__tmp1287 = PyTuple_GET_ITEM(cpy_r_r59, 5);
-        CPy_INCREF(__tmp1287);
-        PyObject *__tmp1288;
-        if (likely(PyUnicode_Check(__tmp1287)))
-            __tmp1288 = __tmp1287;
+        cpy_r_r60.f4 = __tmp1269;
+        PyObject *__tmp1270 = PyTuple_GET_ITEM(cpy_r_r59, 5);
+        CPy_INCREF(__tmp1270);
+        PyObject *__tmp1271;
+        if (likely(PyUnicode_Check(__tmp1270)))
+            __tmp1271 = __tmp1270;
         else {
-            CPy_TypeError("str", __tmp1287); 
-            __tmp1288 = NULL;
+            CPy_TypeError("str", __tmp1270); 
+            __tmp1271 = NULL;
         }
-        cpy_r_r60.f5 = __tmp1288;
-        PyObject *__tmp1289 = PyTuple_GET_ITEM(cpy_r_r59, 6);
-        CPy_INCREF(__tmp1289);
-        PyObject *__tmp1290;
-        if (likely(PyUnicode_Check(__tmp1289)))
-            __tmp1290 = __tmp1289;
+        cpy_r_r60.f5 = __tmp1271;
+        PyObject *__tmp1272 = PyTuple_GET_ITEM(cpy_r_r59, 6);
+        CPy_INCREF(__tmp1272);
+        PyObject *__tmp1273;
+        if (likely(PyUnicode_Check(__tmp1272)))
+            __tmp1273 = __tmp1272;
         else {
-            CPy_TypeError("str", __tmp1289); 
-            __tmp1290 = NULL;
+            CPy_TypeError("str", __tmp1272); 
+            __tmp1273 = NULL;
         }
-        cpy_r_r60.f6 = __tmp1290;
-        PyObject *__tmp1291 = PyTuple_GET_ITEM(cpy_r_r59, 7);
-        CPy_INCREF(__tmp1291);
-        PyObject *__tmp1292;
-        if (likely(PyUnicode_Check(__tmp1291)))
-            __tmp1292 = __tmp1291;
+        cpy_r_r60.f6 = __tmp1273;
+        PyObject *__tmp1274 = PyTuple_GET_ITEM(cpy_r_r59, 7);
+        CPy_INCREF(__tmp1274);
+        PyObject *__tmp1275;
+        if (likely(PyUnicode_Check(__tmp1274)))
+            __tmp1275 = __tmp1274;
         else {
-            CPy_TypeError("str", __tmp1291); 
-            __tmp1292 = NULL;
+            CPy_TypeError("str", __tmp1274); 
+            __tmp1275 = NULL;
         }
-        cpy_r_r60.f7 = __tmp1292;
-        PyObject *__tmp1293 = PyTuple_GET_ITEM(cpy_r_r59, 8);
-        CPy_INCREF(__tmp1293);
-        PyObject *__tmp1294;
-        if (likely(PyUnicode_Check(__tmp1293)))
-            __tmp1294 = __tmp1293;
+        cpy_r_r60.f7 = __tmp1275;
+        PyObject *__tmp1276 = PyTuple_GET_ITEM(cpy_r_r59, 8);
+        CPy_INCREF(__tmp1276);
+        PyObject *__tmp1277;
+        if (likely(PyUnicode_Check(__tmp1276)))
+            __tmp1277 = __tmp1276;
         else {
-            CPy_TypeError("str", __tmp1293); 
-            __tmp1294 = NULL;
+            CPy_TypeError("str", __tmp1276); 
+            __tmp1277 = NULL;
         }
-        cpy_r_r60.f8 = __tmp1294;
-        PyObject *__tmp1295 = PyTuple_GET_ITEM(cpy_r_r59, 9);
-        CPy_INCREF(__tmp1295);
-        PyObject *__tmp1296;
-        if (likely(PyUnicode_Check(__tmp1295)))
-            __tmp1296 = __tmp1295;
+        cpy_r_r60.f8 = __tmp1277;
+        PyObject *__tmp1278 = PyTuple_GET_ITEM(cpy_r_r59, 9);
+        CPy_INCREF(__tmp1278);
+        PyObject *__tmp1279;
+        if (likely(PyUnicode_Check(__tmp1278)))
+            __tmp1279 = __tmp1278;
         else {
-            CPy_TypeError("str", __tmp1295); 
-            __tmp1296 = NULL;
+            CPy_TypeError("str", __tmp1278); 
+            __tmp1279 = NULL;
         }
-        cpy_r_r60.f9 = __tmp1296;
-        PyObject *__tmp1297 = PyTuple_GET_ITEM(cpy_r_r59, 10);
-        CPy_INCREF(__tmp1297);
-        PyObject *__tmp1298;
-        if (likely(PyUnicode_Check(__tmp1297)))
-            __tmp1298 = __tmp1297;
+        cpy_r_r60.f9 = __tmp1279;
+        PyObject *__tmp1280 = PyTuple_GET_ITEM(cpy_r_r59, 10);
+        CPy_INCREF(__tmp1280);
+        PyObject *__tmp1281;
+        if (likely(PyUnicode_Check(__tmp1280)))
+            __tmp1281 = __tmp1280;
         else {
-            CPy_TypeError("str", __tmp1297); 
-            __tmp1298 = NULL;
+            CPy_TypeError("str", __tmp1280); 
+            __tmp1281 = NULL;
         }
-        cpy_r_r60.f10 = __tmp1298;
-        PyObject *__tmp1299 = PyTuple_GET_ITEM(cpy_r_r59, 11);
-        CPy_INCREF(__tmp1299);
-        PyObject *__tmp1300;
-        if (likely(PyUnicode_Check(__tmp1299)))
-            __tmp1300 = __tmp1299;
+        cpy_r_r60.f10 = __tmp1281;
+        PyObject *__tmp1282 = PyTuple_GET_ITEM(cpy_r_r59, 11);
+        CPy_INCREF(__tmp1282);
+        PyObject *__tmp1283;
+        if (likely(PyUnicode_Check(__tmp1282)))
+            __tmp1283 = __tmp1282;
         else {
-            CPy_TypeError("str", __tmp1299); 
-            __tmp1300 = NULL;
+            CPy_TypeError("str", __tmp1282); 
+            __tmp1283 = NULL;
         }
-        cpy_r_r60.f11 = __tmp1300;
-        PyObject *__tmp1301 = PyTuple_GET_ITEM(cpy_r_r59, 12);
-        CPy_INCREF(__tmp1301);
-        PyObject *__tmp1302;
-        if (likely(PyUnicode_Check(__tmp1301)))
-            __tmp1302 = __tmp1301;
+        cpy_r_r60.f11 = __tmp1283;
+        PyObject *__tmp1284 = PyTuple_GET_ITEM(cpy_r_r59, 12);
+        CPy_INCREF(__tmp1284);
+        PyObject *__tmp1285;
+        if (likely(PyUnicode_Check(__tmp1284)))
+            __tmp1285 = __tmp1284;
         else {
-            CPy_TypeError("str", __tmp1301); 
-            __tmp1302 = NULL;
+            CPy_TypeError("str", __tmp1284); 
+            __tmp1285 = NULL;
         }
-        cpy_r_r60.f12 = __tmp1302;
-        PyObject *__tmp1303 = PyTuple_GET_ITEM(cpy_r_r59, 13);
-        CPy_INCREF(__tmp1303);
-        PyObject *__tmp1304;
-        if (likely(PyUnicode_Check(__tmp1303)))
-            __tmp1304 = __tmp1303;
+        cpy_r_r60.f12 = __tmp1285;
+        PyObject *__tmp1286 = PyTuple_GET_ITEM(cpy_r_r59, 13);
+        CPy_INCREF(__tmp1286);
+        PyObject *__tmp1287;
+        if (likely(PyUnicode_Check(__tmp1286)))
+            __tmp1287 = __tmp1286;
         else {
-            CPy_TypeError("str", __tmp1303); 
-            __tmp1304 = NULL;
+            CPy_TypeError("str", __tmp1286); 
+            __tmp1287 = NULL;
         }
-        cpy_r_r60.f13 = __tmp1304;
-        PyObject *__tmp1305 = PyTuple_GET_ITEM(cpy_r_r59, 14);
-        CPy_INCREF(__tmp1305);
-        PyObject *__tmp1306;
-        if (likely(PyUnicode_Check(__tmp1305)))
-            __tmp1306 = __tmp1305;
+        cpy_r_r60.f13 = __tmp1287;
+        PyObject *__tmp1288 = PyTuple_GET_ITEM(cpy_r_r59, 14);
+        CPy_INCREF(__tmp1288);
+        PyObject *__tmp1289;
+        if (likely(PyUnicode_Check(__tmp1288)))
+            __tmp1289 = __tmp1288;
         else {
-            CPy_TypeError("str", __tmp1305); 
-            __tmp1306 = NULL;
+            CPy_TypeError("str", __tmp1288); 
+            __tmp1289 = NULL;
         }
-        cpy_r_r60.f14 = __tmp1306;
-        PyObject *__tmp1307 = PyTuple_GET_ITEM(cpy_r_r59, 15);
-        CPy_INCREF(__tmp1307);
-        PyObject *__tmp1308;
-        if (likely(PyUnicode_Check(__tmp1307)))
-            __tmp1308 = __tmp1307;
+        cpy_r_r60.f14 = __tmp1289;
+        PyObject *__tmp1290 = PyTuple_GET_ITEM(cpy_r_r59, 15);
+        CPy_INCREF(__tmp1290);
+        PyObject *__tmp1291;
+        if (likely(PyUnicode_Check(__tmp1290)))
+            __tmp1291 = __tmp1290;
         else {
-            CPy_TypeError("str", __tmp1307); 
-            __tmp1308 = NULL;
+            CPy_TypeError("str", __tmp1290); 
+            __tmp1291 = NULL;
         }
-        cpy_r_r60.f15 = __tmp1308;
-        PyObject *__tmp1309 = PyTuple_GET_ITEM(cpy_r_r59, 16);
-        CPy_INCREF(__tmp1309);
-        PyObject *__tmp1310;
-        if (likely(PyUnicode_Check(__tmp1309)))
-            __tmp1310 = __tmp1309;
+        cpy_r_r60.f15 = __tmp1291;
+        PyObject *__tmp1292 = PyTuple_GET_ITEM(cpy_r_r59, 16);
+        CPy_INCREF(__tmp1292);
+        PyObject *__tmp1293;
+        if (likely(PyUnicode_Check(__tmp1292)))
+            __tmp1293 = __tmp1292;
         else {
-            CPy_TypeError("str", __tmp1309); 
-            __tmp1310 = NULL;
+            CPy_TypeError("str", __tmp1292); 
+            __tmp1293 = NULL;
         }
-        cpy_r_r60.f16 = __tmp1310;
-        PyObject *__tmp1311 = PyTuple_GET_ITEM(cpy_r_r59, 17);
-        CPy_INCREF(__tmp1311);
-        PyObject *__tmp1312;
-        if (likely(PyUnicode_Check(__tmp1311)))
-            __tmp1312 = __tmp1311;
+        cpy_r_r60.f16 = __tmp1293;
+        PyObject *__tmp1294 = PyTuple_GET_ITEM(cpy_r_r59, 17);
+        CPy_INCREF(__tmp1294);
+        PyObject *__tmp1295;
+        if (likely(PyUnicode_Check(__tmp1294)))
+            __tmp1295 = __tmp1294;
         else {
-            CPy_TypeError("str", __tmp1311); 
-            __tmp1312 = NULL;
+            CPy_TypeError("str", __tmp1294); 
+            __tmp1295 = NULL;
         }
-        cpy_r_r60.f17 = __tmp1312;
-        PyObject *__tmp1313 = PyTuple_GET_ITEM(cpy_r_r59, 18);
-        CPy_INCREF(__tmp1313);
-        PyObject *__tmp1314;
-        if (likely(PyUnicode_Check(__tmp1313)))
-            __tmp1314 = __tmp1313;
+        cpy_r_r60.f17 = __tmp1295;
+        PyObject *__tmp1296 = PyTuple_GET_ITEM(cpy_r_r59, 18);
+        CPy_INCREF(__tmp1296);
+        PyObject *__tmp1297;
+        if (likely(PyUnicode_Check(__tmp1296)))
+            __tmp1297 = __tmp1296;
         else {
-            CPy_TypeError("str", __tmp1313); 
-            __tmp1314 = NULL;
+            CPy_TypeError("str", __tmp1296); 
+            __tmp1297 = NULL;
         }
-        cpy_r_r60.f18 = __tmp1314;
-        PyObject *__tmp1315 = PyTuple_GET_ITEM(cpy_r_r59, 19);
-        CPy_INCREF(__tmp1315);
-        PyObject *__tmp1316;
-        if (likely(PyUnicode_Check(__tmp1315)))
-            __tmp1316 = __tmp1315;
+        cpy_r_r60.f18 = __tmp1297;
+        PyObject *__tmp1298 = PyTuple_GET_ITEM(cpy_r_r59, 19);
+        CPy_INCREF(__tmp1298);
+        PyObject *__tmp1299;
+        if (likely(PyUnicode_Check(__tmp1298)))
+            __tmp1299 = __tmp1298;
         else {
-            CPy_TypeError("str", __tmp1315); 
-            __tmp1316 = NULL;
+            CPy_TypeError("str", __tmp1298); 
+            __tmp1299 = NULL;
         }
-        cpy_r_r60.f19 = __tmp1316;
-        PyObject *__tmp1317 = PyTuple_GET_ITEM(cpy_r_r59, 20);
-        CPy_INCREF(__tmp1317);
-        PyObject *__tmp1318;
-        if (likely(PyUnicode_Check(__tmp1317)))
-            __tmp1318 = __tmp1317;
+        cpy_r_r60.f19 = __tmp1299;
+        PyObject *__tmp1300 = PyTuple_GET_ITEM(cpy_r_r59, 20);
+        CPy_INCREF(__tmp1300);
+        PyObject *__tmp1301;
+        if (likely(PyUnicode_Check(__tmp1300)))
+            __tmp1301 = __tmp1300;
         else {
-            CPy_TypeError("str", __tmp1317); 
-            __tmp1318 = NULL;
+            CPy_TypeError("str", __tmp1300); 
+            __tmp1301 = NULL;
         }
-        cpy_r_r60.f20 = __tmp1318;
+        cpy_r_r60.f20 = __tmp1301;
     }
     CPy_DECREF(cpy_r_r59);
     if (unlikely(cpy_r_r60.f0 == NULL)) {
@@ -191696,48 +191309,48 @@ __LL1276: ;
     cpy_r_r63 = PyTuple_New(21);
     if (unlikely(cpy_r_r63 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1319 = cpy_r_r60.f0;
-    PyTuple_SET_ITEM(cpy_r_r63, 0, __tmp1319);
-    PyObject *__tmp1320 = cpy_r_r60.f1;
-    PyTuple_SET_ITEM(cpy_r_r63, 1, __tmp1320);
-    PyObject *__tmp1321 = cpy_r_r60.f2;
-    PyTuple_SET_ITEM(cpy_r_r63, 2, __tmp1321);
-    PyObject *__tmp1322 = cpy_r_r60.f3;
-    PyTuple_SET_ITEM(cpy_r_r63, 3, __tmp1322);
-    PyObject *__tmp1323 = cpy_r_r60.f4;
-    PyTuple_SET_ITEM(cpy_r_r63, 4, __tmp1323);
-    PyObject *__tmp1324 = cpy_r_r60.f5;
-    PyTuple_SET_ITEM(cpy_r_r63, 5, __tmp1324);
-    PyObject *__tmp1325 = cpy_r_r60.f6;
-    PyTuple_SET_ITEM(cpy_r_r63, 6, __tmp1325);
-    PyObject *__tmp1326 = cpy_r_r60.f7;
-    PyTuple_SET_ITEM(cpy_r_r63, 7, __tmp1326);
-    PyObject *__tmp1327 = cpy_r_r60.f8;
-    PyTuple_SET_ITEM(cpy_r_r63, 8, __tmp1327);
-    PyObject *__tmp1328 = cpy_r_r60.f9;
-    PyTuple_SET_ITEM(cpy_r_r63, 9, __tmp1328);
-    PyObject *__tmp1329 = cpy_r_r60.f10;
-    PyTuple_SET_ITEM(cpy_r_r63, 10, __tmp1329);
-    PyObject *__tmp1330 = cpy_r_r60.f11;
-    PyTuple_SET_ITEM(cpy_r_r63, 11, __tmp1330);
-    PyObject *__tmp1331 = cpy_r_r60.f12;
-    PyTuple_SET_ITEM(cpy_r_r63, 12, __tmp1331);
-    PyObject *__tmp1332 = cpy_r_r60.f13;
-    PyTuple_SET_ITEM(cpy_r_r63, 13, __tmp1332);
-    PyObject *__tmp1333 = cpy_r_r60.f14;
-    PyTuple_SET_ITEM(cpy_r_r63, 14, __tmp1333);
-    PyObject *__tmp1334 = cpy_r_r60.f15;
-    PyTuple_SET_ITEM(cpy_r_r63, 15, __tmp1334);
-    PyObject *__tmp1335 = cpy_r_r60.f16;
-    PyTuple_SET_ITEM(cpy_r_r63, 16, __tmp1335);
-    PyObject *__tmp1336 = cpy_r_r60.f17;
-    PyTuple_SET_ITEM(cpy_r_r63, 17, __tmp1336);
-    PyObject *__tmp1337 = cpy_r_r60.f18;
-    PyTuple_SET_ITEM(cpy_r_r63, 18, __tmp1337);
-    PyObject *__tmp1338 = cpy_r_r60.f19;
-    PyTuple_SET_ITEM(cpy_r_r63, 19, __tmp1338);
-    PyObject *__tmp1339 = cpy_r_r60.f20;
-    PyTuple_SET_ITEM(cpy_r_r63, 20, __tmp1339);
+    PyObject *__tmp1302 = cpy_r_r60.f0;
+    PyTuple_SET_ITEM(cpy_r_r63, 0, __tmp1302);
+    PyObject *__tmp1303 = cpy_r_r60.f1;
+    PyTuple_SET_ITEM(cpy_r_r63, 1, __tmp1303);
+    PyObject *__tmp1304 = cpy_r_r60.f2;
+    PyTuple_SET_ITEM(cpy_r_r63, 2, __tmp1304);
+    PyObject *__tmp1305 = cpy_r_r60.f3;
+    PyTuple_SET_ITEM(cpy_r_r63, 3, __tmp1305);
+    PyObject *__tmp1306 = cpy_r_r60.f4;
+    PyTuple_SET_ITEM(cpy_r_r63, 4, __tmp1306);
+    PyObject *__tmp1307 = cpy_r_r60.f5;
+    PyTuple_SET_ITEM(cpy_r_r63, 5, __tmp1307);
+    PyObject *__tmp1308 = cpy_r_r60.f6;
+    PyTuple_SET_ITEM(cpy_r_r63, 6, __tmp1308);
+    PyObject *__tmp1309 = cpy_r_r60.f7;
+    PyTuple_SET_ITEM(cpy_r_r63, 7, __tmp1309);
+    PyObject *__tmp1310 = cpy_r_r60.f8;
+    PyTuple_SET_ITEM(cpy_r_r63, 8, __tmp1310);
+    PyObject *__tmp1311 = cpy_r_r60.f9;
+    PyTuple_SET_ITEM(cpy_r_r63, 9, __tmp1311);
+    PyObject *__tmp1312 = cpy_r_r60.f10;
+    PyTuple_SET_ITEM(cpy_r_r63, 10, __tmp1312);
+    PyObject *__tmp1313 = cpy_r_r60.f11;
+    PyTuple_SET_ITEM(cpy_r_r63, 11, __tmp1313);
+    PyObject *__tmp1314 = cpy_r_r60.f12;
+    PyTuple_SET_ITEM(cpy_r_r63, 12, __tmp1314);
+    PyObject *__tmp1315 = cpy_r_r60.f13;
+    PyTuple_SET_ITEM(cpy_r_r63, 13, __tmp1315);
+    PyObject *__tmp1316 = cpy_r_r60.f14;
+    PyTuple_SET_ITEM(cpy_r_r63, 14, __tmp1316);
+    PyObject *__tmp1317 = cpy_r_r60.f15;
+    PyTuple_SET_ITEM(cpy_r_r63, 15, __tmp1317);
+    PyObject *__tmp1318 = cpy_r_r60.f16;
+    PyTuple_SET_ITEM(cpy_r_r63, 16, __tmp1318);
+    PyObject *__tmp1319 = cpy_r_r60.f17;
+    PyTuple_SET_ITEM(cpy_r_r63, 17, __tmp1319);
+    PyObject *__tmp1320 = cpy_r_r60.f18;
+    PyTuple_SET_ITEM(cpy_r_r63, 18, __tmp1320);
+    PyObject *__tmp1321 = cpy_r_r60.f19;
+    PyTuple_SET_ITEM(cpy_r_r63, 19, __tmp1321);
+    PyObject *__tmp1322 = cpy_r_r60.f20;
+    PyTuple_SET_ITEM(cpy_r_r63, 20, __tmp1322);
     cpy_r_r64 = CPyDict_SetItem(cpy_r_r61, cpy_r_r62, cpy_r_r63);
     CPy_DECREF(cpy_r_r63);
     cpy_r_r65 = cpy_r_r64 >= 0;
@@ -192282,12 +191895,12 @@ flattener___Flattener_set_license(brownie___project___flattener___FlattenerObjec
     else {
         tmp = NULL;
     }
-    if (tmp != NULL) goto __LL1340;
+    if (tmp != NULL) goto __LL1323;
     tmp = value;
-    if (tmp != NULL) goto __LL1340;
+    if (tmp != NULL) goto __LL1323;
     CPy_TypeError("union[str, object]", value); 
     tmp = NULL;
-__LL1340: ;
+__LL1323: ;
     if (!tmp)
         return -1;
     CPy_INCREF(tmp);
@@ -200629,16 +200242,16 @@ CPyL13: ;
     else {
         cpy_r_r34 = NULL;
     }
-    if (cpy_r_r34 != NULL) goto __LL1341;
+    if (cpy_r_r34 != NULL) goto __LL1324;
     if (cpy_r_r33 == Py_None)
         cpy_r_r34 = cpy_r_r33;
     else {
         cpy_r_r34 = NULL;
     }
-    if (cpy_r_r34 != NULL) goto __LL1341;
+    if (cpy_r_r34 != NULL) goto __LL1324;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 128, CPyStatic_project___main___globals, "str or None", cpy_r_r33);
     goto CPyL145;
-__LL1341: ;
+__LL1324: ;
     cpy_r_r35 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Solidity' */
     cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'evm_version' */
     cpy_r_r37 = CPyDict_Get(cpy_r_r28, cpy_r_r36, cpy_r_r34);
@@ -200651,16 +200264,16 @@ __LL1341: ;
     else {
         cpy_r_r38 = NULL;
     }
-    if (cpy_r_r38 != NULL) goto __LL1342;
+    if (cpy_r_r38 != NULL) goto __LL1325;
     if (cpy_r_r37 == Py_None)
         cpy_r_r38 = cpy_r_r37;
     else {
         cpy_r_r38 = NULL;
     }
-    if (cpy_r_r38 != NULL) goto __LL1342;
+    if (cpy_r_r38 != NULL) goto __LL1325;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 130, CPyStatic_project___main___globals, "str or None", cpy_r_r37);
     goto CPyL146;
-__LL1342: ;
+__LL1325: ;
     cpy_r_r39 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Vyper' */
     cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'evm_version' */
     cpy_r_r41 = CPyDict_Get(cpy_r_r31, cpy_r_r40, cpy_r_r34);
@@ -200674,16 +200287,16 @@ __LL1342: ;
     else {
         cpy_r_r42 = NULL;
     }
-    if (cpy_r_r42 != NULL) goto __LL1343;
+    if (cpy_r_r42 != NULL) goto __LL1326;
     if (cpy_r_r41 == Py_None)
         cpy_r_r42 = cpy_r_r41;
     else {
         cpy_r_r42 = NULL;
     }
-    if (cpy_r_r42 != NULL) goto __LL1343;
+    if (cpy_r_r42 != NULL) goto __LL1326;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 131, CPyStatic_project___main___globals, "str or None", cpy_r_r41);
     goto CPyL147;
-__LL1343: ;
+__LL1326: ;
     cpy_r_r43 = CPyDict_Build(2, cpy_r_r35, cpy_r_r38, cpy_r_r39, cpy_r_r42);
     CPy_DECREF(cpy_r_r38);
     CPy_DECREF(cpy_r_r42);
@@ -200703,16 +200316,16 @@ __LL1343: ;
     else {
         cpy_r_r47 = NULL;
     }
-    if (cpy_r_r47 != NULL) goto __LL1344;
+    if (cpy_r_r47 != NULL) goto __LL1327;
     if (cpy_r_r46 == Py_None)
         cpy_r_r47 = cpy_r_r46;
     else {
         cpy_r_r47 = NULL;
     }
-    if (cpy_r_r47 != NULL) goto __LL1344;
+    if (cpy_r_r47 != NULL) goto __LL1327;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 136, CPyStatic_project___main___globals, "str or None", cpy_r_r46);
     goto CPyL148;
-__LL1344: ;
+__LL1327: ;
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'version' */
     cpy_r_r49 = Py_None;
     cpy_r_r50 = CPyDict_Get(cpy_r_r31, cpy_r_r48, cpy_r_r49);
@@ -200726,16 +200339,16 @@ __LL1344: ;
     else {
         cpy_r_r51 = NULL;
     }
-    if (cpy_r_r51 != NULL) goto __LL1345;
+    if (cpy_r_r51 != NULL) goto __LL1328;
     if (cpy_r_r50 == Py_None)
         cpy_r_r51 = cpy_r_r50;
     else {
         cpy_r_r51 = NULL;
     }
-    if (cpy_r_r51 != NULL) goto __LL1345;
+    if (cpy_r_r51 != NULL) goto __LL1328;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 137, CPyStatic_project___main___globals, "str or None", cpy_r_r50);
     goto CPyL149;
-__LL1345: ;
+__LL1328: ;
     cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'optimize' */
     cpy_r_r53 = Py_None;
     cpy_r_r54 = CPyDict_Get(cpy_r_r28, cpy_r_r52, cpy_r_r53);
@@ -200748,16 +200361,16 @@ __LL1345: ;
     else {
         cpy_r_r55 = NULL;
     }
-    if (cpy_r_r55 != NULL) goto __LL1346;
+    if (cpy_r_r55 != NULL) goto __LL1329;
     if (cpy_r_r54 == Py_None)
         cpy_r_r55 = cpy_r_r54;
     else {
         cpy_r_r55 = NULL;
     }
-    if (cpy_r_r55 != NULL) goto __LL1346;
+    if (cpy_r_r55 != NULL) goto __LL1329;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 138, CPyStatic_project___main___globals, "bool or None", cpy_r_r54);
     goto CPyL150;
-__LL1346: ;
+__LL1329: ;
     cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'runs' */
     cpy_r_r57 = Py_None;
     cpy_r_r58 = CPyDict_Get(cpy_r_r28, cpy_r_r56, cpy_r_r57);
@@ -200770,16 +200383,16 @@ __LL1346: ;
     else {
         cpy_r_r59 = NULL;
     }
-    if (cpy_r_r59 != NULL) goto __LL1347;
+    if (cpy_r_r59 != NULL) goto __LL1330;
     if (cpy_r_r58 == Py_None)
         cpy_r_r59 = cpy_r_r58;
     else {
         cpy_r_r59 = NULL;
     }
-    if (cpy_r_r59 != NULL) goto __LL1347;
+    if (cpy_r_r59 != NULL) goto __LL1330;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 139, CPyStatic_project___main___globals, "int or None", cpy_r_r58);
     goto CPyL151;
-__LL1347: ;
+__LL1330: ;
     cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'remappings' */
     cpy_r_r61 = PyList_New(0);
     if (unlikely(cpy_r_r61 == NULL)) {
@@ -200797,16 +200410,16 @@ __LL1347: ;
     else {
         cpy_r_r63 = NULL;
     }
-    if (cpy_r_r63 != NULL) goto __LL1348;
+    if (cpy_r_r63 != NULL) goto __LL1331;
     if (cpy_r_r62 == Py_None)
         cpy_r_r63 = cpy_r_r62;
     else {
         cpy_r_r63 = NULL;
     }
-    if (cpy_r_r63 != NULL) goto __LL1348;
+    if (cpy_r_r63 != NULL) goto __LL1331;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 143, CPyStatic_project___main___globals, "list or None", cpy_r_r62);
     goto CPyL152;
-__LL1348: ;
+__LL1331: ;
     cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'optimizer' */
     cpy_r_r65 = Py_None;
     cpy_r_r66 = CPyDict_Get(cpy_r_r28, cpy_r_r64, cpy_r_r65);
@@ -200819,16 +200432,16 @@ __LL1348: ;
     else {
         cpy_r_r67 = NULL;
     }
-    if (cpy_r_r67 != NULL) goto __LL1349;
+    if (cpy_r_r67 != NULL) goto __LL1332;
     if (cpy_r_r66 == Py_None)
         cpy_r_r67 = cpy_r_r66;
     else {
         cpy_r_r67 = NULL;
     }
-    if (cpy_r_r67 != NULL) goto __LL1349;
+    if (cpy_r_r67 != NULL) goto __LL1332;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 144, CPyStatic_project___main___globals, "dict or None", cpy_r_r66);
     goto CPyL153;
-__LL1349: ;
+__LL1332: ;
     cpy_r_r68 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'viaIR' */
     cpy_r_r69 = Py_None;
     cpy_r_r70 = CPyDict_Get(cpy_r_r28, cpy_r_r68, cpy_r_r69);
@@ -200842,16 +200455,16 @@ __LL1349: ;
     else {
         cpy_r_r71 = NULL;
     }
-    if (cpy_r_r71 != NULL) goto __LL1350;
+    if (cpy_r_r71 != NULL) goto __LL1333;
     if (cpy_r_r70 == Py_None)
         cpy_r_r71 = cpy_r_r70;
     else {
         cpy_r_r71 = NULL;
     }
-    if (cpy_r_r71 != NULL) goto __LL1350;
+    if (cpy_r_r71 != NULL) goto __LL1333;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile", 145, CPyStatic_project___main___globals, "bool or None", cpy_r_r70);
     goto CPyL154;
-__LL1350: ;
+__LL1333: ;
     cpy_r_r72 = NULL;
     cpy_r_r73 = CPyDef_compiler___compile_and_format(cpy_r_contract_sources, cpy_r_r47, cpy_r_r51, cpy_r_r55, cpy_r_r59, cpy_r_r43, cpy_r_silent, cpy_r_allow_paths, cpy_r_r72, cpy_r_r63, cpy_r_r67, cpy_r_r71);
     CPy_DECREF(cpy_r_r47);
@@ -200870,8 +200483,8 @@ __LL1350: ;
         goto CPyL155;
 CPyL40: ;
     cpy_r_build_json = cpy_r_r73;
-    tuple_T3OOO __tmp1351 = { NULL, NULL, NULL };
-    cpy_r_r74 = __tmp1351;
+    tuple_T3OOO __tmp1334 = { NULL, NULL, NULL };
+    cpy_r_r74 = __tmp1334;
     cpy_r_r75 = cpy_r_r74;
     goto CPyL43;
 CPyL42: ;
@@ -201267,8 +200880,8 @@ CPyL108: ;
 CPyL109: ;
     CPy_Unreachable();
 CPyL110: ;
-    tuple_T3OOO __tmp1352 = { NULL, NULL, NULL };
-    cpy_r_r193 = __tmp1352;
+    tuple_T3OOO __tmp1335 = { NULL, NULL, NULL };
+    cpy_r_r193 = __tmp1335;
     cpy_r_r194 = cpy_r_r193;
     goto CPyL112;
 CPyL111: ;
@@ -201956,48 +201569,48 @@ CPyL9: ;
     cpy_r_r25 = cpy_r_r23 + cpy_r_r24;
     cpy_r_r26 = *(PyObject * *)cpy_r_r25;
     CPy_INCREF(cpy_r_r26);
-    PyObject *__tmp1353;
+    PyObject *__tmp1336;
     if (unlikely(!(PyTuple_Check(cpy_r_r26) && PyTuple_GET_SIZE(cpy_r_r26) == 2))) {
-        __tmp1353 = NULL;
-        goto __LL1354;
+        __tmp1336 = NULL;
+        goto __LL1337;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r26, 0))))
-        __tmp1353 = PyTuple_GET_ITEM(cpy_r_r26, 0);
+        __tmp1336 = PyTuple_GET_ITEM(cpy_r_r26, 0);
     else {
-        __tmp1353 = NULL;
+        __tmp1336 = NULL;
     }
-    if (__tmp1353 == NULL) goto __LL1354;
+    if (__tmp1336 == NULL) goto __LL1337;
     if (likely(PyDict_Check(PyTuple_GET_ITEM(cpy_r_r26, 1))))
-        __tmp1353 = PyTuple_GET_ITEM(cpy_r_r26, 1);
+        __tmp1336 = PyTuple_GET_ITEM(cpy_r_r26, 1);
     else {
-        __tmp1353 = NULL;
+        __tmp1336 = NULL;
     }
-    if (__tmp1353 == NULL) goto __LL1354;
-    __tmp1353 = cpy_r_r26;
-__LL1354: ;
-    if (unlikely(__tmp1353 == NULL)) {
+    if (__tmp1336 == NULL) goto __LL1337;
+    __tmp1336 = cpy_r_r26;
+__LL1337: ;
+    if (unlikely(__tmp1336 == NULL)) {
         CPy_TypeError("tuple[str, dict]", cpy_r_r26); cpy_r_r27 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1355 = PyTuple_GET_ITEM(cpy_r_r26, 0);
-        CPy_INCREF(__tmp1355);
-        PyObject *__tmp1356;
-        if (likely(PyUnicode_Check(__tmp1355)))
-            __tmp1356 = __tmp1355;
+        PyObject *__tmp1338 = PyTuple_GET_ITEM(cpy_r_r26, 0);
+        CPy_INCREF(__tmp1338);
+        PyObject *__tmp1339;
+        if (likely(PyUnicode_Check(__tmp1338)))
+            __tmp1339 = __tmp1338;
         else {
-            CPy_TypeError("str", __tmp1355); 
-            __tmp1356 = NULL;
+            CPy_TypeError("str", __tmp1338); 
+            __tmp1339 = NULL;
         }
-        cpy_r_r27.f0 = __tmp1356;
-        PyObject *__tmp1357 = PyTuple_GET_ITEM(cpy_r_r26, 1);
-        CPy_INCREF(__tmp1357);
-        PyObject *__tmp1358;
-        if (likely(PyDict_Check(__tmp1357)))
-            __tmp1358 = __tmp1357;
+        cpy_r_r27.f0 = __tmp1339;
+        PyObject *__tmp1340 = PyTuple_GET_ITEM(cpy_r_r26, 1);
+        CPy_INCREF(__tmp1340);
+        PyObject *__tmp1341;
+        if (likely(PyDict_Check(__tmp1340)))
+            __tmp1341 = __tmp1340;
         else {
-            CPy_TypeError("dict", __tmp1357); 
-            __tmp1358 = NULL;
+            CPy_TypeError("dict", __tmp1340); 
+            __tmp1341 = NULL;
         }
-        cpy_r_r27.f1 = __tmp1358;
+        cpy_r_r27.f1 = __tmp1341;
     }
     CPy_DECREF(cpy_r_r26);
     if (unlikely(cpy_r_r27.f0 == NULL)) {
@@ -202808,10 +202421,10 @@ CPyL3: ;
     cpy_r_r11 = PyTuple_New(2);
     if (unlikely(cpy_r_r11 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1359 = cpy_r_r10.f0;
-    PyTuple_SET_ITEM(cpy_r_r11, 0, __tmp1359);
-    PyObject *__tmp1360 = cpy_r_r10.f1;
-    PyTuple_SET_ITEM(cpy_r_r11, 1, __tmp1360);
+    PyObject *__tmp1342 = cpy_r_r10.f0;
+    PyTuple_SET_ITEM(cpy_r_r11, 0, __tmp1342);
+    PyObject *__tmp1343 = cpy_r_r10.f1;
+    PyTuple_SET_ITEM(cpy_r_r11, 1, __tmp1343);
     cpy_r_r12 = CPy_ExceptionMatches(cpy_r_r11);
     CPy_DECREF(cpy_r_r11);
     if (!cpy_r_r12) goto CPyL13;
@@ -204107,48 +203720,48 @@ CPyL38: ;
     cpy_r_r48 = PyTuple_New(21);
     if (unlikely(cpy_r_r48 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1361 = cpy_r_r46.f0;
-    PyTuple_SET_ITEM(cpy_r_r48, 0, __tmp1361);
-    PyObject *__tmp1362 = cpy_r_r46.f1;
-    PyTuple_SET_ITEM(cpy_r_r48, 1, __tmp1362);
-    PyObject *__tmp1363 = cpy_r_r46.f2;
-    PyTuple_SET_ITEM(cpy_r_r48, 2, __tmp1363);
-    PyObject *__tmp1364 = cpy_r_r46.f3;
-    PyTuple_SET_ITEM(cpy_r_r48, 3, __tmp1364);
-    PyObject *__tmp1365 = cpy_r_r46.f4;
-    PyTuple_SET_ITEM(cpy_r_r48, 4, __tmp1365);
-    PyObject *__tmp1366 = cpy_r_r46.f5;
-    PyTuple_SET_ITEM(cpy_r_r48, 5, __tmp1366);
-    PyObject *__tmp1367 = cpy_r_r46.f6;
-    PyTuple_SET_ITEM(cpy_r_r48, 6, __tmp1367);
-    PyObject *__tmp1368 = cpy_r_r46.f7;
-    PyTuple_SET_ITEM(cpy_r_r48, 7, __tmp1368);
-    PyObject *__tmp1369 = cpy_r_r46.f8;
-    PyTuple_SET_ITEM(cpy_r_r48, 8, __tmp1369);
-    PyObject *__tmp1370 = cpy_r_r46.f9;
-    PyTuple_SET_ITEM(cpy_r_r48, 9, __tmp1370);
-    PyObject *__tmp1371 = cpy_r_r46.f10;
-    PyTuple_SET_ITEM(cpy_r_r48, 10, __tmp1371);
-    PyObject *__tmp1372 = cpy_r_r46.f11;
-    PyTuple_SET_ITEM(cpy_r_r48, 11, __tmp1372);
-    PyObject *__tmp1373 = cpy_r_r46.f12;
-    PyTuple_SET_ITEM(cpy_r_r48, 12, __tmp1373);
-    PyObject *__tmp1374 = cpy_r_r46.f13;
-    PyTuple_SET_ITEM(cpy_r_r48, 13, __tmp1374);
-    PyObject *__tmp1375 = cpy_r_r46.f14;
-    PyTuple_SET_ITEM(cpy_r_r48, 14, __tmp1375);
-    PyObject *__tmp1376 = cpy_r_r46.f15;
-    PyTuple_SET_ITEM(cpy_r_r48, 15, __tmp1376);
-    PyObject *__tmp1377 = cpy_r_r46.f16;
-    PyTuple_SET_ITEM(cpy_r_r48, 16, __tmp1377);
-    PyObject *__tmp1378 = cpy_r_r46.f17;
-    PyTuple_SET_ITEM(cpy_r_r48, 17, __tmp1378);
-    PyObject *__tmp1379 = cpy_r_r46.f18;
-    PyTuple_SET_ITEM(cpy_r_r48, 18, __tmp1379);
-    PyObject *__tmp1380 = cpy_r_r46.f19;
-    PyTuple_SET_ITEM(cpy_r_r48, 19, __tmp1380);
-    PyObject *__tmp1381 = cpy_r_r46.f20;
-    PyTuple_SET_ITEM(cpy_r_r48, 20, __tmp1381);
+    PyObject *__tmp1344 = cpy_r_r46.f0;
+    PyTuple_SET_ITEM(cpy_r_r48, 0, __tmp1344);
+    PyObject *__tmp1345 = cpy_r_r46.f1;
+    PyTuple_SET_ITEM(cpy_r_r48, 1, __tmp1345);
+    PyObject *__tmp1346 = cpy_r_r46.f2;
+    PyTuple_SET_ITEM(cpy_r_r48, 2, __tmp1346);
+    PyObject *__tmp1347 = cpy_r_r46.f3;
+    PyTuple_SET_ITEM(cpy_r_r48, 3, __tmp1347);
+    PyObject *__tmp1348 = cpy_r_r46.f4;
+    PyTuple_SET_ITEM(cpy_r_r48, 4, __tmp1348);
+    PyObject *__tmp1349 = cpy_r_r46.f5;
+    PyTuple_SET_ITEM(cpy_r_r48, 5, __tmp1349);
+    PyObject *__tmp1350 = cpy_r_r46.f6;
+    PyTuple_SET_ITEM(cpy_r_r48, 6, __tmp1350);
+    PyObject *__tmp1351 = cpy_r_r46.f7;
+    PyTuple_SET_ITEM(cpy_r_r48, 7, __tmp1351);
+    PyObject *__tmp1352 = cpy_r_r46.f8;
+    PyTuple_SET_ITEM(cpy_r_r48, 8, __tmp1352);
+    PyObject *__tmp1353 = cpy_r_r46.f9;
+    PyTuple_SET_ITEM(cpy_r_r48, 9, __tmp1353);
+    PyObject *__tmp1354 = cpy_r_r46.f10;
+    PyTuple_SET_ITEM(cpy_r_r48, 10, __tmp1354);
+    PyObject *__tmp1355 = cpy_r_r46.f11;
+    PyTuple_SET_ITEM(cpy_r_r48, 11, __tmp1355);
+    PyObject *__tmp1356 = cpy_r_r46.f12;
+    PyTuple_SET_ITEM(cpy_r_r48, 12, __tmp1356);
+    PyObject *__tmp1357 = cpy_r_r46.f13;
+    PyTuple_SET_ITEM(cpy_r_r48, 13, __tmp1357);
+    PyObject *__tmp1358 = cpy_r_r46.f14;
+    PyTuple_SET_ITEM(cpy_r_r48, 14, __tmp1358);
+    PyObject *__tmp1359 = cpy_r_r46.f15;
+    PyTuple_SET_ITEM(cpy_r_r48, 15, __tmp1359);
+    PyObject *__tmp1360 = cpy_r_r46.f16;
+    PyTuple_SET_ITEM(cpy_r_r48, 16, __tmp1360);
+    PyObject *__tmp1361 = cpy_r_r46.f17;
+    PyTuple_SET_ITEM(cpy_r_r48, 17, __tmp1361);
+    PyObject *__tmp1362 = cpy_r_r46.f18;
+    PyTuple_SET_ITEM(cpy_r_r48, 18, __tmp1362);
+    PyObject *__tmp1363 = cpy_r_r46.f19;
+    PyTuple_SET_ITEM(cpy_r_r48, 19, __tmp1363);
+    PyObject *__tmp1364 = cpy_r_r46.f20;
+    PyTuple_SET_ITEM(cpy_r_r48, 20, __tmp1364);
     cpy_r_r49 = PySet_New(cpy_r_r48);
     CPy_DECREF(cpy_r_r48);
     if (unlikely(cpy_r_r49 == NULL)) {
@@ -204212,10 +203825,10 @@ CPyL44: ;
     cpy_r_r66 = PyTuple_New(2);
     if (unlikely(cpy_r_r66 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1382 = cpy_r_r65.f0;
-    PyTuple_SET_ITEM(cpy_r_r66, 0, __tmp1382);
-    PyObject *__tmp1383 = cpy_r_r65.f1;
-    PyTuple_SET_ITEM(cpy_r_r66, 1, __tmp1383);
+    PyObject *__tmp1365 = cpy_r_r65.f0;
+    PyTuple_SET_ITEM(cpy_r_r66, 0, __tmp1365);
+    PyObject *__tmp1366 = cpy_r_r65.f1;
+    PyTuple_SET_ITEM(cpy_r_r66, 1, __tmp1366);
     cpy_r_r67 = PyList_Append(cpy_r_r34, cpy_r_r66);
     CPy_DECREF(cpy_r_r66);
     cpy_r_r68 = cpy_r_r67 >= 0;
@@ -204374,39 +203987,39 @@ CPyL69: ;
     cpy_r_r119 = cpy_r_r117 + cpy_r_r118;
     cpy_r_r120 = *(PyObject * *)cpy_r_r119;
     CPy_INCREF(cpy_r_r120);
-    PyObject *__tmp1384;
+    PyObject *__tmp1367;
     if (unlikely(!(PyTuple_Check(cpy_r_r120) && PyTuple_GET_SIZE(cpy_r_r120) == 2))) {
-        __tmp1384 = NULL;
-        goto __LL1385;
+        __tmp1367 = NULL;
+        goto __LL1368;
     }
-    __tmp1384 = PyTuple_GET_ITEM(cpy_r_r120, 0);
-    if (__tmp1384 == NULL) goto __LL1385;
+    __tmp1367 = PyTuple_GET_ITEM(cpy_r_r120, 0);
+    if (__tmp1367 == NULL) goto __LL1368;
     if (likely(PyDict_Check(PyTuple_GET_ITEM(cpy_r_r120, 1))))
-        __tmp1384 = PyTuple_GET_ITEM(cpy_r_r120, 1);
+        __tmp1367 = PyTuple_GET_ITEM(cpy_r_r120, 1);
     else {
-        __tmp1384 = NULL;
+        __tmp1367 = NULL;
     }
-    if (__tmp1384 == NULL) goto __LL1385;
-    __tmp1384 = cpy_r_r120;
-__LL1385: ;
-    if (unlikely(__tmp1384 == NULL)) {
+    if (__tmp1367 == NULL) goto __LL1368;
+    __tmp1367 = cpy_r_r120;
+__LL1368: ;
+    if (unlikely(__tmp1367 == NULL)) {
         CPy_TypeError("tuple[object, dict]", cpy_r_r120); cpy_r_r121 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1386 = PyTuple_GET_ITEM(cpy_r_r120, 0);
-        CPy_INCREF(__tmp1386);
-        PyObject *__tmp1387;
-        __tmp1387 = __tmp1386;
-        cpy_r_r121.f0 = __tmp1387;
-        PyObject *__tmp1388 = PyTuple_GET_ITEM(cpy_r_r120, 1);
-        CPy_INCREF(__tmp1388);
-        PyObject *__tmp1389;
-        if (likely(PyDict_Check(__tmp1388)))
-            __tmp1389 = __tmp1388;
+        PyObject *__tmp1369 = PyTuple_GET_ITEM(cpy_r_r120, 0);
+        CPy_INCREF(__tmp1369);
+        PyObject *__tmp1370;
+        __tmp1370 = __tmp1369;
+        cpy_r_r121.f0 = __tmp1370;
+        PyObject *__tmp1371 = PyTuple_GET_ITEM(cpy_r_r120, 1);
+        CPy_INCREF(__tmp1371);
+        PyObject *__tmp1372;
+        if (likely(PyDict_Check(__tmp1371)))
+            __tmp1372 = __tmp1371;
         else {
-            CPy_TypeError("dict", __tmp1388); 
-            __tmp1389 = NULL;
+            CPy_TypeError("dict", __tmp1371); 
+            __tmp1372 = NULL;
         }
-        cpy_r_r121.f1 = __tmp1389;
+        cpy_r_r121.f1 = __tmp1372;
     }
     CPy_DECREF(cpy_r_r120);
     if (unlikely(cpy_r_r121.f0 == NULL)) {
@@ -204557,14 +204170,14 @@ CPyL93: ;
     cpy_r_r156 = PyTuple_New(4);
     if (unlikely(cpy_r_r156 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1390 = cpy_r_r154.f0;
-    PyTuple_SET_ITEM(cpy_r_r156, 0, __tmp1390);
-    PyObject *__tmp1391 = cpy_r_r154.f1;
-    PyTuple_SET_ITEM(cpy_r_r156, 1, __tmp1391);
-    PyObject *__tmp1392 = cpy_r_r154.f2;
-    PyTuple_SET_ITEM(cpy_r_r156, 2, __tmp1392);
-    PyObject *__tmp1393 = cpy_r_r154.f3;
-    PyTuple_SET_ITEM(cpy_r_r156, 3, __tmp1393);
+    PyObject *__tmp1373 = cpy_r_r154.f0;
+    PyTuple_SET_ITEM(cpy_r_r156, 0, __tmp1373);
+    PyObject *__tmp1374 = cpy_r_r154.f1;
+    PyTuple_SET_ITEM(cpy_r_r156, 1, __tmp1374);
+    PyObject *__tmp1375 = cpy_r_r154.f2;
+    PyTuple_SET_ITEM(cpy_r_r156, 2, __tmp1375);
+    PyObject *__tmp1376 = cpy_r_r154.f3;
+    PyTuple_SET_ITEM(cpy_r_r156, 3, __tmp1376);
     cpy_r_r157 = PySet_New(cpy_r_r156);
     CPy_DECREF(cpy_r_r156);
     if (unlikely(cpy_r_r157 == NULL)) {
@@ -205711,16 +205324,16 @@ CPyL6: ;
     else {
         cpy_r_r16 = NULL;
     }
-    if (cpy_r_r16 != NULL) goto __LL1394;
+    if (cpy_r_r16 != NULL) goto __LL1377;
     if (cpy_r_r15 == Py_None)
         cpy_r_r16 = cpy_r_r15;
     else {
         cpy_r_r16 = NULL;
     }
-    if (cpy_r_r16 != NULL) goto __LL1394;
+    if (cpy_r_r16 != NULL) goto __LL1377;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_get_changed_contracts", 335, CPyStatic_project___main___globals, "str or None", cpy_r_r15);
     goto CPyL67;
-__LL1394: ;
+__LL1377: ;
     cpy_r_r17 = CPyDict_GetItem(cpy_r_r3, cpy_r_name);
     if (unlikely(cpy_r_r17 == NULL)) {
         CPy_AddTraceback("brownie/project/main.py", "_get_changed_contracts", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
@@ -207088,16 +206701,16 @@ CPyL31: ;
     else {
         cpy_r_r60 = NULL;
     }
-    if (cpy_r_r60 != NULL) goto __LL1395;
+    if (cpy_r_r60 != NULL) goto __LL1378;
     if (cpy_r_r59 == Py_None)
         cpy_r_r60 = cpy_r_r59;
     else {
         cpy_r_r60 = NULL;
     }
-    if (cpy_r_r60 != NULL) goto __LL1395;
+    if (cpy_r_r60 != NULL) goto __LL1378;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile_interfaces", 396, CPyStatic_project___main___globals, "str or None", cpy_r_r59);
     goto CPyL104;
-__LL1395: ;
+__LL1378: ;
     cpy_r_r61 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_path' */
     cpy_r_r62 = CPyObject_GetAttr(cpy_r_self, cpy_r_r61);
     if (unlikely(cpy_r_r62 == NULL)) {
@@ -207131,31 +206744,31 @@ __LL1395: ;
     else {
         cpy_r_r70 = NULL;
     }
-    if (cpy_r_r70 != NULL) goto __LL1396;
+    if (cpy_r_r70 != NULL) goto __LL1379;
     if (cpy_r_r69 == Py_None)
         cpy_r_r70 = cpy_r_r69;
     else {
         cpy_r_r70 = NULL;
     }
-    if (cpy_r_r70 != NULL) goto __LL1396;
+    if (cpy_r_r70 != NULL) goto __LL1379;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile_interfaces", 398, CPyStatic_project___main___globals, "list or None", cpy_r_r69);
     goto CPyL108;
-__LL1396: ;
+__LL1379: ;
     if (PyUnicode_Check(cpy_r_r66))
         cpy_r_r71 = cpy_r_r66;
     else {
         cpy_r_r71 = NULL;
     }
-    if (cpy_r_r71 != NULL) goto __LL1397;
+    if (cpy_r_r71 != NULL) goto __LL1380;
     if (cpy_r_r66 == Py_None)
         cpy_r_r71 = cpy_r_r66;
     else {
         cpy_r_r71 = NULL;
     }
-    if (cpy_r_r71 != NULL) goto __LL1397;
+    if (cpy_r_r71 != NULL) goto __LL1380;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_compile_interfaces", 394, CPyStatic_project___main___globals, "str or None", cpy_r_r66);
     goto CPyL109;
-__LL1397: ;
+__LL1380: ;
     cpy_r_r72 = 2;
     cpy_r_r73 = CPyDef_compiler___get_abi(cpy_r_r42, cpy_r_r60, cpy_r_r71, cpy_r_r70, cpy_r_r72);
     CPy_DECREF(cpy_r_r42);
@@ -207365,8 +206978,8 @@ CPyL67: ;
 CPyL68: ;
     CPy_Unreachable();
 CPyL69: ;
-    tuple_T3OOO __tmp1398 = { NULL, NULL, NULL };
-    cpy_r_r134 = __tmp1398;
+    tuple_T3OOO __tmp1381 = { NULL, NULL, NULL };
+    cpy_r_r134 = __tmp1381;
     cpy_r_r135 = cpy_r_r134;
     goto CPyL71;
 CPyL70: ;
@@ -208127,8 +207740,8 @@ CPyL30: ;
 CPyL31: ;
     CPy_Unreachable();
 CPyL32: ;
-    tuple_T3OOO __tmp1399 = { NULL, NULL, NULL };
-    cpy_r_r75 = __tmp1399;
+    tuple_T3OOO __tmp1382 = { NULL, NULL, NULL };
+    cpy_r_r75 = __tmp1382;
     cpy_r_r76 = cpy_r_r75;
     goto CPyL34;
 CPyL33: ;
@@ -208333,16 +207946,16 @@ CPyL71: ;
     else {
         cpy_r_r117 = NULL;
     }
-    if (cpy_r_r117 != NULL) goto __LL1400;
+    if (cpy_r_r117 != NULL) goto __LL1383;
     if (cpy_r_r38 == Py_None)
         cpy_r_r117 = cpy_r_r38;
     else {
         cpy_r_r117 = NULL;
     }
-    if (cpy_r_r117 != NULL) goto __LL1400;
+    if (cpy_r_r117 != NULL) goto __LL1383;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_load_dependency_artifacts", 422, CPyStatic_project___main___globals, "str or None", cpy_r_r38);
     goto CPyL113;
-__LL1400: ;
+__LL1383: ;
     cpy_r_r118 = CPyDef_build___Build____add_contract(cpy_r_r3, cpy_r_r116, cpy_r_r117);
     CPy_DECREF(cpy_r_r116);
     CPy_DECREF(cpy_r_r117);
@@ -208990,16 +208603,16 @@ CPyL4: ;
     else {
         cpy_r_r6 = NULL;
     }
-    if (cpy_r_r6 != NULL) goto __LL1401;
+    if (cpy_r_r6 != NULL) goto __LL1384;
     if (cpy_r_r5 == Py_None)
         cpy_r_r6 = cpy_r_r5;
     else {
         cpy_r_r6 = NULL;
     }
-    if (cpy_r_r6 != NULL) goto __LL1401;
+    if (cpy_r_r6 != NULL) goto __LL1384;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_load_deployments", 427, CPyStatic_project___main___globals, "str or None", cpy_r_r5);
     goto CPyL140;
-__LL1401: ;
+__LL1384: ;
     cpy_r_r7 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'live' */
     cpy_r_r8 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r9 = cpy_r_r6 == cpy_r_r8;
@@ -209087,16 +208700,16 @@ CPyL22: ;
     else {
         cpy_r_r28 = NULL;
     }
-    if (cpy_r_r28 != NULL) goto __LL1402;
+    if (cpy_r_r28 != NULL) goto __LL1385;
     if (cpy_r_r27 == Py_None)
         cpy_r_r28 = cpy_r_r27;
     else {
         cpy_r_r28 = NULL;
     }
-    if (cpy_r_r28 != NULL) goto __LL1402;
+    if (cpy_r_r28 != NULL) goto __LL1385;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_load_deployments", 429, CPyStatic_project___main___globals, "str or None", cpy_r_r27);
     goto CPyL140;
-__LL1402: ;
+__LL1385: ;
     cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'live' */
     cpy_r_r30 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r31 = cpy_r_r28 == cpy_r_r30;
@@ -209386,8 +208999,8 @@ CPyL67: ;
 CPyL68: ;
     CPy_Unreachable();
 CPyL69: ;
-    tuple_T3OOO __tmp1403 = { NULL, NULL, NULL };
-    cpy_r_r117 = __tmp1403;
+    tuple_T3OOO __tmp1386 = { NULL, NULL, NULL };
+    cpy_r_r117 = __tmp1386;
     cpy_r_r118 = cpy_r_r117;
     goto CPyL71;
 CPyL70: ;
@@ -210359,8 +209972,8 @@ CPyL23: ;
 CPyL24: ;
     CPy_Unreachable();
 CPyL25: ;
-    tuple_T3OOO __tmp1404 = { NULL, NULL, NULL };
-    cpy_r_r47 = __tmp1404;
+    tuple_T3OOO __tmp1387 = { NULL, NULL, NULL };
+    cpy_r_r47 = __tmp1387;
     cpy_r_r48 = cpy_r_r47;
     goto CPyL27;
 CPyL26: ;
@@ -210742,8 +210355,8 @@ CPyL19: ;
 CPyL20: ;
     CPy_Unreachable();
 CPyL21: ;
-    tuple_T3OOO __tmp1405 = { NULL, NULL, NULL };
-    cpy_r_r44 = __tmp1405;
+    tuple_T3OOO __tmp1388 = { NULL, NULL, NULL };
+    cpy_r_r44 = __tmp1388;
     cpy_r_r45 = cpy_r_r44;
     goto CPyL23;
 CPyL22: ;
@@ -211047,16 +210660,16 @@ CPyL3: ;
     else {
         cpy_r_r4 = NULL;
     }
-    if (cpy_r_r4 != NULL) goto __LL1406;
+    if (cpy_r_r4 != NULL) goto __LL1389;
     if (cpy_r_r3 == Py_None)
         cpy_r_r4 = cpy_r_r3;
     else {
         cpy_r_r4 = NULL;
     }
-    if (cpy_r_r4 != NULL) goto __LL1406;
+    if (cpy_r_r4 != NULL) goto __LL1389;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_remove_from_deployment_map", 477, CPyStatic_project___main___globals, "str or None", cpy_r_r3);
     goto CPyL73;
-__LL1406: ;
+__LL1389: ;
     cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'live' */
     cpy_r_r6 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r7 = cpy_r_r4 == cpy_r_r6;
@@ -211132,16 +210745,16 @@ CPyL21: ;
     else {
         cpy_r_r26 = NULL;
     }
-    if (cpy_r_r26 != NULL) goto __LL1407;
+    if (cpy_r_r26 != NULL) goto __LL1390;
     if (cpy_r_r25 == Py_None)
         cpy_r_r26 = cpy_r_r25;
     else {
         cpy_r_r26 = NULL;
     }
-    if (cpy_r_r26 != NULL) goto __LL1407;
+    if (cpy_r_r26 != NULL) goto __LL1390;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_remove_from_deployment_map", 479, CPyStatic_project___main___globals, "str or None", cpy_r_r25);
     goto CPyL73;
-__LL1407: ;
+__LL1390: ;
     cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'live' */
     cpy_r_r28 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r29 = cpy_r_r26 == cpy_r_r28;
@@ -211380,10 +210993,10 @@ CPyL63: ;
     cpy_r_r92 = PyTuple_New(2);
     if (unlikely(cpy_r_r92 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1408 = cpy_r_r91.f0;
-    PyTuple_SET_ITEM(cpy_r_r92, 0, __tmp1408);
-    PyObject *__tmp1409 = cpy_r_r91.f1;
-    PyTuple_SET_ITEM(cpy_r_r92, 1, __tmp1409);
+    PyObject *__tmp1391 = cpy_r_r91.f0;
+    PyTuple_SET_ITEM(cpy_r_r92, 0, __tmp1391);
+    PyObject *__tmp1392 = cpy_r_r91.f1;
+    PyTuple_SET_ITEM(cpy_r_r92, 1, __tmp1392);
     cpy_r_r93 = CPy_ExceptionMatches(cpy_r_r92);
     CPy_DecRef(cpy_r_r92);
     if (cpy_r_r93) {
@@ -211652,16 +211265,16 @@ CPyL3: ;
     else {
         cpy_r_r4 = NULL;
     }
-    if (cpy_r_r4 != NULL) goto __LL1410;
+    if (cpy_r_r4 != NULL) goto __LL1393;
     if (cpy_r_r3 == Py_None)
         cpy_r_r4 = cpy_r_r3;
     else {
         cpy_r_r4 = NULL;
     }
-    if (cpy_r_r4 != NULL) goto __LL1410;
+    if (cpy_r_r4 != NULL) goto __LL1393;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_add_to_deployment_map", 493, CPyStatic_project___main___globals, "str or None", cpy_r_r3);
     goto CPyL66;
-__LL1410: ;
+__LL1393: ;
     cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'live' */
     cpy_r_r6 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r7 = cpy_r_r4 == cpy_r_r6;
@@ -211737,16 +211350,16 @@ CPyL21: ;
     else {
         cpy_r_r26 = NULL;
     }
-    if (cpy_r_r26 != NULL) goto __LL1411;
+    if (cpy_r_r26 != NULL) goto __LL1394;
     if (cpy_r_r25 == Py_None)
         cpy_r_r26 = cpy_r_r25;
     else {
         cpy_r_r26 = NULL;
     }
-    if (cpy_r_r26 != NULL) goto __LL1411;
+    if (cpy_r_r26 != NULL) goto __LL1394;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_add_to_deployment_map", 496, CPyStatic_project___main___globals, "str or None", cpy_r_r25);
     goto CPyL66;
-__LL1411: ;
+__LL1394: ;
     cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'live' */
     cpy_r_r28 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r29 = cpy_r_r26 == cpy_r_r28;
@@ -211888,10 +211501,10 @@ CPyL47: ;
     cpy_r_r67 = PyTuple_New(2);
     if (unlikely(cpy_r_r67 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1412 = cpy_r_r66.f0;
-    PyTuple_SET_ITEM(cpy_r_r67, 0, __tmp1412);
-    PyObject *__tmp1413 = cpy_r_r66.f1;
-    PyTuple_SET_ITEM(cpy_r_r67, 1, __tmp1413);
+    PyObject *__tmp1395 = cpy_r_r66.f0;
+    PyTuple_SET_ITEM(cpy_r_r67, 0, __tmp1395);
+    PyObject *__tmp1396 = cpy_r_r66.f1;
+    PyTuple_SET_ITEM(cpy_r_r67, 1, __tmp1396);
     cpy_r_r68 = CPy_ExceptionMatches(cpy_r_r67);
     CPy_DecRef(cpy_r_r67);
     if (cpy_r_r68) {
@@ -214362,8 +213975,8 @@ CPyL30: ;
 CPyL31: ;
     CPy_Unreachable();
 CPyL32: ;
-    tuple_T3OOO __tmp1414 = { NULL, NULL, NULL };
-    cpy_r_r64 = __tmp1414;
+    tuple_T3OOO __tmp1397 = { NULL, NULL, NULL };
+    cpy_r_r64 = __tmp1397;
     cpy_r_r65 = cpy_r_r64;
     goto CPyL34;
 CPyL33: ;
@@ -214561,10 +214174,10 @@ CPyL68: ;
     cpy_r_r109 = PyTuple_New(2);
     if (unlikely(cpy_r_r109 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1415 = cpy_r_r108.f0;
-    PyTuple_SET_ITEM(cpy_r_r109, 0, __tmp1415);
-    PyObject *__tmp1416 = cpy_r_r108.f1;
-    PyTuple_SET_ITEM(cpy_r_r109, 1, __tmp1416);
+    PyObject *__tmp1398 = cpy_r_r108.f0;
+    PyTuple_SET_ITEM(cpy_r_r109, 0, __tmp1398);
+    PyObject *__tmp1399 = cpy_r_r108.f1;
+    PyTuple_SET_ITEM(cpy_r_r109, 1, __tmp1399);
     cpy_r_r110 = CPy_ExceptionMatches(cpy_r_r109);
     CPy_DecRef(cpy_r_r109);
     if (cpy_r_r110) {
@@ -215405,8 +215018,8 @@ CPyL35: ;
     cpy_r_r61 = NULL;
     cpy_r_r48 = cpy_r_r61;
 CPyL36: ;
-    tuple_T3OOO __tmp1417 = { NULL, NULL, NULL };
-    cpy_r_r62 = __tmp1417;
+    tuple_T3OOO __tmp1400 = { NULL, NULL, NULL };
+    cpy_r_r62 = __tmp1400;
     cpy_r_r63 = cpy_r_r62;
     goto CPyL38;
 CPyL37: ;
@@ -215800,8 +215413,8 @@ CPyL24: ;
     cpy_r_r40 = NULL;
     cpy_r_r27 = cpy_r_r40;
 CPyL25: ;
-    tuple_T3OOO __tmp1418 = { NULL, NULL, NULL };
-    cpy_r_r41 = __tmp1418;
+    tuple_T3OOO __tmp1401 = { NULL, NULL, NULL };
+    cpy_r_r41 = __tmp1401;
     cpy_r_r42 = cpy_r_r41;
     goto CPyL27;
 CPyL26: ;
@@ -217062,19 +216675,19 @@ PyObject *CPyPy_project___main___check_for_project(PyObject *self, PyObject *con
     PyObject *arg_path;
     if (obj_path == NULL) {
         arg_path = NULL;
-        goto __LL1419;
+        goto __LL1402;
     }
     arg_path = obj_path;
-    if (arg_path != NULL) goto __LL1419;
+    if (arg_path != NULL) goto __LL1402;
     if (PyUnicode_Check(obj_path))
         arg_path = obj_path;
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1419;
+    if (arg_path != NULL) goto __LL1402;
     CPy_TypeError("union[object, str]", obj_path); 
     goto fail;
-__LL1419: ;
+__LL1402: ;
     PyObject *retval = CPyDef_project___main___check_for_project(arg_path);
     return retval;
 fail: ;
@@ -217352,19 +216965,19 @@ PyObject *CPyPy_project___main___new(PyObject *self, PyObject *const *args, size
     PyObject *arg_project_path_str;
     if (obj_project_path_str == NULL) {
         arg_project_path_str = NULL;
-        goto __LL1420;
+        goto __LL1403;
     }
     arg_project_path_str = obj_project_path_str;
-    if (arg_project_path_str != NULL) goto __LL1420;
+    if (arg_project_path_str != NULL) goto __LL1403;
     if (PyUnicode_Check(obj_project_path_str))
         arg_project_path_str = obj_project_path_str;
     else {
         arg_project_path_str = NULL;
     }
-    if (arg_project_path_str != NULL) goto __LL1420;
+    if (arg_project_path_str != NULL) goto __LL1403;
     CPy_TypeError("union[object, str]", obj_project_path_str); 
     goto fail;
-__LL1420: ;
+__LL1403: ;
     char arg_ignore_subfolder;
     if (obj_ignore_subfolder == NULL) {
         arg_ignore_subfolder = 2;
@@ -217975,25 +217588,25 @@ PyObject *CPyPy_project___main___from_brownie_mix(PyObject *self, PyObject *cons
     PyObject *arg_project_path;
     if (obj_project_path == NULL) {
         arg_project_path = NULL;
-        goto __LL1421;
+        goto __LL1404;
     }
     arg_project_path = obj_project_path;
-    if (arg_project_path != NULL) goto __LL1421;
+    if (arg_project_path != NULL) goto __LL1404;
     if (PyUnicode_Check(obj_project_path))
         arg_project_path = obj_project_path;
     else {
         arg_project_path = NULL;
     }
-    if (arg_project_path != NULL) goto __LL1421;
+    if (arg_project_path != NULL) goto __LL1404;
     if (obj_project_path == Py_None)
         arg_project_path = obj_project_path;
     else {
         arg_project_path = NULL;
     }
-    if (arg_project_path != NULL) goto __LL1421;
+    if (arg_project_path != NULL) goto __LL1404;
     CPy_TypeError("union[object, str, None]", obj_project_path); 
     goto fail;
-__LL1421: ;
+__LL1404: ;
     char arg_ignore_subfolder;
     if (obj_ignore_subfolder == NULL) {
         arg_ignore_subfolder = 2;
@@ -218222,10 +217835,10 @@ CPyL18: ;
     cpy_r_r26 = PyTuple_New(2);
     if (unlikely(cpy_r_r26 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1422 = cpy_r_r25.f0;
-    PyTuple_SET_ITEM(cpy_r_r26, 0, __tmp1422);
-    PyObject *__tmp1423 = cpy_r_r25.f1;
-    PyTuple_SET_ITEM(cpy_r_r26, 1, __tmp1423);
+    PyObject *__tmp1405 = cpy_r_r25.f0;
+    PyTuple_SET_ITEM(cpy_r_r26, 0, __tmp1405);
+    PyObject *__tmp1406 = cpy_r_r25.f1;
+    PyTuple_SET_ITEM(cpy_r_r26, 1, __tmp1406);
     cpy_r_r27 = CPy_ExceptionMatches(cpy_r_r26);
     CPy_DecRef(cpy_r_r26);
     if (cpy_r_r27) {
@@ -218476,10 +218089,10 @@ CPyL62: ;
     cpy_r_r89 = PyTuple_New(2);
     if (unlikely(cpy_r_r89 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1424 = cpy_r_r88.f0;
-    PyTuple_SET_ITEM(cpy_r_r89, 0, __tmp1424);
-    PyObject *__tmp1425 = cpy_r_r88.f1;
-    PyTuple_SET_ITEM(cpy_r_r89, 1, __tmp1425);
+    PyObject *__tmp1407 = cpy_r_r88.f0;
+    PyTuple_SET_ITEM(cpy_r_r89, 0, __tmp1407);
+    PyObject *__tmp1408 = cpy_r_r88.f1;
+    PyTuple_SET_ITEM(cpy_r_r89, 1, __tmp1408);
     cpy_r_r90 = CPy_ExceptionMatches(cpy_r_r89);
     CPy_DecRef(cpy_r_r89);
     if (cpy_r_r90) {
@@ -218890,43 +218503,43 @@ PyObject *CPyPy_project___main___compile_source(PyObject *self, PyObject *const 
     PyObject *arg_solc_version;
     if (obj_solc_version == NULL) {
         arg_solc_version = NULL;
-        goto __LL1426;
+        goto __LL1409;
     }
     if (PyUnicode_Check(obj_solc_version))
         arg_solc_version = obj_solc_version;
     else {
         arg_solc_version = NULL;
     }
-    if (arg_solc_version != NULL) goto __LL1426;
+    if (arg_solc_version != NULL) goto __LL1409;
     if (obj_solc_version == Py_None)
         arg_solc_version = obj_solc_version;
     else {
         arg_solc_version = NULL;
     }
-    if (arg_solc_version != NULL) goto __LL1426;
+    if (arg_solc_version != NULL) goto __LL1409;
     CPy_TypeError("str or None", obj_solc_version); 
     goto fail;
-__LL1426: ;
+__LL1409: ;
     PyObject *arg_vyper_version;
     if (obj_vyper_version == NULL) {
         arg_vyper_version = NULL;
-        goto __LL1427;
+        goto __LL1410;
     }
     if (PyUnicode_Check(obj_vyper_version))
         arg_vyper_version = obj_vyper_version;
     else {
         arg_vyper_version = NULL;
     }
-    if (arg_vyper_version != NULL) goto __LL1427;
+    if (arg_vyper_version != NULL) goto __LL1410;
     if (obj_vyper_version == Py_None)
         arg_vyper_version = obj_vyper_version;
     else {
         arg_vyper_version = NULL;
     }
-    if (arg_vyper_version != NULL) goto __LL1427;
+    if (arg_vyper_version != NULL) goto __LL1410;
     CPy_TypeError("str or None", obj_vyper_version); 
     goto fail;
-__LL1427: ;
+__LL1410: ;
     char arg_optimize;
     if (obj_optimize == NULL) {
         arg_optimize = 2;
@@ -218937,43 +218550,43 @@ __LL1427: ;
     PyObject *arg_runs;
     if (obj_runs == NULL) {
         arg_runs = NULL;
-        goto __LL1428;
+        goto __LL1411;
     }
     if (PyLong_Check(obj_runs))
         arg_runs = obj_runs;
     else {
         arg_runs = NULL;
     }
-    if (arg_runs != NULL) goto __LL1428;
+    if (arg_runs != NULL) goto __LL1411;
     if (obj_runs == Py_None)
         arg_runs = obj_runs;
     else {
         arg_runs = NULL;
     }
-    if (arg_runs != NULL) goto __LL1428;
+    if (arg_runs != NULL) goto __LL1411;
     CPy_TypeError("int or None", obj_runs); 
     goto fail;
-__LL1428: ;
+__LL1411: ;
     PyObject *arg_evm_version;
     if (obj_evm_version == NULL) {
         arg_evm_version = NULL;
-        goto __LL1429;
+        goto __LL1412;
     }
     if (PyUnicode_Check(obj_evm_version))
         arg_evm_version = obj_evm_version;
     else {
         arg_evm_version = NULL;
     }
-    if (arg_evm_version != NULL) goto __LL1429;
+    if (arg_evm_version != NULL) goto __LL1412;
     if (obj_evm_version == Py_None)
         arg_evm_version = obj_evm_version;
     else {
         arg_evm_version = NULL;
     }
-    if (arg_evm_version != NULL) goto __LL1429;
+    if (arg_evm_version != NULL) goto __LL1412;
     CPy_TypeError("str or None", obj_evm_version); 
     goto fail;
-__LL1429: ;
+__LL1412: ;
     PyObject *retval = CPyDef_project___main___compile_source(arg_source, arg_solc_version, arg_vyper_version, arg_optimize, arg_runs, arg_evm_version);
     return retval;
 fail: ;
@@ -219521,16 +219134,16 @@ CPyL59: ;
     else {
         cpy_r_r107 = NULL;
     }
-    if (cpy_r_r107 != NULL) goto __LL1430;
+    if (cpy_r_r107 != NULL) goto __LL1413;
     if (cpy_r_r106 == Py_None)
         cpy_r_r107 = cpy_r_r106;
     else {
         cpy_r_r107 = NULL;
     }
-    if (cpy_r_r107 != NULL) goto __LL1430;
+    if (cpy_r_r107 != NULL) goto __LL1413;
     CPy_TypeErrorTraceback("brownie/project/main.py", "load", 842, CPyStatic_project___main___globals, "str or None", cpy_r_r106);
     goto CPyL139;
-__LL1430: ;
+__LL1413: ;
     cpy_r_name = cpy_r_r107;
 CPyL69: ;
     CPy_INCREF(cpy_r_name);
@@ -219986,45 +219599,45 @@ PyObject *CPyPy_project___main___load(PyObject *self, PyObject *const *args, siz
     PyObject *arg_project_path;
     if (obj_project_path == NULL) {
         arg_project_path = NULL;
-        goto __LL1431;
+        goto __LL1414;
     }
     arg_project_path = obj_project_path;
-    if (arg_project_path != NULL) goto __LL1431;
+    if (arg_project_path != NULL) goto __LL1414;
     if (PyUnicode_Check(obj_project_path))
         arg_project_path = obj_project_path;
     else {
         arg_project_path = NULL;
     }
-    if (arg_project_path != NULL) goto __LL1431;
+    if (arg_project_path != NULL) goto __LL1414;
     if (obj_project_path == Py_None)
         arg_project_path = obj_project_path;
     else {
         arg_project_path = NULL;
     }
-    if (arg_project_path != NULL) goto __LL1431;
+    if (arg_project_path != NULL) goto __LL1414;
     CPy_TypeError("union[object, str, None]", obj_project_path); 
     goto fail;
-__LL1431: ;
+__LL1414: ;
     PyObject *arg_name;
     if (obj_name == NULL) {
         arg_name = NULL;
-        goto __LL1432;
+        goto __LL1415;
     }
     if (PyUnicode_Check(obj_name))
         arg_name = obj_name;
     else {
         arg_name = NULL;
     }
-    if (arg_name != NULL) goto __LL1432;
+    if (arg_name != NULL) goto __LL1415;
     if (obj_name == Py_None)
         arg_name = obj_name;
     else {
         arg_name = NULL;
     }
-    if (arg_name != NULL) goto __LL1432;
+    if (arg_name != NULL) goto __LL1415;
     CPy_TypeError("str or None", obj_name); 
     goto fail;
-__LL1432: ;
+__LL1415: ;
     char arg_raise_if_loaded;
     if (obj_raise_if_loaded == NULL) {
         arg_raise_if_loaded = 2;
@@ -220266,16 +219879,16 @@ PyObject *CPyDef_project___main____maybe_retrieve_github_auth(void) {
     else {
         cpy_r_r7 = NULL;
     }
-    if (cpy_r_r7 != NULL) goto __LL1433;
+    if (cpy_r_r7 != NULL) goto __LL1416;
     if (cpy_r_r6 == Py_None)
         cpy_r_r7 = cpy_r_r6;
     else {
         cpy_r_r7 = NULL;
     }
-    if (cpy_r_r7 != NULL) goto __LL1433;
+    if (cpy_r_r7 != NULL) goto __LL1416;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_maybe_retrieve_github_auth", 891, CPyStatic_project___main___globals, "str or None", cpy_r_r6);
     goto CPyL17;
-__LL1433: ;
+__LL1416: ;
     CPy_INCREF(cpy_r_r7);
     cpy_r_r8 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r9 = cpy_r_r7 != cpy_r_r8;
@@ -221289,10 +220902,10 @@ CPyL96: ;
     cpy_r_r179 = PyTuple_New(2);
     if (unlikely(cpy_r_r179 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1434 = cpy_r_r176.f0;
-    PyTuple_SET_ITEM(cpy_r_r179, 0, __tmp1434);
-    PyObject *__tmp1435 = cpy_r_r176.f1;
-    PyTuple_SET_ITEM(cpy_r_r179, 1, __tmp1435);
+    PyObject *__tmp1417 = cpy_r_r176.f0;
+    PyTuple_SET_ITEM(cpy_r_r179, 0, __tmp1417);
+    PyObject *__tmp1418 = cpy_r_r176.f1;
+    PyTuple_SET_ITEM(cpy_r_r179, 1, __tmp1418);
     PyObject *cpy_r_r180[2] = {cpy_r_r173, cpy_r_r179};
     cpy_r_r181 = (PyObject **)&cpy_r_r180;
     cpy_r_r182 = PyObject_Vectorcall(cpy_r_r177, cpy_r_r181, 2, 0);
@@ -221622,8 +221235,8 @@ CPyL141: ;
 CPyL142: ;
     CPy_Unreachable();
 CPyL143: ;
-    tuple_T3OOO __tmp1436 = { NULL, NULL, NULL };
-    cpy_r_r278 = __tmp1436;
+    tuple_T3OOO __tmp1419 = { NULL, NULL, NULL };
+    cpy_r_r278 = __tmp1419;
     cpy_r_r279 = cpy_r_r278;
     goto CPyL145;
 CPyL144: ;
@@ -223230,8 +222843,8 @@ CPyL17: ;
 CPyL18: ;
     CPy_Unreachable();
 CPyL19: ;
-    tuple_T3OOO __tmp1437 = { NULL, NULL, NULL };
-    cpy_r_r41 = __tmp1437;
+    tuple_T3OOO __tmp1420 = { NULL, NULL, NULL };
+    cpy_r_r41 = __tmp1420;
     cpy_r_r42 = cpy_r_r41;
     goto CPyL21;
 CPyL20: ;
@@ -223403,8 +223016,8 @@ CPyL48: ;
 CPyL49: ;
     CPy_Unreachable();
 CPyL50: ;
-    tuple_T3OOO __tmp1438 = { NULL, NULL, NULL };
-    cpy_r_r90 = __tmp1438;
+    tuple_T3OOO __tmp1421 = { NULL, NULL, NULL };
+    cpy_r_r90 = __tmp1421;
     cpy_r_r91 = cpy_r_r90;
     goto CPyL52;
 CPyL51: ;
@@ -223699,12 +223312,12 @@ CPyL13: ;
     cpy_r_r26 = PyTuple_New(3);
     if (unlikely(cpy_r_r26 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1439 = cpy_r_r24.f0;
-    PyTuple_SET_ITEM(cpy_r_r26, 0, __tmp1439);
-    PyObject *__tmp1440 = cpy_r_r24.f1;
-    PyTuple_SET_ITEM(cpy_r_r26, 1, __tmp1440);
-    PyObject *__tmp1441 = cpy_r_r24.f2;
-    PyTuple_SET_ITEM(cpy_r_r26, 2, __tmp1441);
+    PyObject *__tmp1422 = cpy_r_r24.f0;
+    PyTuple_SET_ITEM(cpy_r_r26, 0, __tmp1422);
+    PyObject *__tmp1423 = cpy_r_r24.f1;
+    PyTuple_SET_ITEM(cpy_r_r26, 1, __tmp1423);
+    PyObject *__tmp1424 = cpy_r_r24.f2;
+    PyTuple_SET_ITEM(cpy_r_r26, 2, __tmp1424);
     cpy_r_r27 = PyObject_GetIter(cpy_r_r26);
     CPy_DECREF(cpy_r_r26);
     if (unlikely(cpy_r_r27 == NULL)) {
@@ -224206,16 +223819,16 @@ char CPyDef_project___main____solidity_compiler_equal(PyObject *cpy_r_config, Py
     else {
         cpy_r_r2 = NULL;
     }
-    if (cpy_r_r2 != NULL) goto __LL1442;
+    if (cpy_r_r2 != NULL) goto __LL1425;
     if (cpy_r_r1 == Py_None)
         cpy_r_r2 = cpy_r_r1;
     else {
         cpy_r_r2 = NULL;
     }
-    if (cpy_r_r2 != NULL) goto __LL1442;
+    if (cpy_r_r2 != NULL) goto __LL1425;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_solidity_compiler_equal", 1046, CPyStatic_project___main___globals, "str or None", cpy_r_r1);
     goto CPyL21;
-__LL1442: ;
+__LL1425: ;
     cpy_r_r3 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r4 = cpy_r_r2 == cpy_r_r3;
     CPy_DECREF(cpy_r_r2);
@@ -224382,16 +223995,16 @@ char CPyDef_project___main____vyper_compiler_equal(PyObject *cpy_r_config, PyObj
     else {
         cpy_r_r2 = NULL;
     }
-    if (cpy_r_r2 != NULL) goto __LL1443;
+    if (cpy_r_r2 != NULL) goto __LL1426;
     if (cpy_r_r1 == Py_None)
         cpy_r_r2 = cpy_r_r1;
     else {
         cpy_r_r2 = NULL;
     }
-    if (cpy_r_r2 != NULL) goto __LL1443;
+    if (cpy_r_r2 != NULL) goto __LL1426;
     CPy_TypeErrorTraceback("brownie/project/main.py", "_vyper_compiler_equal", 1053, CPyStatic_project___main___globals, "str or None", cpy_r_r1);
     goto CPyL10;
-__LL1443: ;
+__LL1426: ;
     cpy_r_r3 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r4 = cpy_r_r2 == cpy_r_r3;
     CPy_DECREF(cpy_r_r2);
@@ -224606,10 +224219,10 @@ PyObject *CPyDef_project___main____load_sources(PyObject *cpy_r_project_path, Py
     cpy_r_r5 = PyTuple_New(2);
     if (unlikely(cpy_r_r5 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1444 = cpy_r_r4.f0;
-    PyTuple_SET_ITEM(cpy_r_r5, 0, __tmp1444);
-    PyObject *__tmp1445 = cpy_r_r4.f1;
-    PyTuple_SET_ITEM(cpy_r_r5, 1, __tmp1445);
+    PyObject *__tmp1427 = cpy_r_r4.f0;
+    PyTuple_SET_ITEM(cpy_r_r5, 0, __tmp1427);
+    PyObject *__tmp1428 = cpy_r_r4.f1;
+    PyTuple_SET_ITEM(cpy_r_r5, 1, __tmp1428);
     cpy_r_suffixes = cpy_r_r5;
     if (!cpy_r_allow_json) goto CPyL4;
     cpy_r_r6 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.json' */
@@ -224618,8 +224231,8 @@ PyObject *CPyDef_project___main____load_sources(PyObject *cpy_r_project_path, Py
     cpy_r_r8 = PyTuple_New(1);
     if (unlikely(cpy_r_r8 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1446 = cpy_r_r7.f0;
-    PyTuple_SET_ITEM(cpy_r_r8, 0, __tmp1446);
+    PyObject *__tmp1429 = cpy_r_r7.f0;
+    PyTuple_SET_ITEM(cpy_r_r8, 0, __tmp1429);
     cpy_r_r9 = PySequence_Concat(cpy_r_suffixes, cpy_r_r8);
     CPy_DECREF(cpy_r_suffixes);
     CPy_DECREF(cpy_r_r8);
@@ -224908,8 +224521,8 @@ CPyL47: ;
 CPyL48: ;
     CPy_Unreachable();
 CPyL49: ;
-    tuple_T3OOO __tmp1447 = { NULL, NULL, NULL };
-    cpy_r_r96 = __tmp1447;
+    tuple_T3OOO __tmp1430 = { NULL, NULL, NULL };
+    cpy_r_r96 = __tmp1430;
     cpy_r_r97 = cpy_r_r96;
     goto CPyL51;
 CPyL50: ;
@@ -225844,8 +225457,8 @@ CPyL59: ;
 CPyL60: ;
     CPy_Unreachable();
 CPyL61: ;
-    tuple_T3OOO __tmp1448 = { NULL, NULL, NULL };
-    cpy_r_r126 = __tmp1448;
+    tuple_T3OOO __tmp1431 = { NULL, NULL, NULL };
+    cpy_r_r126 = __tmp1431;
     cpy_r_r127 = cpy_r_r126;
     goto CPyL63;
 CPyL62: ;
@@ -226302,16 +225915,16 @@ CPyL5: ;
     cpy_r_r48 = PyTuple_New(5);
     if (unlikely(cpy_r_r48 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1449 = cpy_r_r46.f0;
-    PyTuple_SET_ITEM(cpy_r_r48, 0, __tmp1449);
-    PyObject *__tmp1450 = cpy_r_r46.f1;
-    PyTuple_SET_ITEM(cpy_r_r48, 1, __tmp1450);
-    PyObject *__tmp1451 = cpy_r_r46.f2;
-    PyTuple_SET_ITEM(cpy_r_r48, 2, __tmp1451);
-    PyObject *__tmp1452 = cpy_r_r46.f3;
-    PyTuple_SET_ITEM(cpy_r_r48, 3, __tmp1452);
-    PyObject *__tmp1453 = cpy_r_r46.f4;
-    PyTuple_SET_ITEM(cpy_r_r48, 4, __tmp1453);
+    PyObject *__tmp1432 = cpy_r_r46.f0;
+    PyTuple_SET_ITEM(cpy_r_r48, 0, __tmp1432);
+    PyObject *__tmp1433 = cpy_r_r46.f1;
+    PyTuple_SET_ITEM(cpy_r_r48, 1, __tmp1433);
+    PyObject *__tmp1434 = cpy_r_r46.f2;
+    PyTuple_SET_ITEM(cpy_r_r48, 2, __tmp1434);
+    PyObject *__tmp1435 = cpy_r_r46.f3;
+    PyTuple_SET_ITEM(cpy_r_r48, 3, __tmp1435);
+    PyObject *__tmp1436 = cpy_r_r46.f4;
+    PyTuple_SET_ITEM(cpy_r_r48, 4, __tmp1436);
     cpy_r_r49 = PyUnicode_Join(cpy_r_r47, cpy_r_r48);
     CPy_DECREF(cpy_r_r48);
     if (unlikely(cpy_r_r49 == NULL)) {
@@ -227296,12 +226909,12 @@ CPyL3: ;
     cpy_r_r129 = PyTuple_New(3);
     if (unlikely(cpy_r_r129 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1454 = cpy_r_r126.f0;
-    PyTuple_SET_ITEM(cpy_r_r129, 0, __tmp1454);
-    PyObject *__tmp1455 = cpy_r_r126.f1;
-    PyTuple_SET_ITEM(cpy_r_r129, 1, __tmp1455);
-    PyObject *__tmp1456 = cpy_r_r126.f2;
-    PyTuple_SET_ITEM(cpy_r_r129, 2, __tmp1456);
+    PyObject *__tmp1437 = cpy_r_r126.f0;
+    PyTuple_SET_ITEM(cpy_r_r129, 0, __tmp1437);
+    PyObject *__tmp1438 = cpy_r_r126.f1;
+    PyTuple_SET_ITEM(cpy_r_r129, 1, __tmp1438);
+    PyObject *__tmp1439 = cpy_r_r126.f2;
+    PyTuple_SET_ITEM(cpy_r_r129, 2, __tmp1439);
     cpy_r_r130 = CPyDict_SetItem(cpy_r_r127, cpy_r_r128, cpy_r_r129);
     CPy_DECREF(cpy_r_r129);
     cpy_r_r131 = cpy_r_r130 >= 0;
@@ -227415,10 +227028,10 @@ CPyL3: ;
     cpy_r_r175 = PyTuple_New(2);
     if (unlikely(cpy_r_r175 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1457 = cpy_r_r174.f0;
-    PyTuple_SET_ITEM(cpy_r_r175, 0, __tmp1457);
-    PyObject *__tmp1458 = cpy_r_r174.f1;
-    PyTuple_SET_ITEM(cpy_r_r175, 1, __tmp1458);
+    PyObject *__tmp1440 = cpy_r_r174.f0;
+    PyTuple_SET_ITEM(cpy_r_r175, 0, __tmp1440);
+    PyObject *__tmp1441 = cpy_r_r174.f1;
+    PyTuple_SET_ITEM(cpy_r_r175, 1, __tmp1441);
     cpy_r_r176 = PyObject_GetItem(cpy_r_r165, cpy_r_r175);
     CPy_DECREF(cpy_r_r175);
     if (unlikely(cpy_r_r176 == NULL)) {
@@ -227454,10 +227067,10 @@ CPyL3: ;
     cpy_r_r189 = PyTuple_New(2);
     if (unlikely(cpy_r_r189 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1459 = cpy_r_r188.f0;
-    PyTuple_SET_ITEM(cpy_r_r189, 0, __tmp1459);
-    PyObject *__tmp1460 = cpy_r_r188.f1;
-    PyTuple_SET_ITEM(cpy_r_r189, 1, __tmp1460);
+    PyObject *__tmp1442 = cpy_r_r188.f0;
+    PyTuple_SET_ITEM(cpy_r_r189, 0, __tmp1442);
+    PyObject *__tmp1443 = cpy_r_r188.f1;
+    PyTuple_SET_ITEM(cpy_r_r189, 1, __tmp1443);
     cpy_r_r190 = PyObject_GetItem(cpy_r_r181, cpy_r_r189);
     CPy_DECREF(cpy_r_r189);
     if (unlikely(cpy_r_r190 == NULL)) {
@@ -229011,16 +228624,16 @@ CPyL59: ;
     else {
         cpy_r_r87 = NULL;
     }
-    if (cpy_r_r87 != NULL) goto __LL1461;
+    if (cpy_r_r87 != NULL) goto __LL1444;
     if (cpy_r_r86 == Py_None)
         cpy_r_r87 = cpy_r_r86;
     else {
         cpy_r_r87 = NULL;
     }
-    if (cpy_r_r87 != NULL) goto __LL1461;
+    if (cpy_r_r87 != NULL) goto __LL1444;
     CPy_TypeErrorTraceback("brownie/project/scripts.py", "run", 89, CPyStatic_scripts___globals, "str or None", cpy_r_r86);
     goto CPyL207;
-__LL1461: ;
+__LL1444: ;
     cpy_r_r88 = CPyStatic__c_constants___Path;
     if (unlikely(cpy_r_r88 == NULL)) {
         goto CPyL211;
@@ -229281,16 +228894,16 @@ CPyL104: ;
     else {
         cpy_r_r145 = NULL;
     }
-    if (cpy_r_r145 != NULL) goto __LL1462;
+    if (cpy_r_r145 != NULL) goto __LL1445;
     if (cpy_r_r144 == Py_None)
         cpy_r_r145 = cpy_r_r144;
     else {
         cpy_r_r145 = NULL;
     }
-    if (cpy_r_r145 != NULL) goto __LL1462;
+    if (cpy_r_r145 != NULL) goto __LL1445;
     CPy_TypeErrorTraceback("brownie/project/scripts.py", "run", 111, CPyStatic_scripts___globals, "str or None", cpy_r_r144);
     goto CPyL238;
-__LL1462: ;
+__LL1445: ;
     cpy_r_r146 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r147 = cpy_r_r145 != cpy_r_r146;
     if (!cpy_r_r147) goto CPyL239;
@@ -229653,14 +229266,14 @@ CPyL159: ;
     cpy_r_r238 = PyTuple_New(2);
     if (unlikely(cpy_r_r238 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1463 = cpy_r_r237.f0;
-    PyTuple_SET_ITEM(cpy_r_r238, 0, __tmp1463);
-    PyObject *__tmp1464 = cpy_r_r237.f1;
-    PyTuple_SET_ITEM(cpy_r_r238, 1, __tmp1464);
+    PyObject *__tmp1446 = cpy_r_r237.f0;
+    PyTuple_SET_ITEM(cpy_r_r238, 0, __tmp1446);
+    PyObject *__tmp1447 = cpy_r_r237.f1;
+    PyTuple_SET_ITEM(cpy_r_r238, 1, __tmp1447);
     cpy_r_r130 = cpy_r_r238;
 CPyL166: ;
-    tuple_T3OOO __tmp1465 = { NULL, NULL, NULL };
-    cpy_r_r239 = __tmp1465;
+    tuple_T3OOO __tmp1448 = { NULL, NULL, NULL };
+    cpy_r_r239 = __tmp1448;
     cpy_r_r240 = cpy_r_r239;
     goto CPyL168;
 CPyL167: ;
@@ -230345,59 +229958,59 @@ PyObject *CPyPy_scripts___run(PyObject *self, PyObject *const *args, size_t narg
     PyObject *arg_args;
     if (obj_args == NULL) {
         arg_args = NULL;
-        goto __LL1466;
+        goto __LL1449;
     }
     arg_args = obj_args;
-    if (arg_args != NULL) goto __LL1466;
+    if (arg_args != NULL) goto __LL1449;
     if (obj_args == Py_None)
         arg_args = obj_args;
     else {
         arg_args = NULL;
     }
-    if (arg_args != NULL) goto __LL1466;
+    if (arg_args != NULL) goto __LL1449;
     CPy_TypeError("object or None", obj_args); 
     goto fail;
-__LL1466: ;
+__LL1449: ;
     PyObject *arg_kwargs;
     if (obj_kwargs == NULL) {
         arg_kwargs = NULL;
-        goto __LL1467;
+        goto __LL1450;
     }
     if (PyDict_Check(obj_kwargs))
         arg_kwargs = obj_kwargs;
     else {
         arg_kwargs = NULL;
     }
-    if (arg_kwargs != NULL) goto __LL1467;
+    if (arg_kwargs != NULL) goto __LL1450;
     if (obj_kwargs == Py_None)
         arg_kwargs = obj_kwargs;
     else {
         arg_kwargs = NULL;
     }
-    if (arg_kwargs != NULL) goto __LL1467;
+    if (arg_kwargs != NULL) goto __LL1450;
     CPy_TypeError("dict or None", obj_kwargs); 
     goto fail;
-__LL1467: ;
+__LL1450: ;
     PyObject *arg_project;
     if (obj_project == NULL) {
         arg_project = NULL;
-        goto __LL1468;
+        goto __LL1451;
     }
     if (Py_TYPE(obj_project) == CPyType_project___main___Project)
         arg_project = obj_project;
     else {
         arg_project = NULL;
     }
-    if (arg_project != NULL) goto __LL1468;
+    if (arg_project != NULL) goto __LL1451;
     if (obj_project == Py_None)
         arg_project = obj_project;
     else {
         arg_project = NULL;
     }
-    if (arg_project != NULL) goto __LL1468;
+    if (arg_project != NULL) goto __LL1451;
     CPy_TypeError("brownie.project.main.Project or None", obj_project); 
     goto fail;
-__LL1468: ;
+__LL1451: ;
     char arg__include_frame;
     if (obj__include_frame == NULL) {
         arg__include_frame = 2;
@@ -230747,8 +230360,8 @@ CPyL22: ;
     cpy_r_r62 = PyTuple_New(1);
     if (unlikely(cpy_r_r62 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1469 = cpy_r_r61.f0;
-    PyTuple_SET_ITEM(cpy_r_r62, 0, __tmp1469);
+    PyObject *__tmp1452 = cpy_r_r61.f0;
+    PyTuple_SET_ITEM(cpy_r_r62, 0, __tmp1452);
     cpy_r_r63 = PyObject_RichCompare(cpy_r_r60, cpy_r_r62, 2);
     CPy_DECREF(cpy_r_r60);
     CPy_DECREF(cpy_r_r62);
@@ -231044,8 +230657,8 @@ CPyL72: ;
     }
     CPy_Unreachable();
 CPyL77: ;
-    tuple_T2OO __tmp1470 = { NULL, NULL };
-    cpy_r_r151 = __tmp1470;
+    tuple_T2OO __tmp1453 = { NULL, NULL };
+    cpy_r_r151 = __tmp1453;
     return cpy_r_r151;
 CPyL78: ;
     CPy_DecRef(cpy_r_r4);
@@ -231188,10 +230801,10 @@ PyObject *CPyPy_scripts____get_path(PyObject *self, PyObject *const *args, size_
     PyObject *retbox = PyTuple_New(2);
     if (unlikely(retbox == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1471 = retval.f0;
-    PyTuple_SET_ITEM(retbox, 0, __tmp1471);
-    PyObject *__tmp1472 = retval.f1;
-    PyTuple_SET_ITEM(retbox, 1, __tmp1472);
+    PyObject *__tmp1454 = retval.f0;
+    PyTuple_SET_ITEM(retbox, 0, __tmp1454);
+    PyObject *__tmp1455 = retval.f1;
+    PyTuple_SET_ITEM(retbox, 1, __tmp1455);
     return retbox;
 fail: ;
     CPy_AddTraceback("brownie/project/scripts.py", "_get_path", DIFFCHECK_PLACEHOLDER, CPyStatic_scripts___globals);
@@ -231833,8 +231446,8 @@ CPyL23: ;
 CPyL24: ;
     CPy_Unreachable();
 CPyL25: ;
-    tuple_T3OOO __tmp1473 = { NULL, NULL, NULL };
-    cpy_r_r44 = __tmp1473;
+    tuple_T3OOO __tmp1456 = { NULL, NULL, NULL };
+    cpy_r_r44 = __tmp1456;
     cpy_r_r45 = cpy_r_r44;
     goto CPyL27;
 CPyL26: ;
@@ -232023,16 +231636,16 @@ CPyL61: ;
     else {
         cpy_r_r87 = NULL;
     }
-    if (cpy_r_r87 != NULL) goto __LL1474;
+    if (cpy_r_r87 != NULL) goto __LL1457;
     if (cpy_r_r86 == Py_None)
         cpy_r_r87 = cpy_r_r86;
     else {
         cpy_r_r87 = NULL;
     }
-    if (cpy_r_r87 != NULL) goto __LL1474;
+    if (cpy_r_r87 != NULL) goto __LL1457;
     CPy_TypeErrorTraceback("brownie/project/scripts.py", "_get_ast_hash", 199, CPyStatic_scripts___globals, "str or None", cpy_r_r86);
     goto CPyL183;
-__LL1474: ;
+__LL1457: ;
     if (likely(cpy_r_r87 != Py_None))
         cpy_r_r88 = cpy_r_r87;
     else {
@@ -232346,8 +231959,8 @@ CPyL115: ;
 CPyL116: ;
     CPy_Unreachable();
 CPyL117: ;
-    tuple_T3OOO __tmp1475 = { NULL, NULL, NULL };
-    cpy_r_r167 = __tmp1475;
+    tuple_T3OOO __tmp1458 = { NULL, NULL, NULL };
+    cpy_r_r167 = __tmp1458;
     cpy_r_r168 = cpy_r_r167;
     goto CPyL119;
 CPyL118: ;
@@ -232863,12 +232476,12 @@ PyObject *CPyPy_scripts____get_ast_hash(PyObject *self, PyObject *const *args, s
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1476;
+    if (arg_path != NULL) goto __LL1459;
     arg_path = obj_path;
-    if (arg_path != NULL) goto __LL1476;
+    if (arg_path != NULL) goto __LL1459;
     CPy_TypeError("union[str, object]", obj_path); 
     goto fail;
-__LL1476: ;
+__LL1459: ;
     PyObject *retval = CPyDef_scripts____get_ast_hash(arg_path);
     return retval;
 fail: ;
@@ -234165,10 +233778,10 @@ CPyL21: ;
     cpy_r_r41 = PyTuple_New(2);
     if (unlikely(cpy_r_r41 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1477 = cpy_r_r39.f0;
-    PyTuple_SET_ITEM(cpy_r_r41, 0, __tmp1477);
-    PyObject *__tmp1478 = cpy_r_r39.f1;
-    PyTuple_SET_ITEM(cpy_r_r41, 1, __tmp1478);
+    PyObject *__tmp1460 = cpy_r_r39.f0;
+    PyTuple_SET_ITEM(cpy_r_r41, 0, __tmp1460);
+    PyObject *__tmp1461 = cpy_r_r39.f1;
+    PyTuple_SET_ITEM(cpy_r_r41, 1, __tmp1461);
     cpy_r_r42 = (CPyPtr)&((PyListObject *)cpy_r_r40)->ob_item;
     cpy_r_r43 = *(CPyPtr *)cpy_r_r42;
     *(PyObject * *)cpy_r_r43 = cpy_r_r41;
@@ -234195,48 +233808,48 @@ CPyL29: ;
     cpy_r_r52 = cpy_r_r50 + cpy_r_r51;
     cpy_r_r53 = *(PyObject * *)cpy_r_r52;
     CPy_INCREF(cpy_r_r53);
-    PyObject *__tmp1479;
+    PyObject *__tmp1462;
     if (unlikely(!(PyTuple_Check(cpy_r_r53) && PyTuple_GET_SIZE(cpy_r_r53) == 2))) {
-        __tmp1479 = NULL;
-        goto __LL1480;
+        __tmp1462 = NULL;
+        goto __LL1463;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r53, 0))))
-        __tmp1479 = PyTuple_GET_ITEM(cpy_r_r53, 0);
+        __tmp1462 = PyTuple_GET_ITEM(cpy_r_r53, 0);
     else {
-        __tmp1479 = NULL;
+        __tmp1462 = NULL;
     }
-    if (__tmp1479 == NULL) goto __LL1480;
+    if (__tmp1462 == NULL) goto __LL1463;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r53, 1))))
-        __tmp1479 = PyTuple_GET_ITEM(cpy_r_r53, 1);
+        __tmp1462 = PyTuple_GET_ITEM(cpy_r_r53, 1);
     else {
-        __tmp1479 = NULL;
+        __tmp1462 = NULL;
     }
-    if (__tmp1479 == NULL) goto __LL1480;
-    __tmp1479 = cpy_r_r53;
-__LL1480: ;
-    if (unlikely(__tmp1479 == NULL)) {
+    if (__tmp1462 == NULL) goto __LL1463;
+    __tmp1462 = cpy_r_r53;
+__LL1463: ;
+    if (unlikely(__tmp1462 == NULL)) {
         CPy_TypeError("tuple[str, str]", cpy_r_r53); cpy_r_r54 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1481 = PyTuple_GET_ITEM(cpy_r_r53, 0);
-        CPy_INCREF(__tmp1481);
-        PyObject *__tmp1482;
-        if (likely(PyUnicode_Check(__tmp1481)))
-            __tmp1482 = __tmp1481;
+        PyObject *__tmp1464 = PyTuple_GET_ITEM(cpy_r_r53, 0);
+        CPy_INCREF(__tmp1464);
+        PyObject *__tmp1465;
+        if (likely(PyUnicode_Check(__tmp1464)))
+            __tmp1465 = __tmp1464;
         else {
-            CPy_TypeError("str", __tmp1481); 
-            __tmp1482 = NULL;
+            CPy_TypeError("str", __tmp1464); 
+            __tmp1465 = NULL;
         }
-        cpy_r_r54.f0 = __tmp1482;
-        PyObject *__tmp1483 = PyTuple_GET_ITEM(cpy_r_r53, 1);
-        CPy_INCREF(__tmp1483);
-        PyObject *__tmp1484;
-        if (likely(PyUnicode_Check(__tmp1483)))
-            __tmp1484 = __tmp1483;
+        cpy_r_r54.f0 = __tmp1465;
+        PyObject *__tmp1466 = PyTuple_GET_ITEM(cpy_r_r53, 1);
+        CPy_INCREF(__tmp1466);
+        PyObject *__tmp1467;
+        if (likely(PyUnicode_Check(__tmp1466)))
+            __tmp1467 = __tmp1466;
         else {
-            CPy_TypeError("str", __tmp1483); 
-            __tmp1484 = NULL;
+            CPy_TypeError("str", __tmp1466); 
+            __tmp1467 = NULL;
         }
-        cpy_r_r54.f1 = __tmp1484;
+        cpy_r_r54.f1 = __tmp1467;
     }
     CPy_DECREF(cpy_r_r53);
     if (unlikely(cpy_r_r54.f0 == NULL)) {
@@ -234267,48 +233880,48 @@ __LL1480: ;
         CPy_AddTraceback("brownie/project/sources.py", "__init__", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL124;
     }
-    PyObject *__tmp1485;
+    PyObject *__tmp1468;
     if (unlikely(!(PyTuple_Check(cpy_r_r62) && PyTuple_GET_SIZE(cpy_r_r62) == 2))) {
-        __tmp1485 = NULL;
-        goto __LL1486;
+        __tmp1468 = NULL;
+        goto __LL1469;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r62, 0))))
-        __tmp1485 = PyTuple_GET_ITEM(cpy_r_r62, 0);
+        __tmp1468 = PyTuple_GET_ITEM(cpy_r_r62, 0);
     else {
-        __tmp1485 = NULL;
+        __tmp1468 = NULL;
     }
-    if (__tmp1485 == NULL) goto __LL1486;
+    if (__tmp1468 == NULL) goto __LL1469;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r62, 1))))
-        __tmp1485 = PyTuple_GET_ITEM(cpy_r_r62, 1);
+        __tmp1468 = PyTuple_GET_ITEM(cpy_r_r62, 1);
     else {
-        __tmp1485 = NULL;
+        __tmp1468 = NULL;
     }
-    if (__tmp1485 == NULL) goto __LL1486;
-    __tmp1485 = cpy_r_r62;
-__LL1486: ;
-    if (unlikely(__tmp1485 == NULL)) {
+    if (__tmp1468 == NULL) goto __LL1469;
+    __tmp1468 = cpy_r_r62;
+__LL1469: ;
+    if (unlikely(__tmp1468 == NULL)) {
         CPy_TypeError("tuple[str, str]", cpy_r_r62); cpy_r_r63 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1487 = PyTuple_GET_ITEM(cpy_r_r62, 0);
-        CPy_INCREF(__tmp1487);
-        PyObject *__tmp1488;
-        if (likely(PyUnicode_Check(__tmp1487)))
-            __tmp1488 = __tmp1487;
+        PyObject *__tmp1470 = PyTuple_GET_ITEM(cpy_r_r62, 0);
+        CPy_INCREF(__tmp1470);
+        PyObject *__tmp1471;
+        if (likely(PyUnicode_Check(__tmp1470)))
+            __tmp1471 = __tmp1470;
         else {
-            CPy_TypeError("str", __tmp1487); 
-            __tmp1488 = NULL;
+            CPy_TypeError("str", __tmp1470); 
+            __tmp1471 = NULL;
         }
-        cpy_r_r63.f0 = __tmp1488;
-        PyObject *__tmp1489 = PyTuple_GET_ITEM(cpy_r_r62, 1);
-        CPy_INCREF(__tmp1489);
-        PyObject *__tmp1490;
-        if (likely(PyUnicode_Check(__tmp1489)))
-            __tmp1490 = __tmp1489;
+        cpy_r_r63.f0 = __tmp1471;
+        PyObject *__tmp1472 = PyTuple_GET_ITEM(cpy_r_r62, 1);
+        CPy_INCREF(__tmp1472);
+        PyObject *__tmp1473;
+        if (likely(PyUnicode_Check(__tmp1472)))
+            __tmp1473 = __tmp1472;
         else {
-            CPy_TypeError("str", __tmp1489); 
-            __tmp1490 = NULL;
+            CPy_TypeError("str", __tmp1472); 
+            __tmp1473 = NULL;
         }
-        cpy_r_r63.f1 = __tmp1490;
+        cpy_r_r63.f1 = __tmp1473;
     }
     CPy_DECREF(cpy_r_r62);
     if (unlikely(cpy_r_r63.f0 == NULL)) {
@@ -234340,48 +233953,48 @@ __LL1486: ;
         CPy_AddTraceback("brownie/project/sources.py", "__init__", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL126;
     }
-    PyObject *__tmp1491;
+    PyObject *__tmp1474;
     if (unlikely(!(PyTuple_Check(cpy_r_r70) && PyTuple_GET_SIZE(cpy_r_r70) == 2))) {
-        __tmp1491 = NULL;
-        goto __LL1492;
+        __tmp1474 = NULL;
+        goto __LL1475;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r70, 0))))
-        __tmp1491 = PyTuple_GET_ITEM(cpy_r_r70, 0);
+        __tmp1474 = PyTuple_GET_ITEM(cpy_r_r70, 0);
     else {
-        __tmp1491 = NULL;
+        __tmp1474 = NULL;
     }
-    if (__tmp1491 == NULL) goto __LL1492;
+    if (__tmp1474 == NULL) goto __LL1475;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r70, 1))))
-        __tmp1491 = PyTuple_GET_ITEM(cpy_r_r70, 1);
+        __tmp1474 = PyTuple_GET_ITEM(cpy_r_r70, 1);
     else {
-        __tmp1491 = NULL;
+        __tmp1474 = NULL;
     }
-    if (__tmp1491 == NULL) goto __LL1492;
-    __tmp1491 = cpy_r_r70;
-__LL1492: ;
-    if (unlikely(__tmp1491 == NULL)) {
+    if (__tmp1474 == NULL) goto __LL1475;
+    __tmp1474 = cpy_r_r70;
+__LL1475: ;
+    if (unlikely(__tmp1474 == NULL)) {
         CPy_TypeError("tuple[str, str]", cpy_r_r70); cpy_r_r71 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1493 = PyTuple_GET_ITEM(cpy_r_r70, 0);
-        CPy_INCREF(__tmp1493);
-        PyObject *__tmp1494;
-        if (likely(PyUnicode_Check(__tmp1493)))
-            __tmp1494 = __tmp1493;
+        PyObject *__tmp1476 = PyTuple_GET_ITEM(cpy_r_r70, 0);
+        CPy_INCREF(__tmp1476);
+        PyObject *__tmp1477;
+        if (likely(PyUnicode_Check(__tmp1476)))
+            __tmp1477 = __tmp1476;
         else {
-            CPy_TypeError("str", __tmp1493); 
-            __tmp1494 = NULL;
+            CPy_TypeError("str", __tmp1476); 
+            __tmp1477 = NULL;
         }
-        cpy_r_r71.f0 = __tmp1494;
-        PyObject *__tmp1495 = PyTuple_GET_ITEM(cpy_r_r70, 1);
-        CPy_INCREF(__tmp1495);
-        PyObject *__tmp1496;
-        if (likely(PyUnicode_Check(__tmp1495)))
-            __tmp1496 = __tmp1495;
+        cpy_r_r71.f0 = __tmp1477;
+        PyObject *__tmp1478 = PyTuple_GET_ITEM(cpy_r_r70, 1);
+        CPy_INCREF(__tmp1478);
+        PyObject *__tmp1479;
+        if (likely(PyUnicode_Check(__tmp1478)))
+            __tmp1479 = __tmp1478;
         else {
-            CPy_TypeError("str", __tmp1495); 
-            __tmp1496 = NULL;
+            CPy_TypeError("str", __tmp1478); 
+            __tmp1479 = NULL;
         }
-        cpy_r_r71.f1 = __tmp1496;
+        cpy_r_r71.f1 = __tmp1479;
     }
     CPy_DECREF(cpy_r_r70);
     if (unlikely(cpy_r_r71.f0 == NULL)) {
@@ -234418,10 +234031,10 @@ CPyL43: ;
     cpy_r_r80 = PyTuple_New(2);
     if (unlikely(cpy_r_r80 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1497 = cpy_r_r79.f0;
-    PyTuple_SET_ITEM(cpy_r_r80, 0, __tmp1497);
-    PyObject *__tmp1498 = cpy_r_r79.f1;
-    PyTuple_SET_ITEM(cpy_r_r80, 1, __tmp1498);
+    PyObject *__tmp1480 = cpy_r_r79.f0;
+    PyTuple_SET_ITEM(cpy_r_r80, 0, __tmp1480);
+    PyObject *__tmp1481 = cpy_r_r79.f1;
+    PyTuple_SET_ITEM(cpy_r_r80, 1, __tmp1481);
     cpy_r_r81 = CPyDict_SetItem(cpy_r_r4, cpy_r_name, cpy_r_r80);
     CPy_DECREF(cpy_r_name);
     CPy_DECREF(cpy_r_r80);
@@ -234472,48 +234085,48 @@ CPyL48: ;
         CPy_TypeErrorTraceback("brownie/project/sources.py", "__init__", 45, CPyStatic_sources___globals, "str", cpy_r_r92);
         goto CPyL130;
     }
-    PyObject *__tmp1499;
+    PyObject *__tmp1482;
     if (unlikely(!(PyTuple_Check(cpy_r_r93) && PyTuple_GET_SIZE(cpy_r_r93) == 2))) {
-        __tmp1499 = NULL;
-        goto __LL1500;
+        __tmp1482 = NULL;
+        goto __LL1483;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r93, 0))))
-        __tmp1499 = PyTuple_GET_ITEM(cpy_r_r93, 0);
+        __tmp1482 = PyTuple_GET_ITEM(cpy_r_r93, 0);
     else {
-        __tmp1499 = NULL;
+        __tmp1482 = NULL;
     }
-    if (__tmp1499 == NULL) goto __LL1500;
+    if (__tmp1482 == NULL) goto __LL1483;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r93, 1))))
-        __tmp1499 = PyTuple_GET_ITEM(cpy_r_r93, 1);
+        __tmp1482 = PyTuple_GET_ITEM(cpy_r_r93, 1);
     else {
-        __tmp1499 = NULL;
+        __tmp1482 = NULL;
     }
-    if (__tmp1499 == NULL) goto __LL1500;
-    __tmp1499 = cpy_r_r93;
-__LL1500: ;
-    if (unlikely(__tmp1499 == NULL)) {
+    if (__tmp1482 == NULL) goto __LL1483;
+    __tmp1482 = cpy_r_r93;
+__LL1483: ;
+    if (unlikely(__tmp1482 == NULL)) {
         CPy_TypeError("tuple[str, str]", cpy_r_r93); cpy_r_r95 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1501 = PyTuple_GET_ITEM(cpy_r_r93, 0);
-        CPy_INCREF(__tmp1501);
-        PyObject *__tmp1502;
-        if (likely(PyUnicode_Check(__tmp1501)))
-            __tmp1502 = __tmp1501;
+        PyObject *__tmp1484 = PyTuple_GET_ITEM(cpy_r_r93, 0);
+        CPy_INCREF(__tmp1484);
+        PyObject *__tmp1485;
+        if (likely(PyUnicode_Check(__tmp1484)))
+            __tmp1485 = __tmp1484;
         else {
-            CPy_TypeError("str", __tmp1501); 
-            __tmp1502 = NULL;
+            CPy_TypeError("str", __tmp1484); 
+            __tmp1485 = NULL;
         }
-        cpy_r_r95.f0 = __tmp1502;
-        PyObject *__tmp1503 = PyTuple_GET_ITEM(cpy_r_r93, 1);
-        CPy_INCREF(__tmp1503);
-        PyObject *__tmp1504;
-        if (likely(PyUnicode_Check(__tmp1503)))
-            __tmp1504 = __tmp1503;
+        cpy_r_r95.f0 = __tmp1485;
+        PyObject *__tmp1486 = PyTuple_GET_ITEM(cpy_r_r93, 1);
+        CPy_INCREF(__tmp1486);
+        PyObject *__tmp1487;
+        if (likely(PyUnicode_Check(__tmp1486)))
+            __tmp1487 = __tmp1486;
         else {
-            CPy_TypeError("str", __tmp1503); 
-            __tmp1504 = NULL;
+            CPy_TypeError("str", __tmp1486); 
+            __tmp1487 = NULL;
         }
-        cpy_r_r95.f1 = __tmp1504;
+        cpy_r_r95.f1 = __tmp1487;
     }
     CPy_DECREF(cpy_r_r93);
     if (unlikely(cpy_r_r95.f0 == NULL)) {
@@ -234678,10 +234291,10 @@ CPyL69: ;
     cpy_r_r137 = PyTuple_New(2);
     if (unlikely(cpy_r_r137 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1505 = cpy_r_r135.f0;
-    PyTuple_SET_ITEM(cpy_r_r137, 0, __tmp1505);
-    PyObject *__tmp1506 = cpy_r_r135.f1;
-    PyTuple_SET_ITEM(cpy_r_r137, 1, __tmp1506);
+    PyObject *__tmp1488 = cpy_r_r135.f0;
+    PyTuple_SET_ITEM(cpy_r_r137, 0, __tmp1488);
+    PyObject *__tmp1489 = cpy_r_r135.f1;
+    PyTuple_SET_ITEM(cpy_r_r137, 1, __tmp1489);
     cpy_r_r138 = (CPyPtr)&((PyListObject *)cpy_r_r136)->ob_item;
     cpy_r_r139 = *(CPyPtr *)cpy_r_r138;
     *(PyObject * *)cpy_r_r139 = cpy_r_r137;
@@ -234708,48 +234321,48 @@ CPyL77: ;
     cpy_r_r148 = cpy_r_r146 + cpy_r_r147;
     cpy_r_r149 = *(PyObject * *)cpy_r_r148;
     CPy_INCREF(cpy_r_r149);
-    PyObject *__tmp1507;
+    PyObject *__tmp1490;
     if (unlikely(!(PyTuple_Check(cpy_r_r149) && PyTuple_GET_SIZE(cpy_r_r149) == 2))) {
-        __tmp1507 = NULL;
-        goto __LL1508;
+        __tmp1490 = NULL;
+        goto __LL1491;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r149, 0))))
-        __tmp1507 = PyTuple_GET_ITEM(cpy_r_r149, 0);
+        __tmp1490 = PyTuple_GET_ITEM(cpy_r_r149, 0);
     else {
-        __tmp1507 = NULL;
+        __tmp1490 = NULL;
     }
-    if (__tmp1507 == NULL) goto __LL1508;
+    if (__tmp1490 == NULL) goto __LL1491;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r149, 1))))
-        __tmp1507 = PyTuple_GET_ITEM(cpy_r_r149, 1);
+        __tmp1490 = PyTuple_GET_ITEM(cpy_r_r149, 1);
     else {
-        __tmp1507 = NULL;
+        __tmp1490 = NULL;
     }
-    if (__tmp1507 == NULL) goto __LL1508;
-    __tmp1507 = cpy_r_r149;
-__LL1508: ;
-    if (unlikely(__tmp1507 == NULL)) {
+    if (__tmp1490 == NULL) goto __LL1491;
+    __tmp1490 = cpy_r_r149;
+__LL1491: ;
+    if (unlikely(__tmp1490 == NULL)) {
         CPy_TypeError("tuple[str, str]", cpy_r_r149); cpy_r_r150 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1509 = PyTuple_GET_ITEM(cpy_r_r149, 0);
-        CPy_INCREF(__tmp1509);
-        PyObject *__tmp1510;
-        if (likely(PyUnicode_Check(__tmp1509)))
-            __tmp1510 = __tmp1509;
+        PyObject *__tmp1492 = PyTuple_GET_ITEM(cpy_r_r149, 0);
+        CPy_INCREF(__tmp1492);
+        PyObject *__tmp1493;
+        if (likely(PyUnicode_Check(__tmp1492)))
+            __tmp1493 = __tmp1492;
         else {
-            CPy_TypeError("str", __tmp1509); 
-            __tmp1510 = NULL;
+            CPy_TypeError("str", __tmp1492); 
+            __tmp1493 = NULL;
         }
-        cpy_r_r150.f0 = __tmp1510;
-        PyObject *__tmp1511 = PyTuple_GET_ITEM(cpy_r_r149, 1);
-        CPy_INCREF(__tmp1511);
-        PyObject *__tmp1512;
-        if (likely(PyUnicode_Check(__tmp1511)))
-            __tmp1512 = __tmp1511;
+        cpy_r_r150.f0 = __tmp1493;
+        PyObject *__tmp1494 = PyTuple_GET_ITEM(cpy_r_r149, 1);
+        CPy_INCREF(__tmp1494);
+        PyObject *__tmp1495;
+        if (likely(PyUnicode_Check(__tmp1494)))
+            __tmp1495 = __tmp1494;
         else {
-            CPy_TypeError("str", __tmp1511); 
-            __tmp1512 = NULL;
+            CPy_TypeError("str", __tmp1494); 
+            __tmp1495 = NULL;
         }
-        cpy_r_r150.f1 = __tmp1512;
+        cpy_r_r150.f1 = __tmp1495;
     }
     CPy_DECREF(cpy_r_r149);
     if (unlikely(cpy_r_r150.f0 == NULL)) {
@@ -235593,8 +235206,8 @@ CPyL39: ;
     cpy_r_r64 = NULL;
     cpy_r_r51 = cpy_r_r64;
 CPyL40: ;
-    tuple_T3OOO __tmp1513 = { NULL, NULL, NULL };
-    cpy_r_r65 = __tmp1513;
+    tuple_T3OOO __tmp1496 = { NULL, NULL, NULL };
+    cpy_r_r65 = __tmp1496;
     cpy_r_r66 = cpy_r_r65;
     goto CPyL42;
 CPyL41: ;
@@ -236515,84 +236128,84 @@ PyObject *CPyPy_sources___is_inside_offset(PyObject *self, PyObject *const *args
         return NULL;
     }
     tuple_T2II arg_inner;
-    PyObject *__tmp1514;
+    PyObject *__tmp1497;
     if (unlikely(!(PyTuple_Check(obj_inner) && PyTuple_GET_SIZE(obj_inner) == 2))) {
-        __tmp1514 = NULL;
-        goto __LL1515;
+        __tmp1497 = NULL;
+        goto __LL1498;
     }
     if (likely(PyLong_Check(PyTuple_GET_ITEM(obj_inner, 0))))
-        __tmp1514 = PyTuple_GET_ITEM(obj_inner, 0);
+        __tmp1497 = PyTuple_GET_ITEM(obj_inner, 0);
     else {
-        __tmp1514 = NULL;
+        __tmp1497 = NULL;
     }
-    if (__tmp1514 == NULL) goto __LL1515;
+    if (__tmp1497 == NULL) goto __LL1498;
     if (likely(PyLong_Check(PyTuple_GET_ITEM(obj_inner, 1))))
-        __tmp1514 = PyTuple_GET_ITEM(obj_inner, 1);
+        __tmp1497 = PyTuple_GET_ITEM(obj_inner, 1);
     else {
-        __tmp1514 = NULL;
+        __tmp1497 = NULL;
     }
-    if (__tmp1514 == NULL) goto __LL1515;
-    __tmp1514 = obj_inner;
-__LL1515: ;
-    if (unlikely(__tmp1514 == NULL)) {
+    if (__tmp1497 == NULL) goto __LL1498;
+    __tmp1497 = obj_inner;
+__LL1498: ;
+    if (unlikely(__tmp1497 == NULL)) {
         CPy_TypeError("tuple[int, int]", obj_inner); goto fail;
     } else {
-        PyObject *__tmp1516 = PyTuple_GET_ITEM(obj_inner, 0);
-        CPyTagged __tmp1517;
-        if (likely(PyLong_Check(__tmp1516)))
-            __tmp1517 = CPyTagged_BorrowFromObject(__tmp1516);
+        PyObject *__tmp1499 = PyTuple_GET_ITEM(obj_inner, 0);
+        CPyTagged __tmp1500;
+        if (likely(PyLong_Check(__tmp1499)))
+            __tmp1500 = CPyTagged_BorrowFromObject(__tmp1499);
         else {
-            CPy_TypeError("int", __tmp1516); goto fail;
+            CPy_TypeError("int", __tmp1499); goto fail;
         }
-        arg_inner.f0 = __tmp1517;
-        PyObject *__tmp1518 = PyTuple_GET_ITEM(obj_inner, 1);
-        CPyTagged __tmp1519;
-        if (likely(PyLong_Check(__tmp1518)))
-            __tmp1519 = CPyTagged_BorrowFromObject(__tmp1518);
+        arg_inner.f0 = __tmp1500;
+        PyObject *__tmp1501 = PyTuple_GET_ITEM(obj_inner, 1);
+        CPyTagged __tmp1502;
+        if (likely(PyLong_Check(__tmp1501)))
+            __tmp1502 = CPyTagged_BorrowFromObject(__tmp1501);
         else {
-            CPy_TypeError("int", __tmp1518); goto fail;
+            CPy_TypeError("int", __tmp1501); goto fail;
         }
-        arg_inner.f1 = __tmp1519;
+        arg_inner.f1 = __tmp1502;
     }
     tuple_T2II arg_outer;
-    PyObject *__tmp1520;
+    PyObject *__tmp1503;
     if (unlikely(!(PyTuple_Check(obj_outer) && PyTuple_GET_SIZE(obj_outer) == 2))) {
-        __tmp1520 = NULL;
-        goto __LL1521;
+        __tmp1503 = NULL;
+        goto __LL1504;
     }
     if (likely(PyLong_Check(PyTuple_GET_ITEM(obj_outer, 0))))
-        __tmp1520 = PyTuple_GET_ITEM(obj_outer, 0);
+        __tmp1503 = PyTuple_GET_ITEM(obj_outer, 0);
     else {
-        __tmp1520 = NULL;
+        __tmp1503 = NULL;
     }
-    if (__tmp1520 == NULL) goto __LL1521;
+    if (__tmp1503 == NULL) goto __LL1504;
     if (likely(PyLong_Check(PyTuple_GET_ITEM(obj_outer, 1))))
-        __tmp1520 = PyTuple_GET_ITEM(obj_outer, 1);
+        __tmp1503 = PyTuple_GET_ITEM(obj_outer, 1);
     else {
-        __tmp1520 = NULL;
+        __tmp1503 = NULL;
     }
-    if (__tmp1520 == NULL) goto __LL1521;
-    __tmp1520 = obj_outer;
-__LL1521: ;
-    if (unlikely(__tmp1520 == NULL)) {
+    if (__tmp1503 == NULL) goto __LL1504;
+    __tmp1503 = obj_outer;
+__LL1504: ;
+    if (unlikely(__tmp1503 == NULL)) {
         CPy_TypeError("tuple[int, int]", obj_outer); goto fail;
     } else {
-        PyObject *__tmp1522 = PyTuple_GET_ITEM(obj_outer, 0);
-        CPyTagged __tmp1523;
-        if (likely(PyLong_Check(__tmp1522)))
-            __tmp1523 = CPyTagged_BorrowFromObject(__tmp1522);
+        PyObject *__tmp1505 = PyTuple_GET_ITEM(obj_outer, 0);
+        CPyTagged __tmp1506;
+        if (likely(PyLong_Check(__tmp1505)))
+            __tmp1506 = CPyTagged_BorrowFromObject(__tmp1505);
         else {
-            CPy_TypeError("int", __tmp1522); goto fail;
+            CPy_TypeError("int", __tmp1505); goto fail;
         }
-        arg_outer.f0 = __tmp1523;
-        PyObject *__tmp1524 = PyTuple_GET_ITEM(obj_outer, 1);
-        CPyTagged __tmp1525;
-        if (likely(PyLong_Check(__tmp1524)))
-            __tmp1525 = CPyTagged_BorrowFromObject(__tmp1524);
+        arg_outer.f0 = __tmp1506;
+        PyObject *__tmp1507 = PyTuple_GET_ITEM(obj_outer, 1);
+        CPyTagged __tmp1508;
+        if (likely(PyLong_Check(__tmp1507)))
+            __tmp1508 = CPyTagged_BorrowFromObject(__tmp1507);
         else {
-            CPy_TypeError("int", __tmp1524); goto fail;
+            CPy_TypeError("int", __tmp1507); goto fail;
         }
-        arg_outer.f1 = __tmp1525;
+        arg_outer.f1 = __tmp1508;
     }
     char retval = CPyDef_sources___is_inside_offset(arg_inner, arg_outer);
     if (retval == 2) {
@@ -237479,16 +237092,16 @@ CPyL124: ;
     cpy_r_r188 = PyTuple_New(2);
     if (unlikely(cpy_r_r188 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1526 = CPyTagged_StealAsObject(cpy_r_r187.f0);
-    PyTuple_SET_ITEM(cpy_r_r188, 0, __tmp1526);
-    PyObject *__tmp1527 = CPyTagged_StealAsObject(cpy_r_r187.f1);
-    PyTuple_SET_ITEM(cpy_r_r188, 1, __tmp1527);
+    PyObject *__tmp1509 = CPyTagged_StealAsObject(cpy_r_r187.f0);
+    PyTuple_SET_ITEM(cpy_r_r188, 0, __tmp1509);
+    PyObject *__tmp1510 = CPyTagged_StealAsObject(cpy_r_r187.f1);
+    PyTuple_SET_ITEM(cpy_r_r188, 1, __tmp1510);
     cpy_r_r189.f0 = cpy_r_r186;
     cpy_r_r189.f1 = cpy_r_r188;
     return cpy_r_r189;
 CPyL125: ;
-    tuple_T2OO __tmp1528 = { NULL, NULL };
-    cpy_r_r190 = __tmp1528;
+    tuple_T2OO __tmp1511 = { NULL, NULL };
+    cpy_r_r190 = __tmp1511;
     return cpy_r_r190;
 CPyL126: ;
     CPyTagged_INCREF(cpy_r_pad);
@@ -237753,44 +237366,44 @@ PyObject *CPyPy_sources___highlight_source(PyObject *self, PyObject *const *args
         goto fail;
     }
     tuple_T2II arg_offset;
-    PyObject *__tmp1529;
+    PyObject *__tmp1512;
     if (unlikely(!(PyTuple_Check(obj_offset) && PyTuple_GET_SIZE(obj_offset) == 2))) {
-        __tmp1529 = NULL;
-        goto __LL1530;
+        __tmp1512 = NULL;
+        goto __LL1513;
     }
     if (likely(PyLong_Check(PyTuple_GET_ITEM(obj_offset, 0))))
-        __tmp1529 = PyTuple_GET_ITEM(obj_offset, 0);
+        __tmp1512 = PyTuple_GET_ITEM(obj_offset, 0);
     else {
-        __tmp1529 = NULL;
+        __tmp1512 = NULL;
     }
-    if (__tmp1529 == NULL) goto __LL1530;
+    if (__tmp1512 == NULL) goto __LL1513;
     if (likely(PyLong_Check(PyTuple_GET_ITEM(obj_offset, 1))))
-        __tmp1529 = PyTuple_GET_ITEM(obj_offset, 1);
+        __tmp1512 = PyTuple_GET_ITEM(obj_offset, 1);
     else {
-        __tmp1529 = NULL;
+        __tmp1512 = NULL;
     }
-    if (__tmp1529 == NULL) goto __LL1530;
-    __tmp1529 = obj_offset;
-__LL1530: ;
-    if (unlikely(__tmp1529 == NULL)) {
+    if (__tmp1512 == NULL) goto __LL1513;
+    __tmp1512 = obj_offset;
+__LL1513: ;
+    if (unlikely(__tmp1512 == NULL)) {
         CPy_TypeError("tuple[int, int]", obj_offset); goto fail;
     } else {
-        PyObject *__tmp1531 = PyTuple_GET_ITEM(obj_offset, 0);
-        CPyTagged __tmp1532;
-        if (likely(PyLong_Check(__tmp1531)))
-            __tmp1532 = CPyTagged_BorrowFromObject(__tmp1531);
+        PyObject *__tmp1514 = PyTuple_GET_ITEM(obj_offset, 0);
+        CPyTagged __tmp1515;
+        if (likely(PyLong_Check(__tmp1514)))
+            __tmp1515 = CPyTagged_BorrowFromObject(__tmp1514);
         else {
-            CPy_TypeError("int", __tmp1531); goto fail;
+            CPy_TypeError("int", __tmp1514); goto fail;
         }
-        arg_offset.f0 = __tmp1532;
-        PyObject *__tmp1533 = PyTuple_GET_ITEM(obj_offset, 1);
-        CPyTagged __tmp1534;
-        if (likely(PyLong_Check(__tmp1533)))
-            __tmp1534 = CPyTagged_BorrowFromObject(__tmp1533);
+        arg_offset.f0 = __tmp1515;
+        PyObject *__tmp1516 = PyTuple_GET_ITEM(obj_offset, 1);
+        CPyTagged __tmp1517;
+        if (likely(PyLong_Check(__tmp1516)))
+            __tmp1517 = CPyTagged_BorrowFromObject(__tmp1516);
         else {
-            CPy_TypeError("int", __tmp1533); goto fail;
+            CPy_TypeError("int", __tmp1516); goto fail;
         }
-        arg_offset.f1 = __tmp1534;
+        arg_offset.f1 = __tmp1517;
     }
     CPyTagged arg_pad;
     if (obj_pad == NULL) {
@@ -237807,10 +237420,10 @@ __LL1530: ;
     PyObject *retbox = PyTuple_New(2);
     if (unlikely(retbox == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1535 = retval.f0;
-    PyTuple_SET_ITEM(retbox, 0, __tmp1535);
-    PyObject *__tmp1536 = retval.f1;
-    PyTuple_SET_ITEM(retbox, 1, __tmp1536);
+    PyObject *__tmp1518 = retval.f0;
+    PyTuple_SET_ITEM(retbox, 0, __tmp1518);
+    PyObject *__tmp1519 = retval.f1;
+    PyTuple_SET_ITEM(retbox, 1, __tmp1519);
     return retbox;
 fail: ;
     CPy_AddTraceback("brownie/project/sources.py", "highlight_source", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
@@ -238058,10 +237671,10 @@ CPyL33: ;
     cpy_r_r47 = PyTuple_New(2);
     if (unlikely(cpy_r_r47 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1537 = cpy_r_r46.f0;
-    PyTuple_SET_ITEM(cpy_r_r47, 0, __tmp1537);
-    PyObject *__tmp1538 = cpy_r_r46.f1;
-    PyTuple_SET_ITEM(cpy_r_r47, 1, __tmp1538);
+    PyObject *__tmp1520 = cpy_r_r46.f0;
+    PyTuple_SET_ITEM(cpy_r_r47, 0, __tmp1520);
+    PyObject *__tmp1521 = cpy_r_r46.f1;
+    PyTuple_SET_ITEM(cpy_r_r47, 1, __tmp1521);
     cpy_r_r48 = PyList_Append(cpy_r_r15, cpy_r_r47);
     CPy_DECREF(cpy_r_r47);
     cpy_r_r49 = cpy_r_r48 >= 0;
@@ -238394,23 +238007,23 @@ PyObject *CPyPy_sources___get_pragma_spec(PyObject *self, PyObject *const *args,
     PyObject *arg_path;
     if (obj_path == NULL) {
         arg_path = NULL;
-        goto __LL1539;
+        goto __LL1522;
     }
     if (PyUnicode_Check(obj_path))
         arg_path = obj_path;
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1539;
+    if (arg_path != NULL) goto __LL1522;
     if (obj_path == Py_None)
         arg_path = obj_path;
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1539;
+    if (arg_path != NULL) goto __LL1522;
     CPy_TypeError("str or None", obj_path); 
     goto fail;
-__LL1539: ;
+__LL1522: ;
     PyObject *retval = CPyDef_sources___get_pragma_spec(arg_source, arg_path);
     return retval;
 fail: ;
@@ -238470,19 +238083,17 @@ PyObject *CPyDef_sources___get_vyper_pragma_spec(PyObject *cpy_r_source, PyObjec
     PyObject *cpy_r_r52;
     PyObject **cpy_r_r54;
     PyObject *cpy_r_r55;
-    tuple_T0 cpy_r_r56;
+    PyObject *cpy_r_r56;
     PyObject *cpy_r_r57;
-    PyObject *cpy_r_prerelease;
     PyObject *cpy_r_r58;
-    PyObject *cpy_r_r59;
-    PyObject *cpy_r_r60;
-    char cpy_r_r61;
+    char cpy_r_r59;
+    PyObject **cpy_r_r61;
     PyObject *cpy_r_r62;
-    PyObject *cpy_r_r63;
+    tuple_T3OOO cpy_r_r63;
     PyObject *cpy_r_r64;
     PyObject *cpy_r_r65;
-    char cpy_r_r66;
-    PyObject *cpy_r_r67;
+    PyObject *cpy_r_r66;
+    char cpy_r_r67;
     char cpy_r_r68;
     PyObject *cpy_r_r69;
     char cpy_r_r70;
@@ -238496,50 +238107,12 @@ PyObject *CPyDef_sources___get_vyper_pragma_spec(PyObject *cpy_r_source, PyObjec
     PyObject *cpy_r_r78;
     PyObject *cpy_r_r79;
     PyObject *cpy_r_r80;
-    tuple_T2OO cpy_r_r81;
+    PyObject *cpy_r_r81;
     PyObject *cpy_r_r82;
-    PyObject *cpy_r_r83;
-    PyObject *cpy_r_r84;
+    PyObject **cpy_r_r84;
     PyObject *cpy_r_r85;
     PyObject *cpy_r_r86;
-    PyObject *cpy_r_r87;
-    PyObject *cpy_r_r88;
-    PyObject *cpy_r_r89;
-    PyObject *cpy_r_r90;
-    PyObject *cpy_r_r91;
-    PyObject *cpy_r_r92;
-    PyObject **cpy_r_r94;
-    PyObject *cpy_r_r95;
-    PyObject *cpy_r_r96;
-    PyObject *cpy_r_r97;
-    PyObject *cpy_r_r98;
-    char cpy_r_r99;
-    PyObject **cpy_r_r101;
-    PyObject *cpy_r_r102;
-    tuple_T3OOO cpy_r_r103;
-    PyObject *cpy_r_r104;
-    PyObject *cpy_r_r105;
-    PyObject *cpy_r_r106;
-    char cpy_r_r107;
-    char cpy_r_r108;
-    PyObject *cpy_r_r109;
-    char cpy_r_r110;
-    PyObject *cpy_r_r111;
-    PyObject *cpy_r_r112;
-    PyObject *cpy_r_r113;
-    PyObject *cpy_r_r114;
-    PyObject *cpy_r_r115;
-    PyObject *cpy_r_r116;
-    PyObject *cpy_r_r117;
-    PyObject *cpy_r_r118;
-    PyObject *cpy_r_r119;
-    PyObject *cpy_r_r120;
-    PyObject *cpy_r_r121;
-    PyObject *cpy_r_r122;
-    PyObject **cpy_r_r124;
-    PyObject *cpy_r_r125;
-    PyObject *cpy_r_r126;
-    if (cpy_r_path != NULL) goto CPyL86;
+    if (cpy_r_path != NULL) goto CPyL64;
     cpy_r_r0 = Py_None;
     cpy_r_path = cpy_r_r0;
 CPyL2: ;
@@ -238547,7 +238120,7 @@ CPyL2: ;
                                     'version|@version)\\s*([^\\n]*)') */
     cpy_r_r2 = CPyStatic__c_constants___regex_finditer;
     if (unlikely(cpy_r_r2 == NULL)) {
-        goto CPyL87;
+        goto CPyL65;
     } else
         goto CPyL5;
 CPyL3: ;
@@ -238555,7 +238128,7 @@ CPyL3: ;
     cpy_r_r3 = 0;
     if (unlikely(!cpy_r_r3)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL85;
+        goto CPyL63;
     }
     CPy_Unreachable();
 CPyL5: ;
@@ -238564,14 +238137,14 @@ CPyL5: ;
     cpy_r_r6 = PyObject_Vectorcall(cpy_r_r2, cpy_r_r5, 2, 0);
     if (unlikely(cpy_r_r6 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL88;
+        goto CPyL66;
     }
     cpy_r_r7 = CPyModule_builtins;
     cpy_r_r8 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'next' */
     cpy_r_r9 = CPyObject_GetAttr(cpy_r_r7, cpy_r_r8);
     if (unlikely(cpy_r_r9 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL89;
+        goto CPyL67;
     }
     cpy_r_r10 = Py_None;
     PyObject *cpy_r_r11[2] = {cpy_r_r6, cpy_r_r10};
@@ -238580,14 +238153,14 @@ CPyL5: ;
     CPy_DECREF(cpy_r_r9);
     if (unlikely(cpy_r_r13 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL89;
+        goto CPyL67;
     }
     CPy_DECREF(cpy_r_r6);
     cpy_r_pragma_match = cpy_r_r13;
     cpy_r_r14 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r15 = cpy_r_pragma_match == cpy_r_r14;
     if (cpy_r_r15) {
-        goto CPyL90;
+        goto CPyL68;
     } else
         goto CPyL13;
 CPyL9: ;
@@ -238596,7 +238169,7 @@ CPyL9: ;
     cpy_r_r18 = CPyDict_GetItem(cpy_r_r16, cpy_r_r17);
     if (unlikely(cpy_r_r18 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL88;
+        goto CPyL66;
     }
     PyObject *cpy_r_r19[1] = {cpy_r_path};
     cpy_r_r20 = (PyObject **)&cpy_r_r19;
@@ -238604,14 +238177,14 @@ CPyL9: ;
     CPy_DECREF(cpy_r_r18);
     if (unlikely(cpy_r_r21 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL88;
+        goto CPyL66;
     }
     CPy_DECREF(cpy_r_path);
     CPy_Raise(cpy_r_r21);
     CPy_DECREF(cpy_r_r21);
     if (unlikely(!0)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL85;
+        goto CPyL63;
     }
     CPy_Unreachable();
 CPyL13: ;
@@ -238622,20 +238195,20 @@ CPyL13: ;
     cpy_r_r26 = PyObject_VectorcallMethod(cpy_r_r23, cpy_r_r25, 9223372036854775809ULL, 0);
     if (unlikely(cpy_r_r26 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL91;
+        goto CPyL69;
     }
     CPy_DECREF(cpy_r_r22);
     if (likely(PyTuple_Check(cpy_r_r26)))
         cpy_r_r27 = cpy_r_r26;
     else {
         CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 241, CPyStatic_sources___globals, "tuple", cpy_r_r26);
-        goto CPyL88;
+        goto CPyL66;
     }
     cpy_r_r28 = CPySequenceTuple_GetItem(cpy_r_r27, 0);
     CPy_DECREF(cpy_r_r27);
     if (unlikely(cpy_r_r28 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL88;
+        goto CPyL66;
     }
     cpy_r_pragma_string = cpy_r_r28;
     cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ' ' */
@@ -238646,7 +238219,7 @@ CPyL13: ;
     cpy_r_r34 = PyObject_VectorcallMethod(cpy_r_r31, cpy_r_r33, 9223372036854775809ULL, 0);
     if (unlikely(cpy_r_r34 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL92;
+        goto CPyL70;
     }
     CPy_DECREF(cpy_r_r30);
     cpy_r_r35 = cpy_r_r34;
@@ -238654,7 +238227,7 @@ CPyL13: ;
     CPy_DECREF(cpy_r_r35);
     if (unlikely(cpy_r_r36 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL88;
+        goto CPyL66;
     }
     cpy_r_pragma_string = cpy_r_r36;
     CPy_INCREF(cpy_r_pragma_string);
@@ -238666,7 +238239,7 @@ CPyL13: ;
     }
     cpy_r_r38 = CPyStatic__c_constants___NpmSpec;
     if (unlikely(cpy_r_r38 == NULL)) {
-        goto CPyL93;
+        goto CPyL71;
     } else
         goto CPyL25;
 CPyL23: ;
@@ -238676,7 +238249,7 @@ CPyL23: ;
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL27;
     } else
-        goto CPyL94;
+        goto CPyL72;
 CPyL24: ;
     CPy_Unreachable();
 CPyL25: ;
@@ -238685,9 +238258,9 @@ CPyL25: ;
     cpy_r_r42 = PyObject_Vectorcall(cpy_r_r38, cpy_r_r41, 1, 0);
     if (unlikely(cpy_r_r42 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL95;
+        goto CPyL73;
     } else
-        goto CPyL96;
+        goto CPyL74;
 CPyL26: ;
     CPy_DECREF(cpy_r_r37);
     return cpy_r_r42;
@@ -238698,20 +238271,20 @@ CPyL27: ;
     cpy_r_r46 = CPyObject_GetAttr(cpy_r_r44, cpy_r_r45);
     if (unlikely(cpy_r_r46 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL97;
+        goto CPyL75;
     }
     cpy_r_r47 = CPy_ExceptionMatches(cpy_r_r46);
     CPy_DecRef(cpy_r_r46);
     if (cpy_r_r47) {
         goto CPyL31;
     } else
-        goto CPyL98;
+        goto CPyL76;
 CPyL29: ;
     CPy_Reraise();
     if (!0) {
         goto CPyL32;
     } else
-        goto CPyL99;
+        goto CPyL77;
 CPyL30: ;
     CPy_Unreachable();
 CPyL31: ;
@@ -238726,7 +238299,7 @@ CPyL32: ;
     CPy_DecRef(cpy_r_r43.f1);
     CPy_DecRef(cpy_r_r43.f2);
     cpy_r_r48 = CPy_KeepPropagating();
-    if (!cpy_r_r48) goto CPyL85;
+    if (!cpy_r_r48) goto CPyL63;
     CPy_Unreachable();
 CPyL34: ;
     CPy_INCREF(cpy_r_pragma_string);
@@ -238734,14 +238307,14 @@ CPyL34: ;
         cpy_r_r49 = cpy_r_pragma_string;
     else {
         CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 249, CPyStatic_sources___globals, "str", cpy_r_pragma_string);
-        goto CPyL66;
+        goto CPyL44;
     }
     cpy_r_r50 = CPyStatic_sources___globals;
     cpy_r_r51 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'to_vyper_version' */
     cpy_r_r52 = CPyDict_GetItem(cpy_r_r50, cpy_r_r51);
     if (unlikely(cpy_r_r52 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL100;
+        goto CPyL78;
     }
     PyObject *cpy_r_r53[1] = {cpy_r_r49};
     cpy_r_r54 = (PyObject **)&cpy_r_r53;
@@ -238749,480 +238322,253 @@ CPyL34: ;
     CPy_DecRef(cpy_r_r52);
     if (unlikely(cpy_r_r55 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL100;
+        goto CPyL78;
     }
     CPy_DecRef(cpy_r_r49);
-    cpy_r_r56.empty_struct_error_flag = 0;
-    cpy_r_r57 = CPyTuple_LoadEmptyTupleConstant();
-    cpy_r_prerelease = cpy_r_r57;
-    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pre' */
-    cpy_r_r59 = CPyObject_GetAttr(cpy_r_r55, cpy_r_r58);
-    if (unlikely(cpy_r_r59 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL101;
-    }
-    cpy_r_r60 = (PyObject *)&_Py_NoneStruct;
-    cpy_r_r61 = cpy_r_r59 != cpy_r_r60;
-    CPy_DecRef(cpy_r_r59);
-    if (cpy_r_r61) {
-        goto CPyL102;
-    } else
-        goto CPyL55;
-CPyL39: ;
-    cpy_r_r62 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pre' */
-    cpy_r_r63 = CPyObject_GetAttr(cpy_r_r55, cpy_r_r62);
-    if (unlikely(cpy_r_r63 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL103;
-    }
-    cpy_r_r64 = PyObject_GetIter(cpy_r_r63);
-    CPy_DecRef(cpy_r_r63);
-    if (unlikely(cpy_r_r64 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL103;
-    }
-    cpy_r_r65 = PyIter_Next(cpy_r_r64);
-    if (cpy_r_r65 == NULL) {
-        goto CPyL104;
-    } else
-        goto CPyL44;
-CPyL42: ;
-    PyErr_SetString(PyExc_ValueError, "not enough values to unpack");
-    cpy_r_r66 = 0;
-    if (unlikely(!cpy_r_r66)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL66;
-    } else
-        goto CPyL105;
-CPyL43: ;
-    CPy_Unreachable();
-CPyL44: ;
-    cpy_r_r67 = PyIter_Next(cpy_r_r64);
-    if (cpy_r_r67 == NULL) {
-        goto CPyL106;
-    } else
-        goto CPyL47;
-CPyL45: ;
-    PyErr_SetString(PyExc_ValueError, "not enough values to unpack");
-    cpy_r_r68 = 0;
-    if (unlikely(!cpy_r_r68)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL66;
-    } else
-        goto CPyL107;
-CPyL46: ;
-    CPy_Unreachable();
-CPyL47: ;
-    cpy_r_r69 = PyIter_Next(cpy_r_r64);
-    CPy_DecRef(cpy_r_r64);
-    if (cpy_r_r69 == NULL) {
-        goto CPyL50;
-    } else
-        goto CPyL108;
-CPyL48: ;
-    PyErr_SetString(PyExc_ValueError, "too many values to unpack");
-    cpy_r_r70 = 0;
-    if (unlikely(!cpy_r_r70)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL66;
-    } else
-        goto CPyL109;
-CPyL49: ;
-    CPy_Unreachable();
-CPyL50: ;
-    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'a' */
-    cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'alpha' */
-    cpy_r_r73 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'b' */
-    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'beta' */
-    cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'rc' */
-    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'rc' */
-    cpy_r_r77 = CPyDict_Build(3, cpy_r_r71, cpy_r_r72, cpy_r_r73, cpy_r_r74, cpy_r_r75, cpy_r_r76);
-    if (unlikely(cpy_r_r77 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL110;
-    }
-    cpy_r_r78 = CPyDict_GetItem(cpy_r_r77, cpy_r_r65);
-    CPy_DecRef(cpy_r_r77);
-    CPy_DecRef(cpy_r_r65);
-    if (unlikely(cpy_r_r78 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL111;
-    }
-    if (likely(PyUnicode_Check(cpy_r_r78)))
-        cpy_r_r79 = cpy_r_r78;
-    else {
-        CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 254, CPyStatic_sources___globals, "str", cpy_r_r78);
-        goto CPyL111;
-    }
-    cpy_r_r80 = PyObject_Str(cpy_r_r67);
-    CPy_DecRef(cpy_r_r67);
-    if (unlikely(cpy_r_r80 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL112;
-    }
-    cpy_r_r81.f0 = cpy_r_r79;
-    cpy_r_r81.f1 = cpy_r_r80;
-    cpy_r_r82 = PyTuple_New(2);
-    if (unlikely(cpy_r_r82 == NULL))
-        CPyError_OutOfMemory();
-    PyObject *__tmp1540 = cpy_r_r81.f0;
-    PyTuple_SET_ITEM(cpy_r_r82, 0, __tmp1540);
-    PyObject *__tmp1541 = cpy_r_r81.f1;
-    PyTuple_SET_ITEM(cpy_r_r82, 1, __tmp1541);
-    cpy_r_prerelease = cpy_r_r82;
-CPyL55: ;
-    cpy_r_r83 = CPyStatic_sources___globals;
-    cpy_r_r84 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'semantic_version' */
-    cpy_r_r85 = CPyDict_GetItem(cpy_r_r83, cpy_r_r84);
-    if (unlikely(cpy_r_r85 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL101;
-    }
-    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'major' */
-    cpy_r_r87 = CPyObject_GetAttr(cpy_r_r55, cpy_r_r86);
-    if (unlikely(cpy_r_r87 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL113;
-    }
-    cpy_r_r88 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'minor' */
-    cpy_r_r89 = CPyObject_GetAttr(cpy_r_r55, cpy_r_r88);
-    if (unlikely(cpy_r_r89 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL114;
-    }
-    cpy_r_r90 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'micro' */
-    cpy_r_r91 = CPyObject_GetAttr(cpy_r_r55, cpy_r_r90);
+    cpy_r_r56 = CPyDef_brownie___utils____to_vyper_semver(cpy_r_r55);
     CPy_DecRef(cpy_r_r55);
-    if (unlikely(cpy_r_r91 == NULL)) {
+    if (unlikely(cpy_r_r56 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL115;
+        goto CPyL44;
     }
-    cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Version' */
-    PyObject *cpy_r_r93[5] = {cpy_r_r85, cpy_r_r87, cpy_r_r89, cpy_r_r91, cpy_r_prerelease};
-    cpy_r_r94 = (PyObject **)&cpy_r_r93;
-    cpy_r_r95 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('major', 'minor', 'patch', 'prerelease') */
-    cpy_r_r96 = PyObject_VectorcallMethod(cpy_r_r92, cpy_r_r94, 9223372036854775809ULL, cpy_r_r95);
-    if (unlikely(cpy_r_r96 == NULL)) {
+    cpy_r_r57 = PyObject_Str(cpy_r_r56);
+    CPy_DecRef(cpy_r_r56);
+    if (unlikely(cpy_r_r57 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL116;
+        goto CPyL44;
     }
-    CPy_DecRef(cpy_r_r85);
-    CPy_DecRef(cpy_r_r87);
-    CPy_DecRef(cpy_r_r89);
-    CPy_DecRef(cpy_r_r91);
-    CPy_DecRef(cpy_r_prerelease);
-    cpy_r_r97 = PyObject_Str(cpy_r_r96);
-    CPy_DecRef(cpy_r_r96);
-    if (unlikely(cpy_r_r97 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL66;
-    }
-    cpy_r_r98 = CPyStatic__c_constants___NpmSpec;
-    if (unlikely(cpy_r_r98 == NULL)) {
-        goto CPyL117;
+    cpy_r_r58 = CPyStatic__c_constants___NpmSpec;
+    if (unlikely(cpy_r_r58 == NULL)) {
+        goto CPyL79;
     } else
-        goto CPyL64;
-CPyL62: ;
+        goto CPyL42;
+CPyL40: ;
     PyErr_SetString(PyExc_NameError, "value for final name \"NpmSpec\" was not set");
-    cpy_r_r99 = 0;
-    if (unlikely(!cpy_r_r99)) {
+    cpy_r_r59 = 0;
+    if (unlikely(!cpy_r_r59)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL66;
+        goto CPyL44;
     } else
-        goto CPyL118;
-CPyL63: ;
+        goto CPyL80;
+CPyL41: ;
     CPy_Unreachable();
-CPyL64: ;
-    PyObject *cpy_r_r100[1] = {cpy_r_r97};
-    cpy_r_r101 = (PyObject **)&cpy_r_r100;
-    cpy_r_r102 = PyObject_Vectorcall(cpy_r_r98, cpy_r_r101, 1, 0);
-    if (unlikely(cpy_r_r102 == NULL)) {
+CPyL42: ;
+    PyObject *cpy_r_r60[1] = {cpy_r_r57};
+    cpy_r_r61 = (PyObject **)&cpy_r_r60;
+    cpy_r_r62 = PyObject_Vectorcall(cpy_r_r58, cpy_r_r61, 1, 0);
+    if (unlikely(cpy_r_r62 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL119;
+        goto CPyL81;
     } else
-        goto CPyL120;
-CPyL65: ;
-    CPy_DecRef(cpy_r_r97);
-    return cpy_r_r102;
-CPyL66: ;
-    cpy_r_r103 = CPy_CatchError();
-    cpy_r_r104 = CPyModule_builtins;
-    cpy_r_r105 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Exception' */
-    cpy_r_r106 = CPyObject_GetAttr(cpy_r_r104, cpy_r_r105);
-    if (unlikely(cpy_r_r106 == NULL)) {
+        goto CPyL82;
+CPyL43: ;
+    CPy_DecRef(cpy_r_r57);
+    return cpy_r_r62;
+CPyL44: ;
+    cpy_r_r63 = CPy_CatchError();
+    cpy_r_r64 = CPyModule_builtins;
+    cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Exception' */
+    cpy_r_r66 = CPyObject_GetAttr(cpy_r_r64, cpy_r_r65);
+    if (unlikely(cpy_r_r66 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL121;
+        goto CPyL83;
     }
-    cpy_r_r107 = CPy_ExceptionMatches(cpy_r_r106);
-    CPy_DecRef(cpy_r_r106);
-    if (cpy_r_r107) {
-        goto CPyL70;
+    cpy_r_r67 = CPy_ExceptionMatches(cpy_r_r66);
+    CPy_DecRef(cpy_r_r66);
+    if (cpy_r_r67) {
+        goto CPyL48;
     } else
-        goto CPyL122;
-CPyL68: ;
+        goto CPyL84;
+CPyL46: ;
     CPy_Reraise();
     if (!0) {
-        goto CPyL71;
+        goto CPyL49;
     } else
-        goto CPyL123;
-CPyL69: ;
-    CPy_Unreachable();
-CPyL70: ;
-    CPy_RestoreExcInfo(cpy_r_r103);
-    CPy_DecRef(cpy_r_r103.f0);
-    CPy_DecRef(cpy_r_r103.f1);
-    CPy_DecRef(cpy_r_r103.f2);
-    goto CPyL73;
-CPyL71: ;
-    CPy_RestoreExcInfo(cpy_r_r103);
-    CPy_DecRef(cpy_r_r103.f0);
-    CPy_DecRef(cpy_r_r103.f1);
-    CPy_DecRef(cpy_r_r103.f2);
-    cpy_r_r108 = CPy_KeepPropagating();
-    if (!cpy_r_r108) goto CPyL85;
-    CPy_Unreachable();
-CPyL73: ;
-    cpy_r_r109 = (PyObject *)&_Py_NoneStruct;
-    cpy_r_r110 = cpy_r_path == cpy_r_r109;
-    if (cpy_r_r110) {
-        goto CPyL124;
-    } else
-        goto CPyL75;
-CPyL74: ;
-    cpy_r_r111 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '' */
-    CPy_INCREF(cpy_r_r111);
-    cpy_r_r112 = cpy_r_r111;
-    goto CPyL78;
-CPyL75: ;
-    if (likely(cpy_r_path != Py_None))
-        cpy_r_r113 = cpy_r_path;
-    else {
-        CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 265, CPyStatic_sources___globals, "str", cpy_r_path);
-        goto CPyL125;
-    }
-    cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ': ' */
-    cpy_r_r115 = CPyStr_Build(2, cpy_r_r113, cpy_r_r114);
-    CPy_DecRef(cpy_r_r113);
-    if (unlikely(cpy_r_r115 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL125;
-    }
-    cpy_r_r112 = cpy_r_r115;
-CPyL78: ;
-    cpy_r_path = cpy_r_r112;
-    if (likely(cpy_r_path != Py_None))
-        cpy_r_r116 = cpy_r_path;
-    else {
-        CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 266, CPyStatic_sources___globals, "str", cpy_r_path);
-        goto CPyL125;
-    }
-    cpy_r_r117 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Cannot parse Vyper version from pragma: ' */
-    if (likely(PyUnicode_Check(cpy_r_pragma_string)))
-        cpy_r_r118 = cpy_r_pragma_string;
-    else {
-        CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 266, CPyStatic_sources___globals, "str", cpy_r_pragma_string);
-        goto CPyL126;
-    }
-    cpy_r_r119 = CPyStr_Build(3, cpy_r_r116, cpy_r_r117, cpy_r_r118);
-    CPy_DecRef(cpy_r_r116);
-    CPy_DecRef(cpy_r_r118);
-    if (unlikely(cpy_r_r119 == NULL)) {
-        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL85;
+CPyL47: ;
+    CPy_Unreachable();
+CPyL48: ;
+    CPy_RestoreExcInfo(cpy_r_r63);
+    CPy_DecRef(cpy_r_r63.f0);
+    CPy_DecRef(cpy_r_r63.f1);
+    CPy_DecRef(cpy_r_r63.f2);
+    goto CPyL51;
+CPyL49: ;
+    CPy_RestoreExcInfo(cpy_r_r63);
+    CPy_DecRef(cpy_r_r63.f0);
+    CPy_DecRef(cpy_r_r63.f1);
+    CPy_DecRef(cpy_r_r63.f2);
+    cpy_r_r68 = CPy_KeepPropagating();
+    if (!cpy_r_r68) goto CPyL63;
+    CPy_Unreachable();
+CPyL51: ;
+    cpy_r_r69 = (PyObject *)&_Py_NoneStruct;
+    cpy_r_r70 = cpy_r_path == cpy_r_r69;
+    if (cpy_r_r70) {
+        goto CPyL86;
+    } else
+        goto CPyL53;
+CPyL52: ;
+    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '' */
+    CPy_INCREF(cpy_r_r71);
+    cpy_r_r72 = cpy_r_r71;
+    goto CPyL56;
+CPyL53: ;
+    if (likely(cpy_r_path != Py_None))
+        cpy_r_r73 = cpy_r_path;
+    else {
+        CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 253, CPyStatic_sources___globals, "str", cpy_r_path);
+        goto CPyL87;
     }
-    cpy_r_r120 = CPyStatic_sources___globals;
-    cpy_r_r121 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'PragmaError' */
-    cpy_r_r122 = CPyDict_GetItem(cpy_r_r120, cpy_r_r121);
-    if (unlikely(cpy_r_r122 == NULL)) {
+    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ': ' */
+    cpy_r_r75 = CPyStr_Build(2, cpy_r_r73, cpy_r_r74);
+    CPy_DecRef(cpy_r_r73);
+    if (unlikely(cpy_r_r75 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL127;
+        goto CPyL87;
     }
-    PyObject *cpy_r_r123[1] = {cpy_r_r119};
-    cpy_r_r124 = (PyObject **)&cpy_r_r123;
-    cpy_r_r125 = PyObject_Vectorcall(cpy_r_r122, cpy_r_r124, 1, 0);
-    CPy_DecRef(cpy_r_r122);
-    if (unlikely(cpy_r_r125 == NULL)) {
+    cpy_r_r72 = cpy_r_r75;
+CPyL56: ;
+    cpy_r_path = cpy_r_r72;
+    if (likely(cpy_r_path != Py_None))
+        cpy_r_r76 = cpy_r_path;
+    else {
+        CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 254, CPyStatic_sources___globals, "str", cpy_r_path);
+        goto CPyL87;
+    }
+    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Cannot parse Vyper version from pragma: ' */
+    if (likely(PyUnicode_Check(cpy_r_pragma_string)))
+        cpy_r_r78 = cpy_r_pragma_string;
+    else {
+        CPy_TypeErrorTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", 254, CPyStatic_sources___globals, "str", cpy_r_pragma_string);
+        goto CPyL88;
+    }
+    cpy_r_r79 = CPyStr_Build(3, cpy_r_r76, cpy_r_r77, cpy_r_r78);
+    CPy_DecRef(cpy_r_r76);
+    CPy_DecRef(cpy_r_r78);
+    if (unlikely(cpy_r_r79 == NULL)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL127;
+        goto CPyL63;
     }
-    CPy_DecRef(cpy_r_r119);
-    CPy_Raise(cpy_r_r125);
-    CPy_DecRef(cpy_r_r125);
+    cpy_r_r80 = CPyStatic_sources___globals;
+    cpy_r_r81 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'PragmaError' */
+    cpy_r_r82 = CPyDict_GetItem(cpy_r_r80, cpy_r_r81);
+    if (unlikely(cpy_r_r82 == NULL)) {
+        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
+        goto CPyL89;
+    }
+    PyObject *cpy_r_r83[1] = {cpy_r_r79};
+    cpy_r_r84 = (PyObject **)&cpy_r_r83;
+    cpy_r_r85 = PyObject_Vectorcall(cpy_r_r82, cpy_r_r84, 1, 0);
+    CPy_DecRef(cpy_r_r82);
+    if (unlikely(cpy_r_r85 == NULL)) {
+        CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
+        goto CPyL89;
+    }
+    CPy_DecRef(cpy_r_r79);
+    CPy_Raise(cpy_r_r85);
+    CPy_DecRef(cpy_r_r85);
     if (unlikely(!0)) {
         CPy_AddTraceback("brownie/project/sources.py", "get_vyper_pragma_spec", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
-        goto CPyL85;
+        goto CPyL63;
     }
     CPy_Unreachable();
-CPyL85: ;
-    cpy_r_r126 = NULL;
-    return cpy_r_r126;
-CPyL86: ;
+CPyL63: ;
+    cpy_r_r86 = NULL;
+    return cpy_r_r86;
+CPyL64: ;
     CPy_INCREF(cpy_r_path);
     goto CPyL2;
-CPyL87: ;
+CPyL65: ;
     CPy_DecRef(cpy_r_path);
     goto CPyL3;
-CPyL88: ;
+CPyL66: ;
     CPy_DecRef(cpy_r_path);
-    goto CPyL85;
-CPyL89: ;
+    goto CPyL63;
+CPyL67: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_r6);
-    goto CPyL85;
-CPyL90: ;
+    goto CPyL63;
+CPyL68: ;
     CPy_DECREF(cpy_r_pragma_match);
     goto CPyL9;
-CPyL91: ;
+CPyL69: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_r22);
-    goto CPyL85;
-CPyL92: ;
+    goto CPyL63;
+CPyL70: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_r30);
-    goto CPyL85;
-CPyL93: ;
+    goto CPyL63;
+CPyL71: ;
     CPy_DecRef(cpy_r_r37);
     goto CPyL23;
-CPyL94: ;
+CPyL72: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_pragma_string);
     goto CPyL24;
-CPyL95: ;
+CPyL73: ;
     CPy_DecRef(cpy_r_r37);
     goto CPyL27;
-CPyL96: ;
+CPyL74: ;
     CPy_DECREF(cpy_r_path);
     CPy_DECREF(cpy_r_pragma_string);
     goto CPyL26;
-CPyL97: ;
+CPyL75: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_pragma_string);
     goto CPyL32;
-CPyL98: ;
+CPyL76: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_pragma_string);
     goto CPyL29;
-CPyL99: ;
+CPyL77: ;
     CPy_DecRef(cpy_r_r43.f0);
     CPy_DecRef(cpy_r_r43.f1);
     CPy_DecRef(cpy_r_r43.f2);
     goto CPyL30;
-CPyL100: ;
+CPyL78: ;
     CPy_DecRef(cpy_r_r49);
-    goto CPyL66;
-CPyL101: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_prerelease);
-    goto CPyL66;
-CPyL102: ;
-    CPy_DecRef(cpy_r_prerelease);
-    goto CPyL39;
-CPyL103: ;
-    CPy_DecRef(cpy_r_r55);
-    goto CPyL66;
-CPyL104: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_r64);
-    goto CPyL42;
-CPyL105: ;
+    goto CPyL44;
+CPyL79: ;
+    CPy_DecRef(cpy_r_r57);
+    goto CPyL40;
+CPyL80: ;
+    CPy_DecRef(cpy_r_path);
+    CPy_DecRef(cpy_r_pragma_string);
+    goto CPyL41;
+CPyL81: ;
+    CPy_DecRef(cpy_r_r57);
+    goto CPyL44;
+CPyL82: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_pragma_string);
     goto CPyL43;
-CPyL106: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_r64);
-    CPy_DecRef(cpy_r_r65);
-    goto CPyL45;
-CPyL107: ;
-    CPy_DecRef(cpy_r_path);
-    CPy_DecRef(cpy_r_pragma_string);
-    goto CPyL46;
-CPyL108: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_r65);
-    CPy_DecRef(cpy_r_r67);
-    CPy_DecRef(cpy_r_r69);
-    goto CPyL48;
-CPyL109: ;
+CPyL83: ;
     CPy_DecRef(cpy_r_path);
     CPy_DecRef(cpy_r_pragma_string);
     goto CPyL49;
-CPyL110: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_r65);
-    CPy_DecRef(cpy_r_r67);
-    goto CPyL66;
-CPyL111: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_r67);
-    goto CPyL66;
-CPyL112: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_r79);
-    goto CPyL66;
-CPyL113: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_prerelease);
-    CPy_DecRef(cpy_r_r85);
-    goto CPyL66;
-CPyL114: ;
-    CPy_DecRef(cpy_r_r55);
-    CPy_DecRef(cpy_r_prerelease);
-    CPy_DecRef(cpy_r_r85);
-    CPy_DecRef(cpy_r_r87);
-    goto CPyL66;
-CPyL115: ;
-    CPy_DecRef(cpy_r_prerelease);
-    CPy_DecRef(cpy_r_r85);
-    CPy_DecRef(cpy_r_r87);
-    CPy_DecRef(cpy_r_r89);
-    goto CPyL66;
-CPyL116: ;
-    CPy_DecRef(cpy_r_prerelease);
-    CPy_DecRef(cpy_r_r85);
-    CPy_DecRef(cpy_r_r87);
-    CPy_DecRef(cpy_r_r89);
-    CPy_DecRef(cpy_r_r91);
-    goto CPyL66;
-CPyL117: ;
-    CPy_DecRef(cpy_r_r97);
-    goto CPyL62;
-CPyL118: ;
+CPyL84: ;
     CPy_DecRef(cpy_r_path);
+    CPy_DecRef(cpy_r_pragma_string);
+    goto CPyL46;
+CPyL85: ;
+    CPy_DecRef(cpy_r_r63.f0);
+    CPy_DecRef(cpy_r_r63.f1);
+    CPy_DecRef(cpy_r_r63.f2);
+    goto CPyL47;
+CPyL86: ;
+    CPy_DecRef(cpy_r_path);
+    goto CPyL52;
+CPyL87: ;
     CPy_DecRef(cpy_r_pragma_string);
     goto CPyL63;
-CPyL119: ;
-    CPy_DecRef(cpy_r_r97);
-    goto CPyL66;
-CPyL120: ;
-    CPy_DecRef(cpy_r_path);
-    CPy_DecRef(cpy_r_pragma_string);
-    goto CPyL65;
-CPyL121: ;
-    CPy_DecRef(cpy_r_path);
-    CPy_DecRef(cpy_r_pragma_string);
-    goto CPyL71;
-CPyL122: ;
-    CPy_DecRef(cpy_r_path);
-    CPy_DecRef(cpy_r_pragma_string);
-    goto CPyL68;
-CPyL123: ;
-    CPy_DecRef(cpy_r_r103.f0);
-    CPy_DecRef(cpy_r_r103.f1);
-    CPy_DecRef(cpy_r_r103.f2);
-    goto CPyL69;
-CPyL124: ;
-    CPy_DecRef(cpy_r_path);
-    goto CPyL74;
-CPyL125: ;
-    CPy_DecRef(cpy_r_pragma_string);
-    goto CPyL85;
-CPyL126: ;
-    CPy_DecRef(cpy_r_r116);
-    goto CPyL85;
-CPyL127: ;
-    CPy_DecRef(cpy_r_r119);
-    goto CPyL85;
+CPyL88: ;
+    CPy_DecRef(cpy_r_r76);
+    goto CPyL63;
+CPyL89: ;
+    CPy_DecRef(cpy_r_r79);
+    goto CPyL63;
 }
 
 PyObject *CPyPy_sources___get_vyper_pragma_spec(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames) {
@@ -239243,23 +238589,23 @@ PyObject *CPyPy_sources___get_vyper_pragma_spec(PyObject *self, PyObject *const 
     PyObject *arg_path;
     if (obj_path == NULL) {
         arg_path = NULL;
-        goto __LL1542;
+        goto __LL1523;
     }
     if (PyUnicode_Check(obj_path))
         arg_path = obj_path;
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1542;
+    if (arg_path != NULL) goto __LL1523;
     if (obj_path == Py_None)
         arg_path = obj_path;
     else {
         arg_path = NULL;
     }
-    if (arg_path != NULL) goto __LL1542;
+    if (arg_path != NULL) goto __LL1523;
     CPy_TypeError("str or None", obj_path); 
     goto fail;
-__LL1542: ;
+__LL1523: ;
     PyObject *retval = CPyDef_sources___get_vyper_pragma_spec(arg_source, arg_path);
     return retval;
 fail: ;
@@ -239443,7 +238789,7 @@ CPyL3: ;
     CPyModule_brownie___typing = cpy_r_r48;
     CPy_INCREF(CPyModule_brownie___typing);
     CPy_DECREF(cpy_r_r48);
-    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('color',) */
+    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('_to_vyper_semver', 'color') */
     cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r51 = CPyStatic_sources___globals;
     cpy_r_r52 = CPyImport_ImportFromMany(cpy_r_r50, cpy_r_r49, cpy_r_r49, cpy_r_r51);
@@ -240273,23 +239619,23 @@ PyObject *CPyPy_coverage___get_merged_coverage_eval(PyObject *self, PyObject *co
     PyObject *arg_cov_eval;
     if (obj_cov_eval == NULL) {
         arg_cov_eval = NULL;
-        goto __LL1543;
+        goto __LL1524;
     }
     if (PyDict_Check(obj_cov_eval))
         arg_cov_eval = obj_cov_eval;
     else {
         arg_cov_eval = NULL;
     }
-    if (arg_cov_eval != NULL) goto __LL1543;
+    if (arg_cov_eval != NULL) goto __LL1524;
     if (obj_cov_eval == Py_None)
         arg_cov_eval = obj_cov_eval;
     else {
         arg_cov_eval = NULL;
     }
-    if (arg_cov_eval != NULL) goto __LL1543;
+    if (arg_cov_eval != NULL) goto __LL1524;
     CPy_TypeError("dict or None", obj_cov_eval); 
     goto fail;
-__LL1543: ;
+__LL1524: ;
     PyObject *retval = CPyDef_coverage___get_merged_coverage_eval(arg_cov_eval);
     return retval;
 fail: ;
@@ -241324,10 +240670,10 @@ CPyL3: ;
     cpy_r_r36 = PyTuple_New(2);
     if (unlikely(cpy_r_r36 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1544 = cpy_r_r35.f0;
-    PyTuple_SET_ITEM(cpy_r_r36, 0, __tmp1544);
-    PyObject *__tmp1545 = cpy_r_r35.f1;
-    PyTuple_SET_ITEM(cpy_r_r36, 1, __tmp1545);
+    PyObject *__tmp1525 = cpy_r_r35.f0;
+    PyTuple_SET_ITEM(cpy_r_r36, 0, __tmp1525);
+    PyObject *__tmp1526 = cpy_r_r35.f1;
+    PyTuple_SET_ITEM(cpy_r_r36, 1, __tmp1526);
     cpy_r_r37 = PyObject_GetItem(cpy_r_r26, cpy_r_r36);
     CPy_DECREF(cpy_r_r36);
     if (unlikely(cpy_r_r37 == NULL)) {
@@ -241339,10 +240685,10 @@ CPyL3: ;
     cpy_r_r39 = PyTuple_New(2);
     if (unlikely(cpy_r_r39 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1546 = cpy_r_r38.f0;
-    PyTuple_SET_ITEM(cpy_r_r39, 0, __tmp1546);
-    PyObject *__tmp1547 = cpy_r_r38.f1;
-    PyTuple_SET_ITEM(cpy_r_r39, 1, __tmp1547);
+    PyObject *__tmp1527 = cpy_r_r38.f0;
+    PyTuple_SET_ITEM(cpy_r_r39, 0, __tmp1527);
+    PyObject *__tmp1528 = cpy_r_r38.f1;
+    PyTuple_SET_ITEM(cpy_r_r39, 1, __tmp1528);
     cpy_r_r40 = PyObject_GetItem(cpy_r_r22, cpy_r_r39);
     CPy_DECREF(cpy_r_r39);
     if (unlikely(cpy_r_r40 == NULL)) {
@@ -241546,54 +240892,54 @@ CPyL3: ;
     cpy_r_r2 = PyTuple_New(6);
     if (unlikely(cpy_r_r2 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1548 = PyTuple_New(2);
-    if (unlikely(__tmp1548 == NULL))
+    PyObject *__tmp1529 = PyTuple_New(2);
+    if (unlikely(__tmp1529 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1549 = cpy_r_r0.f0.f0;
-    PyTuple_SET_ITEM(__tmp1548, 0, __tmp1549);
-    PyObject *__tmp1550 = cpy_r_r0.f0.f1;
-    PyTuple_SET_ITEM(__tmp1548, 1, __tmp1550);
-    PyTuple_SET_ITEM(cpy_r_r2, 0, __tmp1548);
-    PyObject *__tmp1551 = PyTuple_New(2);
-    if (unlikely(__tmp1551 == NULL))
+    PyObject *__tmp1530 = cpy_r_r0.f0.f0;
+    PyTuple_SET_ITEM(__tmp1529, 0, __tmp1530);
+    PyObject *__tmp1531 = cpy_r_r0.f0.f1;
+    PyTuple_SET_ITEM(__tmp1529, 1, __tmp1531);
+    PyTuple_SET_ITEM(cpy_r_r2, 0, __tmp1529);
+    PyObject *__tmp1532 = PyTuple_New(2);
+    if (unlikely(__tmp1532 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1552 = cpy_r_r0.f1.f0;
-    PyTuple_SET_ITEM(__tmp1551, 0, __tmp1552);
-    PyObject *__tmp1553 = cpy_r_r0.f1.f1;
-    PyTuple_SET_ITEM(__tmp1551, 1, __tmp1553);
-    PyTuple_SET_ITEM(cpy_r_r2, 1, __tmp1551);
-    PyObject *__tmp1554 = PyTuple_New(2);
-    if (unlikely(__tmp1554 == NULL))
+    PyObject *__tmp1533 = cpy_r_r0.f1.f0;
+    PyTuple_SET_ITEM(__tmp1532, 0, __tmp1533);
+    PyObject *__tmp1534 = cpy_r_r0.f1.f1;
+    PyTuple_SET_ITEM(__tmp1532, 1, __tmp1534);
+    PyTuple_SET_ITEM(cpy_r_r2, 1, __tmp1532);
+    PyObject *__tmp1535 = PyTuple_New(2);
+    if (unlikely(__tmp1535 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1555 = cpy_r_r0.f2.f0;
-    PyTuple_SET_ITEM(__tmp1554, 0, __tmp1555);
-    PyObject *__tmp1556 = cpy_r_r0.f2.f1;
-    PyTuple_SET_ITEM(__tmp1554, 1, __tmp1556);
-    PyTuple_SET_ITEM(cpy_r_r2, 2, __tmp1554);
-    PyObject *__tmp1557 = PyTuple_New(2);
-    if (unlikely(__tmp1557 == NULL))
+    PyObject *__tmp1536 = cpy_r_r0.f2.f0;
+    PyTuple_SET_ITEM(__tmp1535, 0, __tmp1536);
+    PyObject *__tmp1537 = cpy_r_r0.f2.f1;
+    PyTuple_SET_ITEM(__tmp1535, 1, __tmp1537);
+    PyTuple_SET_ITEM(cpy_r_r2, 2, __tmp1535);
+    PyObject *__tmp1538 = PyTuple_New(2);
+    if (unlikely(__tmp1538 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1558 = cpy_r_r0.f3.f0;
-    PyTuple_SET_ITEM(__tmp1557, 0, __tmp1558);
-    PyObject *__tmp1559 = cpy_r_r0.f3.f1;
-    PyTuple_SET_ITEM(__tmp1557, 1, __tmp1559);
-    PyTuple_SET_ITEM(cpy_r_r2, 3, __tmp1557);
-    PyObject *__tmp1560 = PyTuple_New(2);
-    if (unlikely(__tmp1560 == NULL))
+    PyObject *__tmp1539 = cpy_r_r0.f3.f0;
+    PyTuple_SET_ITEM(__tmp1538, 0, __tmp1539);
+    PyObject *__tmp1540 = cpy_r_r0.f3.f1;
+    PyTuple_SET_ITEM(__tmp1538, 1, __tmp1540);
+    PyTuple_SET_ITEM(cpy_r_r2, 3, __tmp1538);
+    PyObject *__tmp1541 = PyTuple_New(2);
+    if (unlikely(__tmp1541 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1561 = cpy_r_r0.f4.f0;
-    PyTuple_SET_ITEM(__tmp1560, 0, __tmp1561);
-    PyObject *__tmp1562 = cpy_r_r0.f4.f1;
-    PyTuple_SET_ITEM(__tmp1560, 1, __tmp1562);
-    PyTuple_SET_ITEM(cpy_r_r2, 4, __tmp1560);
-    PyObject *__tmp1563 = PyTuple_New(2);
-    if (unlikely(__tmp1563 == NULL))
+    PyObject *__tmp1542 = cpy_r_r0.f4.f0;
+    PyTuple_SET_ITEM(__tmp1541, 0, __tmp1542);
+    PyObject *__tmp1543 = cpy_r_r0.f4.f1;
+    PyTuple_SET_ITEM(__tmp1541, 1, __tmp1543);
+    PyTuple_SET_ITEM(cpy_r_r2, 4, __tmp1541);
+    PyObject *__tmp1544 = PyTuple_New(2);
+    if (unlikely(__tmp1544 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1564 = cpy_r_r0.f5.f0;
-    PyTuple_SET_ITEM(__tmp1563, 0, __tmp1564);
-    PyObject *__tmp1565 = cpy_r_r0.f5.f1;
-    PyTuple_SET_ITEM(__tmp1563, 1, __tmp1565);
-    PyTuple_SET_ITEM(cpy_r_r2, 5, __tmp1563);
+    PyObject *__tmp1545 = cpy_r_r0.f5.f0;
+    PyTuple_SET_ITEM(__tmp1544, 0, __tmp1545);
+    PyObject *__tmp1546 = cpy_r_r0.f5.f1;
+    PyTuple_SET_ITEM(__tmp1544, 1, __tmp1546);
+    PyTuple_SET_ITEM(cpy_r_r2, 5, __tmp1544);
     cpy_r_r3 = PyObject_GetIter(cpy_r_r2);
     CPy_DECREF(cpy_r_r2);
     if (unlikely(cpy_r_r3 == NULL)) {
@@ -241603,48 +240949,48 @@ CPyL3: ;
 CPyL4: ;
     cpy_r_r4 = PyIter_Next(cpy_r_r3);
     if (cpy_r_r4 == NULL) goto CPyL24;
-    PyObject *__tmp1566;
+    PyObject *__tmp1547;
     if (unlikely(!(PyTuple_Check(cpy_r_r4) && PyTuple_GET_SIZE(cpy_r_r4) == 2))) {
-        __tmp1566 = NULL;
-        goto __LL1567;
+        __tmp1547 = NULL;
+        goto __LL1548;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r4, 0))))
-        __tmp1566 = PyTuple_GET_ITEM(cpy_r_r4, 0);
+        __tmp1547 = PyTuple_GET_ITEM(cpy_r_r4, 0);
     else {
-        __tmp1566 = NULL;
+        __tmp1547 = NULL;
     }
-    if (__tmp1566 == NULL) goto __LL1567;
+    if (__tmp1547 == NULL) goto __LL1548;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r4, 1))))
-        __tmp1566 = PyTuple_GET_ITEM(cpy_r_r4, 1);
+        __tmp1547 = PyTuple_GET_ITEM(cpy_r_r4, 1);
     else {
-        __tmp1566 = NULL;
+        __tmp1547 = NULL;
     }
-    if (__tmp1566 == NULL) goto __LL1567;
-    __tmp1566 = cpy_r_r4;
-__LL1567: ;
-    if (unlikely(__tmp1566 == NULL)) {
+    if (__tmp1547 == NULL) goto __LL1548;
+    __tmp1547 = cpy_r_r4;
+__LL1548: ;
+    if (unlikely(__tmp1547 == NULL)) {
         CPy_TypeError("tuple[str, str]", cpy_r_r4); cpy_r_r5 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1568 = PyTuple_GET_ITEM(cpy_r_r4, 0);
-        CPy_INCREF(__tmp1568);
-        PyObject *__tmp1569;
-        if (likely(PyUnicode_Check(__tmp1568)))
-            __tmp1569 = __tmp1568;
+        PyObject *__tmp1549 = PyTuple_GET_ITEM(cpy_r_r4, 0);
+        CPy_INCREF(__tmp1549);
+        PyObject *__tmp1550;
+        if (likely(PyUnicode_Check(__tmp1549)))
+            __tmp1550 = __tmp1549;
         else {
-            CPy_TypeError("str", __tmp1568); 
-            __tmp1569 = NULL;
+            CPy_TypeError("str", __tmp1549); 
+            __tmp1550 = NULL;
         }
-        cpy_r_r5.f0 = __tmp1569;
-        PyObject *__tmp1570 = PyTuple_GET_ITEM(cpy_r_r4, 1);
-        CPy_INCREF(__tmp1570);
-        PyObject *__tmp1571;
-        if (likely(PyUnicode_Check(__tmp1570)))
-            __tmp1571 = __tmp1570;
+        cpy_r_r5.f0 = __tmp1550;
+        PyObject *__tmp1551 = PyTuple_GET_ITEM(cpy_r_r4, 1);
+        CPy_INCREF(__tmp1551);
+        PyObject *__tmp1552;
+        if (likely(PyUnicode_Check(__tmp1551)))
+            __tmp1552 = __tmp1551;
         else {
-            CPy_TypeError("str", __tmp1570); 
-            __tmp1571 = NULL;
+            CPy_TypeError("str", __tmp1551); 
+            __tmp1552 = NULL;
         }
-        cpy_r_r5.f1 = __tmp1571;
+        cpy_r_r5.f1 = __tmp1552;
     }
     CPy_DECREF(cpy_r_r4);
     if (unlikely(cpy_r_r5.f0 == NULL)) {
@@ -241674,10 +241020,10 @@ CPyL10: ;
     cpy_r_r10 = PyTuple_New(2);
     if (unlikely(cpy_r_r10 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1572 = cpy_r_r5.f0;
-    PyTuple_SET_ITEM(cpy_r_r10, 0, __tmp1572);
-    PyObject *__tmp1573 = cpy_r_r5.f1;
-    PyTuple_SET_ITEM(cpy_r_r10, 1, __tmp1573);
+    PyObject *__tmp1553 = cpy_r_r5.f0;
+    PyTuple_SET_ITEM(cpy_r_r10, 0, __tmp1553);
+    PyObject *__tmp1554 = cpy_r_r5.f1;
+    PyTuple_SET_ITEM(cpy_r_r10, 1, __tmp1554);
     cpy_r_r11 = PyObject_GetIter(cpy_r_r10);
     CPy_DECREF(cpy_r_r10);
     if (unlikely(cpy_r_r11 == NULL)) {
@@ -241905,54 +241251,54 @@ CPyL3: ;
     cpy_r_r30 = PyTuple_New(6);
     if (unlikely(cpy_r_r30 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1574 = PyTuple_New(2);
-    if (unlikely(__tmp1574 == NULL))
+    PyObject *__tmp1555 = PyTuple_New(2);
+    if (unlikely(__tmp1555 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1575 = cpy_r_r27.f0.f0;
-    PyTuple_SET_ITEM(__tmp1574, 0, __tmp1575);
-    PyObject *__tmp1576 = cpy_r_r27.f0.f1;
-    PyTuple_SET_ITEM(__tmp1574, 1, __tmp1576);
-    PyTuple_SET_ITEM(cpy_r_r30, 0, __tmp1574);
-    PyObject *__tmp1577 = PyTuple_New(2);
-    if (unlikely(__tmp1577 == NULL))
+    PyObject *__tmp1556 = cpy_r_r27.f0.f0;
+    PyTuple_SET_ITEM(__tmp1555, 0, __tmp1556);
+    PyObject *__tmp1557 = cpy_r_r27.f0.f1;
+    PyTuple_SET_ITEM(__tmp1555, 1, __tmp1557);
+    PyTuple_SET_ITEM(cpy_r_r30, 0, __tmp1555);
+    PyObject *__tmp1558 = PyTuple_New(2);
+    if (unlikely(__tmp1558 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1578 = cpy_r_r27.f1.f0;
-    PyTuple_SET_ITEM(__tmp1577, 0, __tmp1578);
-    PyObject *__tmp1579 = cpy_r_r27.f1.f1;
-    PyTuple_SET_ITEM(__tmp1577, 1, __tmp1579);
-    PyTuple_SET_ITEM(cpy_r_r30, 1, __tmp1577);
-    PyObject *__tmp1580 = PyTuple_New(2);
-    if (unlikely(__tmp1580 == NULL))
+    PyObject *__tmp1559 = cpy_r_r27.f1.f0;
+    PyTuple_SET_ITEM(__tmp1558, 0, __tmp1559);
+    PyObject *__tmp1560 = cpy_r_r27.f1.f1;
+    PyTuple_SET_ITEM(__tmp1558, 1, __tmp1560);
+    PyTuple_SET_ITEM(cpy_r_r30, 1, __tmp1558);
+    PyObject *__tmp1561 = PyTuple_New(2);
+    if (unlikely(__tmp1561 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1581 = cpy_r_r27.f2.f0;
-    PyTuple_SET_ITEM(__tmp1580, 0, __tmp1581);
-    PyObject *__tmp1582 = cpy_r_r27.f2.f1;
-    PyTuple_SET_ITEM(__tmp1580, 1, __tmp1582);
-    PyTuple_SET_ITEM(cpy_r_r30, 2, __tmp1580);
-    PyObject *__tmp1583 = PyTuple_New(2);
-    if (unlikely(__tmp1583 == NULL))
+    PyObject *__tmp1562 = cpy_r_r27.f2.f0;
+    PyTuple_SET_ITEM(__tmp1561, 0, __tmp1562);
+    PyObject *__tmp1563 = cpy_r_r27.f2.f1;
+    PyTuple_SET_ITEM(__tmp1561, 1, __tmp1563);
+    PyTuple_SET_ITEM(cpy_r_r30, 2, __tmp1561);
+    PyObject *__tmp1564 = PyTuple_New(2);
+    if (unlikely(__tmp1564 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1584 = cpy_r_r27.f3.f0;
-    PyTuple_SET_ITEM(__tmp1583, 0, __tmp1584);
-    PyObject *__tmp1585 = cpy_r_r27.f3.f1;
-    PyTuple_SET_ITEM(__tmp1583, 1, __tmp1585);
-    PyTuple_SET_ITEM(cpy_r_r30, 3, __tmp1583);
-    PyObject *__tmp1586 = PyTuple_New(2);
-    if (unlikely(__tmp1586 == NULL))
+    PyObject *__tmp1565 = cpy_r_r27.f3.f0;
+    PyTuple_SET_ITEM(__tmp1564, 0, __tmp1565);
+    PyObject *__tmp1566 = cpy_r_r27.f3.f1;
+    PyTuple_SET_ITEM(__tmp1564, 1, __tmp1566);
+    PyTuple_SET_ITEM(cpy_r_r30, 3, __tmp1564);
+    PyObject *__tmp1567 = PyTuple_New(2);
+    if (unlikely(__tmp1567 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1587 = cpy_r_r27.f4.f0;
-    PyTuple_SET_ITEM(__tmp1586, 0, __tmp1587);
-    PyObject *__tmp1588 = cpy_r_r27.f4.f1;
-    PyTuple_SET_ITEM(__tmp1586, 1, __tmp1588);
-    PyTuple_SET_ITEM(cpy_r_r30, 4, __tmp1586);
-    PyObject *__tmp1589 = PyTuple_New(2);
-    if (unlikely(__tmp1589 == NULL))
+    PyObject *__tmp1568 = cpy_r_r27.f4.f0;
+    PyTuple_SET_ITEM(__tmp1567, 0, __tmp1568);
+    PyObject *__tmp1569 = cpy_r_r27.f4.f1;
+    PyTuple_SET_ITEM(__tmp1567, 1, __tmp1569);
+    PyTuple_SET_ITEM(cpy_r_r30, 4, __tmp1567);
+    PyObject *__tmp1570 = PyTuple_New(2);
+    if (unlikely(__tmp1570 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1590 = cpy_r_r27.f5.f0;
-    PyTuple_SET_ITEM(__tmp1589, 0, __tmp1590);
-    PyObject *__tmp1591 = cpy_r_r27.f5.f1;
-    PyTuple_SET_ITEM(__tmp1589, 1, __tmp1591);
-    PyTuple_SET_ITEM(cpy_r_r30, 5, __tmp1589);
+    PyObject *__tmp1571 = cpy_r_r27.f5.f0;
+    PyTuple_SET_ITEM(__tmp1570, 0, __tmp1571);
+    PyObject *__tmp1572 = cpy_r_r27.f5.f1;
+    PyTuple_SET_ITEM(__tmp1570, 1, __tmp1572);
+    PyTuple_SET_ITEM(cpy_r_r30, 5, __tmp1570);
     cpy_r_r31 = CPyDict_SetItem(cpy_r_r28, cpy_r_r29, cpy_r_r30);
     CPy_DECREF(cpy_r_r30);
     cpy_r_r32 = cpy_r_r31 >= 0;
@@ -243092,8 +242438,8 @@ CPyL41: ;
 CPyL42: ;
     CPy_Unreachable();
 CPyL43: ;
-    tuple_T3OOO __tmp1592 = { NULL, NULL, NULL };
-    cpy_r_r77 = __tmp1592;
+    tuple_T3OOO __tmp1573 = { NULL, NULL, NULL };
+    cpy_r_r77 = __tmp1573;
     cpy_r_r78 = cpy_r_r77;
     goto CPyL45;
 CPyL44: ;
@@ -243757,8 +243103,8 @@ CPyL61: ;
     cpy_r_r91.f1 = cpy_r_exclude_contracts;
     return cpy_r_r91;
 CPyL62: ;
-    tuple_T2OO __tmp1593 = { NULL, NULL };
-    cpy_r_r92 = __tmp1593;
+    tuple_T2OO __tmp1574 = { NULL, NULL };
+    cpy_r_r92 = __tmp1574;
     return cpy_r_r92;
 CPyL63: ;
     CPy_DecRef(cpy_r_r0);
@@ -243893,10 +243239,10 @@ PyObject *CPyPy_test___output____load_report_exclude_data(PyObject *self, PyObje
     PyObject *retbox = PyTuple_New(2);
     if (unlikely(retbox == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1594 = retval.f0;
-    PyTuple_SET_ITEM(retbox, 0, __tmp1594);
-    PyObject *__tmp1595 = retval.f1;
-    PyTuple_SET_ITEM(retbox, 1, __tmp1595);
+    PyObject *__tmp1575 = retval.f0;
+    PyTuple_SET_ITEM(retbox, 0, __tmp1575);
+    PyObject *__tmp1576 = retval.f1;
+    PyTuple_SET_ITEM(retbox, 1, __tmp1576);
     return retbox;
 fail: ;
     CPy_AddTraceback("brownie/test/output.py", "_load_report_exclude_data", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
@@ -243970,16 +243316,16 @@ CPyL1: ;
     else {
         cpy_r_r4 = NULL;
     }
-    if (cpy_r_r4 != NULL) goto __LL1596;
+    if (cpy_r_r4 != NULL) goto __LL1577;
     if (PyUnicode_Check(cpy_r_r3))
         cpy_r_r4 = cpy_r_r3;
     else {
         cpy_r_r4 = NULL;
     }
-    if (cpy_r_r4 != NULL) goto __LL1596;
+    if (cpy_r_r4 != NULL) goto __LL1577;
     CPy_TypeErrorTraceback("brownie/test/output.py", "<lambda>", 119, CPyStatic_test___output___globals, "union[int, str]", cpy_r_r3);
     goto CPyL4;
-__LL1596: ;
+__LL1577: ;
     return cpy_r_r4;
 CPyL4: ;
     cpy_r_r5 = NULL;
@@ -243999,46 +243345,46 @@ PyObject *CPyPy_test___output_____mypyc_lambda__0__build_gas_profile_output_obj_
     }
     PyObject *arg___mypyc_self__ = obj___mypyc_self__;
     tuple_T2OO arg_value;
-    PyObject *__tmp1597;
+    PyObject *__tmp1578;
     if (unlikely(!(PyTuple_Check(obj_value) && PyTuple_GET_SIZE(obj_value) == 2))) {
-        __tmp1597 = NULL;
-        goto __LL1598;
+        __tmp1578 = NULL;
+        goto __LL1579;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(obj_value, 0))))
-        __tmp1597 = PyTuple_GET_ITEM(obj_value, 0);
+        __tmp1578 = PyTuple_GET_ITEM(obj_value, 0);
     else {
-        __tmp1597 = NULL;
+        __tmp1578 = NULL;
     }
-    if (__tmp1597 == NULL) goto __LL1598;
+    if (__tmp1578 == NULL) goto __LL1579;
     if (likely(PyDict_Check(PyTuple_GET_ITEM(obj_value, 1))))
-        __tmp1597 = PyTuple_GET_ITEM(obj_value, 1);
+        __tmp1578 = PyTuple_GET_ITEM(obj_value, 1);
     else {
-        __tmp1597 = NULL;
+        __tmp1578 = NULL;
     }
-    if (__tmp1597 == NULL) goto __LL1598;
-    __tmp1597 = obj_value;
-__LL1598: ;
-    if (unlikely(__tmp1597 == NULL)) {
+    if (__tmp1578 == NULL) goto __LL1579;
+    __tmp1578 = obj_value;
+__LL1579: ;
+    if (unlikely(__tmp1578 == NULL)) {
         CPy_TypeError("tuple[str, dict]", obj_value); goto fail;
     } else {
-        PyObject *__tmp1599 = PyTuple_GET_ITEM(obj_value, 0);
-        PyObject *__tmp1600;
-        if (likely(PyUnicode_Check(__tmp1599)))
-            __tmp1600 = __tmp1599;
+        PyObject *__tmp1580 = PyTuple_GET_ITEM(obj_value, 0);
+        PyObject *__tmp1581;
+        if (likely(PyUnicode_Check(__tmp1580)))
+            __tmp1581 = __tmp1580;
         else {
-            CPy_TypeError("str", __tmp1599); 
-            __tmp1600 = NULL;
+            CPy_TypeError("str", __tmp1580); 
+            __tmp1581 = NULL;
         }
-        arg_value.f0 = __tmp1600;
-        PyObject *__tmp1601 = PyTuple_GET_ITEM(obj_value, 1);
-        PyObject *__tmp1602;
-        if (likely(PyDict_Check(__tmp1601)))
-            __tmp1602 = __tmp1601;
+        arg_value.f0 = __tmp1581;
+        PyObject *__tmp1582 = PyTuple_GET_ITEM(obj_value, 1);
+        PyObject *__tmp1583;
+        if (likely(PyDict_Check(__tmp1582)))
+            __tmp1583 = __tmp1582;
         else {
-            CPy_TypeError("dict", __tmp1601); 
-            __tmp1602 = NULL;
+            CPy_TypeError("dict", __tmp1582); 
+            __tmp1583 = NULL;
         }
-        arg_value.f1 = __tmp1602;
+        arg_value.f1 = __tmp1583;
     }
     PyObject *retval = CPyDef_test___output_____mypyc_lambda__0__build_gas_profile_output_obj_____call__(arg___mypyc_self__, arg_value);
     return retval;
@@ -244577,48 +243923,48 @@ CPyL39: ;
     cpy_r_r54 = cpy_r_r52 + cpy_r_r53;
     cpy_r_r55 = *(PyObject * *)cpy_r_r54;
     CPy_INCREF(cpy_r_r55);
-    PyObject *__tmp1603;
+    PyObject *__tmp1584;
     if (unlikely(!(PyTuple_Check(cpy_r_r55) && PyTuple_GET_SIZE(cpy_r_r55) == 2))) {
-        __tmp1603 = NULL;
-        goto __LL1604;
+        __tmp1584 = NULL;
+        goto __LL1585;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r55, 0))))
-        __tmp1603 = PyTuple_GET_ITEM(cpy_r_r55, 0);
+        __tmp1584 = PyTuple_GET_ITEM(cpy_r_r55, 0);
     else {
-        __tmp1603 = NULL;
+        __tmp1584 = NULL;
     }
-    if (__tmp1603 == NULL) goto __LL1604;
+    if (__tmp1584 == NULL) goto __LL1585;
     if (likely(PyDict_Check(PyTuple_GET_ITEM(cpy_r_r55, 1))))
-        __tmp1603 = PyTuple_GET_ITEM(cpy_r_r55, 1);
+        __tmp1584 = PyTuple_GET_ITEM(cpy_r_r55, 1);
     else {
-        __tmp1603 = NULL;
+        __tmp1584 = NULL;
     }
-    if (__tmp1603 == NULL) goto __LL1604;
-    __tmp1603 = cpy_r_r55;
-__LL1604: ;
-    if (unlikely(__tmp1603 == NULL)) {
+    if (__tmp1584 == NULL) goto __LL1585;
+    __tmp1584 = cpy_r_r55;
+__LL1585: ;
+    if (unlikely(__tmp1584 == NULL)) {
         CPy_TypeError("tuple[str, dict]", cpy_r_r55); cpy_r_r56 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1605 = PyTuple_GET_ITEM(cpy_r_r55, 0);
-        CPy_INCREF(__tmp1605);
-        PyObject *__tmp1606;
-        if (likely(PyUnicode_Check(__tmp1605)))
-            __tmp1606 = __tmp1605;
+        PyObject *__tmp1586 = PyTuple_GET_ITEM(cpy_r_r55, 0);
+        CPy_INCREF(__tmp1586);
+        PyObject *__tmp1587;
+        if (likely(PyUnicode_Check(__tmp1586)))
+            __tmp1587 = __tmp1586;
         else {
-            CPy_TypeError("str", __tmp1605); 
-            __tmp1606 = NULL;
+            CPy_TypeError("str", __tmp1586); 
+            __tmp1587 = NULL;
         }
-        cpy_r_r56.f0 = __tmp1606;
-        PyObject *__tmp1607 = PyTuple_GET_ITEM(cpy_r_r55, 1);
-        CPy_INCREF(__tmp1607);
-        PyObject *__tmp1608;
-        if (likely(PyDict_Check(__tmp1607)))
-            __tmp1608 = __tmp1607;
+        cpy_r_r56.f0 = __tmp1587;
+        PyObject *__tmp1588 = PyTuple_GET_ITEM(cpy_r_r55, 1);
+        CPy_INCREF(__tmp1588);
+        PyObject *__tmp1589;
+        if (likely(PyDict_Check(__tmp1588)))
+            __tmp1589 = __tmp1588;
         else {
-            CPy_TypeError("dict", __tmp1607); 
-            __tmp1608 = NULL;
+            CPy_TypeError("dict", __tmp1588); 
+            __tmp1589 = NULL;
         }
-        cpy_r_r56.f1 = __tmp1608;
+        cpy_r_r56.f1 = __tmp1589;
     }
     CPy_DECREF(cpy_r_r55);
     if (unlikely(cpy_r_r56.f0 == NULL)) {
@@ -244770,10 +244116,10 @@ CPyL60: ;
     cpy_r_r110 = PyTuple_New(2);
     if (unlikely(cpy_r_r110 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1609 = cpy_r_r109.f0;
-    PyTuple_SET_ITEM(cpy_r_r110, 0, __tmp1609);
-    PyObject *__tmp1610 = cpy_r_r109.f1;
-    PyTuple_SET_ITEM(cpy_r_r110, 1, __tmp1610);
+    PyObject *__tmp1590 = cpy_r_r109.f0;
+    PyTuple_SET_ITEM(cpy_r_r110, 0, __tmp1590);
+    PyObject *__tmp1591 = cpy_r_r109.f1;
+    PyTuple_SET_ITEM(cpy_r_r110, 1, __tmp1591);
     cpy_r_r111 = CPy_ExceptionMatches(cpy_r_r110);
     CPy_DecRef(cpy_r_r110);
     if (!cpy_r_r111) goto CPyL197;
@@ -245272,16 +244618,16 @@ CPyL136: ;
     else {
         cpy_r_r242 = NULL;
     }
-    if (cpy_r_r242 != NULL) goto __LL1611;
+    if (cpy_r_r242 != NULL) goto __LL1592;
     if (PyUnicode_Check(cpy_r_r241))
         cpy_r_r242 = cpy_r_r241;
     else {
         cpy_r_r242 = NULL;
     }
-    if (cpy_r_r242 != NULL) goto __LL1611;
+    if (cpy_r_r242 != NULL) goto __LL1592;
     CPy_TypeErrorTraceback("brownie/test/output.py", "_build_gas_profile_output", 124, CPyStatic_test___output___globals, "union[int, str]", cpy_r_r241);
     goto CPyL225;
-__LL1611: ;
+__LL1592: ;
     cpy_r_r243 = (PyObject *)&PyLong_Type;
     PyObject *cpy_r_r244[1] = {cpy_r_r242};
     cpy_r_r245 = (PyObject **)&cpy_r_r244;
@@ -245345,16 +244691,16 @@ CPyL147: ;
     else {
         cpy_r_r262 = NULL;
     }
-    if (cpy_r_r262 != NULL) goto __LL1612;
+    if (cpy_r_r262 != NULL) goto __LL1593;
     if (PyUnicode_Check(cpy_r_r260))
         cpy_r_r262 = cpy_r_r260;
     else {
         cpy_r_r262 = NULL;
     }
-    if (cpy_r_r262 != NULL) goto __LL1612;
+    if (cpy_r_r262 != NULL) goto __LL1593;
     CPy_TypeErrorTraceback("brownie/test/output.py", "_build_gas_profile_output", 125, CPyStatic_test___output___globals, "union[int, str]", cpy_r_r260);
     goto CPyL232;
-__LL1612: ;
+__LL1593: ;
     cpy_r_r263 = PyObject_Str(cpy_r_r262);
     CPy_DECREF(cpy_r_r262);
     if (unlikely(cpy_r_r263 == NULL)) {
@@ -246338,8 +245684,8 @@ CPyL1: ;
     cpy_r_r4.f1 = cpy_r_r3;
     return cpy_r_r4;
 CPyL3: ;
-    tuple_T2OO __tmp1613 = { NULL, NULL };
-    cpy_r_r5 = __tmp1613;
+    tuple_T2OO __tmp1594 = { NULL, NULL };
+    cpy_r_r5 = __tmp1594;
     return cpy_r_r5;
 CPyL4: ;
     CPy_DECREF_NO_IMM(cpy_r_r0);
@@ -246356,37 +245702,37 @@ PyObject *CPyPy_test___output_____mypyc_lambda__1__build_coverage_output_obj____
     }
     PyObject *arg___mypyc_self__ = obj___mypyc_self__;
     tuple_T2OO arg_k;
-    PyObject *__tmp1614;
+    PyObject *__tmp1595;
     if (unlikely(!(PyTuple_Check(obj_k) && PyTuple_GET_SIZE(obj_k) == 2))) {
-        __tmp1614 = NULL;
-        goto __LL1615;
+        __tmp1595 = NULL;
+        goto __LL1596;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(obj_k, 0))))
-        __tmp1614 = PyTuple_GET_ITEM(obj_k, 0);
+        __tmp1595 = PyTuple_GET_ITEM(obj_k, 0);
     else {
-        __tmp1614 = NULL;
+        __tmp1595 = NULL;
     }
-    if (__tmp1614 == NULL) goto __LL1615;
-    __tmp1614 = PyTuple_GET_ITEM(obj_k, 1);
-    if (__tmp1614 == NULL) goto __LL1615;
-    __tmp1614 = obj_k;
-__LL1615: ;
-    if (unlikely(__tmp1614 == NULL)) {
+    if (__tmp1595 == NULL) goto __LL1596;
+    __tmp1595 = PyTuple_GET_ITEM(obj_k, 1);
+    if (__tmp1595 == NULL) goto __LL1596;
+    __tmp1595 = obj_k;
+__LL1596: ;
+    if (unlikely(__tmp1595 == NULL)) {
         CPy_TypeError("tuple[str, object]", obj_k); goto fail;
     } else {
-        PyObject *__tmp1616 = PyTuple_GET_ITEM(obj_k, 0);
-        PyObject *__tmp1617;
-        if (likely(PyUnicode_Check(__tmp1616)))
-            __tmp1617 = __tmp1616;
+        PyObject *__tmp1597 = PyTuple_GET_ITEM(obj_k, 0);
+        PyObject *__tmp1598;
+        if (likely(PyUnicode_Check(__tmp1597)))
+            __tmp1598 = __tmp1597;
         else {
-            CPy_TypeError("str", __tmp1616); 
-            __tmp1617 = NULL;
+            CPy_TypeError("str", __tmp1597); 
+            __tmp1598 = NULL;
         }
-        arg_k.f0 = __tmp1617;
-        PyObject *__tmp1618 = PyTuple_GET_ITEM(obj_k, 1);
-        PyObject *__tmp1619;
-        __tmp1619 = __tmp1618;
-        arg_k.f1 = __tmp1619;
+        arg_k.f0 = __tmp1598;
+        PyObject *__tmp1599 = PyTuple_GET_ITEM(obj_k, 1);
+        PyObject *__tmp1600;
+        __tmp1600 = __tmp1599;
+        arg_k.f1 = __tmp1600;
     }
     tuple_T2OO retval = CPyDef_test___output_____mypyc_lambda__1__build_coverage_output_obj_____call__(arg___mypyc_self__, arg_k);
     if (retval.f0 == NULL) {
@@ -246395,10 +245741,10 @@ __LL1615: ;
     PyObject *retbox = PyTuple_New(2);
     if (unlikely(retbox == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1620 = retval.f0;
-    PyTuple_SET_ITEM(retbox, 0, __tmp1620);
-    PyObject *__tmp1621 = retval.f1;
-    PyTuple_SET_ITEM(retbox, 1, __tmp1621);
+    PyObject *__tmp1601 = retval.f0;
+    PyTuple_SET_ITEM(retbox, 0, __tmp1601);
+    PyObject *__tmp1602 = retval.f1;
+    PyTuple_SET_ITEM(retbox, 1, __tmp1602);
     return retbox;
 fail: ;
     CPy_AddTraceback("brownie/test/output.py", "<lambda>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
@@ -246846,10 +246192,10 @@ CPyL22: ;
     cpy_r_r52 = PyTuple_New(2);
     if (unlikely(cpy_r_r52 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1622 = cpy_r_r51.f0;
-    PyTuple_SET_ITEM(cpy_r_r52, 0, __tmp1622);
-    PyObject *__tmp1623 = cpy_r_r51.f1;
-    PyTuple_SET_ITEM(cpy_r_r52, 1, __tmp1623);
+    PyObject *__tmp1603 = cpy_r_r51.f0;
+    PyTuple_SET_ITEM(cpy_r_r52, 0, __tmp1603);
+    PyObject *__tmp1604 = cpy_r_r51.f1;
+    PyTuple_SET_ITEM(cpy_r_r52, 1, __tmp1604);
     cpy_r_r53 = PyList_Append(cpy_r_r34, cpy_r_r52);
     CPy_DECREF(cpy_r_r52);
     cpy_r_r54 = cpy_r_r53 >= 0;
@@ -246884,48 +246230,48 @@ CPyL32: ;
     cpy_r_r65 = cpy_r_r63 + cpy_r_r64;
     cpy_r_r66 = *(PyObject * *)cpy_r_r65;
     CPy_INCREF(cpy_r_r66);
-    PyObject *__tmp1624;
+    PyObject *__tmp1605;
     if (unlikely(!(PyTuple_Check(cpy_r_r66) && PyTuple_GET_SIZE(cpy_r_r66) == 2))) {
-        __tmp1624 = NULL;
-        goto __LL1625;
+        __tmp1605 = NULL;
+        goto __LL1606;
     }
     if (likely(Py_TYPE(PyTuple_GET_ITEM(cpy_r_r66, 0)) == CPyType_project___main___Project))
-        __tmp1624 = PyTuple_GET_ITEM(cpy_r_r66, 0);
+        __tmp1605 = PyTuple_GET_ITEM(cpy_r_r66, 0);
     else {
-        __tmp1624 = NULL;
+        __tmp1605 = NULL;
     }
-    if (__tmp1624 == NULL) goto __LL1625;
+    if (__tmp1605 == NULL) goto __LL1606;
     if (likely(PyDict_Check(PyTuple_GET_ITEM(cpy_r_r66, 1))))
-        __tmp1624 = PyTuple_GET_ITEM(cpy_r_r66, 1);
+        __tmp1605 = PyTuple_GET_ITEM(cpy_r_r66, 1);
     else {
-        __tmp1624 = NULL;
+        __tmp1605 = NULL;
     }
-    if (__tmp1624 == NULL) goto __LL1625;
-    __tmp1624 = cpy_r_r66;
-__LL1625: ;
-    if (unlikely(__tmp1624 == NULL)) {
+    if (__tmp1605 == NULL) goto __LL1606;
+    __tmp1605 = cpy_r_r66;
+__LL1606: ;
+    if (unlikely(__tmp1605 == NULL)) {
         CPy_TypeError("tuple[brownie.project.main.Project, dict]", cpy_r_r66); cpy_r_r67 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1626 = PyTuple_GET_ITEM(cpy_r_r66, 0);
-        CPy_INCREF(__tmp1626);
-        PyObject *__tmp1627;
-        if (likely(Py_TYPE(__tmp1626) == CPyType_project___main___Project))
-            __tmp1627 = __tmp1626;
+        PyObject *__tmp1607 = PyTuple_GET_ITEM(cpy_r_r66, 0);
+        CPy_INCREF(__tmp1607);
+        PyObject *__tmp1608;
+        if (likely(Py_TYPE(__tmp1607) == CPyType_project___main___Project))
+            __tmp1608 = __tmp1607;
         else {
-            CPy_TypeError("brownie.project.main.Project", __tmp1626); 
-            __tmp1627 = NULL;
+            CPy_TypeError("brownie.project.main.Project", __tmp1607); 
+            __tmp1608 = NULL;
         }
-        cpy_r_r67.f0 = __tmp1627;
-        PyObject *__tmp1628 = PyTuple_GET_ITEM(cpy_r_r66, 1);
-        CPy_INCREF(__tmp1628);
-        PyObject *__tmp1629;
-        if (likely(PyDict_Check(__tmp1628)))
-            __tmp1629 = __tmp1628;
+        cpy_r_r67.f0 = __tmp1608;
+        PyObject *__tmp1609 = PyTuple_GET_ITEM(cpy_r_r66, 1);
+        CPy_INCREF(__tmp1609);
+        PyObject *__tmp1610;
+        if (likely(PyDict_Check(__tmp1609)))
+            __tmp1610 = __tmp1609;
         else {
-            CPy_TypeError("dict", __tmp1628); 
-            __tmp1629 = NULL;
+            CPy_TypeError("dict", __tmp1609); 
+            __tmp1610 = NULL;
         }
-        cpy_r_r67.f1 = __tmp1629;
+        cpy_r_r67.f1 = __tmp1610;
     }
     CPy_DECREF(cpy_r_r66);
     if (unlikely(cpy_r_r67.f0 == NULL)) {
@@ -247373,12 +246719,12 @@ CPyL95: ;
     cpy_r_r205 = PyTuple_New(3);
     if (unlikely(cpy_r_r205 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1630 = CPyTagged_StealAsObject(cpy_r_r204.f0);
-    PyTuple_SET_ITEM(cpy_r_r205, 0, __tmp1630);
-    PyObject *__tmp1631 = CPyTagged_StealAsObject(cpy_r_r204.f1);
-    PyTuple_SET_ITEM(cpy_r_r205, 1, __tmp1631);
-    PyObject *__tmp1632 = CPyTagged_StealAsObject(cpy_r_r204.f2);
-    PyTuple_SET_ITEM(cpy_r_r205, 2, __tmp1632);
+    PyObject *__tmp1611 = CPyTagged_StealAsObject(cpy_r_r204.f0);
+    PyTuple_SET_ITEM(cpy_r_r205, 0, __tmp1611);
+    PyObject *__tmp1612 = CPyTagged_StealAsObject(cpy_r_r204.f1);
+    PyTuple_SET_ITEM(cpy_r_r205, 1, __tmp1612);
+    PyObject *__tmp1613 = CPyTagged_StealAsObject(cpy_r_r204.f2);
+    PyTuple_SET_ITEM(cpy_r_r205, 2, __tmp1613);
     cpy_r_r206 = CPyDict_Get(cpy_r_r190, cpy_r_r203, cpy_r_r205);
     CPy_DECREF(cpy_r_r205);
     if (unlikely(cpy_r_r206 == NULL)) {
@@ -247398,10 +246744,10 @@ CPyL95: ;
     cpy_r_r209 = PyTuple_New(2);
     if (unlikely(cpy_r_r209 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1633 = cpy_r_r208.f0;
-    PyTuple_SET_ITEM(cpy_r_r209, 0, __tmp1633);
-    PyObject *__tmp1634 = cpy_r_r208.f1;
-    PyTuple_SET_ITEM(cpy_r_r209, 1, __tmp1634);
+    PyObject *__tmp1614 = cpy_r_r208.f0;
+    PyTuple_SET_ITEM(cpy_r_r209, 0, __tmp1614);
+    PyObject *__tmp1615 = cpy_r_r208.f1;
+    PyTuple_SET_ITEM(cpy_r_r209, 1, __tmp1615);
     cpy_r_r210 = PyList_Append(cpy_r_r191, cpy_r_r209);
     CPy_DECREF(cpy_r_r209);
     cpy_r_r211 = cpy_r_r210 >= 0;
@@ -247479,39 +246825,39 @@ CPyL109: ;
     cpy_r_r234 = cpy_r_r232 + cpy_r_r233;
     cpy_r_r235 = *(PyObject * *)cpy_r_r234;
     CPy_INCREF(cpy_r_r235);
-    PyObject *__tmp1635;
+    PyObject *__tmp1616;
     if (unlikely(!(PyTuple_Check(cpy_r_r235) && PyTuple_GET_SIZE(cpy_r_r235) == 2))) {
-        __tmp1635 = NULL;
-        goto __LL1636;
+        __tmp1616 = NULL;
+        goto __LL1617;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r235, 0))))
-        __tmp1635 = PyTuple_GET_ITEM(cpy_r_r235, 0);
+        __tmp1616 = PyTuple_GET_ITEM(cpy_r_r235, 0);
     else {
-        __tmp1635 = NULL;
+        __tmp1616 = NULL;
     }
-    if (__tmp1635 == NULL) goto __LL1636;
-    __tmp1635 = PyTuple_GET_ITEM(cpy_r_r235, 1);
-    if (__tmp1635 == NULL) goto __LL1636;
-    __tmp1635 = cpy_r_r235;
-__LL1636: ;
-    if (unlikely(__tmp1635 == NULL)) {
+    if (__tmp1616 == NULL) goto __LL1617;
+    __tmp1616 = PyTuple_GET_ITEM(cpy_r_r235, 1);
+    if (__tmp1616 == NULL) goto __LL1617;
+    __tmp1616 = cpy_r_r235;
+__LL1617: ;
+    if (unlikely(__tmp1616 == NULL)) {
         CPy_TypeError("tuple[str, object]", cpy_r_r235); cpy_r_r236 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1637 = PyTuple_GET_ITEM(cpy_r_r235, 0);
-        CPy_INCREF(__tmp1637);
-        PyObject *__tmp1638;
-        if (likely(PyUnicode_Check(__tmp1637)))
-            __tmp1638 = __tmp1637;
+        PyObject *__tmp1618 = PyTuple_GET_ITEM(cpy_r_r235, 0);
+        CPy_INCREF(__tmp1618);
+        PyObject *__tmp1619;
+        if (likely(PyUnicode_Check(__tmp1618)))
+            __tmp1619 = __tmp1618;
         else {
-            CPy_TypeError("str", __tmp1637); 
-            __tmp1638 = NULL;
+            CPy_TypeError("str", __tmp1618); 
+            __tmp1619 = NULL;
         }
-        cpy_r_r236.f0 = __tmp1638;
-        PyObject *__tmp1639 = PyTuple_GET_ITEM(cpy_r_r235, 1);
-        CPy_INCREF(__tmp1639);
-        PyObject *__tmp1640;
-        __tmp1640 = __tmp1639;
-        cpy_r_r236.f1 = __tmp1640;
+        cpy_r_r236.f0 = __tmp1619;
+        PyObject *__tmp1620 = PyTuple_GET_ITEM(cpy_r_r235, 1);
+        CPy_INCREF(__tmp1620);
+        PyObject *__tmp1621;
+        __tmp1621 = __tmp1620;
+        cpy_r_r236.f1 = __tmp1621;
     }
     CPy_DECREF(cpy_r_r235);
     if (unlikely(cpy_r_r236.f0 == NULL)) {
@@ -248334,45 +247680,45 @@ CPyL4: ;
     cpy_r_r9 = cpy_r_r7 + cpy_r_r8;
     cpy_r_r10 = *(PyObject * *)cpy_r_r9;
     CPy_INCREF(cpy_r_r10);
-    PyObject *__tmp1641;
+    PyObject *__tmp1622;
     if (unlikely(!(PyTuple_Check(cpy_r_r10) && PyTuple_GET_SIZE(cpy_r_r10) == 2))) {
-        __tmp1641 = NULL;
-        goto __LL1642;
+        __tmp1622 = NULL;
+        goto __LL1623;
     }
     if (likely(CPyFloat_Check(PyTuple_GET_ITEM(cpy_r_r10, 0))))
-        __tmp1641 = PyTuple_GET_ITEM(cpy_r_r10, 0);
+        __tmp1622 = PyTuple_GET_ITEM(cpy_r_r10, 0);
     else {
-        __tmp1641 = NULL;
+        __tmp1622 = NULL;
     }
-    if (__tmp1641 == NULL) goto __LL1642;
+    if (__tmp1622 == NULL) goto __LL1623;
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r10, 1))))
-        __tmp1641 = PyTuple_GET_ITEM(cpy_r_r10, 1);
+        __tmp1622 = PyTuple_GET_ITEM(cpy_r_r10, 1);
     else {
-        __tmp1641 = NULL;
+        __tmp1622 = NULL;
     }
-    if (__tmp1641 == NULL) goto __LL1642;
-    __tmp1641 = cpy_r_r10;
-__LL1642: ;
-    if (unlikely(__tmp1641 == NULL)) {
+    if (__tmp1622 == NULL) goto __LL1623;
+    __tmp1622 = cpy_r_r10;
+__LL1623: ;
+    if (unlikely(__tmp1622 == NULL)) {
         CPy_TypeError("tuple[float, str]", cpy_r_r10); cpy_r_r11 = (tuple_T2FO) { -113.0, NULL };
     } else {
-        PyObject *__tmp1643 = PyTuple_GET_ITEM(cpy_r_r10, 0);
-        double __tmp1644;
-        __tmp1644 = PyFloat_AsDouble(__tmp1643);
-        if (__tmp1644 == -1.0 && PyErr_Occurred()) {
-            CPy_TypeError("float", __tmp1643); __tmp1644 = -113.0;
+        PyObject *__tmp1624 = PyTuple_GET_ITEM(cpy_r_r10, 0);
+        double __tmp1625;
+        __tmp1625 = PyFloat_AsDouble(__tmp1624);
+        if (__tmp1625 == -1.0 && PyErr_Occurred()) {
+            CPy_TypeError("float", __tmp1624); __tmp1625 = -113.0;
         }
-        cpy_r_r11.f0 = __tmp1644;
-        PyObject *__tmp1645 = PyTuple_GET_ITEM(cpy_r_r10, 1);
-        CPy_INCREF(__tmp1645);
-        PyObject *__tmp1646;
-        if (likely(PyUnicode_Check(__tmp1645)))
-            __tmp1646 = __tmp1645;
+        cpy_r_r11.f0 = __tmp1625;
+        PyObject *__tmp1626 = PyTuple_GET_ITEM(cpy_r_r10, 1);
+        CPy_INCREF(__tmp1626);
+        PyObject *__tmp1627;
+        if (likely(PyUnicode_Check(__tmp1626)))
+            __tmp1627 = __tmp1626;
         else {
-            CPy_TypeError("str", __tmp1645); 
-            __tmp1646 = NULL;
+            CPy_TypeError("str", __tmp1626); 
+            __tmp1627 = NULL;
         }
-        cpy_r_r11.f1 = __tmp1646;
+        cpy_r_r11.f1 = __tmp1627;
     }
     CPy_DECREF(cpy_r_r10);
     if (unlikely(cpy_r_r11.f1 == NULL)) {
@@ -249031,10 +248377,10 @@ CPyL38: ;
     cpy_r_r85 = PyTuple_New(2);
     if (unlikely(cpy_r_r85 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1647 = CPyTagged_StealAsObject(cpy_r_r80.f0);
-    PyTuple_SET_ITEM(cpy_r_r85, 0, __tmp1647);
-    PyObject *__tmp1648 = CPyTagged_StealAsObject(cpy_r_r80.f1);
-    PyTuple_SET_ITEM(cpy_r_r85, 1, __tmp1648);
+    PyObject *__tmp1628 = CPyTagged_StealAsObject(cpy_r_r80.f0);
+    PyTuple_SET_ITEM(cpy_r_r85, 0, __tmp1628);
+    PyObject *__tmp1629 = CPyTagged_StealAsObject(cpy_r_r80.f1);
+    PyTuple_SET_ITEM(cpy_r_r85, 1, __tmp1629);
     cpy_r_r86 = CPyDict_SetItem(cpy_r_r83, cpy_r_r84, cpy_r_r85);
     CPy_DECREF(cpy_r_r83);
     CPy_DECREF(cpy_r_r85);
@@ -249114,12 +248460,12 @@ CPyL38: ;
     cpy_r_r108 = PyTuple_New(3);
     if (unlikely(cpy_r_r108 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1649 = CPyTagged_StealAsObject(cpy_r_r103.f0);
-    PyTuple_SET_ITEM(cpy_r_r108, 0, __tmp1649);
-    PyObject *__tmp1650 = CPyTagged_StealAsObject(cpy_r_r103.f1);
-    PyTuple_SET_ITEM(cpy_r_r108, 1, __tmp1650);
-    PyObject *__tmp1651 = CPyTagged_StealAsObject(cpy_r_r103.f2);
-    PyTuple_SET_ITEM(cpy_r_r108, 2, __tmp1651);
+    PyObject *__tmp1630 = CPyTagged_StealAsObject(cpy_r_r103.f0);
+    PyTuple_SET_ITEM(cpy_r_r108, 0, __tmp1630);
+    PyObject *__tmp1631 = CPyTagged_StealAsObject(cpy_r_r103.f1);
+    PyTuple_SET_ITEM(cpy_r_r108, 1, __tmp1631);
+    PyObject *__tmp1632 = CPyTagged_StealAsObject(cpy_r_r103.f2);
+    PyTuple_SET_ITEM(cpy_r_r108, 2, __tmp1632);
     cpy_r_r109 = CPyDict_SetItem(cpy_r_r106, cpy_r_r107, cpy_r_r108);
     CPy_DECREF(cpy_r_r106);
     CPy_DECREF(cpy_r_r108);
@@ -249397,23 +248743,23 @@ PyObject *CPyPy_test___output____get_totals(PyObject *self, PyObject *const *arg
     PyObject *arg_exclude_contracts;
     if (obj_exclude_contracts == NULL) {
         arg_exclude_contracts = NULL;
-        goto __LL1652;
+        goto __LL1633;
     }
     if (PyList_Check(obj_exclude_contracts))
         arg_exclude_contracts = obj_exclude_contracts;
     else {
         arg_exclude_contracts = NULL;
     }
-    if (arg_exclude_contracts != NULL) goto __LL1652;
+    if (arg_exclude_contracts != NULL) goto __LL1633;
     if (obj_exclude_contracts == Py_None)
         arg_exclude_contracts = obj_exclude_contracts;
     else {
         arg_exclude_contracts = NULL;
     }
-    if (arg_exclude_contracts != NULL) goto __LL1652;
+    if (arg_exclude_contracts != NULL) goto __LL1633;
     CPy_TypeError("list or None", obj_exclude_contracts); 
     goto fail;
-__LL1652: ;
+__LL1633: ;
     PyObject *retval = CPyDef_test___output____get_totals(arg_build, arg_coverage_eval, arg_exclude_contracts);
     return retval;
 fail: ;
@@ -250343,12 +249689,12 @@ CPyL54: ;
     cpy_r_r85 = PyTuple_New(3);
     if (unlikely(cpy_r_r85 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1653 = cpy_r_r84.f0;
-    PyTuple_SET_ITEM(cpy_r_r85, 0, __tmp1653);
-    PyObject *__tmp1654 = cpy_r_r84.f1;
-    PyTuple_SET_ITEM(cpy_r_r85, 1, __tmp1654);
-    PyObject *__tmp1655 = cpy_r_r84.f2;
-    PyTuple_SET_ITEM(cpy_r_r85, 2, __tmp1655);
+    PyObject *__tmp1634 = cpy_r_r84.f0;
+    PyTuple_SET_ITEM(cpy_r_r85, 0, __tmp1634);
+    PyObject *__tmp1635 = cpy_r_r84.f1;
+    PyTuple_SET_ITEM(cpy_r_r85, 1, __tmp1635);
+    PyObject *__tmp1636 = cpy_r_r84.f2;
+    PyTuple_SET_ITEM(cpy_r_r85, 2, __tmp1636);
     cpy_r_r86 = PyDict_SetItem(cpy_r_r16, cpy_r_r23, cpy_r_r85);
     CPy_DECREF(cpy_r_r23);
     CPy_DECREF(cpy_r_r85);
@@ -250851,64 +250197,64 @@ CPyL10: ;
         CPy_AddTraceback("brownie/test/output.py", "_statement_totals", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL39;
     }
-    PyObject *__tmp1656;
+    PyObject *__tmp1637;
     if (unlikely(!(PyTuple_Check(cpy_r_r34) && PyTuple_GET_SIZE(cpy_r_r34) == 3))) {
-        __tmp1656 = NULL;
-        goto __LL1657;
+        __tmp1637 = NULL;
+        goto __LL1638;
     }
     if (likely(PyList_Check(PyTuple_GET_ITEM(cpy_r_r34, 0))))
-        __tmp1656 = PyTuple_GET_ITEM(cpy_r_r34, 0);
+        __tmp1637 = PyTuple_GET_ITEM(cpy_r_r34, 0);
     else {
-        __tmp1656 = NULL;
+        __tmp1637 = NULL;
     }
-    if (__tmp1656 == NULL) goto __LL1657;
+    if (__tmp1637 == NULL) goto __LL1638;
     if (likely(PyList_Check(PyTuple_GET_ITEM(cpy_r_r34, 1))))
-        __tmp1656 = PyTuple_GET_ITEM(cpy_r_r34, 1);
+        __tmp1637 = PyTuple_GET_ITEM(cpy_r_r34, 1);
     else {
-        __tmp1656 = NULL;
+        __tmp1637 = NULL;
     }
-    if (__tmp1656 == NULL) goto __LL1657;
+    if (__tmp1637 == NULL) goto __LL1638;
     if (likely(PyList_Check(PyTuple_GET_ITEM(cpy_r_r34, 2))))
-        __tmp1656 = PyTuple_GET_ITEM(cpy_r_r34, 2);
+        __tmp1637 = PyTuple_GET_ITEM(cpy_r_r34, 2);
     else {
-        __tmp1656 = NULL;
+        __tmp1637 = NULL;
     }
-    if (__tmp1656 == NULL) goto __LL1657;
-    __tmp1656 = cpy_r_r34;
-__LL1657: ;
-    if (unlikely(__tmp1656 == NULL)) {
+    if (__tmp1637 == NULL) goto __LL1638;
+    __tmp1637 = cpy_r_r34;
+__LL1638: ;
+    if (unlikely(__tmp1637 == NULL)) {
         CPy_TypeError("tuple[list, list, list]", cpy_r_r34); cpy_r_r35 = (tuple_T3OOO) { NULL, NULL, NULL };
     } else {
-        PyObject *__tmp1658 = PyTuple_GET_ITEM(cpy_r_r34, 0);
-        CPy_INCREF(__tmp1658);
-        PyObject *__tmp1659;
-        if (likely(PyList_Check(__tmp1658)))
-            __tmp1659 = __tmp1658;
+        PyObject *__tmp1639 = PyTuple_GET_ITEM(cpy_r_r34, 0);
+        CPy_INCREF(__tmp1639);
+        PyObject *__tmp1640;
+        if (likely(PyList_Check(__tmp1639)))
+            __tmp1640 = __tmp1639;
         else {
-            CPy_TypeError("list", __tmp1658); 
-            __tmp1659 = NULL;
+            CPy_TypeError("list", __tmp1639); 
+            __tmp1640 = NULL;
         }
-        cpy_r_r35.f0 = __tmp1659;
-        PyObject *__tmp1660 = PyTuple_GET_ITEM(cpy_r_r34, 1);
-        CPy_INCREF(__tmp1660);
-        PyObject *__tmp1661;
-        if (likely(PyList_Check(__tmp1660)))
-            __tmp1661 = __tmp1660;
+        cpy_r_r35.f0 = __tmp1640;
+        PyObject *__tmp1641 = PyTuple_GET_ITEM(cpy_r_r34, 1);
+        CPy_INCREF(__tmp1641);
+        PyObject *__tmp1642;
+        if (likely(PyList_Check(__tmp1641)))
+            __tmp1642 = __tmp1641;
         else {
-            CPy_TypeError("list", __tmp1660); 
-            __tmp1661 = NULL;
+            CPy_TypeError("list", __tmp1641); 
+            __tmp1642 = NULL;
         }
-        cpy_r_r35.f1 = __tmp1661;
-        PyObject *__tmp1662 = PyTuple_GET_ITEM(cpy_r_r34, 2);
-        CPy_INCREF(__tmp1662);
-        PyObject *__tmp1663;
-        if (likely(PyList_Check(__tmp1662)))
-            __tmp1663 = __tmp1662;
+        cpy_r_r35.f1 = __tmp1642;
+        PyObject *__tmp1643 = PyTuple_GET_ITEM(cpy_r_r34, 2);
+        CPy_INCREF(__tmp1643);
+        PyObject *__tmp1644;
+        if (likely(PyList_Check(__tmp1643)))
+            __tmp1644 = __tmp1643;
         else {
-            CPy_TypeError("list", __tmp1662); 
-            __tmp1663 = NULL;
+            CPy_TypeError("list", __tmp1643); 
+            __tmp1644 = NULL;
         }
-        cpy_r_r35.f2 = __tmp1663;
+        cpy_r_r35.f2 = __tmp1644;
     }
     CPy_DECREF(cpy_r_r34);
     if (unlikely(cpy_r_r35.f0 == NULL)) {
@@ -250951,10 +250297,10 @@ __LL1657: ;
     cpy_r_r47 = PyTuple_New(2);
     if (unlikely(cpy_r_r47 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1664 = CPyTagged_StealAsObject(cpy_r_r46.f0);
-    PyTuple_SET_ITEM(cpy_r_r47, 0, __tmp1664);
-    PyObject *__tmp1665 = CPyTagged_StealAsObject(cpy_r_r46.f1);
-    PyTuple_SET_ITEM(cpy_r_r47, 1, __tmp1665);
+    PyObject *__tmp1645 = CPyTagged_StealAsObject(cpy_r_r46.f0);
+    PyTuple_SET_ITEM(cpy_r_r47, 0, __tmp1645);
+    PyObject *__tmp1646 = CPyTagged_StealAsObject(cpy_r_r46.f1);
+    PyTuple_SET_ITEM(cpy_r_r47, 1, __tmp1646);
     cpy_r_r48 = CPyDict_SetItem(cpy_r_r0, cpy_r_r22, cpy_r_r47);
     CPy_DECREF(cpy_r_r22);
     CPy_DECREF(cpy_r_r47);
@@ -250994,8 +250340,8 @@ CPyL27: ;
     cpy_r_r55.f1 = cpy_r_r54;
     return cpy_r_r55;
 CPyL29: ;
-    tuple_T2OT2II __tmp1666 = { NULL, (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG } };
-    cpy_r_r56 = __tmp1666;
+    tuple_T2OT2II __tmp1647 = { NULL, (tuple_T2II) { CPY_INT_TAG, CPY_INT_TAG } };
+    cpy_r_r56 = __tmp1647;
     return cpy_r_r56;
 CPyL30: ;
     CPy_DecRef(cpy_r_r0);
@@ -251128,16 +250474,16 @@ PyObject *CPyPy_test___output____statement_totals(PyObject *self, PyObject *cons
     PyObject *retbox = PyTuple_New(2);
     if (unlikely(retbox == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1667 = retval.f0;
-    PyTuple_SET_ITEM(retbox, 0, __tmp1667);
-    PyObject *__tmp1668 = PyTuple_New(2);
-    if (unlikely(__tmp1668 == NULL))
+    PyObject *__tmp1648 = retval.f0;
+    PyTuple_SET_ITEM(retbox, 0, __tmp1648);
+    PyObject *__tmp1649 = PyTuple_New(2);
+    if (unlikely(__tmp1649 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1669 = CPyTagged_StealAsObject(retval.f1.f0);
-    PyTuple_SET_ITEM(__tmp1668, 0, __tmp1669);
-    PyObject *__tmp1670 = CPyTagged_StealAsObject(retval.f1.f1);
-    PyTuple_SET_ITEM(__tmp1668, 1, __tmp1670);
-    PyTuple_SET_ITEM(retbox, 1, __tmp1668);
+    PyObject *__tmp1650 = CPyTagged_StealAsObject(retval.f1.f0);
+    PyTuple_SET_ITEM(__tmp1649, 0, __tmp1650);
+    PyObject *__tmp1651 = CPyTagged_StealAsObject(retval.f1.f1);
+    PyTuple_SET_ITEM(__tmp1649, 1, __tmp1651);
+    PyTuple_SET_ITEM(retbox, 1, __tmp1649);
     return retbox;
 fail: ;
     CPy_AddTraceback("brownie/test/output.py", "_statement_totals", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
@@ -251359,64 +250705,64 @@ CPyL20: ;
         CPy_AddTraceback("brownie/test/output.py", "_branch_totals", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL43;
     }
-    PyObject *__tmp1671;
+    PyObject *__tmp1652;
     if (unlikely(!(PyTuple_Check(cpy_r_r38) && PyTuple_GET_SIZE(cpy_r_r38) == 3))) {
-        __tmp1671 = NULL;
-        goto __LL1672;
+        __tmp1652 = NULL;
+        goto __LL1653;
     }
     if (likely(PyList_Check(PyTuple_GET_ITEM(cpy_r_r38, 0))))
-        __tmp1671 = PyTuple_GET_ITEM(cpy_r_r38, 0);
+        __tmp1652 = PyTuple_GET_ITEM(cpy_r_r38, 0);
     else {
-        __tmp1671 = NULL;
+        __tmp1652 = NULL;
     }
-    if (__tmp1671 == NULL) goto __LL1672;
+    if (__tmp1652 == NULL) goto __LL1653;
     if (likely(PyList_Check(PyTuple_GET_ITEM(cpy_r_r38, 1))))
-        __tmp1671 = PyTuple_GET_ITEM(cpy_r_r38, 1);
+        __tmp1652 = PyTuple_GET_ITEM(cpy_r_r38, 1);
     else {
-        __tmp1671 = NULL;
+        __tmp1652 = NULL;
     }
-    if (__tmp1671 == NULL) goto __LL1672;
+    if (__tmp1652 == NULL) goto __LL1653;
     if (likely(PyList_Check(PyTuple_GET_ITEM(cpy_r_r38, 2))))
-        __tmp1671 = PyTuple_GET_ITEM(cpy_r_r38, 2);
+        __tmp1652 = PyTuple_GET_ITEM(cpy_r_r38, 2);
     else {
-        __tmp1671 = NULL;
+        __tmp1652 = NULL;
     }
-    if (__tmp1671 == NULL) goto __LL1672;
-    __tmp1671 = cpy_r_r38;
-__LL1672: ;
-    if (unlikely(__tmp1671 == NULL)) {
+    if (__tmp1652 == NULL) goto __LL1653;
+    __tmp1652 = cpy_r_r38;
+__LL1653: ;
+    if (unlikely(__tmp1652 == NULL)) {
         CPy_TypeError("tuple[list, list, list]", cpy_r_r38); cpy_r_r39 = (tuple_T3OOO) { NULL, NULL, NULL };
     } else {
-        PyObject *__tmp1673 = PyTuple_GET_ITEM(cpy_r_r38, 0);
-        CPy_INCREF(__tmp1673);
-        PyObject *__tmp1674;
-        if (likely(PyList_Check(__tmp1673)))
-            __tmp1674 = __tmp1673;
+        PyObject *__tmp1654 = PyTuple_GET_ITEM(cpy_r_r38, 0);
+        CPy_INCREF(__tmp1654);
+        PyObject *__tmp1655;
+        if (likely(PyList_Check(__tmp1654)))
+            __tmp1655 = __tmp1654;
         else {
-            CPy_TypeError("list", __tmp1673); 
-            __tmp1674 = NULL;
+            CPy_TypeError("list", __tmp1654); 
+            __tmp1655 = NULL;
         }
-        cpy_r_r39.f0 = __tmp1674;
-        PyObject *__tmp1675 = PyTuple_GET_ITEM(cpy_r_r38, 1);
-        CPy_INCREF(__tmp1675);
-        PyObject *__tmp1676;
-        if (likely(PyList_Check(__tmp1675)))
-            __tmp1676 = __tmp1675;
+        cpy_r_r39.f0 = __tmp1655;
+        PyObject *__tmp1656 = PyTuple_GET_ITEM(cpy_r_r38, 1);
+        CPy_INCREF(__tmp1656);
+        PyObject *__tmp1657;
+        if (likely(PyList_Check(__tmp1656)))
+            __tmp1657 = __tmp1656;
         else {
-            CPy_TypeError("list", __tmp1675); 
-            __tmp1676 = NULL;
+            CPy_TypeError("list", __tmp1656); 
+            __tmp1657 = NULL;
         }
-        cpy_r_r39.f1 = __tmp1676;
-        PyObject *__tmp1677 = PyTuple_GET_ITEM(cpy_r_r38, 2);
-        CPy_INCREF(__tmp1677);
-        PyObject *__tmp1678;
-        if (likely(PyList_Check(__tmp1677)))
-            __tmp1678 = __tmp1677;
+        cpy_r_r39.f1 = __tmp1657;
+        PyObject *__tmp1658 = PyTuple_GET_ITEM(cpy_r_r38, 2);
+        CPy_INCREF(__tmp1658);
+        PyObject *__tmp1659;
+        if (likely(PyList_Check(__tmp1658)))
+            __tmp1659 = __tmp1658;
         else {
-            CPy_TypeError("list", __tmp1677); 
-            __tmp1678 = NULL;
+            CPy_TypeError("list", __tmp1658); 
+            __tmp1659 = NULL;
         }
-        cpy_r_r39.f2 = __tmp1678;
+        cpy_r_r39.f2 = __tmp1659;
     }
     CPy_DECREF(cpy_r_r38);
     if (unlikely(cpy_r_r39.f0 == NULL)) {
@@ -251483,12 +250829,12 @@ CPyL25: ;
     cpy_r_r58 = PyTuple_New(3);
     if (unlikely(cpy_r_r58 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1679 = CPyTagged_StealAsObject(cpy_r_r57.f0);
-    PyTuple_SET_ITEM(cpy_r_r58, 0, __tmp1679);
-    PyObject *__tmp1680 = CPyTagged_StealAsObject(cpy_r_r57.f1);
-    PyTuple_SET_ITEM(cpy_r_r58, 1, __tmp1680);
-    PyObject *__tmp1681 = CPyTagged_StealAsObject(cpy_r_r57.f2);
-    PyTuple_SET_ITEM(cpy_r_r58, 2, __tmp1681);
+    PyObject *__tmp1660 = CPyTagged_StealAsObject(cpy_r_r57.f0);
+    PyTuple_SET_ITEM(cpy_r_r58, 0, __tmp1660);
+    PyObject *__tmp1661 = CPyTagged_StealAsObject(cpy_r_r57.f1);
+    PyTuple_SET_ITEM(cpy_r_r58, 1, __tmp1661);
+    PyObject *__tmp1662 = CPyTagged_StealAsObject(cpy_r_r57.f2);
+    PyTuple_SET_ITEM(cpy_r_r58, 2, __tmp1662);
     cpy_r_r59 = CPyDict_SetItem(cpy_r_r0, cpy_r_r18, cpy_r_r58);
     CPy_DECREF(cpy_r_r18);
     CPy_DECREF(cpy_r_r58);
@@ -251529,8 +250875,8 @@ CPyL33: ;
     cpy_r_r66.f1 = cpy_r_r65;
     return cpy_r_r66;
 CPyL35: ;
-    tuple_T2OT3III __tmp1682 = { NULL, (tuple_T3III) { CPY_INT_TAG, CPY_INT_TAG, CPY_INT_TAG } };
-    cpy_r_r67 = __tmp1682;
+    tuple_T2OT3III __tmp1663 = { NULL, (tuple_T3III) { CPY_INT_TAG, CPY_INT_TAG, CPY_INT_TAG } };
+    cpy_r_r67 = __tmp1663;
     return cpy_r_r67;
 CPyL36: ;
     CPy_DecRef(cpy_r_r0);
@@ -251657,18 +251003,18 @@ PyObject *CPyPy_test___output____branch_totals(PyObject *self, PyObject *const *
     PyObject *retbox = PyTuple_New(2);
     if (unlikely(retbox == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1683 = retval.f0;
-    PyTuple_SET_ITEM(retbox, 0, __tmp1683);
-    PyObject *__tmp1684 = PyTuple_New(3);
-    if (unlikely(__tmp1684 == NULL))
+    PyObject *__tmp1664 = retval.f0;
+    PyTuple_SET_ITEM(retbox, 0, __tmp1664);
+    PyObject *__tmp1665 = PyTuple_New(3);
+    if (unlikely(__tmp1665 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1685 = CPyTagged_StealAsObject(retval.f1.f0);
-    PyTuple_SET_ITEM(__tmp1684, 0, __tmp1685);
-    PyObject *__tmp1686 = CPyTagged_StealAsObject(retval.f1.f1);
-    PyTuple_SET_ITEM(__tmp1684, 1, __tmp1686);
-    PyObject *__tmp1687 = CPyTagged_StealAsObject(retval.f1.f2);
-    PyTuple_SET_ITEM(__tmp1684, 2, __tmp1687);
-    PyTuple_SET_ITEM(retbox, 1, __tmp1684);
+    PyObject *__tmp1666 = CPyTagged_StealAsObject(retval.f1.f0);
+    PyTuple_SET_ITEM(__tmp1665, 0, __tmp1666);
+    PyObject *__tmp1667 = CPyTagged_StealAsObject(retval.f1.f1);
+    PyTuple_SET_ITEM(__tmp1665, 1, __tmp1667);
+    PyObject *__tmp1668 = CPyTagged_StealAsObject(retval.f1.f2);
+    PyTuple_SET_ITEM(__tmp1665, 2, __tmp1668);
+    PyTuple_SET_ITEM(retbox, 1, __tmp1665);
     return retbox;
 fail: ;
     CPy_AddTraceback("brownie/test/output.py", "_branch_totals", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
@@ -253818,24 +253164,24 @@ CPyL3: ;
     cpy_r_r67 = PyTuple_New(2);
     if (unlikely(cpy_r_r67 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1688 = PyFloat_FromDouble(cpy_r_r61.f0);
-    PyTuple_SET_ITEM(cpy_r_r67, 0, __tmp1688);
-    PyObject *__tmp1689 = cpy_r_r61.f1;
-    PyTuple_SET_ITEM(cpy_r_r67, 1, __tmp1689);
+    PyObject *__tmp1669 = PyFloat_FromDouble(cpy_r_r61.f0);
+    PyTuple_SET_ITEM(cpy_r_r67, 0, __tmp1669);
+    PyObject *__tmp1670 = cpy_r_r61.f1;
+    PyTuple_SET_ITEM(cpy_r_r67, 1, __tmp1670);
     cpy_r_r68 = PyTuple_New(2);
     if (unlikely(cpy_r_r68 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1690 = PyFloat_FromDouble(cpy_r_r63.f0);
-    PyTuple_SET_ITEM(cpy_r_r68, 0, __tmp1690);
-    PyObject *__tmp1691 = cpy_r_r63.f1;
-    PyTuple_SET_ITEM(cpy_r_r68, 1, __tmp1691);
+    PyObject *__tmp1671 = PyFloat_FromDouble(cpy_r_r63.f0);
+    PyTuple_SET_ITEM(cpy_r_r68, 0, __tmp1671);
+    PyObject *__tmp1672 = cpy_r_r63.f1;
+    PyTuple_SET_ITEM(cpy_r_r68, 1, __tmp1672);
     cpy_r_r69 = PyTuple_New(2);
     if (unlikely(cpy_r_r69 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1692 = PyFloat_FromDouble(cpy_r_r65.f0);
-    PyTuple_SET_ITEM(cpy_r_r69, 0, __tmp1692);
-    PyObject *__tmp1693 = cpy_r_r65.f1;
-    PyTuple_SET_ITEM(cpy_r_r69, 1, __tmp1693);
+    PyObject *__tmp1673 = PyFloat_FromDouble(cpy_r_r65.f0);
+    PyTuple_SET_ITEM(cpy_r_r69, 0, __tmp1673);
+    PyObject *__tmp1674 = cpy_r_r65.f1;
+    PyTuple_SET_ITEM(cpy_r_r69, 1, __tmp1674);
     cpy_r_r70 = (CPyPtr)&((PyListObject *)cpy_r_r66)->ob_item;
     cpy_r_r71 = *(CPyPtr *)cpy_r_r70;
     *(PyObject * *)cpy_r_r71 = cpy_r_r67;
@@ -254966,8 +254312,8 @@ CPyL37: ;
 CPyL38: ;
     CPy_Unreachable();
 CPyL39: ;
-    tuple_T3OOO __tmp1694 = { NULL, NULL, NULL };
-    cpy_r_r74 = __tmp1694;
+    tuple_T3OOO __tmp1675 = { NULL, NULL, NULL };
+    cpy_r_r74 = __tmp1675;
     cpy_r_r75 = cpy_r_r74;
     goto CPyL41;
 CPyL40: ;
@@ -255739,37 +255085,37 @@ PyObject *CPyPy_stateful____member_filter(PyObject *self, PyObject *const *args,
         return NULL;
     }
     tuple_T2OO arg_member;
-    PyObject *__tmp1695;
+    PyObject *__tmp1676;
     if (unlikely(!(PyTuple_Check(obj_member) && PyTuple_GET_SIZE(obj_member) == 2))) {
-        __tmp1695 = NULL;
-        goto __LL1696;
+        __tmp1676 = NULL;
+        goto __LL1677;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(obj_member, 0))))
-        __tmp1695 = PyTuple_GET_ITEM(obj_member, 0);
+        __tmp1676 = PyTuple_GET_ITEM(obj_member, 0);
     else {
-        __tmp1695 = NULL;
+        __tmp1676 = NULL;
     }
-    if (__tmp1695 == NULL) goto __LL1696;
-    __tmp1695 = PyTuple_GET_ITEM(obj_member, 1);
-    if (__tmp1695 == NULL) goto __LL1696;
-    __tmp1695 = obj_member;
-__LL1696: ;
-    if (unlikely(__tmp1695 == NULL)) {
+    if (__tmp1676 == NULL) goto __LL1677;
+    __tmp1676 = PyTuple_GET_ITEM(obj_member, 1);
+    if (__tmp1676 == NULL) goto __LL1677;
+    __tmp1676 = obj_member;
+__LL1677: ;
+    if (unlikely(__tmp1676 == NULL)) {
         CPy_TypeError("tuple[str, object]", obj_member); goto fail;
     } else {
-        PyObject *__tmp1697 = PyTuple_GET_ITEM(obj_member, 0);
-        PyObject *__tmp1698;
-        if (likely(PyUnicode_Check(__tmp1697)))
-            __tmp1698 = __tmp1697;
+        PyObject *__tmp1678 = PyTuple_GET_ITEM(obj_member, 0);
+        PyObject *__tmp1679;
+        if (likely(PyUnicode_Check(__tmp1678)))
+            __tmp1679 = __tmp1678;
         else {
-            CPy_TypeError("str", __tmp1697); 
-            __tmp1698 = NULL;
+            CPy_TypeError("str", __tmp1678); 
+            __tmp1679 = NULL;
         }
-        arg_member.f0 = __tmp1698;
-        PyObject *__tmp1699 = PyTuple_GET_ITEM(obj_member, 1);
-        PyObject *__tmp1700;
-        __tmp1700 = __tmp1699;
-        arg_member.f1 = __tmp1700;
+        arg_member.f0 = __tmp1679;
+        PyObject *__tmp1680 = PyTuple_GET_ITEM(obj_member, 1);
+        PyObject *__tmp1681;
+        __tmp1681 = __tmp1680;
+        arg_member.f1 = __tmp1681;
     }
     char retval = CPyDef_stateful____member_filter(arg_member);
     if (retval == 2) {
@@ -256064,12 +255410,12 @@ PyObject *CPyDef_stateful____generate_state_machine(PyObject *cpy_r_rules_object
     cpy_r_r10 = PyTuple_New(3);
     if (unlikely(cpy_r_r10 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1701 = cpy_r_r6.f0;
-    PyTuple_SET_ITEM(cpy_r_r10, 0, __tmp1701);
-    PyObject *__tmp1702 = cpy_r_r6.f1;
-    PyTuple_SET_ITEM(cpy_r_r10, 1, __tmp1702);
-    PyObject *__tmp1703 = cpy_r_r6.f2;
-    PyTuple_SET_ITEM(cpy_r_r10, 2, __tmp1703);
+    PyObject *__tmp1682 = cpy_r_r6.f0;
+    PyTuple_SET_ITEM(cpy_r_r10, 0, __tmp1682);
+    PyObject *__tmp1683 = cpy_r_r6.f1;
+    PyTuple_SET_ITEM(cpy_r_r10, 1, __tmp1683);
+    PyObject *__tmp1684 = cpy_r_r6.f2;
+    PyTuple_SET_ITEM(cpy_r_r10, 2, __tmp1684);
     PyObject *cpy_r_r11[3] = {cpy_r_r7, cpy_r_r10, cpy_r_r8};
     cpy_r_r12 = (PyObject **)&cpy_r_r11;
     cpy_r_r13 = PyObject_Vectorcall(cpy_r_r9, cpy_r_r12, 3, 0);
@@ -256117,39 +255463,39 @@ CPyL9: ;
     cpy_r_r29 = cpy_r_r27 + cpy_r_r28;
     cpy_r_r30 = *(PyObject * *)cpy_r_r29;
     CPy_INCREF(cpy_r_r30);
-    PyObject *__tmp1704;
+    PyObject *__tmp1685;
     if (unlikely(!(PyTuple_Check(cpy_r_r30) && PyTuple_GET_SIZE(cpy_r_r30) == 2))) {
-        __tmp1704 = NULL;
-        goto __LL1705;
+        __tmp1685 = NULL;
+        goto __LL1686;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r30, 0))))
-        __tmp1704 = PyTuple_GET_ITEM(cpy_r_r30, 0);
+        __tmp1685 = PyTuple_GET_ITEM(cpy_r_r30, 0);
     else {
-        __tmp1704 = NULL;
+        __tmp1685 = NULL;
     }
-    if (__tmp1704 == NULL) goto __LL1705;
-    __tmp1704 = PyTuple_GET_ITEM(cpy_r_r30, 1);
-    if (__tmp1704 == NULL) goto __LL1705;
-    __tmp1704 = cpy_r_r30;
-__LL1705: ;
-    if (unlikely(__tmp1704 == NULL)) {
+    if (__tmp1685 == NULL) goto __LL1686;
+    __tmp1685 = PyTuple_GET_ITEM(cpy_r_r30, 1);
+    if (__tmp1685 == NULL) goto __LL1686;
+    __tmp1685 = cpy_r_r30;
+__LL1686: ;
+    if (unlikely(__tmp1685 == NULL)) {
         CPy_TypeError("tuple[str, object]", cpy_r_r30); cpy_r_r31 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1706 = PyTuple_GET_ITEM(cpy_r_r30, 0);
-        CPy_INCREF(__tmp1706);
-        PyObject *__tmp1707;
-        if (likely(PyUnicode_Check(__tmp1706)))
-            __tmp1707 = __tmp1706;
+        PyObject *__tmp1687 = PyTuple_GET_ITEM(cpy_r_r30, 0);
+        CPy_INCREF(__tmp1687);
+        PyObject *__tmp1688;
+        if (likely(PyUnicode_Check(__tmp1687)))
+            __tmp1688 = __tmp1687;
         else {
-            CPy_TypeError("str", __tmp1706); 
-            __tmp1707 = NULL;
+            CPy_TypeError("str", __tmp1687); 
+            __tmp1688 = NULL;
         }
-        cpy_r_r31.f0 = __tmp1707;
-        PyObject *__tmp1708 = PyTuple_GET_ITEM(cpy_r_r30, 1);
-        CPy_INCREF(__tmp1708);
-        PyObject *__tmp1709;
-        __tmp1709 = __tmp1708;
-        cpy_r_r31.f1 = __tmp1709;
+        cpy_r_r31.f0 = __tmp1688;
+        PyObject *__tmp1689 = PyTuple_GET_ITEM(cpy_r_r30, 1);
+        CPy_INCREF(__tmp1689);
+        PyObject *__tmp1690;
+        __tmp1690 = __tmp1689;
+        cpy_r_r31.f1 = __tmp1690;
     }
     CPy_DECREF(cpy_r_r30);
     if (unlikely(cpy_r_r31.f0 == NULL)) {
@@ -256224,39 +255570,39 @@ CPyL20: ;
     cpy_r_r57 = cpy_r_r55 + cpy_r_r56;
     cpy_r_r58 = *(PyObject * *)cpy_r_r57;
     CPy_INCREF(cpy_r_r58);
-    PyObject *__tmp1710;
+    PyObject *__tmp1691;
     if (unlikely(!(PyTuple_Check(cpy_r_r58) && PyTuple_GET_SIZE(cpy_r_r58) == 2))) {
-        __tmp1710 = NULL;
-        goto __LL1711;
+        __tmp1691 = NULL;
+        goto __LL1692;
     }
     if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r58, 0))))
-        __tmp1710 = PyTuple_GET_ITEM(cpy_r_r58, 0);
+        __tmp1691 = PyTuple_GET_ITEM(cpy_r_r58, 0);
     else {
-        __tmp1710 = NULL;
+        __tmp1691 = NULL;
     }
-    if (__tmp1710 == NULL) goto __LL1711;
-    __tmp1710 = PyTuple_GET_ITEM(cpy_r_r58, 1);
-    if (__tmp1710 == NULL) goto __LL1711;
-    __tmp1710 = cpy_r_r58;
-__LL1711: ;
-    if (unlikely(__tmp1710 == NULL)) {
+    if (__tmp1691 == NULL) goto __LL1692;
+    __tmp1691 = PyTuple_GET_ITEM(cpy_r_r58, 1);
+    if (__tmp1691 == NULL) goto __LL1692;
+    __tmp1691 = cpy_r_r58;
+__LL1692: ;
+    if (unlikely(__tmp1691 == NULL)) {
         CPy_TypeError("tuple[str, object]", cpy_r_r58); cpy_r_r59 = (tuple_T2OO) { NULL, NULL };
     } else {
-        PyObject *__tmp1712 = PyTuple_GET_ITEM(cpy_r_r58, 0);
-        CPy_INCREF(__tmp1712);
-        PyObject *__tmp1713;
-        if (likely(PyUnicode_Check(__tmp1712)))
-            __tmp1713 = __tmp1712;
+        PyObject *__tmp1693 = PyTuple_GET_ITEM(cpy_r_r58, 0);
+        CPy_INCREF(__tmp1693);
+        PyObject *__tmp1694;
+        if (likely(PyUnicode_Check(__tmp1693)))
+            __tmp1694 = __tmp1693;
         else {
-            CPy_TypeError("str", __tmp1712); 
-            __tmp1713 = NULL;
+            CPy_TypeError("str", __tmp1693); 
+            __tmp1694 = NULL;
         }
-        cpy_r_r59.f0 = __tmp1713;
-        PyObject *__tmp1714 = PyTuple_GET_ITEM(cpy_r_r58, 1);
-        CPy_INCREF(__tmp1714);
-        PyObject *__tmp1715;
-        __tmp1715 = __tmp1714;
-        cpy_r_r59.f1 = __tmp1715;
+        cpy_r_r59.f0 = __tmp1694;
+        PyObject *__tmp1695 = PyTuple_GET_ITEM(cpy_r_r58, 1);
+        CPy_INCREF(__tmp1695);
+        PyObject *__tmp1696;
+        __tmp1696 = __tmp1695;
+        cpy_r_r59.f1 = __tmp1696;
     }
     CPy_DECREF(cpy_r_r58);
     if (unlikely(cpy_r_r59.f0 == NULL)) {
@@ -257348,8 +256694,8 @@ CPyL27: ;
 CPyL33: ;
     CPy_DECREF_NO_IMM(cpy_r_r24);
     CPy_DECREF(cpy_r_r40);
-    tuple_T3OOO __tmp1716 = { NULL, NULL, NULL };
-    cpy_r_r50 = __tmp1716;
+    tuple_T3OOO __tmp1697 = { NULL, NULL, NULL };
+    cpy_r_r50 = __tmp1697;
     cpy_r_r51 = cpy_r_r50;
     goto CPyL36;
 CPyL35: ;
@@ -257542,23 +256888,23 @@ PyObject *CPyPy_stateful___state_machine(PyObject *self, PyObject *const *args, 
     PyObject *arg_settings;
     if (obj_settings == NULL) {
         arg_settings = NULL;
-        goto __LL1717;
+        goto __LL1698;
     }
     if (PyDict_Check(obj_settings))
         arg_settings = obj_settings;
     else {
         arg_settings = NULL;
     }
-    if (arg_settings != NULL) goto __LL1717;
+    if (arg_settings != NULL) goto __LL1698;
     if (obj_settings == Py_None)
         arg_settings = obj_settings;
     else {
         arg_settings = NULL;
     }
-    if (arg_settings != NULL) goto __LL1717;
+    if (arg_settings != NULL) goto __LL1698;
     CPy_TypeError("dict or None", obj_settings); 
     goto fail;
-__LL1717: ;
+__LL1698: ;
     PyObject *arg_kwargs = obj_kwargs;
     char retval = CPyDef_stateful___state_machine(arg_rules_object, arg_args, arg_settings, arg_kwargs);
     CPy_DECREF(obj_args);
@@ -260607,10 +259953,10 @@ CPyL39: ;
     cpy_r_r180 = PyTuple_New(2);
     if (unlikely(cpy_r_r180 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1718 = cpy_r_r179.f0;
-    PyTuple_SET_ITEM(cpy_r_r180, 0, __tmp1718);
-    PyObject *__tmp1719 = cpy_r_r179.f1;
-    PyTuple_SET_ITEM(cpy_r_r180, 1, __tmp1719);
+    PyObject *__tmp1699 = cpy_r_r179.f0;
+    PyTuple_SET_ITEM(cpy_r_r180, 0, __tmp1699);
+    PyObject *__tmp1700 = cpy_r_r179.f1;
+    PyTuple_SET_ITEM(cpy_r_r180, 1, __tmp1700);
     cpy_r_r181 = PyObject_GetItem(cpy_r_r172, cpy_r_r180);
     CPy_DECREF(cpy_r_r180);
     if (unlikely(cpy_r_r181 == NULL)) {
@@ -261393,10 +260739,10 @@ CPyL164: ;
     cpy_r_r477 = PyTuple_New(2);
     if (unlikely(cpy_r_r477 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1720 = cpy_r_r476.f0;
-    PyTuple_SET_ITEM(cpy_r_r477, 0, __tmp1720);
-    PyObject *__tmp1721 = cpy_r_r476.f1;
-    PyTuple_SET_ITEM(cpy_r_r477, 1, __tmp1721);
+    PyObject *__tmp1701 = cpy_r_r476.f0;
+    PyTuple_SET_ITEM(cpy_r_r477, 0, __tmp1701);
+    PyObject *__tmp1702 = cpy_r_r476.f1;
+    PyTuple_SET_ITEM(cpy_r_r477, 1, __tmp1702);
     cpy_r_r478 = PyObject_GetItem(cpy_r_r471, cpy_r_r477);
     CPy_DECREF(cpy_r_r477);
     if (unlikely(cpy_r_r478 == NULL)) {
@@ -261409,10 +260755,10 @@ CPyL164: ;
     cpy_r_r480 = PyTuple_New(2);
     if (unlikely(cpy_r_r480 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1722 = cpy_r_r479.f0;
-    PyTuple_SET_ITEM(cpy_r_r480, 0, __tmp1722);
-    PyObject *__tmp1723 = cpy_r_r479.f1;
-    PyTuple_SET_ITEM(cpy_r_r480, 1, __tmp1723);
+    PyObject *__tmp1703 = cpy_r_r479.f0;
+    PyTuple_SET_ITEM(cpy_r_r480, 0, __tmp1703);
+    PyObject *__tmp1704 = cpy_r_r479.f1;
+    PyTuple_SET_ITEM(cpy_r_r480, 1, __tmp1704);
     cpy_r_r481 = PyObject_GetItem(cpy_r_r469, cpy_r_r480);
     CPy_DECREF(cpy_r_r480);
     if (unlikely(cpy_r_r481 == NULL)) {
@@ -261448,10 +260794,10 @@ CPyL164: ;
     cpy_r_r494 = PyTuple_New(2);
     if (unlikely(cpy_r_r494 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1724 = cpy_r_r493.f0;
-    PyTuple_SET_ITEM(cpy_r_r494, 0, __tmp1724);
-    PyObject *__tmp1725 = cpy_r_r493.f1;
-    PyTuple_SET_ITEM(cpy_r_r494, 1, __tmp1725);
+    PyObject *__tmp1705 = cpy_r_r493.f0;
+    PyTuple_SET_ITEM(cpy_r_r494, 0, __tmp1705);
+    PyObject *__tmp1706 = cpy_r_r493.f1;
+    PyTuple_SET_ITEM(cpy_r_r494, 1, __tmp1706);
     cpy_r_r495 = PyObject_GetItem(cpy_r_r486, cpy_r_r494);
     CPy_DECREF(cpy_r_r494);
     if (unlikely(cpy_r_r495 == NULL)) {
@@ -261484,12 +260830,12 @@ CPyL164: ;
     cpy_r_r509 = PyTuple_New(3);
     if (unlikely(cpy_r_r509 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1726 = cpy_r_r508.f0;
-    PyTuple_SET_ITEM(cpy_r_r509, 0, __tmp1726);
-    PyObject *__tmp1727 = cpy_r_r508.f1;
-    PyTuple_SET_ITEM(cpy_r_r509, 1, __tmp1727);
-    PyObject *__tmp1728 = cpy_r_r508.f2;
-    PyTuple_SET_ITEM(cpy_r_r509, 2, __tmp1728);
+    PyObject *__tmp1707 = cpy_r_r508.f0;
+    PyTuple_SET_ITEM(cpy_r_r509, 0, __tmp1707);
+    PyObject *__tmp1708 = cpy_r_r508.f1;
+    PyTuple_SET_ITEM(cpy_r_r509, 1, __tmp1708);
+    PyObject *__tmp1709 = cpy_r_r508.f2;
+    PyTuple_SET_ITEM(cpy_r_r509, 2, __tmp1709);
     cpy_r_r510 = PyObject_GetItem(cpy_r_r504, cpy_r_r509);
     CPy_DECREF(cpy_r_r509);
     if (unlikely(cpy_r_r510 == NULL)) {
@@ -261502,10 +260848,10 @@ CPyL164: ;
     cpy_r_r512 = PyTuple_New(2);
     if (unlikely(cpy_r_r512 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1729 = cpy_r_r511.f0;
-    PyTuple_SET_ITEM(cpy_r_r512, 0, __tmp1729);
-    PyObject *__tmp1730 = cpy_r_r511.f1;
-    PyTuple_SET_ITEM(cpy_r_r512, 1, __tmp1730);
+    PyObject *__tmp1710 = cpy_r_r511.f0;
+    PyTuple_SET_ITEM(cpy_r_r512, 0, __tmp1710);
+    PyObject *__tmp1711 = cpy_r_r511.f1;
+    PyTuple_SET_ITEM(cpy_r_r512, 1, __tmp1711);
     cpy_r_r513 = PyObject_GetItem(cpy_r_r502, cpy_r_r512);
     CPy_DECREF(cpy_r_r512);
     if (unlikely(cpy_r_r513 == NULL)) {
@@ -261518,10 +260864,10 @@ CPyL164: ;
     cpy_r_r515 = PyTuple_New(2);
     if (unlikely(cpy_r_r515 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1731 = cpy_r_r514.f0;
-    PyTuple_SET_ITEM(cpy_r_r515, 0, __tmp1731);
-    PyObject *__tmp1732 = cpy_r_r514.f1;
-    PyTuple_SET_ITEM(cpy_r_r515, 1, __tmp1732);
+    PyObject *__tmp1712 = cpy_r_r514.f0;
+    PyTuple_SET_ITEM(cpy_r_r515, 0, __tmp1712);
+    PyObject *__tmp1713 = cpy_r_r514.f1;
+    PyTuple_SET_ITEM(cpy_r_r515, 1, __tmp1713);
     cpy_r_r516 = PyObject_GetItem(cpy_r_r500, cpy_r_r515);
     CPy_DECREF(cpy_r_r515);
     if (unlikely(cpy_r_r516 == NULL)) {
@@ -261557,10 +260903,10 @@ CPyL164: ;
     cpy_r_r529 = PyTuple_New(2);
     if (unlikely(cpy_r_r529 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1733 = cpy_r_r528.f0;
-    PyTuple_SET_ITEM(cpy_r_r529, 0, __tmp1733);
-    PyObject *__tmp1734 = cpy_r_r528.f1;
-    PyTuple_SET_ITEM(cpy_r_r529, 1, __tmp1734);
+    PyObject *__tmp1714 = cpy_r_r528.f0;
+    PyTuple_SET_ITEM(cpy_r_r529, 0, __tmp1714);
+    PyObject *__tmp1715 = cpy_r_r528.f1;
+    PyTuple_SET_ITEM(cpy_r_r529, 1, __tmp1715);
     cpy_r_r530 = PyObject_GetItem(cpy_r_r521, cpy_r_r529);
     CPy_DECREF(cpy_r_r529);
     if (unlikely(cpy_r_r530 == NULL)) {
@@ -262481,10 +261827,10 @@ CPyL309: ;
     cpy_r_r885 = PyTuple_New(2);
     if (unlikely(cpy_r_r885 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1735 = cpy_r_r884.f0;
-    PyTuple_SET_ITEM(cpy_r_r885, 0, __tmp1735);
-    PyObject *__tmp1736 = cpy_r_r884.f1;
-    PyTuple_SET_ITEM(cpy_r_r885, 1, __tmp1736);
+    PyObject *__tmp1716 = cpy_r_r884.f0;
+    PyTuple_SET_ITEM(cpy_r_r885, 0, __tmp1716);
+    PyObject *__tmp1717 = cpy_r_r884.f1;
+    PyTuple_SET_ITEM(cpy_r_r885, 1, __tmp1717);
     cpy_r_r886 = PyObject_GetItem(cpy_r_r881, cpy_r_r885);
     CPy_DECREF(cpy_r_r881);
     CPy_DECREF(cpy_r_r885);
@@ -262621,14 +261967,14 @@ CPyL309: ;
     cpy_r_r940 = PyTuple_New(4);
     if (unlikely(cpy_r_r940 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1737 = cpy_r_r939.f0;
-    PyTuple_SET_ITEM(cpy_r_r940, 0, __tmp1737);
-    PyObject *__tmp1738 = cpy_r_r939.f1;
-    PyTuple_SET_ITEM(cpy_r_r940, 1, __tmp1738);
-    PyObject *__tmp1739 = cpy_r_r939.f2;
-    PyTuple_SET_ITEM(cpy_r_r940, 2, __tmp1739);
-    PyObject *__tmp1740 = cpy_r_r939.f3;
-    PyTuple_SET_ITEM(cpy_r_r940, 3, __tmp1740);
+    PyObject *__tmp1718 = cpy_r_r939.f0;
+    PyTuple_SET_ITEM(cpy_r_r940, 0, __tmp1718);
+    PyObject *__tmp1719 = cpy_r_r939.f1;
+    PyTuple_SET_ITEM(cpy_r_r940, 1, __tmp1719);
+    PyObject *__tmp1720 = cpy_r_r939.f2;
+    PyTuple_SET_ITEM(cpy_r_r940, 2, __tmp1720);
+    PyObject *__tmp1721 = cpy_r_r939.f3;
+    PyTuple_SET_ITEM(cpy_r_r940, 3, __tmp1721);
     cpy_r_r941 = PyObject_GetItem(cpy_r_r928, cpy_r_r940);
     CPy_DECREF(cpy_r_r940);
     if (unlikely(cpy_r_r941 == NULL)) {
@@ -262985,10 +262331,10 @@ CPyL389: ;
     cpy_r_r1070 = PyTuple_New(2);
     if (unlikely(cpy_r_r1070 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1741 = cpy_r_r1069.f0;
-    PyTuple_SET_ITEM(cpy_r_r1070, 0, __tmp1741);
-    PyObject *__tmp1742 = cpy_r_r1069.f1;
-    PyTuple_SET_ITEM(cpy_r_r1070, 1, __tmp1742);
+    PyObject *__tmp1722 = cpy_r_r1069.f0;
+    PyTuple_SET_ITEM(cpy_r_r1070, 0, __tmp1722);
+    PyObject *__tmp1723 = cpy_r_r1069.f1;
+    PyTuple_SET_ITEM(cpy_r_r1070, 1, __tmp1723);
     cpy_r_r1071 = PyObject_GetItem(cpy_r_r1060, cpy_r_r1070);
     CPy_DECREF(cpy_r_r1070);
     if (unlikely(cpy_r_r1071 == NULL)) {
@@ -263019,10 +262365,10 @@ CPyL389: ;
     cpy_r_r1082 = PyTuple_New(2);
     if (unlikely(cpy_r_r1082 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1743 = cpy_r_r1081.f0;
-    PyTuple_SET_ITEM(cpy_r_r1082, 0, __tmp1743);
-    PyObject *__tmp1744 = cpy_r_r1081.f1;
-    PyTuple_SET_ITEM(cpy_r_r1082, 1, __tmp1744);
+    PyObject *__tmp1724 = cpy_r_r1081.f0;
+    PyTuple_SET_ITEM(cpy_r_r1082, 0, __tmp1724);
+    PyObject *__tmp1725 = cpy_r_r1081.f1;
+    PyTuple_SET_ITEM(cpy_r_r1082, 1, __tmp1725);
     cpy_r_r1083 = PyObject_GetItem(cpy_r_r1076, cpy_r_r1082);
     CPy_DECREF(cpy_r_r1082);
     if (unlikely(cpy_r_r1083 == NULL)) {
@@ -263853,10 +263199,10 @@ CPyL513: ;
     cpy_r_r1400 = PyTuple_New(2);
     if (unlikely(cpy_r_r1400 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1745 = cpy_r_r1399.f0;
-    PyTuple_SET_ITEM(cpy_r_r1400, 0, __tmp1745);
-    PyObject *__tmp1746 = cpy_r_r1399.f1;
-    PyTuple_SET_ITEM(cpy_r_r1400, 1, __tmp1746);
+    PyObject *__tmp1726 = cpy_r_r1399.f0;
+    PyTuple_SET_ITEM(cpy_r_r1400, 0, __tmp1726);
+    PyObject *__tmp1727 = cpy_r_r1399.f1;
+    PyTuple_SET_ITEM(cpy_r_r1400, 1, __tmp1727);
     cpy_r_r1401 = PyObject_GetItem(cpy_r_r1394, cpy_r_r1400);
     CPy_DECREF(cpy_r_r1400);
     if (unlikely(cpy_r_r1401 == NULL)) {
@@ -263869,10 +263215,10 @@ CPyL513: ;
     cpy_r_r1403 = PyTuple_New(2);
     if (unlikely(cpy_r_r1403 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1747 = cpy_r_r1402.f0;
-    PyTuple_SET_ITEM(cpy_r_r1403, 0, __tmp1747);
-    PyObject *__tmp1748 = cpy_r_r1402.f1;
-    PyTuple_SET_ITEM(cpy_r_r1403, 1, __tmp1748);
+    PyObject *__tmp1728 = cpy_r_r1402.f0;
+    PyTuple_SET_ITEM(cpy_r_r1403, 0, __tmp1728);
+    PyObject *__tmp1729 = cpy_r_r1402.f1;
+    PyTuple_SET_ITEM(cpy_r_r1403, 1, __tmp1729);
     cpy_r_r1404 = PyObject_GetItem(cpy_r_r1392, cpy_r_r1403);
     CPy_DECREF(cpy_r_r1403);
     if (unlikely(cpy_r_r1404 == NULL)) {
@@ -265281,10 +264627,10 @@ CPyL718: ;
     cpy_r_r1942 = PyTuple_New(2);
     if (unlikely(cpy_r_r1942 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1749 = cpy_r_r1941.f0;
-    PyTuple_SET_ITEM(cpy_r_r1942, 0, __tmp1749);
-    PyObject *__tmp1750 = cpy_r_r1941.f1;
-    PyTuple_SET_ITEM(cpy_r_r1942, 1, __tmp1750);
+    PyObject *__tmp1730 = cpy_r_r1941.f0;
+    PyTuple_SET_ITEM(cpy_r_r1942, 0, __tmp1730);
+    PyObject *__tmp1731 = cpy_r_r1941.f1;
+    PyTuple_SET_ITEM(cpy_r_r1942, 1, __tmp1731);
     cpy_r_r1943 = PyObject_GetItem(cpy_r_r1936, cpy_r_r1942);
     CPy_DECREF(cpy_r_r1942);
     if (unlikely(cpy_r_r1943 == NULL)) {
@@ -266139,6 +265485,7 @@ CPyL922: ;
     goto CPyL782;
 }
 static PyMethodDef brownie___utilsmodule_methods[] = {
+    {"_to_vyper_semver", (PyCFunction)CPyPy_brownie___utils____to_vyper_semver, METH_FASTCALL | METH_KEYWORDS, PyDoc_STR("_to_vyper_semver(version)\n--\n\n") /* docstring */},
     {NULL, NULL, 0, NULL}
 };
 
@@ -266192,6 +265539,328 @@ PyObject *CPyInit_brownie___utils(void)
     return NULL;
 }
 
+PyObject *CPyDef_brownie___utils____to_vyper_semver(PyObject *cpy_r_version) {
+    tuple_T0 cpy_r_r0;
+    PyObject *cpy_r_r1;
+    PyObject *cpy_r_prerelease;
+    PyObject *cpy_r_r2;
+    PyObject *cpy_r_r3;
+    PyObject *cpy_r_r4;
+    PyObject *cpy_r_r5;
+    char cpy_r_r6;
+    PyObject *cpy_r_r7;
+    PyObject *cpy_r_r8;
+    tuple_T2OI cpy_r_r9;
+    PyObject *cpy_r_r10;
+    CPyTagged cpy_r_r11;
+    PyObject *cpy_r_r12;
+    CPyTagged cpy_r_r13;
+    PyObject *cpy_r_r14;
+    PyObject *cpy_r_r15;
+    PyObject *cpy_r_r16;
+    PyObject *cpy_r_r17;
+    PyObject *cpy_r_r18;
+    PyObject *cpy_r_r19;
+    PyObject *cpy_r_r20;
+    PyObject *cpy_r_r21;
+    PyObject *cpy_r_r22;
+    PyObject *cpy_r_r23;
+    tuple_T2OO cpy_r_r24;
+    PyObject *cpy_r_r25;
+    PyObject *cpy_r_r26;
+    PyObject *cpy_r_r27;
+    CPyTagged cpy_r_r28;
+    PyObject *cpy_r_r29;
+    PyObject *cpy_r_r30;
+    CPyTagged cpy_r_r31;
+    PyObject *cpy_r_r32;
+    PyObject *cpy_r_r33;
+    CPyTagged cpy_r_r34;
+    PyObject *cpy_r_r35;
+    PyObject *cpy_r_r36;
+    PyObject *cpy_r_r37;
+    PyObject *cpy_r_r38;
+    PyObject *cpy_r_r39;
+    PyObject *cpy_r_r40;
+    PyObject **cpy_r_r42;
+    PyObject *cpy_r_r43;
+    PyObject *cpy_r_r44;
+    PyObject *cpy_r_r45;
+    cpy_r_r0.empty_struct_error_flag = 0;
+    cpy_r_r1 = CPyTuple_LoadEmptyTupleConstant();
+    cpy_r_prerelease = cpy_r_r1;
+    cpy_r_r2 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pre' */
+    cpy_r_r3 = CPyObject_GetAttr(cpy_r_version, cpy_r_r2);
+    if (unlikely(cpy_r_r3 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL20;
+    }
+    if (unlikely(!(PyTuple_Check(cpy_r_r3) && PyTuple_GET_SIZE(cpy_r_r3) == 2))) {
+        cpy_r_r4 = NULL;
+        goto __LL1733;
+    }
+    if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r3, 0))))
+        cpy_r_r4 = PyTuple_GET_ITEM(cpy_r_r3, 0);
+    else {
+        cpy_r_r4 = NULL;
+    }
+    if (cpy_r_r4 == NULL) goto __LL1733;
+    if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r3, 1))))
+        cpy_r_r4 = PyTuple_GET_ITEM(cpy_r_r3, 1);
+    else {
+        cpy_r_r4 = NULL;
+    }
+    if (cpy_r_r4 == NULL) goto __LL1733;
+    cpy_r_r4 = cpy_r_r3;
+__LL1733: ;
+    if (cpy_r_r4 != NULL) goto __LL1732;
+    if (cpy_r_r3 == Py_None)
+        cpy_r_r4 = cpy_r_r3;
+    else {
+        cpy_r_r4 = NULL;
+    }
+    if (cpy_r_r4 != NULL) goto __LL1732;
+    CPy_TypeErrorTraceback("brownie/utils/__init__.py", "_to_vyper_semver", 21, CPyStatic_brownie___utils___globals, "tuple[str, int] or None", cpy_r_r3);
+    goto CPyL21;
+__LL1732: ;
+    cpy_r_r5 = (PyObject *)&_Py_NoneStruct;
+    cpy_r_r6 = cpy_r_r4 != cpy_r_r5;
+    CPy_DECREF(cpy_r_r3);
+    if (cpy_r_r6) {
+        goto CPyL22;
+    } else
+        goto CPyL10;
+CPyL3: ;
+    cpy_r_r7 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pre' */
+    cpy_r_r8 = CPyObject_GetAttr(cpy_r_version, cpy_r_r7);
+    if (unlikely(cpy_r_r8 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL19;
+    }
+    PyObject *__tmp1734;
+    if (unlikely(!(PyTuple_Check(cpy_r_r8) && PyTuple_GET_SIZE(cpy_r_r8) == 2))) {
+        __tmp1734 = NULL;
+        goto __LL1735;
+    }
+    if (likely(PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r8, 0))))
+        __tmp1734 = PyTuple_GET_ITEM(cpy_r_r8, 0);
+    else {
+        __tmp1734 = NULL;
+    }
+    if (__tmp1734 == NULL) goto __LL1735;
+    if (likely(PyLong_Check(PyTuple_GET_ITEM(cpy_r_r8, 1))))
+        __tmp1734 = PyTuple_GET_ITEM(cpy_r_r8, 1);
+    else {
+        __tmp1734 = NULL;
+    }
+    if (__tmp1734 == NULL) goto __LL1735;
+    __tmp1734 = cpy_r_r8;
+__LL1735: ;
+    if (unlikely(__tmp1734 == NULL)) {
+        CPy_TypeError("tuple[str, int]", cpy_r_r8); cpy_r_r9 = (tuple_T2OI) { NULL, CPY_INT_TAG };
+    } else {
+        PyObject *__tmp1736 = PyTuple_GET_ITEM(cpy_r_r8, 0);
+        CPy_INCREF(__tmp1736);
+        PyObject *__tmp1737;
+        if (likely(PyUnicode_Check(__tmp1736)))
+            __tmp1737 = __tmp1736;
+        else {
+            CPy_TypeError("str", __tmp1736); 
+            __tmp1737 = NULL;
+        }
+        cpy_r_r9.f0 = __tmp1737;
+        PyObject *__tmp1738 = PyTuple_GET_ITEM(cpy_r_r8, 1);
+        CPyTagged __tmp1739;
+        if (likely(PyLong_Check(__tmp1738)))
+            __tmp1739 = CPyTagged_FromObject(__tmp1738);
+        else {
+            CPy_TypeError("int", __tmp1738); __tmp1739 = CPY_INT_TAG;
+        }
+        cpy_r_r9.f1 = __tmp1739;
+    }
+    CPy_DECREF(cpy_r_r8);
+    if (unlikely(cpy_r_r9.f0 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL19;
+    }
+    cpy_r_r10 = cpy_r_r9.f0;
+    cpy_r_r11 = cpy_r_r9.f1;
+    cpy_r_r12 = cpy_r_r10;
+    cpy_r_r13 = cpy_r_r11;
+    cpy_r_r14 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'a' */
+    cpy_r_r15 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'alpha' */
+    cpy_r_r16 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'b' */
+    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'beta' */
+    cpy_r_r18 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'rc' */
+    cpy_r_r19 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'rc' */
+    cpy_r_r20 = CPyDict_Build(3, cpy_r_r14, cpy_r_r15, cpy_r_r16, cpy_r_r17, cpy_r_r18, cpy_r_r19);
+    if (unlikely(cpy_r_r20 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL23;
+    }
+    cpy_r_r21 = CPyDict_GetItem(cpy_r_r20, cpy_r_r12);
+    CPy_DECREF(cpy_r_r20);
+    CPy_DECREF(cpy_r_r12);
+    if (unlikely(cpy_r_r21 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL24;
+    }
+    if (likely(PyUnicode_Check(cpy_r_r21)))
+        cpy_r_r22 = cpy_r_r21;
+    else {
+        CPy_TypeErrorTraceback("brownie/utils/__init__.py", "_to_vyper_semver", 23, CPyStatic_brownie___utils___globals, "str", cpy_r_r21);
+        goto CPyL24;
+    }
+    cpy_r_r23 = CPyTagged_Str(cpy_r_r13);
+    CPyTagged_DECREF(cpy_r_r13);
+    if (unlikely(cpy_r_r23 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL25;
+    }
+    cpy_r_r24.f0 = cpy_r_r22;
+    cpy_r_r24.f1 = cpy_r_r23;
+    cpy_r_r25 = PyTuple_New(2);
+    if (unlikely(cpy_r_r25 == NULL))
+        CPyError_OutOfMemory();
+    PyObject *__tmp1740 = cpy_r_r24.f0;
+    PyTuple_SET_ITEM(cpy_r_r25, 0, __tmp1740);
+    PyObject *__tmp1741 = cpy_r_r24.f1;
+    PyTuple_SET_ITEM(cpy_r_r25, 1, __tmp1741);
+    cpy_r_prerelease = cpy_r_r25;
+CPyL10: ;
+    cpy_r_r26 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'major' */
+    cpy_r_r27 = CPyObject_GetAttr(cpy_r_version, cpy_r_r26);
+    if (unlikely(cpy_r_r27 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL20;
+    }
+    if (likely(PyLong_Check(cpy_r_r27)))
+        cpy_r_r28 = CPyTagged_FromObject(cpy_r_r27);
+    else {
+        CPy_TypeError("int", cpy_r_r27); cpy_r_r28 = CPY_INT_TAG;
+    }
+    CPy_DECREF(cpy_r_r27);
+    if (unlikely(cpy_r_r28 == CPY_INT_TAG)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL20;
+    }
+    cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'minor' */
+    cpy_r_r30 = CPyObject_GetAttr(cpy_r_version, cpy_r_r29);
+    if (unlikely(cpy_r_r30 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL26;
+    }
+    if (likely(PyLong_Check(cpy_r_r30)))
+        cpy_r_r31 = CPyTagged_FromObject(cpy_r_r30);
+    else {
+        CPy_TypeError("int", cpy_r_r30); cpy_r_r31 = CPY_INT_TAG;
+    }
+    CPy_DECREF(cpy_r_r30);
+    if (unlikely(cpy_r_r31 == CPY_INT_TAG)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL26;
+    }
+    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'micro' */
+    cpy_r_r33 = CPyObject_GetAttr(cpy_r_version, cpy_r_r32);
+    if (unlikely(cpy_r_r33 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL27;
+    }
+    if (likely(PyLong_Check(cpy_r_r33)))
+        cpy_r_r34 = CPyTagged_FromObject(cpy_r_r33);
+    else {
+        CPy_TypeError("int", cpy_r_r33); cpy_r_r34 = CPY_INT_TAG;
+    }
+    CPy_DECREF(cpy_r_r33);
+    if (unlikely(cpy_r_r34 == CPY_INT_TAG)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL27;
+    }
+    cpy_r_r35 = CPyStatic_brownie___utils___globals;
+    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Version' */
+    cpy_r_r37 = CPyDict_GetItem(cpy_r_r35, cpy_r_r36);
+    if (unlikely(cpy_r_r37 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL28;
+    }
+    cpy_r_r38 = CPyTagged_StealAsObject(cpy_r_r28);
+    cpy_r_r39 = CPyTagged_StealAsObject(cpy_r_r31);
+    cpy_r_r40 = CPyTagged_StealAsObject(cpy_r_r34);
+    PyObject *cpy_r_r41[4] = {cpy_r_r38, cpy_r_r39, cpy_r_r40, cpy_r_prerelease};
+    cpy_r_r42 = (PyObject **)&cpy_r_r41;
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('major', 'minor', 'patch', 'prerelease') */
+    cpy_r_r44 = PyObject_Vectorcall(cpy_r_r37, cpy_r_r42, 0, cpy_r_r43);
+    CPy_DECREF(cpy_r_r37);
+    if (unlikely(cpy_r_r44 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL29;
+    }
+    CPy_DECREF(cpy_r_r38);
+    CPy_DECREF(cpy_r_r39);
+    CPy_DECREF(cpy_r_r40);
+    CPy_DECREF(cpy_r_prerelease);
+    return cpy_r_r44;
+CPyL19: ;
+    cpy_r_r45 = NULL;
+    return cpy_r_r45;
+CPyL20: ;
+    CPy_DecRef(cpy_r_prerelease);
+    goto CPyL19;
+CPyL21: ;
+    CPy_DecRef(cpy_r_prerelease);
+    CPy_DecRef(cpy_r_r3);
+    goto CPyL19;
+CPyL22: ;
+    CPy_DECREF(cpy_r_prerelease);
+    goto CPyL3;
+CPyL23: ;
+    CPy_DecRef(cpy_r_r12);
+    CPyTagged_DecRef(cpy_r_r13);
+    goto CPyL19;
+CPyL24: ;
+    CPyTagged_DecRef(cpy_r_r13);
+    goto CPyL19;
+CPyL25: ;
+    CPy_DecRef(cpy_r_r22);
+    goto CPyL19;
+CPyL26: ;
+    CPy_DecRef(cpy_r_prerelease);
+    CPyTagged_DecRef(cpy_r_r28);
+    goto CPyL19;
+CPyL27: ;
+    CPy_DecRef(cpy_r_prerelease);
+    CPyTagged_DecRef(cpy_r_r28);
+    CPyTagged_DecRef(cpy_r_r31);
+    goto CPyL19;
+CPyL28: ;
+    CPy_DecRef(cpy_r_prerelease);
+    CPyTagged_DecRef(cpy_r_r28);
+    CPyTagged_DecRef(cpy_r_r31);
+    CPyTagged_DecRef(cpy_r_r34);
+    goto CPyL19;
+CPyL29: ;
+    CPy_DecRef(cpy_r_prerelease);
+    CPy_DecRef(cpy_r_r38);
+    CPy_DecRef(cpy_r_r39);
+    CPy_DecRef(cpy_r_r40);
+    goto CPyL19;
+}
+
+PyObject *CPyPy_brownie___utils____to_vyper_semver(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames) {
+    static const char * const kwlist[] = {"version", 0};
+    static CPyArg_Parser parser = {"O:_to_vyper_semver", kwlist, 0};
+    PyObject *obj_version;
+    if (!CPyArg_ParseStackAndKeywordsOneArg(args, nargs, kwnames, &parser, &obj_version)) {
+        return NULL;
+    }
+    PyObject *arg_version = obj_version;
+    PyObject *retval = CPyDef_brownie___utils____to_vyper_semver(arg_version);
+    return retval;
+fail: ;
+    CPy_AddTraceback("brownie/utils/__init__.py", "_to_vyper_semver", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+    return NULL;
+}
+
 char CPyDef_brownie___utils_____top_level__(void) {
     PyObject *cpy_r_r0;
     PyObject *cpy_r_r1;
@@ -266213,8 +265882,8 @@ char CPyDef_brownie___utils_____top_level__(void) {
     PyObject *cpy_r_r17;
     PyObject *cpy_r_r18;
     PyObject *cpy_r_r19;
-    int32_t cpy_r_r20;
-    char cpy_r_r21;
+    PyObject *cpy_r_r20;
+    PyObject *cpy_r_r21;
     PyObject *cpy_r_r22;
     PyObject *cpy_r_r23;
     PyObject *cpy_r_r24;
@@ -266239,17 +265908,26 @@ char CPyDef_brownie___utils_____top_level__(void) {
     PyObject *cpy_r_r43;
     PyObject *cpy_r_r44;
     PyObject *cpy_r_r45;
-    CPyPtr cpy_r_r46;
-    CPyPtr cpy_r_r47;
-    CPyPtr cpy_r_r48;
-    CPyPtr cpy_r_r49;
-    CPyPtr cpy_r_r50;
-    CPyPtr cpy_r_r51;
+    PyObject *cpy_r_r46;
+    int32_t cpy_r_r47;
+    char cpy_r_r48;
+    PyObject *cpy_r_r49;
+    PyObject *cpy_r_r50;
+    PyObject *cpy_r_r51;
     PyObject *cpy_r_r52;
     PyObject *cpy_r_r53;
-    int32_t cpy_r_r54;
-    char cpy_r_r55;
-    char cpy_r_r56;
+    PyObject *cpy_r_r54;
+    CPyPtr cpy_r_r55;
+    CPyPtr cpy_r_r56;
+    CPyPtr cpy_r_r57;
+    CPyPtr cpy_r_r58;
+    CPyPtr cpy_r_r59;
+    CPyPtr cpy_r_r60;
+    PyObject *cpy_r_r61;
+    PyObject *cpy_r_r62;
+    int32_t cpy_r_r63;
+    char cpy_r_r64;
+    char cpy_r_r65;
     cpy_r_r0 = CPyModule_builtins;
     cpy_r_r1 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r2 = cpy_r_r0 != cpy_r_r1;
@@ -266258,7 +265936,7 @@ char CPyDef_brownie___utils_____top_level__(void) {
     cpy_r_r4 = PyImport_Import(cpy_r_r3);
     if (unlikely(cpy_r_r4 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", -1, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
     CPyModule_builtins = cpy_r_r4;
     CPy_INCREF(CPyModule_builtins);
@@ -266270,138 +265948,161 @@ CPyL3: ;
     cpy_r_r8 = CPyImport_ImportFromMany(cpy_r_r6, cpy_r_r5, cpy_r_r5, cpy_r_r7);
     if (unlikely(cpy_r_r8 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
     CPyModule_typing = cpy_r_r8;
     CPy_INCREF(CPyModule_typing);
     CPy_DECREF(cpy_r_r8);
-    cpy_r_r9 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('hex',) */
-    cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
-    cpy_r_r11 = CPyStatic_brownie___utils___globals;
-    cpy_r_r12 = CPyImport_ImportFromMany(cpy_r_r10, cpy_r_r9, cpy_r_r9, cpy_r_r11);
-    if (unlikely(cpy_r_r12 == NULL)) {
+    cpy_r_r9 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Version',) */
+    cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('PackagingVersion',) */
+    cpy_r_r11 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'packaging.version' */
+    cpy_r_r12 = CPyStatic_brownie___utils___globals;
+    cpy_r_r13 = CPyImport_ImportFromMany(cpy_r_r11, cpy_r_r9, cpy_r_r10, cpy_r_r12);
+    if (unlikely(cpy_r_r13 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    CPyModule_brownie___utils = cpy_r_r12;
-    CPy_INCREF(CPyModule_brownie___utils);
-    CPy_DECREF(cpy_r_r12);
-    cpy_r_r13 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Color', 'notify') */
-    cpy_r_r14 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
-    cpy_r_r15 = CPyStatic_brownie___utils___globals;
-    cpy_r_r16 = CPyImport_ImportFromMany(cpy_r_r14, cpy_r_r13, cpy_r_r13, cpy_r_r15);
-    if (unlikely(cpy_r_r16 == NULL)) {
-        CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
-    }
-    CPyModule_brownie___utils____color = cpy_r_r16;
-    CPy_INCREF(CPyModule_brownie___utils____color);
-    CPy_DECREF(cpy_r_r16);
-    cpy_r_r17 = CPyDef__color___Color();
+    CPyModule_packaging___version = cpy_r_r13;
+    CPy_INCREF(CPyModule_packaging___version);
+    CPy_DECREF(cpy_r_r13);
+    cpy_r_r14 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Version',) */
+    cpy_r_r15 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'semantic_version' */
+    cpy_r_r16 = CPyStatic_brownie___utils___globals;
+    cpy_r_r17 = CPyImport_ImportFromMany(cpy_r_r15, cpy_r_r14, cpy_r_r14, cpy_r_r16);
     if (unlikely(cpy_r_r17 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    CPyStatic_brownie___utils___color = cpy_r_r17;
-    CPy_INCREF_NO_IMM(CPyStatic_brownie___utils___color);
-    cpy_r_r18 = CPyStatic_brownie___utils___globals;
-    cpy_r_r19 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'color' */
-    cpy_r_r20 = CPyDict_SetItem(cpy_r_r18, cpy_r_r19, cpy_r_r17);
-    CPy_DECREF_NO_IMM(cpy_r_r17);
-    cpy_r_r21 = cpy_r_r20 >= 0;
-    if (unlikely(!cpy_r_r21)) {
+    CPyModule_semantic_version = cpy_r_r17;
+    CPy_INCREF(CPyModule_semantic_version);
+    CPy_DECREF(cpy_r_r17);
+    cpy_r_r18 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('hex',) */
+    cpy_r_r19 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
+    cpy_r_r20 = CPyStatic_brownie___utils___globals;
+    cpy_r_r21 = CPyImport_ImportFromMany(cpy_r_r19, cpy_r_r18, cpy_r_r18, cpy_r_r20);
+    if (unlikely(cpy_r_r21 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    cpy_r_r22 = CPyStatic_brownie___utils___globals;
-    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hex' */
-    cpy_r_r24 = CPyDict_GetItem(cpy_r_r22, cpy_r_r23);
-    if (unlikely(cpy_r_r24 == NULL)) {
+    CPyModule_brownie___utils = cpy_r_r21;
+    CPy_INCREF(CPyModule_brownie___utils);
+    CPy_DECREF(cpy_r_r21);
+    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Color', 'notify') */
+    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
+    cpy_r_r24 = CPyStatic_brownie___utils___globals;
+    cpy_r_r25 = CPyImport_ImportFromMany(cpy_r_r23, cpy_r_r22, cpy_r_r22, cpy_r_r24);
+    if (unlikely(cpy_r_r25 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    cpy_r_r25 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'bytes_to_hexstring' */
-    cpy_r_r26 = CPyObject_GetAttr(cpy_r_r24, cpy_r_r25);
-    CPy_DECREF(cpy_r_r24);
+    CPyModule_brownie___utils____color = cpy_r_r25;
+    CPy_INCREF(CPyModule_brownie___utils____color);
+    CPy_DECREF(cpy_r_r25);
+    cpy_r_r26 = CPyDef__color___Color();
     if (unlikely(cpy_r_r26 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    CPyStatic_brownie___utils___bytes_to_hexstring = cpy_r_r26;
-    CPy_INCREF(CPyStatic_brownie___utils___bytes_to_hexstring);
+    CPyStatic_brownie___utils___color = cpy_r_r26;
+    CPy_INCREF_NO_IMM(CPyStatic_brownie___utils___color);
     cpy_r_r27 = CPyStatic_brownie___utils___globals;
-    cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'bytes_to_hexstring' */
+    cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'color' */
     cpy_r_r29 = CPyDict_SetItem(cpy_r_r27, cpy_r_r28, cpy_r_r26);
-    CPy_DECREF(cpy_r_r26);
+    CPy_DECREF_NO_IMM(cpy_r_r26);
     cpy_r_r30 = cpy_r_r29 >= 0;
     if (unlikely(!cpy_r_r30)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
     cpy_r_r31 = CPyStatic_brownie___utils___globals;
     cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hex' */
     cpy_r_r33 = CPyDict_GetItem(cpy_r_r31, cpy_r_r32);
     if (unlikely(cpy_r_r33 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hexbytes_to_hexstring' */
+    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'bytes_to_hexstring' */
     cpy_r_r35 = CPyObject_GetAttr(cpy_r_r33, cpy_r_r34);
     CPy_DECREF(cpy_r_r33);
     if (unlikely(cpy_r_r35 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    CPyStatic_brownie___utils___hexbytes_to_hexstring = cpy_r_r35;
-    CPy_INCREF(CPyStatic_brownie___utils___hexbytes_to_hexstring);
+    CPyStatic_brownie___utils___bytes_to_hexstring = cpy_r_r35;
+    CPy_INCREF(CPyStatic_brownie___utils___bytes_to_hexstring);
     cpy_r_r36 = CPyStatic_brownie___utils___globals;
-    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hexbytes_to_hexstring' */
+    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'bytes_to_hexstring' */
     cpy_r_r38 = CPyDict_SetItem(cpy_r_r36, cpy_r_r37, cpy_r_r35);
     CPy_DECREF(cpy_r_r35);
     cpy_r_r39 = cpy_r_r38 >= 0;
     if (unlikely(!cpy_r_r39)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Color' */
-    cpy_r_r41 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'color' */
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'notify' */
-    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'bytes_to_hexstring' */
-    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hexbytes_to_hexstring' */
-    cpy_r_r45 = PyList_New(5);
-    if (unlikely(cpy_r_r45 == NULL)) {
+    cpy_r_r40 = CPyStatic_brownie___utils___globals;
+    cpy_r_r41 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hex' */
+    cpy_r_r42 = CPyDict_GetItem(cpy_r_r40, cpy_r_r41);
+    if (unlikely(cpy_r_r42 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
     }
-    cpy_r_r46 = (CPyPtr)&((PyListObject *)cpy_r_r45)->ob_item;
-    cpy_r_r47 = *(CPyPtr *)cpy_r_r46;
-    CPy_INCREF(cpy_r_r40);
-    *(PyObject * *)cpy_r_r47 = cpy_r_r40;
-    CPy_INCREF(cpy_r_r41);
-    cpy_r_r48 = cpy_r_r47 + 8;
-    *(PyObject * *)cpy_r_r48 = cpy_r_r41;
-    CPy_INCREF(cpy_r_r42);
-    cpy_r_r49 = cpy_r_r47 + 16;
-    *(PyObject * *)cpy_r_r49 = cpy_r_r42;
-    CPy_INCREF(cpy_r_r43);
-    cpy_r_r50 = cpy_r_r47 + 24;
-    *(PyObject * *)cpy_r_r50 = cpy_r_r43;
-    CPy_INCREF(cpy_r_r44);
-    cpy_r_r51 = cpy_r_r47 + 32;
-    *(PyObject * *)cpy_r_r51 = cpy_r_r44;
-    cpy_r_r52 = CPyStatic_brownie___utils___globals;
-    cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__all__' */
-    cpy_r_r54 = CPyDict_SetItem(cpy_r_r52, cpy_r_r53, cpy_r_r45);
-    CPy_DECREF_NO_IMM(cpy_r_r45);
-    cpy_r_r55 = cpy_r_r54 >= 0;
-    if (unlikely(!cpy_r_r55)) {
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hexbytes_to_hexstring' */
+    cpy_r_r44 = CPyObject_GetAttr(cpy_r_r42, cpy_r_r43);
+    CPy_DECREF(cpy_r_r42);
+    if (unlikely(cpy_r_r44 == NULL)) {
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
-        goto CPyL17;
+        goto CPyL19;
+    }
+    CPyStatic_brownie___utils___hexbytes_to_hexstring = cpy_r_r44;
+    CPy_INCREF(CPyStatic_brownie___utils___hexbytes_to_hexstring);
+    cpy_r_r45 = CPyStatic_brownie___utils___globals;
+    cpy_r_r46 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hexbytes_to_hexstring' */
+    cpy_r_r47 = CPyDict_SetItem(cpy_r_r45, cpy_r_r46, cpy_r_r44);
+    CPy_DECREF(cpy_r_r44);
+    cpy_r_r48 = cpy_r_r47 >= 0;
+    if (unlikely(!cpy_r_r48)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL19;
+    }
+    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Color' */
+    cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'color' */
+    cpy_r_r51 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'notify' */
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'bytes_to_hexstring' */
+    cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'hexbytes_to_hexstring' */
+    cpy_r_r54 = PyList_New(5);
+    if (unlikely(cpy_r_r54 == NULL)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL19;
+    }
+    cpy_r_r55 = (CPyPtr)&((PyListObject *)cpy_r_r54)->ob_item;
+    cpy_r_r56 = *(CPyPtr *)cpy_r_r55;
+    CPy_INCREF(cpy_r_r49);
+    *(PyObject * *)cpy_r_r56 = cpy_r_r49;
+    CPy_INCREF(cpy_r_r50);
+    cpy_r_r57 = cpy_r_r56 + 8;
+    *(PyObject * *)cpy_r_r57 = cpy_r_r50;
+    CPy_INCREF(cpy_r_r51);
+    cpy_r_r58 = cpy_r_r56 + 16;
+    *(PyObject * *)cpy_r_r58 = cpy_r_r51;
+    CPy_INCREF(cpy_r_r52);
+    cpy_r_r59 = cpy_r_r56 + 24;
+    *(PyObject * *)cpy_r_r59 = cpy_r_r52;
+    CPy_INCREF(cpy_r_r53);
+    cpy_r_r60 = cpy_r_r56 + 32;
+    *(PyObject * *)cpy_r_r60 = cpy_r_r53;
+    cpy_r_r61 = CPyStatic_brownie___utils___globals;
+    cpy_r_r62 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__all__' */
+    cpy_r_r63 = CPyDict_SetItem(cpy_r_r61, cpy_r_r62, cpy_r_r54);
+    CPy_DECREF_NO_IMM(cpy_r_r54);
+    cpy_r_r64 = cpy_r_r63 >= 0;
+    if (unlikely(!cpy_r_r64)) {
+        CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
+        goto CPyL19;
     }
     return 1;
-CPyL17: ;
-    cpy_r_r56 = 2;
-    return cpy_r_r56;
+CPyL19: ;
+    cpy_r_r65 = 2;
+    return cpy_r_r65;
 }
 
 PyObject *CPyDef__color_____mypyc__Color_setup(PyObject *cpy_r_type);
@@ -266937,16 +266638,16 @@ CPyL25: ;
     else {
         cpy_r_r49 = NULL;
     }
-    if (cpy_r_r49 != NULL) goto __LL1751;
+    if (cpy_r_r49 != NULL) goto __LL1742;
     if (cpy_r_r47 == Py_None)
         cpy_r_r49 = cpy_r_r47;
     else {
         cpy_r_r49 = NULL;
     }
-    if (cpy_r_r49 != NULL) goto __LL1751;
+    if (cpy_r_r49 != NULL) goto __LL1742;
     CPy_TypeError("str or None", cpy_r_r47); 
     cpy_r_r49 = NULL;
-__LL1751: ;
+__LL1742: ;
     if (unlikely(cpy_r_r49 == NULL)) {
         CPy_AddTraceback("brownie/utils/_color.py", "__call__", DIFFCHECK_PLACEHOLDER, CPyStatic__color___globals);
         goto CPyL86;
@@ -267091,10 +266792,10 @@ CPyL54: ;
     cpy_r_r78 = PyTuple_New(2);
     if (unlikely(cpy_r_r78 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1752 = cpy_r_r77.f0;
-    PyTuple_SET_ITEM(cpy_r_r78, 0, __tmp1752);
-    PyObject *__tmp1753 = cpy_r_r77.f1;
-    PyTuple_SET_ITEM(cpy_r_r78, 1, __tmp1753);
+    PyObject *__tmp1743 = cpy_r_r77.f0;
+    PyTuple_SET_ITEM(cpy_r_r78, 0, __tmp1743);
+    PyObject *__tmp1744 = cpy_r_r77.f1;
+    PyTuple_SET_ITEM(cpy_r_r78, 1, __tmp1744);
     cpy_r_r79 = CPy_ExceptionMatches(cpy_r_r78);
     CPy_DecRef(cpy_r_r78);
     if (!cpy_r_r79) goto CPyL96;
@@ -267312,23 +267013,23 @@ PyObject *CPyPy__color___Color_____call__(PyObject *self, PyObject *const *args,
     PyObject *arg_color_str;
     if (obj_color_str == NULL) {
         arg_color_str = NULL;
-        goto __LL1754;
+        goto __LL1745;
     }
     if (PyUnicode_Check(obj_color_str))
         arg_color_str = obj_color_str;
     else {
         arg_color_str = NULL;
     }
-    if (arg_color_str != NULL) goto __LL1754;
+    if (arg_color_str != NULL) goto __LL1745;
     if (obj_color_str == Py_None)
         arg_color_str = obj_color_str;
     else {
         arg_color_str = NULL;
     }
-    if (arg_color_str != NULL) goto __LL1754;
+    if (arg_color_str != NULL) goto __LL1745;
     CPy_TypeError("str or None", obj_color_str); 
     goto fail;
-__LL1754: ;
+__LL1745: ;
     PyObject *retval = CPyDef__color___Color_____call__(arg_self, arg_color_str);
     return retval;
 fail: ;
@@ -267619,22 +267320,22 @@ CPyL33: ;
     else {
         cpy_r_r50 = NULL;
     }
-    if (cpy_r_r50 != NULL) goto __LL1755;
+    if (cpy_r_r50 != NULL) goto __LL1746;
     if (PyTuple_Check(cpy_r_r24))
         cpy_r_r50 = cpy_r_r24;
     else {
         cpy_r_r50 = NULL;
     }
-    if (cpy_r_r50 != NULL) goto __LL1755;
+    if (cpy_r_r50 != NULL) goto __LL1746;
     if (PySet_Check(cpy_r_r24))
         cpy_r_r50 = cpy_r_r24;
     else {
         cpy_r_r50 = NULL;
     }
-    if (cpy_r_r50 != NULL) goto __LL1755;
+    if (cpy_r_r50 != NULL) goto __LL1746;
     CPy_TypeErrorTraceback("brownie/utils/_color.py", "pretty_dict", 121, CPyStatic__color___globals, "union[list, tuple, set]", cpy_r_r24);
     goto CPyL60;
-__LL1755: ;
+__LL1746: ;
     cpy_r_r51 = PyObject_Str(cpy_r_r50);
     CPy_DECREF(cpy_r_r50);
     if (unlikely(cpy_r_r51 == NULL)) {
@@ -267652,22 +267353,22 @@ __LL1755: ;
     else {
         cpy_r_r53 = NULL;
     }
-    if (cpy_r_r53 != NULL) goto __LL1756;
+    if (cpy_r_r53 != NULL) goto __LL1747;
     if (PyTuple_Check(cpy_r_r24))
         cpy_r_r53 = cpy_r_r24;
     else {
         cpy_r_r53 = NULL;
     }
-    if (cpy_r_r53 != NULL) goto __LL1756;
+    if (cpy_r_r53 != NULL) goto __LL1747;
     if (PySet_Check(cpy_r_r24))
         cpy_r_r53 = cpy_r_r24;
     else {
         cpy_r_r53 = NULL;
     }
-    if (cpy_r_r53 != NULL) goto __LL1756;
+    if (cpy_r_r53 != NULL) goto __LL1747;
     CPy_TypeErrorTraceback("brownie/utils/_color.py", "pretty_dict", 121, CPyStatic__color___globals, "union[list, tuple, set]", cpy_r_r24);
     goto CPyL64;
-__LL1756: ;
+__LL1747: ;
     cpy_r_r54 = CPyDef__color___Color___pretty_sequence(cpy_r_self, cpy_r_r53, cpy_r__indent);
     CPy_DECREF(cpy_r_r53);
     if (unlikely(cpy_r_r54 == NULL)) {
@@ -269013,16 +268714,16 @@ CPyL6: ;
     else {
         cpy_r_r11 = NULL;
     }
-    if (cpy_r_r11 != NULL) goto __LL1757;
+    if (cpy_r_r11 != NULL) goto __LL1748;
     if (cpy_r_r10 == Py_None)
         cpy_r_r11 = cpy_r_r10;
     else {
         cpy_r_r11 = NULL;
     }
-    if (cpy_r_r11 != NULL) goto __LL1757;
+    if (cpy_r_r11 != NULL) goto __LL1748;
     CPy_TypeErrorTraceback("brownie/utils/_color.py", "format_tb", 161, CPyStatic__color___globals, "str or None", cpy_r_r10);
     goto CPyL168;
-__LL1757: ;
+__LL1748: ;
     cpy_r_r12 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r13 = cpy_r_r11 != cpy_r_r12;
     CPy_DECREF(cpy_r_r10);
@@ -270151,63 +269852,63 @@ PyObject *CPyPy__color___Color___format_tb(PyObject *self, PyObject *const *args
     PyObject *arg_filename;
     if (obj_filename == NULL) {
         arg_filename = NULL;
-        goto __LL1758;
+        goto __LL1749;
     }
     if (PyUnicode_Check(obj_filename))
         arg_filename = obj_filename;
     else {
         arg_filename = NULL;
     }
-    if (arg_filename != NULL) goto __LL1758;
+    if (arg_filename != NULL) goto __LL1749;
     if (obj_filename == Py_None)
         arg_filename = obj_filename;
     else {
         arg_filename = NULL;
     }
-    if (arg_filename != NULL) goto __LL1758;
+    if (arg_filename != NULL) goto __LL1749;
     CPy_TypeError("str or None", obj_filename); 
     goto fail;
-__LL1758: ;
+__LL1749: ;
     PyObject *arg_start;
     if (obj_start == NULL) {
         arg_start = NULL;
-        goto __LL1759;
+        goto __LL1750;
     }
     if (PyLong_Check(obj_start))
         arg_start = obj_start;
     else {
         arg_start = NULL;
     }
-    if (arg_start != NULL) goto __LL1759;
+    if (arg_start != NULL) goto __LL1750;
     if (obj_start == Py_None)
         arg_start = obj_start;
     else {
         arg_start = NULL;
     }
-    if (arg_start != NULL) goto __LL1759;
+    if (arg_start != NULL) goto __LL1750;
     CPy_TypeError("int or None", obj_start); 
     goto fail;
-__LL1759: ;
+__LL1750: ;
     PyObject *arg_stop;
     if (obj_stop == NULL) {
         arg_stop = NULL;
-        goto __LL1760;
+        goto __LL1751;
     }
     if (PyLong_Check(obj_stop))
         arg_stop = obj_stop;
     else {
         arg_stop = NULL;
     }
-    if (arg_stop != NULL) goto __LL1760;
+    if (arg_stop != NULL) goto __LL1751;
     if (obj_stop == Py_None)
         arg_stop = obj_stop;
     else {
         arg_stop = NULL;
     }
-    if (arg_stop != NULL) goto __LL1760;
+    if (arg_stop != NULL) goto __LL1751;
     CPy_TypeError("int or None", obj_stop); 
     goto fail;
-__LL1760: ;
+__LL1751: ;
     PyObject *retval = CPyDef__color___Color___format_tb(arg_self, arg_exc, arg_filename, arg_start, arg_stop);
     return retval;
 fail: ;
@@ -270278,16 +269979,16 @@ PyObject *CPyDef__color___Color___format_syntaxerror(PyObject *cpy_r_self, PyObj
     else {
         cpy_r_r2 = NULL;
     }
-    if (cpy_r_r2 != NULL) goto __LL1761;
+    if (cpy_r_r2 != NULL) goto __LL1752;
     if (cpy_r_r1 == Py_None)
         cpy_r_r2 = cpy_r_r1;
     else {
         cpy_r_r2 = NULL;
     }
-    if (cpy_r_r2 != NULL) goto __LL1761;
+    if (cpy_r_r2 != NULL) goto __LL1752;
     CPy_TypeErrorTraceback("brownie/utils/_color.py", "format_syntaxerror", 209, CPyStatic__color___globals, "str or None", cpy_r_r1);
     goto CPyL27;
-__LL1761: ;
+__LL1752: ;
     if (likely(cpy_r_r2 != Py_None))
         cpy_r_r3 = cpy_r_r2;
     else {
@@ -270305,16 +270006,16 @@ __LL1761: ;
     else {
         cpy_r_r6 = NULL;
     }
-    if (cpy_r_r6 != NULL) goto __LL1762;
+    if (cpy_r_r6 != NULL) goto __LL1753;
     if (cpy_r_r5 == Py_None)
         cpy_r_r6 = cpy_r_r5;
     else {
         cpy_r_r6 = NULL;
     }
-    if (cpy_r_r6 != NULL) goto __LL1762;
+    if (cpy_r_r6 != NULL) goto __LL1753;
     CPy_TypeErrorTraceback("brownie/utils/_color.py", "format_syntaxerror", 210, CPyStatic__color___globals, "int or None", cpy_r_r5);
     goto CPyL28;
-__LL1762: ;
+__LL1753: ;
     if (likely(PyLong_Check(cpy_r_r6)))
         cpy_r_r7 = CPyTagged_FromObject(cpy_r_r6);
     else {
@@ -270358,16 +270059,16 @@ __LL1762: ;
     else {
         cpy_r_r20 = NULL;
     }
-    if (cpy_r_r20 != NULL) goto __LL1763;
+    if (cpy_r_r20 != NULL) goto __LL1754;
     if (cpy_r_r19 == Py_None)
         cpy_r_r20 = cpy_r_r19;
     else {
         cpy_r_r20 = NULL;
     }
-    if (cpy_r_r20 != NULL) goto __LL1763;
+    if (cpy_r_r20 != NULL) goto __LL1754;
     CPy_TypeErrorTraceback("brownie/utils/_color.py", "format_syntaxerror", 211, CPyStatic__color___globals, "str or None", cpy_r_r19);
     goto CPyL31;
-__LL1763: ;
+__LL1754: ;
     if (likely(cpy_r_r20 != Py_None))
         cpy_r_r21 = cpy_r_r20;
     else {
@@ -270428,16 +270129,16 @@ CPyL14: ;
     else {
         cpy_r_r36 = NULL;
     }
-    if (cpy_r_r36 != NULL) goto __LL1764;
+    if (cpy_r_r36 != NULL) goto __LL1755;
     if (cpy_r_r35 == Py_None)
         cpy_r_r36 = cpy_r_r35;
     else {
         cpy_r_r36 = NULL;
     }
-    if (cpy_r_r36 != NULL) goto __LL1764;
+    if (cpy_r_r36 != NULL) goto __LL1755;
     CPy_TypeErrorTraceback("brownie/utils/_color.py", "format_syntaxerror", 214, CPyStatic__color___globals, "int or None", cpy_r_r35);
     goto CPyL33;
-__LL1764: ;
+__LL1755: ;
     cpy_r_r37 = PyObject_Str(cpy_r_r36);
     CPy_DECREF(cpy_r_r36);
     if (unlikely(cpy_r_r37 == NULL)) {
@@ -271567,10 +271268,10 @@ CPyL59: ;
     cpy_r_r160 = PyTuple_New(2);
     if (unlikely(cpy_r_r160 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1765 = cpy_r_r154.f0;
-    PyTuple_SET_ITEM(cpy_r_r160, 0, __tmp1765);
-    PyObject *__tmp1766 = cpy_r_r154.f1;
-    PyTuple_SET_ITEM(cpy_r_r160, 1, __tmp1766);
+    PyObject *__tmp1756 = cpy_r_r154.f0;
+    PyTuple_SET_ITEM(cpy_r_r160, 0, __tmp1756);
+    PyObject *__tmp1757 = cpy_r_r154.f1;
+    PyTuple_SET_ITEM(cpy_r_r160, 1, __tmp1757);
     cpy_r_r161 = PyObject_SetItem(cpy_r_r158, cpy_r_r159, cpy_r_r160);
     CPy_DECREF(cpy_r_r158);
     CPy_DECREF(cpy_r_r160);
@@ -271660,12 +271361,12 @@ CPyL61: ;
     cpy_r_r205 = PyTuple_New(3);
     if (unlikely(cpy_r_r205 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1767 = cpy_r_r204.f0;
-    PyTuple_SET_ITEM(cpy_r_r205, 0, __tmp1767);
-    PyObject *__tmp1768 = cpy_r_r204.f1;
-    PyTuple_SET_ITEM(cpy_r_r205, 1, __tmp1768);
-    PyObject *__tmp1769 = cpy_r_r204.f2;
-    PyTuple_SET_ITEM(cpy_r_r205, 2, __tmp1769);
+    PyObject *__tmp1758 = cpy_r_r204.f0;
+    PyTuple_SET_ITEM(cpy_r_r205, 0, __tmp1758);
+    PyObject *__tmp1759 = cpy_r_r204.f1;
+    PyTuple_SET_ITEM(cpy_r_r205, 1, __tmp1759);
+    PyObject *__tmp1760 = cpy_r_r204.f2;
+    PyTuple_SET_ITEM(cpy_r_r205, 2, __tmp1760);
     cpy_r_r206 = PyObject_GetItem(cpy_r_r200, cpy_r_r205);
     CPy_DECREF(cpy_r_r200);
     CPy_DECREF(cpy_r_r205);
@@ -272416,16 +272117,16 @@ CPyL40: ;
     else {
         cpy_r_r52 = NULL;
     }
-    if (cpy_r_r52 != NULL) goto __LL1770;
+    if (cpy_r_r52 != NULL) goto __LL1761;
     if (PyTuple_Check(cpy_r_r8))
         cpy_r_r52 = cpy_r_r8;
     else {
         cpy_r_r52 = NULL;
     }
-    if (cpy_r_r52 != NULL) goto __LL1770;
+    if (cpy_r_r52 != NULL) goto __LL1761;
     CPy_TypeErrorTraceback("brownie/utils/output.py", "build_tree", 62, CPyStatic_utils___output___globals, "union[list, tuple]", cpy_r_r8);
     goto CPyL163;
-__LL1770: ;
+__LL1761: ;
     cpy_r_r53 = cpy_r_r52;
     cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 0 */
     cpy_r_r55 = PyObject_GetItem(cpy_r_r53, cpy_r_r54);
@@ -272703,16 +272404,16 @@ CPyL97: ;
     else {
         cpy_r_r133 = NULL;
     }
-    if (cpy_r_r133 != NULL) goto __LL1771;
+    if (cpy_r_r133 != NULL) goto __LL1762;
     if (PyTuple_Check(cpy_r_r8))
         cpy_r_r133 = cpy_r_r8;
     else {
         cpy_r_r133 = NULL;
     }
-    if (cpy_r_r133 != NULL) goto __LL1771;
+    if (cpy_r_r133 != NULL) goto __LL1762;
     CPy_TypeErrorTraceback("brownie/utils/output.py", "build_tree", 77, CPyStatic_utils___output___globals, "union[list, tuple]", cpy_r_r8);
     goto CPyL185;
-__LL1771: ;
+__LL1762: ;
     cpy_r_r134 = CPyObject_Size(cpy_r_r133);
     CPy_DECREF(cpy_r_r133);
     if (unlikely(cpy_r_r134 == CPY_INT_TAG)) {
@@ -272854,16 +272555,16 @@ CPyL125: ;
     else {
         cpy_r_r173 = NULL;
     }
-    if (cpy_r_r173 != NULL) goto __LL1772;
+    if (cpy_r_r173 != NULL) goto __LL1763;
     if (PyTuple_Check(cpy_r_r8))
         cpy_r_r173 = cpy_r_r8;
     else {
         cpy_r_r173 = NULL;
     }
-    if (cpy_r_r173 != NULL) goto __LL1772;
+    if (cpy_r_r173 != NULL) goto __LL1763;
     CPy_TypeErrorTraceback("brownie/utils/output.py", "build_tree", 83, CPyStatic_utils___output___globals, "union[list, tuple]", cpy_r_r8);
     goto CPyL194;
-__LL1772: ;
+__LL1763: ;
     cpy_r_r174 = CPyObject_Size(cpy_r_r173);
     CPy_DECREF(cpy_r_r173);
     if (unlikely(cpy_r_r174 == CPY_INT_TAG)) {
@@ -272933,16 +272634,16 @@ CPyL140: ;
     else {
         cpy_r_r194 = NULL;
     }
-    if (cpy_r_r194 != NULL) goto __LL1773;
+    if (cpy_r_r194 != NULL) goto __LL1764;
     if (PyList_Check(cpy_r_r8))
         cpy_r_r194 = cpy_r_r8;
     else {
         cpy_r_r194 = NULL;
     }
-    if (cpy_r_r194 != NULL) goto __LL1773;
+    if (cpy_r_r194 != NULL) goto __LL1764;
     CPy_TypeErrorTraceback("brownie/utils/output.py", "build_tree", 87, CPyStatic_utils___output___globals, "union[tuple, list]", cpy_r_r8);
     goto CPyL195;
-__LL1773: ;
+__LL1764: ;
     cpy_r_r195 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r196 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r197 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 1 */
@@ -272964,16 +272665,16 @@ __LL1773: ;
     else {
         cpy_r_r201 = NULL;
     }
-    if (cpy_r_r201 != NULL) goto __LL1774;
+    if (cpy_r_r201 != NULL) goto __LL1765;
     if (PyList_Check(cpy_r_r200))
         cpy_r_r201 = cpy_r_r200;
     else {
         cpy_r_r201 = NULL;
     }
-    if (cpy_r_r201 != NULL) goto __LL1774;
+    if (cpy_r_r201 != NULL) goto __LL1765;
     CPy_TypeErrorTraceback("brownie/utils/output.py", "build_tree", 87, CPyStatic_utils___output___globals, "union[tuple, list]", cpy_r_r200);
     goto CPyL195;
-__LL1774: ;
+__LL1765: ;
     CPy_INCREF(cpy_r__indent_data);
     if (likely(cpy_r__indent_data != Py_None))
         cpy_r_r202 = cpy_r__indent_data;
@@ -273412,43 +273113,43 @@ PyObject *CPyPy_utils___output___build_tree(PyObject *self, PyObject *const *arg
     PyObject *arg_pad_depth;
     if (obj_pad_depth == NULL) {
         arg_pad_depth = NULL;
-        goto __LL1775;
+        goto __LL1766;
     }
     if (PyList_Check(obj_pad_depth))
         arg_pad_depth = obj_pad_depth;
     else {
         arg_pad_depth = NULL;
     }
-    if (arg_pad_depth != NULL) goto __LL1775;
+    if (arg_pad_depth != NULL) goto __LL1766;
     if (obj_pad_depth == Py_None)
         arg_pad_depth = obj_pad_depth;
     else {
         arg_pad_depth = NULL;
     }
-    if (arg_pad_depth != NULL) goto __LL1775;
+    if (arg_pad_depth != NULL) goto __LL1766;
     CPy_TypeError("list or None", obj_pad_depth); 
     goto fail;
-__LL1775: ;
+__LL1766: ;
     PyObject *arg__indent_data;
     if (obj__indent_data == NULL) {
         arg__indent_data = NULL;
-        goto __LL1776;
+        goto __LL1767;
     }
     if (PyList_Check(obj__indent_data))
         arg__indent_data = obj__indent_data;
     else {
         arg__indent_data = NULL;
     }
-    if (arg__indent_data != NULL) goto __LL1776;
+    if (arg__indent_data != NULL) goto __LL1767;
     if (obj__indent_data == Py_None)
         arg__indent_data = obj__indent_data;
     else {
         arg__indent_data = NULL;
     }
-    if (arg__indent_data != NULL) goto __LL1776;
+    if (arg__indent_data != NULL) goto __LL1767;
     CPy_TypeError("list or None", obj__indent_data); 
     goto fail;
-__LL1776: ;
+__LL1767: ;
     PyObject *retval = CPyDef_utils___output___build_tree(arg_tree_structure, arg_multiline_pad, arg_pad_depth, arg__indent_data);
     return retval;
 fail: ;
@@ -274262,16 +273963,16 @@ CPyL7: ;
     else {
         cpy_r_r8 = NULL;
     }
-    if (cpy_r_r8 != NULL) goto __LL1777;
+    if (cpy_r_r8 != NULL) goto __LL1768;
     if (PyList_Check(cpy_r_r5))
         cpy_r_r8 = cpy_r_r5;
     else {
         cpy_r_r8 = NULL;
     }
-    if (cpy_r_r8 != NULL) goto __LL1777;
+    if (cpy_r_r8 != NULL) goto __LL1768;
     CPy_TypeErrorTraceback("brownie/utils/sql.py", "insert", 27, CPyStatic_sql___globals, "union[dict, list]", cpy_r_r5);
     goto CPyL50;
-__LL1777: ;
+__LL1768: ;
     cpy_r_r9 = CPyStatic__c_constants___ujson_dumps;
     if (unlikely(cpy_r_r9 == NULL)) {
         goto CPyL51;
@@ -274448,8 +274149,8 @@ CPyL34: ;
 CPyL35: ;
     CPy_Unreachable();
 CPyL36: ;
-    tuple_T3OOO __tmp1778 = { NULL, NULL, NULL };
-    cpy_r_r56 = __tmp1778;
+    tuple_T3OOO __tmp1769 = { NULL, NULL, NULL };
+    cpy_r_r56 = __tmp1769;
     cpy_r_r57 = cpy_r_r56;
     goto CPyL38;
 CPyL37: ;
@@ -274755,8 +274456,8 @@ CPyL15: ;
 CPyL16: ;
     CPy_Unreachable();
 CPyL17: ;
-    tuple_T3OOO __tmp1779 = { NULL, NULL, NULL };
-    cpy_r_r30 = __tmp1779;
+    tuple_T3OOO __tmp1770 = { NULL, NULL, NULL };
+    cpy_r_r30 = __tmp1770;
     cpy_r_r31 = cpy_r_r30;
     goto CPyL19;
 CPyL18: ;
@@ -275075,10 +274776,10 @@ CPyL15: ;
     cpy_r_r30 = PyTuple_New(2);
     if (unlikely(cpy_r_r30 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1780 = cpy_r_r29.f0;
-    PyTuple_SET_ITEM(cpy_r_r30, 0, __tmp1780);
-    PyObject *__tmp1781 = cpy_r_r29.f1;
-    PyTuple_SET_ITEM(cpy_r_r30, 1, __tmp1781);
+    PyObject *__tmp1771 = cpy_r_r29.f0;
+    PyTuple_SET_ITEM(cpy_r_r30, 0, __tmp1771);
+    PyObject *__tmp1772 = cpy_r_r29.f1;
+    PyTuple_SET_ITEM(cpy_r_r30, 1, __tmp1772);
     cpy_r_r31 = CPyStr_Startswith(cpy_r_r26, cpy_r_r30);
     CPy_DECREF(cpy_r_r26);
     CPy_DECREF(cpy_r_r30);
@@ -275145,16 +274846,16 @@ CPyL29: ;
     else {
         cpy_r_r44 = NULL;
     }
-    if (cpy_r_r44 != NULL) goto __LL1782;
+    if (cpy_r_r44 != NULL) goto __LL1773;
     if (cpy_r_r43 == Py_None)
         cpy_r_r44 = cpy_r_r43;
     else {
         cpy_r_r44 = NULL;
     }
-    if (cpy_r_r44 != NULL) goto __LL1782;
+    if (cpy_r_r44 != NULL) goto __LL1773;
     CPy_TypeErrorTraceback("brownie/utils/sql.py", "fetchone", 42, CPyStatic_sql___globals, "tuple or None", cpy_r_r43);
     goto CPyL31;
-__LL1782: ;
+__LL1773: ;
     cpy_r_r42 = cpy_r_r44;
     goto CPyL40;
 CPyL31: ;
@@ -275218,8 +274919,8 @@ CPyL39: ;
     cpy_r_r57 = NULL;
     cpy_r_r42 = cpy_r_r57;
 CPyL40: ;
-    tuple_T3OOO __tmp1783 = { NULL, NULL, NULL };
-    cpy_r_r58 = __tmp1783;
+    tuple_T3OOO __tmp1774 = { NULL, NULL, NULL };
+    cpy_r_r58 = __tmp1774;
     cpy_r_r59 = cpy_r_r58;
     goto CPyL42;
 CPyL41: ;
@@ -275586,8 +275287,8 @@ CPyL21: ;
     cpy_r_r34 = NULL;
     cpy_r_r21 = cpy_r_r34;
 CPyL22: ;
-    tuple_T3OOO __tmp1784 = { NULL, NULL, NULL };
-    cpy_r_r35 = __tmp1784;
+    tuple_T3OOO __tmp1775 = { NULL, NULL, NULL };
+    cpy_r_r35 = __tmp1775;
     cpy_r_r36 = cpy_r_r35;
     goto CPyL24;
 CPyL23: ;
@@ -278069,10 +277770,10 @@ CPyL3: ;
     cpy_r_r11 = PyTuple_New(2);
     if (unlikely(cpy_r_r11 == NULL))
         CPyError_OutOfMemory();
-    PyObject *__tmp1785 = cpy_r_r10.f0;
-    PyTuple_SET_ITEM(cpy_r_r11, 0, __tmp1785);
-    PyObject *__tmp1786 = cpy_r_r10.f1;
-    PyTuple_SET_ITEM(cpy_r_r11, 1, __tmp1786);
+    PyObject *__tmp1776 = cpy_r_r10.f0;
+    PyTuple_SET_ITEM(cpy_r_r11, 0, __tmp1776);
+    PyObject *__tmp1777 = cpy_r_r10.f1;
+    PyTuple_SET_ITEM(cpy_r_r11, 1, __tmp1777);
     cpy_r_r12 = CPy_ExceptionMatches(cpy_r_r11);
     CPy_DECREF(cpy_r_r11);
     if (!cpy_r_r12) goto CPyL13;
@@ -278952,7 +278653,6 @@ int CPyGlobalsInit(void)
     CPyModule_vvm = Py_None;
     CPyModule_vyper = Py_None;
     CPyModule_eth_typing = Py_None;
-    CPyModule_packaging___version = Py_None;
     CPyModule_requests___exceptions = Py_None;
     CPyModule_vyper___cli = Py_None;
     CPyModule_vyper___exceptions = Py_None;
@@ -278962,6 +278662,7 @@ int CPyGlobalsInit(void)
     CPyModule_brownie___project___compiler___utils = Py_None;
     CPyModule_brownie___project___sources = Py_None;
     CPyModule_brownie___typing = Py_None;
+    CPyModule_brownie___utils = Py_None;
     CPyModule_brownie___project___build = Py_None;
     CPyModule_builtins = Py_None;
     CPyModule_typing = Py_None;
@@ -279081,6 +278782,8 @@ int CPyGlobalsInit(void)
     CPyModule_brownie___utils = Py_None;
     CPyModule_builtins = Py_None;
     CPyModule_typing = Py_None;
+    CPyModule_packaging___version = Py_None;
+    CPyModule_semantic_version = Py_None;
     CPyModule_brownie___utils = Py_None;
     CPyModule_brownie___utils____color = Py_None;
     CPyModule_brownie___utils____color = Py_None;
@@ -279486,10 +279189,10 @@ const char * const CPyLit_Str[] = {
     "\006\021  Vyper version: \r0.1.0-beta.17\tbase_path\004body\bcontract\bast_type",
     "\006\006Import\nImportFrom\020vyper.interfaces\vFunctionDef\003src\tSubscript",
     "\a\tAugAssign\005BinOp\003Sub\021Integer underflow\003Div\003Mod\016Modulo by zero",
-    "\b\020Integer overflow\006Assert\002If\004Expr\004func\021assert_modifiable\003pre\005patch",
-    "\003\nprerelease!brownie/project/compiler/vyper.py\tvyper.cli",
-    "\005\027brownie.project.sources\bBranches\nStatements\fVyperAstJson\fVyperAstNode",
-    "\a\016VyperBuildJson\nvvm_logger\0050.4.3\0050.3.9\0050.3.7\0060.2.12\r0.1.0-beta.16",
+    "\006\020Integer overflow\006Assert\002If\004Expr\004func\021assert_modifiable",
+    "\003!brownie/project/compiler/vyper.py\tvyper.cli\027brownie.project.sources",
+    "\005\bBranches\nStatements\fVyperAstJson\fVyperAstNode\016VyperBuildJson",
+    "\a\020_to_vyper_semver\nvvm_logger\0050.4.3\0050.3.9\0050.3.7\0060.2.12\r0.1.0-beta.16",
     "\002\034get_installed_vyper_versions\035_get_installed_vyper_versions",
     "\002\036get_installable_vyper_versions\037_get_installable_vyper_versions",
     "\005\026_vvm_set_vyper_version\022_vvm_install_vyper\025_vvm_compile_standard\002//\001#",
@@ -279585,8 +279288,7 @@ const char * const CPyLit_Str[] = {
     "\001R(abstract contract|contract|library|interface)\\s+(\\S*)\\s*(\?:is\\s+([\\s\\S]*\?)|)(\?:{)",
     "\003\030pragma +solidity([^;]*);\016PragmaNotFound\006groups",
     "\0015(\?:\\n|^)\\s*#\\s*(\?:pragma version|@version)\\s*([^\\n]*)",
-    "\005\020to_vyper_version\005alpha\001b\004beta\002rc",
-    "\002(Cannot parse Vyper version from pragma: \btextwrap",
+    "\003\020to_vyper_version(Cannot parse Vyper version from pragma: \btextwrap",
     "\003\032brownie/project/sources.py\021vvm.utils.convert\ndark_white",
     "\004\021_contract_sources\022_interface_sources\005union\fCoverageEval",
     "\003\016_coverage_eval\025_cached_coverage_eval\036_active_module_coverage_hashes",
@@ -279609,10 +279311,11 @@ const char * const CPyLit_Str[] = {
     "\005\fAccountsType\005bound\fFunctionName\n_TypedDict\016_TypedDictMeta",
     "\005\026TransactionReceiptType\005Start\004Stop\016_BuildJsonBase\022_ContractBuildJson",
     "\004\016ContractSource\020InterfaceSources\017OutputSelection\021_CompilerSettings",
-    "\n\rSettingsVyper\016_InputJsonBase\005Color\005\033[0;m\004\033[0;\001m\001{\001}\002,\n\r__traceback__",
-    "\005\tformat_tb\002./\002tb\016site-packages/\031  \033[0;2;37mFile \033[0;1;35m",
-    "\003\031\033[0;2;37m, line \033[0;1;34m\027\033[0;2;37m, in \033[0;1;36m\rSolidityLexer",
-    "\004\a\033[0;m: \032  \033[0;2;37mFile \"\033[0;1;35m\032\033[0;2;37m\", line \033[0;1;34m\006lineno",
+    "\t\rSettingsVyper\016_InputJsonBase\003pre\005alpha\001b\004beta\002rc\005patch\nprerelease",
+    "\v\020PackagingVersion\005Color\005\033[0;m\004\033[0;\001m\001{\001}\002,\n\r__traceback__\tformat_tb\002./",
+    "\004\002tb\016site-packages/\031  \033[0;2;37mFile \033[0;1;35m\031\033[0;2;37m, line \033[0;1;34m",
+    "\003\027\033[0;2;37m, in \033[0;1;36m\rSolidityLexer\a\033[0;m: ",
+    "\003\032  \033[0;2;37mFile \"\033[0;1;35m\032\033[0;2;37m\", line \033[0;1;34m\006lineno",
     "\004\024\033[0;2;37m,\n\033[0;m    \035^\n\033[0;1;31mSyntaxError\033[0;m: \003msg\bpygments",
     "\004\thighlight\ttraceback\027brownie/utils/_color.py\022pygments.formatter",
     "\003\025get_formatter_by_name\023pygments.formatters\027pygments_lexer_solidity",
@@ -279641,54 +279344,54 @@ const char * const CPyLit_Int[] = {
 const double CPyLit_Float[] = {0};
 const double CPyLit_Complex[] = {0};
 const int CPyLit_Tuple[] = {
-    391, 3, 4, 4, 4, 3, 5, 5, 5, 3, 6, 6, 6, 3, 7, 7, 7, 3, 8, 8, 8, 3,
-    9, 9, 9, 3, 10, 10, 10, 7, 2102, 2103, 2104, 2105, 2106, 2107, 2108,
+    394, 3, 4, 4, 4, 3, 5, 5, 5, 3, 6, 6, 6, 3, 7, 7, 7, 3, 8, 8, 8, 3,
+    9, 9, 9, 3, 10, 10, 10, 7, 2104, 2105, 2106, 2107, 2108, 2109, 2110,
     1, 13, 3, 15, 16, 16, 3, 17, 17, 17, 3, 18, 18, 18, 3, 19, 19, 19, 4,
-    2111, 2112, 2113, 2114, 1, 71, 3, 88, 88, 88, 1, 2117, 1, 90, 2, 27,
+    2113, 2114, 2115, 2116, 1, 71, 3, 88, 88, 88, 1, 2119, 1, 90, 2, 27,
     26, 2, 92, 93, 1, 82, 2, 96, 97, 2, 61, 69, 1, 152, 3, 157, 157, 157,
-    2, 2126, 2117, 1, 159, 2, 27, 49, 1, 160, 1, 161, 3, 163, 164, 165, 1,
-    61, 1, 168, 1, 97, 1, 182, 2, 71, 190, 1, 2126, 1, 202, 1, 96, 2, 203,
+    2, 2128, 2119, 1, 159, 2, 27, 49, 1, 160, 1, 161, 3, 163, 164, 165, 1,
+    61, 1, 168, 1, 97, 1, 182, 2, 71, 190, 1, 2128, 1, 202, 1, 96, 2, 203,
     204, 5, 244, 243, 56, 245, 247, 3, 260, 261, 262, 1, 331, 3, 3, 3, 3,
-    3, 364, 364, 364, 3, 365, 365, 365, 3, 366, 366, 366, 5, 2145, 2146,
-    2147, 2117, 2148, 1, 345, 1, 346, 3, 370, 13, 371, 1, 372, 1, 271, 2,
+    3, 364, 364, 364, 3, 365, 365, 365, 3, 366, 366, 366, 5, 2147, 2148,
+    2149, 2119, 2150, 1, 345, 1, 346, 3, 370, 13, 371, 1, 372, 1, 271, 2,
     375, 342, 2, 377, 330, 1, 268, 1, 380, 1, 270, 1, 281, 1, 274, 1, 256,
-    1, 259, 1, 255, 1, 258, 3, 59, 59, 59, 1, 2166, 2, 90, 168, 1, 26, 3,
+    1, 259, 1, 255, 1, 258, 3, 59, 59, 59, 1, 2168, 2, 90, 168, 1, 26, 3,
     92, 160, 389, 1, 390, 2, 164, 392, 1, 412, 1, 251, 1, 469, 3, 485,
-    485, 485, 3, 2176, 2126, 2117, 3, 370, 13, 487, 3, 488, 488, 488, 1,
-    2179, 1, 27, 2, 92, 160, 3, 163, 165, 489, 4, 539, 163, 164, 165, 2,
-    2147, 2117, 1, 408, 2, 92, 389, 2, 558, 559, 1, 561, 3, 568, 568, 568,
-    2, 2117, 2190, 2, 92, 202, 1, 600, 1, 622, 3, 626, 626, 626, 3, 627,
-    627, 627, 5, 2195, 2107, 2126, 2117, 2196, 8, 370, 629, 13, 630, 631,
+    485, 485, 3, 2178, 2128, 2119, 3, 370, 13, 487, 3, 488, 488, 488, 1,
+    2181, 1, 27, 2, 92, 160, 3, 163, 165, 489, 4, 539, 163, 164, 165, 2,
+    2149, 2119, 1, 408, 2, 92, 389, 2, 558, 559, 1, 561, 3, 568, 568, 568,
+    2, 2119, 2192, 2, 92, 202, 1, 600, 1, 622, 3, 626, 626, 626, 3, 627,
+    627, 627, 5, 2197, 2109, 2128, 2119, 2198, 8, 370, 629, 13, 630, 631,
     632, 487, 371, 2, 599, 601, 1, 613, 1, 241, 1, 610, 1, 616, 5, 27, 22,
     20, 39, 51, 1, 634, 1, 578, 1, 637, 2, 670, 316, 1, 677, 4, 370, 13,
     678, 679, 1, 671, 1, 29, 3, 684, 685, 686, 7, 161, 688, 689, 690, 691,
-    692, 693, 1, 729, 1, 2104, 4, 751, 345, 752, 753, 8, 370, 13, 754,
+    692, 693, 1, 729, 1, 2106, 4, 751, 345, 752, 753, 8, 370, 13, 754,
     632, 678, 755, 371, 679, 1, 719, 3, 758, 758, 758, 3, 16, 16, 16, 2,
-    2220, 2221, 2, 759, 760, 1, 762, 4, 23, 40, 22, 24, 1, 764, 2, 370,
-    13, 1, 2221, 2, 801, 760, 2, 23, 40, 4, 684, 685, 788, 686, 1, 802, 2,
+    2222, 2223, 2, 759, 760, 1, 762, 4, 23, 40, 22, 24, 1, 764, 2, 370,
+    13, 1, 2223, 2, 801, 760, 2, 23, 40, 4, 684, 685, 788, 686, 1, 802, 2,
     832, 753, 4, 370, 13, 632, 487, 3, 833, 834, 835, 2, 759, 837, 3, 838,
     839, 840, 1, 842, 3, 684, 788, 790, 5, 688, 690, 691, 692, 693, 1,
-    843, 1, 753, 3, 848, 849, 849, 1, 2243, 3, 759, 837, 760, 1, 853, 8,
+    843, 1, 753, 3, 848, 849, 849, 1, 2245, 3, 759, 837, 760, 1, 853, 8,
     214, 855, 498, 499, 856, 857, 858, 859, 1, 861, 2, 863, 864, 1, 866,
-    3, 874, 875, 441, 3, 507, 507, 507, 1, 2252, 1, 885, 1, 886, 1, 203,
+    3, 874, 875, 441, 3, 507, 507, 507, 1, 2254, 1, 885, 1, 886, 1, 203,
     3, 874, 441, 875, 1, 881, 1, 442, 2, 934, 670, 2, 948, 949, 1, 951, 4,
-    399, 124, 810, 312, 2, 951, 960, 3, 887, 887, 887, 3, 2265, 2252,
-    2196, 1, 897, 6, 885, 345, 832, 677, 753, 966, 2, 924, 886, 10, 967,
-    370, 13, 968, 632, 678, 755, 487, 371, 679, 3, 969, 969, 969, 1, 2271,
+    399, 124, 810, 312, 2, 951, 960, 3, 887, 887, 887, 3, 2267, 2254,
+    2198, 1, 897, 6, 885, 345, 832, 677, 753, 966, 2, 924, 886, 10, 967,
+    370, 13, 968, 632, 678, 755, 487, 371, 679, 3, 969, 969, 969, 1, 2273,
     1, 952, 4, 833, 835, 970, 971, 4, 972, 973, 801, 760, 1, 974, 1, 975,
     1, 977, 2, 45, 49, 1, 790, 1, 979, 1, 901, 2, 842, 981, 1, 982, 2,
-    983, 866, 3, 1014, 1014, 1014, 1, 2286, 2, 1016, 1017, 2, 885, 753, 3,
+    983, 866, 3, 1014, 1014, 1014, 1, 2288, 2, 1016, 1017, 2, 885, 753, 3,
     370, 13, 632, 1, 1019, 1, 1020, 1, 1021, 1, 1023, 1, 1035, 2, 874,
-    875, 2, 1063, 395, 3, 2117, 2265, 2252, 1, 2112, 2, 1078, 1023, 2, 40,
+    875, 2, 1063, 395, 3, 2119, 2267, 2254, 1, 2114, 2, 1078, 1023, 2, 40,
     47, 3, 1025, 1030, 1027, 1, 1079, 2, 370, 371, 2, 1099, 1094, 3, 370,
     487, 371, 1, 1094, 1, 1112, 1, 1113, 2, 1098, 1109, 1, 31, 6, 1134,
     1135, 1136, 744, 1137, 1138, 3, 1134, 1135, 1136, 2, 1166, 1167, 1,
-    1184, 3, 1213, 1213, 1213, 3, 1214, 1214, 1214, 4, 2316, 2265, 2252,
-    2317, 2, 885, 832, 1, 1194, 7, 967, 370, 13, 632, 755, 487, 371, 4,
-    1217, 801, 1218, 760, 1, 1219, 3, 862, 862, 869, 1, 2324, 1, 25, 1,
+    1184, 3, 1213, 1213, 1213, 3, 1214, 1214, 1214, 4, 2318, 2267, 2254,
+    2319, 2, 885, 832, 1, 1194, 7, 967, 370, 13, 632, 755, 487, 371, 4,
+    1217, 801, 1218, 760, 1, 1219, 3, 862, 862, 869, 1, 2326, 1, 25, 1,
     686, 2, 1191, 1186, 1, 1220, 5, 1222, 1223, 1201, 1224, 1225, 1, 1165,
     2, 1183, 866, 6, 1254, 1255, 169, 1256, 48, 419, 1, 559, 1, 1277, 5,
-    370, 13, 632, 755, 487, 3, 1304, 1304, 1304, 1, 2337, 2, 972, 760, 5,
+    370, 13, 632, 755, 487, 3, 1304, 1304, 1304, 1, 2339, 2, 972, 760, 5,
     27, 42, 22, 25, 51, 1, 1260, 1, 1209, 4, 1307, 1308, 1309, 1310, 2,
     1312, 1313, 2, 1315, 1316, 13, 1318, 1222, 1223, 637, 1319, 1320,
     1321, 1322, 1323, 1324, 1325, 1326, 1327, 2, 1328, 1329, 1, 1338, 1,
@@ -279696,43 +279399,44 @@ const int CPyLit_Tuple[] = {
     1402, 975, 4, 1413, 1401, 1402, 975, 2, 1299, 1414, 4, 1419, 1408,
     1299, 212, 3, 212, 1408, 1299, 2, 1401, 1422, 3, 1413, 1402, 975, 3,
     1400, 975, 1438, 2, 1413, 975, 3, 1400, 1445, 975, 2, 1445, 975, 3,
-    1452, 1452, 1452, 1, 2365, 5, 370, 1454, 13, 632, 487, 3, 1455, 1455,
-    1455, 3, 2113, 2337, 2368, 1, 42, 1, 1456, 1, 585, 2, 1459, 1420, 3,
+    1452, 1452, 1452, 1, 2367, 5, 370, 1454, 13, 632, 487, 3, 1455, 1455,
+    1455, 3, 2115, 2339, 2370, 1, 42, 1, 1456, 1, 585, 2, 1459, 1420, 3,
     42, 21, 25, 1, 647, 2, 1186, 1352, 4, 1461, 1462, 1312, 1463, 13,
     1464, 1465, 1201, 1466, 1320, 1467, 1468, 1469, 1224, 1225, 1470,
     1471, 1472, 3, 632, 755, 487, 4, 1223, 1471, 1508, 1509, 1, 1518, 2,
-    1533, 1518, 2, 212, 1299, 4, 649, 650, 1557, 1558, 2, 13, 487, 3,
-    1512, 1512, 1512, 3, 1329, 1329, 1329, 3, 2113, 2386, 2387, 1, 1514,
-    1, 1516, 2, 1186, 1523, 3, 1461, 1462, 1463, 1, 1420, 13, 1562, 1464,
-    1223, 1321, 1468, 1469, 1224, 1225, 1472, 1563, 1564, 1565, 1566, 5,
-    370, 13, 630, 487, 371, 9, 1585, 1222, 1223, 1201, 1322, 1324, 1468,
-    1224, 1225, 2, 1586, 1587, 1, 2108, 1, 832, 4, 370, 629, 13, 371, 5,
-    27, 20, 43, 29, 39, 1, 1608, 3, 948, 949, 395, 1, 28, 1, 1742, 2,
-    1759, 1742, 3, 1767, 1768, 1769, 3, 1785, 1785, 1785, 6, 2195, 2107,
-    2126, 2117, 2196, 2408, 1, 1719, 2, 832, 752, 1, 1771, 1, 1788, 4,
-    370, 13, 630, 632, 1, 1728, 3, 1791, 1791, 1791, 2, 2416, 2179, 1,
-    1353, 1, 1766, 1, 1513, 8, 27, 42, 26, 43, 37, 25, 45, 49, 8, 92, 656,
-    160, 1794, 1795, 1796, 1797, 202, 6, 1713, 1708, 1733, 1699, 1644, 82,
-    4, 1184, 1639, 1636, 1231, 3, 1798, 1799, 1800, 1, 606, 3, 1589, 1588,
-    1593, 2, 1586, 1801, 9, 1585, 1318, 1222, 1223, 637, 1322, 1324, 1802,
-    1803, 3, 2107, 2117, 2196, 5, 1540, 1537, 1538, 44, 840, 1, 1839, 1,
-    1828, 1, 1841, 1, 1819, 2, 1843, 1788, 3, 27, 26, 25, 3, 390, 1254,
-    1256, 3, 1874, 1874, 1874, 1, 2439, 2, 13, 371, 1, 2113, 1, 760, 1,
-    1868, 6, 41, 27, 31, 33, 39, 25, 3, 1856, 1699, 1865, 2, 1223, 1468,
-    1, 1877, 3, 370, 13, 631, 1, 22, 2, 1223, 1467, 2, 2107, 2196, 4, 27,
-    45, 47, 51, 1, 92, 1, 1902, 1, 864, 1, 1256, 1, 1593, 2, 1223, 1927,
-    4, 1928, 165, 203, 204, 1, 1881, 1, 1943, 1, 1843, 3, 370, 1951, 13,
-    1, 1952, 1, 1931, 1, 1944, 1, 21, 2, 1923, 1924, 8, 967, 370, 630,
-    631, 632, 1959, 678, 371, 1, 834, 3, 972, 801, 760, 1, 1960, 1, 1962,
-    1, 707, 2, 1977, 97, 1, 1186, 3, 2002, 2002, 2002, 2, 2117, 2478, 6,
-    370, 13, 630, 632, 487, 371, 3, 2000, 2000, 2000, 1, 2481, 1, 1479, 1,
-    2005, 1, 1992, 3, 2010, 2010, 2010, 1, 2486, 1, 261, 2, 2048, 2049, 3,
-    1216, 1216, 1216, 2, 2490, 2265, 2, 47, 51
+    1533, 1518, 2, 212, 1299, 2, 13, 487, 3, 1512, 1512, 1512, 3, 1329,
+    1329, 1329, 3, 2115, 2387, 2388, 1, 1514, 1, 1516, 2, 1186, 1523, 3,
+    1461, 1462, 1463, 1, 1420, 13, 1559, 1464, 1223, 1321, 1468, 1469,
+    1224, 1225, 1472, 1560, 1561, 1562, 1563, 1, 1564, 5, 370, 13, 630,
+    487, 371, 9, 1583, 1222, 1223, 1201, 1322, 1324, 1468, 1224, 1225, 2,
+    1584, 1585, 1, 2110, 1, 832, 4, 370, 629, 13, 371, 5, 27, 20, 43, 29,
+    39, 1, 1606, 3, 948, 949, 395, 1, 28, 1, 1740, 2, 1757, 1740, 3, 1765,
+    1766, 1767, 3, 1783, 1783, 1783, 6, 2197, 2109, 2128, 2119, 2198,
+    2410, 1, 1717, 2, 832, 752, 1, 1769, 1, 1786, 4, 370, 13, 630, 632, 1,
+    1726, 3, 1789, 1789, 1789, 2, 2418, 2181, 1, 1353, 1, 1764, 1, 1513,
+    8, 27, 42, 26, 43, 37, 25, 45, 49, 8, 92, 656, 160, 1792, 1793, 1794,
+    1795, 202, 6, 1711, 1706, 1731, 1697, 1642, 82, 4, 1184, 1637, 1634,
+    1231, 3, 1796, 1797, 1798, 1, 606, 3, 1587, 1586, 1591, 2, 1584, 1799,
+    9, 1583, 1318, 1222, 1223, 637, 1322, 1324, 1800, 1801, 3, 2109, 2119,
+    2198, 5, 1540, 1537, 1538, 44, 840, 1, 1837, 1, 1826, 1, 1839, 1,
+    1817, 2, 1841, 1786, 3, 27, 26, 25, 3, 390, 1254, 1256, 3, 1868, 1868,
+    1868, 1, 2441, 2, 13, 371, 1, 2115, 1, 760, 1, 1866, 6, 41, 27, 31,
+    33, 39, 25, 3, 1854, 1697, 1863, 2, 1223, 1468, 2, 1564, 96, 1, 1871,
+    3, 370, 13, 631, 1, 22, 2, 1223, 1467, 2, 2109, 2198, 4, 27, 45, 47,
+    51, 1, 92, 1, 1896, 1, 864, 1, 1256, 1, 1591, 2, 1223, 1921, 4, 1922,
+    165, 203, 204, 1, 1875, 1, 1937, 1, 1841, 3, 370, 1945, 13, 1, 1946,
+    1, 1925, 1, 1938, 1, 21, 2, 1917, 1918, 8, 967, 370, 630, 631, 632,
+    1953, 678, 371, 1, 834, 3, 972, 801, 760, 1, 1954, 1, 1956, 4, 649,
+    650, 1976, 1977, 1, 1978, 1, 707, 2, 1979, 97, 1, 1186, 3, 2004, 2004,
+    2004, 2, 2119, 2483, 6, 370, 13, 630, 632, 487, 371, 3, 2002, 2002,
+    2002, 1, 2486, 1, 1479, 1, 2007, 1, 1994, 3, 2012, 2012, 2012, 1,
+    2491, 1, 261, 2, 2050, 2051, 3, 1216, 1216, 1216, 2, 2495, 2267, 2,
+    47, 51
 };
 const int CPyLit_FrozenSet[] = {
     7, 3, 472, 673, 674, 3, 473, 675, 676, 11, 1052, 1053, 1054, 1055,
     1056, 1057, 1058, 1059, 1060, 1061, 1062, 2, 1095, 1096, 2, 1059,
-    1060, 3, 1060, 1059, 1096, 2, 2099, 2100
+    1060, 3, 1060, 1059, 1096, 2, 2101, 2102
 };
 CPyModule *CPyModule_brownie____c_constants__internal = NULL;
 CPyModule *CPyModule_brownie____c_constants;
@@ -281557,8 +281261,6 @@ PyObject *CPyDef_vyper____find_node_by_offset(PyObject *cpy_r_ast_json, tuple_T2
 PyObject *CPyPy_vyper____find_node_by_offset(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 PyObject *CPyDef_vyper____get_statement_nodes(PyObject *cpy_r_ast_json);
 PyObject *CPyPy_vyper____get_statement_nodes(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
-PyObject *CPyDef_vyper____convert_to_semver(PyObject *cpy_r_versions);
-PyObject *CPyPy_vyper____convert_to_semver(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 char CPyDef_vyper_____top_level__(void);
 tuple_T4OOOO CPyStatic_build___INTERFACE_KEYS = { NULL, NULL, NULL, NULL };
 tuple_T13OOOOOOOOOOOOO CPyStatic_build___DEPLOYMENT_KEYS = { NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL };
@@ -282122,6 +281824,8 @@ char CPyDef_typing_____top_level__(void);
 PyObject *CPyStatic_brownie___utils___color = NULL;
 PyObject *CPyStatic_brownie___utils___bytes_to_hexstring = NULL;
 PyObject *CPyStatic_brownie___utils___hexbytes_to_hexstring = NULL;
+PyObject *CPyDef_brownie___utils____to_vyper_semver(PyObject *cpy_r_version);
+PyObject *CPyPy_brownie___utils____to_vyper_semver(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 char CPyDef_brownie___utils_____top_level__(void);
 PyObject *CPyStatic__color___formatter = NULL;
 PyObject *CPyStatic__color___MODIFIERS = NULL;
