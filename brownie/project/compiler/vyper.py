@@ -31,7 +31,6 @@ from brownie.typing import (
     VyperAstNode,
     VyperBuildJson,
 )
-
 from brownie.utils import _to_vyper_semver
 
 vvm_logger: Final = logging.getLogger("vvm")

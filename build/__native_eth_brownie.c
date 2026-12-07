@@ -175719,7 +175719,7 @@ PyObject *CPyDef_vyper___set_vyper_version(PyObject *cpy_r_version) {
     if (likely(PyUnicode_Check(cpy_r_version)))
         cpy_r_r1 = cpy_r_version;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "set_vyper_version", 73, CPyStatic_vyper___globals, "str", cpy_r_version);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "set_vyper_version", 72, CPyStatic_vyper___globals, "str", cpy_r_version);
         goto CPyL43;
     }
     cpy_r_r2 = CPyStatic__c_constants___Version;
@@ -176730,7 +176730,7 @@ CPyL19: ;
         cpy_r_r29 = NULL;
     }
     if (cpy_r_r29 != NULL) goto __LL982;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 118, CPyStatic_vyper___globals, "list or None", cpy_r_r28);
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 117, CPyStatic_vyper___globals, "list or None", cpy_r_r28);
     goto CPyL59;
 __LL982: ;
     cpy_r_r30 = (PyObject *)&_Py_NoneStruct;
@@ -176890,7 +176890,7 @@ CPyL46: ;
     if (likely(PyList_Check(cpy_r_r69)))
         cpy_r_r70 = cpy_r_r69;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 127, CPyStatic_vyper___globals, "list", cpy_r_r69);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_vyper_version_list", 126, CPyStatic_vyper___globals, "list", cpy_r_r69);
         goto CPyL54;
     }
     cpy_r_r71.f0 = cpy_r_r70;
@@ -177289,13 +177289,13 @@ CPyL11: ;
     if (likely(PyUnicode_Check(cpy_r_r14)))
         cpy_r_r16 = cpy_r_r14;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 162, CPyStatic_vyper___globals, "str", cpy_r_r14);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 161, CPyStatic_vyper___globals, "str", cpy_r_r14);
         goto CPyL95;
     }
     if (likely(PyUnicode_Check(cpy_r_r15)))
         cpy_r_r17 = cpy_r_r15;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 162, CPyStatic_vyper___globals, "str", cpy_r_r15);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 161, CPyStatic_vyper___globals, "str", cpy_r_r15);
         goto CPyL96;
     }
     cpy_r_path = cpy_r_r16;
@@ -177691,7 +177691,7 @@ CPyL79: ;
     if (likely(PyUnicode_Check(cpy_r_r127)))
         cpy_r_r129 = cpy_r_r127;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 196, CPyStatic_vyper___globals, "str", cpy_r_r127);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 195, CPyStatic_vyper___globals, "str", cpy_r_r127);
         goto CPyL129;
     }
     cpy_r_path = cpy_r_r129;
@@ -177720,7 +177720,7 @@ CPyL79: ;
     if (likely(PyList_Check(cpy_r_r135)))
         cpy_r_r136 = cpy_r_r135;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 198, CPyStatic_vyper___globals, "list", cpy_r_r135);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_vyper_versions", 197, CPyStatic_vyper___globals, "list", cpy_r_r135);
         goto CPyL131;
     }
     cpy_r_r137 = PyList_Append(cpy_r_r136, cpy_r_path);
@@ -178231,13 +178231,13 @@ CPyL8: ;
     if (likely(PyUnicode_Check(cpy_r_r7)))
         cpy_r_r9 = cpy_r_r7;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 223, CPyStatic_vyper___globals, "str", cpy_r_r7);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 222, CPyStatic_vyper___globals, "str", cpy_r_r7);
         goto CPyL83;
     }
     if (likely(PyUnicode_Check(cpy_r_r8)))
         cpy_r_r10 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 223, CPyStatic_vyper___globals, "str", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "find_best_vyper_version", 222, CPyStatic_vyper___globals, "str", cpy_r_r8);
         goto CPyL84;
     }
     cpy_r_r11 = CPyDef_sources___get_vyper_pragma_spec(cpy_r_r10, cpy_r_r9);
@@ -179036,7 +179036,7 @@ CPyL16: ;
     if (likely(PyDict_Check(cpy_r_r29)))
         cpy_r_r30 = cpy_r_r29;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 268, CPyStatic_vyper___globals, "dict", cpy_r_r29);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "dict", cpy_r_r29);
         goto CPyL80;
     }
     cpy_r_r31 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'outputSelection' */
@@ -179049,7 +179049,7 @@ CPyL16: ;
     if (likely(PyDict_Check(cpy_r_r32)))
         cpy_r_r33 = cpy_r_r32;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 268, CPyStatic_vyper___globals, "dict", cpy_r_r32);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "dict", cpy_r_r32);
         goto CPyL80;
     }
     cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '*' */
@@ -179062,7 +179062,7 @@ CPyL16: ;
     if (likely(PyDict_Check(cpy_r_r35)))
         cpy_r_r36 = cpy_r_r35;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 268, CPyStatic_vyper___globals, "dict", cpy_r_r35);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "dict", cpy_r_r35);
         goto CPyL80;
     }
     cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '*' */
@@ -179075,7 +179075,7 @@ CPyL16: ;
     if (likely(PyList_Check(cpy_r_r38)))
         cpy_r_r39 = cpy_r_r38;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 268, CPyStatic_vyper___globals, "list", cpy_r_r38);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 267, CPyStatic_vyper___globals, "list", cpy_r_r38);
         goto CPyL80;
     }
     cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'userdoc' */
@@ -179103,7 +179103,7 @@ CPyL29: ;
     if (likely(PyUnicode_Check(cpy_r_r45)))
         cpy_r_r46 = cpy_r_r45;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 269, CPyStatic_vyper___globals, "str", cpy_r_r45);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 268, CPyStatic_vyper___globals, "str", cpy_r_r45);
         goto CPyL87;
     }
     cpy_r_r47 = PySequence_Contains(cpy_r_r39, cpy_r_r46);
@@ -179203,7 +179203,7 @@ CPyL44: ;
     if (likely(PyDict_Check(cpy_r_r73)))
         cpy_r_r74 = cpy_r_r73;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 274, CPyStatic_vyper___globals, "dict", cpy_r_r73);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 273, CPyStatic_vyper___globals, "dict", cpy_r_r73);
         goto CPyL48;
     }
     return cpy_r_r74;
@@ -179267,7 +179267,7 @@ CPyL57: ;
     if (likely(PyUnicode_Check(cpy_r_version)))
         cpy_r_r88 = cpy_r_version;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 282, CPyStatic_vyper___globals, "str", cpy_r_version);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 281, CPyStatic_vyper___globals, "str", cpy_r_version);
         goto CPyL97;
     }
     cpy_r_r89 = CPyStatic_vyper____vvm_compile_standard;
@@ -179297,7 +179297,7 @@ CPyL62: ;
     if (likely(PyDict_Check(cpy_r_r94)))
         cpy_r_r95 = cpy_r_r94;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 282, CPyStatic_vyper___globals, "dict", cpy_r_r94);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "compile_from_input_json", 281, CPyStatic_vyper___globals, "dict", cpy_r_r94);
         goto CPyL65;
     }
     return cpy_r_r95;
@@ -179593,7 +179593,7 @@ PyObject *CPyDef_vyper____get_unique_build_json(PyObject *cpy_r_output_evm, PyOb
     if (likely(PyDict_Check(cpy_r_ast_json)))
         cpy_r_r1 = cpy_r_ast_json;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 295, CPyStatic_vyper___globals, "dict", cpy_r_ast_json);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "dict", cpy_r_ast_json);
         goto CPyL30;
     }
     cpy_r_r2 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'body' */
@@ -179610,7 +179610,7 @@ CPyL4: ;
     if (likely(PyList_Check(cpy_r_ast_json)))
         cpy_r_r5 = cpy_r_ast_json;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 295, CPyStatic_vyper___globals, "list", cpy_r_ast_json);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "list", cpy_r_ast_json);
         goto CPyL30;
     }
     cpy_r_r4 = cpy_r_r5;
@@ -179618,7 +179618,7 @@ CPyL6: ;
     if (likely(PyList_Check(cpy_r_r4)))
         cpy_r_r6 = cpy_r_r4;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 295, CPyStatic_vyper___globals, "list", cpy_r_r4);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 294, CPyStatic_vyper___globals, "list", cpy_r_r4);
         goto CPyL30;
     }
     cpy_r_r7 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'deployedBytecode' */
@@ -179630,7 +179630,7 @@ CPyL6: ;
     if (likely(PyDict_Check(cpy_r_r8)))
         cpy_r_r9 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 296, CPyStatic_vyper___globals, "dict", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 295, CPyStatic_vyper___globals, "dict", cpy_r_r8);
         goto CPyL31;
     }
     cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'sourceMap' */
@@ -179658,13 +179658,13 @@ CPyL6: ;
         cpy_r_r14 = NULL;
     }
     if (cpy_r_r14 != NULL) goto __LL989;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 297, CPyStatic_vyper___globals, "union[str, dict]", cpy_r_r11);
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 296, CPyStatic_vyper___globals, "union[str, dict]", cpy_r_r11);
     goto CPyL34;
 __LL989: ;
     if (likely(PyUnicode_Check(cpy_r_r13)))
         cpy_r_r15 = cpy_r_r13;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 297, CPyStatic_vyper___globals, "str", cpy_r_r13);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 296, CPyStatic_vyper___globals, "str", cpy_r_r13);
         goto CPyL35;
     }
     cpy_r_r16 = CPyDef_vyper____generate_coverage_data(cpy_r_r14, cpy_r_r15, cpy_r_contract_name, cpy_r_r6);
@@ -179689,7 +179689,7 @@ __LL989: ;
     if (likely(PyDict_Check(cpy_r_r24)))
         cpy_r_r25 = cpy_r_r24;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 303, CPyStatic_vyper___globals, "dict", cpy_r_r24);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 302, CPyStatic_vyper___globals, "dict", cpy_r_r24);
         goto CPyL36;
     }
     cpy_r_r26 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'object' */
@@ -179702,7 +179702,7 @@ __LL989: ;
     if (likely(PyUnicode_Check(cpy_r_r27)))
         cpy_r_r28 = cpy_r_r27;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 304, CPyStatic_vyper___globals, "str", cpy_r_r27);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 303, CPyStatic_vyper___globals, "str", cpy_r_r27);
         goto CPyL36;
     }
     cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'allSourcePaths' */
@@ -179753,7 +179753,7 @@ CPyL23: ;
     if (likely(PyUnicode_Check(cpy_r_r43)))
         cpy_r_r44 = cpy_r_r43;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 310, CPyStatic_vyper___globals, "str", cpy_r_r43);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_unique_build_json", 309, CPyStatic_vyper___globals, "str", cpy_r_r43);
         goto CPyL38;
     }
     cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'coverageMap' */
@@ -180048,7 +180048,7 @@ CPyL2: ;
     if (likely(PyDict_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_dependencies", 321, CPyStatic_vyper___globals, "dict", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_dependencies", 320, CPyStatic_vyper___globals, "dict", cpy_r_r9);
         goto CPyL28;
     }
     cpy_r_r11 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -180255,7 +180255,7 @@ char CPyDef_vyper____is_revert_jump(PyObject *cpy_r_pc_list, CPyTagged cpy_r_rev
     if (likely(PyDict_Check(cpy_r_r0)))
         cpy_r_r1 = cpy_r_r0;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 331, CPyStatic_vyper___globals, "dict", cpy_r_r0);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "dict", cpy_r_r0);
         goto CPyL17;
     }
     cpy_r_r2 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -180268,7 +180268,7 @@ char CPyDef_vyper____is_revert_jump(PyObject *cpy_r_pc_list, CPyTagged cpy_r_rev
     if (likely(PyUnicode_Check(cpy_r_r3)))
         cpy_r_r4 = cpy_r_r3;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 331, CPyStatic_vyper___globals, "str", cpy_r_r3);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "str", cpy_r_r3);
         goto CPyL17;
     }
     cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'JUMPI' */
@@ -180286,7 +180286,7 @@ CPyL6: ;
     if (likely(PyDict_Check(cpy_r_r8)))
         cpy_r_r9 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 331, CPyStatic_vyper___globals, "dict", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "dict", cpy_r_r8);
         goto CPyL17;
     }
     cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'value' */
@@ -180300,7 +180300,7 @@ CPyL6: ;
     if (likely(PyUnicode_Check(cpy_r_r12)))
         cpy_r_r13 = cpy_r_r12;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 331, CPyStatic_vyper___globals, "str", cpy_r_r12);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_is_revert_jump", 330, CPyStatic_vyper___globals, "str", cpy_r_r12);
         goto CPyL17;
     }
     cpy_r_r14 = CPyLong_FromStrWithBase(cpy_r_r13, 32);
@@ -180990,7 +180990,7 @@ CPyL17: ;
     if (likely(PyDict_Check(cpy_r_r28)))
         cpy_r_r29 = cpy_r_r28;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "dict", cpy_r_r28);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 346, CPyStatic_vyper___globals, "dict", cpy_r_r28);
         goto CPyL304;
     }
     cpy_r_r30 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -181002,7 +181002,7 @@ CPyL17: ;
     if (likely(PyUnicode_Check(cpy_r_r31)))
         cpy_r_r32 = cpy_r_r31;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "str", cpy_r_r31);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 346, CPyStatic_vyper___globals, "str", cpy_r_r31);
         goto CPyL305;
     }
     cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'FunctionDef' */
@@ -181041,7 +181041,7 @@ CPyL26: ;
     if (likely(PyDict_Check(cpy_r_r47)))
         cpy_r_r48 = cpy_r_r47;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 348, CPyStatic_vyper___globals, "dict", cpy_r_r47);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "dict", cpy_r_r47);
         goto CPyL308;
     }
     cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'name' */
@@ -181053,7 +181053,7 @@ CPyL26: ;
     if (likely(PyUnicode_Check(cpy_r_r50)))
         cpy_r_r51 = cpy_r_r50;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 348, CPyStatic_vyper___globals, "str", cpy_r_r50);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "str", cpy_r_r50);
         goto CPyL309;
     }
     cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -181066,7 +181066,7 @@ CPyL26: ;
     if (likely(PyUnicode_Check(cpy_r_r53)))
         cpy_r_r54 = cpy_r_r53;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 348, CPyStatic_vyper___globals, "str", cpy_r_r53);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 347, CPyStatic_vyper___globals, "str", cpy_r_r53);
         goto CPyL310;
     }
     cpy_r_r55 = CPyDef_vyper____convert_src(cpy_r_r54);
@@ -181120,7 +181120,7 @@ CPyL38: ;
     if (likely(PyDict_Check(cpy_r_r70)))
         cpy_r_r71 = cpy_r_r70;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 349, CPyStatic_vyper___globals, "dict", cpy_r_r70);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 348, CPyStatic_vyper___globals, "dict", cpy_r_r70);
         goto CPyL314;
     }
     cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -181133,7 +181133,7 @@ CPyL38: ;
     if (likely(PyUnicode_Check(cpy_r_r73)))
         cpy_r_r74 = cpy_r_r73;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 349, CPyStatic_vyper___globals, "str", cpy_r_r73);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 348, CPyStatic_vyper___globals, "str", cpy_r_r73);
         goto CPyL314;
     }
     cpy_r_r75 = CPyDef_vyper____convert_src(cpy_r_r74);
@@ -181187,7 +181187,7 @@ CPyL45: ;
     if (likely(PyUnicode_Check(cpy_r_r84)))
         cpy_r_r85 = cpy_r_r84;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 358, CPyStatic_vyper___globals, "str", cpy_r_r84);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 357, CPyStatic_vyper___globals, "str", cpy_r_r84);
         goto CPyL318;
     }
     cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'JUMPDEST' */
@@ -181203,7 +181203,7 @@ CPyL45: ;
     if (likely(PyUnicode_Check(cpy_r_r89)))
         cpy_r_r90 = cpy_r_r89;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 358, CPyStatic_vyper___globals, "str", cpy_r_r89);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 357, CPyStatic_vyper___globals, "str", cpy_r_r89);
         goto CPyL318;
     }
     cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'REVERT' */
@@ -181231,7 +181231,7 @@ CPyL56: ;
     if (likely(PyUnicode_Check(cpy_r_r96)))
         cpy_r_r97 = cpy_r_r96;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 363, CPyStatic_vyper___globals, "str", cpy_r_r96);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 362, CPyStatic_vyper___globals, "str", cpy_r_r96);
         goto CPyL323;
     }
     CPy_INCREF(cpy_r_r97);
@@ -181249,7 +181249,7 @@ CPyL56: ;
     if (likely(PyUnicode_Check(cpy_r_r101)))
         cpy_r_r102 = cpy_r_r101;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 363, CPyStatic_vyper___globals, "str", cpy_r_r101);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 362, CPyStatic_vyper___globals, "str", cpy_r_r101);
         goto CPyL325;
     }
     cpy_r_r103 = CPyLong_FromStr(cpy_r_r102);
@@ -181411,7 +181411,7 @@ __LL1004: ;
     if (likely(PyUnicode_Check(cpy_r_r133)))
         cpy_r_r134 = cpy_r_r133;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 370, CPyStatic_vyper___globals, "str", cpy_r_r133);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 369, CPyStatic_vyper___globals, "str", cpy_r_r133);
         goto CPyL329;
     }
     cpy_r_r135 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -181464,7 +181464,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r152)))
         cpy_r_r153 = cpy_r_r152;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 378, CPyStatic_vyper___globals, "str", cpy_r_r152);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 377, CPyStatic_vyper___globals, "str", cpy_r_r152);
         goto CPyL333;
     }
     cpy_r_r154 = CPyStr_GetSlice(cpy_r_r153, 0, 4);
@@ -181476,7 +181476,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r154)))
         cpy_r_r155 = cpy_r_r154;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 378, CPyStatic_vyper___globals, "str", cpy_r_r154);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 377, CPyStatic_vyper___globals, "str", cpy_r_r154);
         goto CPyL333;
     }
     cpy_r_r156 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0x' */
@@ -181494,7 +181494,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r161)))
         cpy_r_r162 = cpy_r_r161;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 379, CPyStatic_vyper___globals, "str", cpy_r_r161);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 378, CPyStatic_vyper___globals, "str", cpy_r_r161);
         goto CPyL333;
     }
     cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'value' */
@@ -181513,7 +181513,7 @@ CPyL78: ;
     if (likely(PyUnicode_Check(cpy_r_r166)))
         cpy_r_r167 = cpy_r_r166;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 380, CPyStatic_vyper___globals, "str", cpy_r_r166);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 379, CPyStatic_vyper___globals, "str", cpy_r_r166);
         goto CPyL333;
     }
     cpy_r_r168 = CPyLong_FromStr(cpy_r_r167);
@@ -181556,7 +181556,7 @@ CPyL94: ;
     if (likely(PyDict_Check(cpy_r_r176)))
         cpy_r_r177 = cpy_r_r176;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 384, CPyStatic_vyper___globals, "dict", cpy_r_r176);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 383, CPyStatic_vyper___globals, "dict", cpy_r_r176);
         goto CPyL335;
     }
     cpy_r_r178 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -181569,7 +181569,7 @@ CPyL94: ;
     if (likely(PyUnicode_Check(cpy_r_r179)))
         cpy_r_r180 = cpy_r_r179;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 384, CPyStatic_vyper___globals, "str", cpy_r_r179);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 383, CPyStatic_vyper___globals, "str", cpy_r_r179);
         goto CPyL335;
     }
     cpy_r_r181 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -181593,7 +181593,7 @@ CPyL101: ;
     if (likely(PyDict_Check(cpy_r_r189)))
         cpy_r_r190 = cpy_r_r189;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 386, CPyStatic_vyper___globals, "dict", cpy_r_r189);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 385, CPyStatic_vyper___globals, "dict", cpy_r_r189);
         goto CPyL335;
     }
     cpy_r_r191 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -181606,7 +181606,7 @@ CPyL101: ;
     if (likely(PyUnicode_Check(cpy_r_r192)))
         cpy_r_r193 = cpy_r_r192;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 386, CPyStatic_vyper___globals, "str", cpy_r_r192);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 385, CPyStatic_vyper___globals, "str", cpy_r_r192);
         goto CPyL335;
     }
     cpy_r_r194 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -181621,7 +181621,7 @@ CPyL101: ;
     if (likely(PyList_Check(cpy_r_r196)))
         cpy_r_r197 = cpy_r_r196;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 387, CPyStatic_vyper___globals, "list", cpy_r_r196);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 386, CPyStatic_vyper___globals, "list", cpy_r_r196);
         goto CPyL335;
     }
     cpy_r_r198 = CPyDef_vyper____is_revert_jump(cpy_r_r197, cpy_r_revert_pc);
@@ -181652,7 +181652,7 @@ CPyL111: ;
     if (likely(PyDict_Check(cpy_r_r205)))
         cpy_r_r206 = cpy_r_r205;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 394, CPyStatic_vyper___globals, "dict", cpy_r_r205);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 393, CPyStatic_vyper___globals, "dict", cpy_r_r205);
         goto CPyL337;
     }
     cpy_r_r207 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0' */
@@ -181742,7 +181742,7 @@ CPyL119: ;
     if (likely(PyDict_Check(cpy_r_r234)))
         cpy_r_r235 = cpy_r_r234;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 405, CPyStatic_vyper___globals, "dict", cpy_r_r234);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 404, CPyStatic_vyper___globals, "dict", cpy_r_r234);
         goto CPyL173;
     }
     cpy_r_r236 = PyDict_Contains(cpy_r_r235, cpy_r_r233);
@@ -181762,7 +181762,7 @@ CPyL119: ;
     if (likely(PyDict_Check(cpy_r_r239)))
         cpy_r_r240 = cpy_r_r239;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 405, CPyStatic_vyper___globals, "dict", cpy_r_r239);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 404, CPyStatic_vyper___globals, "dict", cpy_r_r239);
         goto CPyL173;
     }
     cpy_r_r241 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'offset' */
@@ -181868,7 +181868,7 @@ CPyL139: ;
     if (likely(PyDict_Check(cpy_r_r258)))
         cpy_r_r259 = cpy_r_r258;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 406, CPyStatic_vyper___globals, "dict", cpy_r_r258);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 405, CPyStatic_vyper___globals, "dict", cpy_r_r258);
         goto CPyL173;
     }
     cpy_r_r260 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'fn' */
@@ -181890,7 +181890,7 @@ CPyL139: ;
         cpy_r_r262 = NULL;
     }
     if (cpy_r_r262 != NULL) goto __LL1025;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 406, CPyStatic_vyper___globals, "str or None", cpy_r_r261);
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 405, CPyStatic_vyper___globals, "str or None", cpy_r_r261);
     goto CPyL173;
 __LL1025: ;
     CPy_INCREF(cpy_r_r262);
@@ -181928,7 +181928,7 @@ CPyL145: ;
     if (likely(PyUnicode_Check(cpy_r_r272)))
         cpy_r_r274 = cpy_r_r272;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 409, CPyStatic_vyper___globals, "str", cpy_r_r272);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 408, CPyStatic_vyper___globals, "str", cpy_r_r272);
         goto CPyL345;
     }
     PyObject *__tmp1026;
@@ -182125,7 +182125,7 @@ CPyL166: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r293 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 413, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 412, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL360;
     }
     cpy_r_r294 = CPyDict_SetDefaultWithEmptyDatatype(cpy_r_r80, cpy_r_r293, 2);
@@ -182137,7 +182137,7 @@ CPyL166: ;
     if (likely(PyDict_Check(cpy_r_r294)))
         cpy_r_r295 = cpy_r_r294;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 413, CPyStatic_vyper___globals, "dict", cpy_r_r294);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 412, CPyStatic_vyper___globals, "dict", cpy_r_r294);
         goto CPyL360;
     }
     CPyTagged_INCREF(cpy_r_count);
@@ -182263,7 +182263,7 @@ CPyL186: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r328 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 426, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 425, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL368;
     }
     cpy_r_r329 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -182276,7 +182276,7 @@ CPyL186: ;
     if (likely(PyUnicode_Check(cpy_r_r330)))
         cpy_r_r331 = cpy_r_r330;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 426, CPyStatic_vyper___globals, "str", cpy_r_r330);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 425, CPyStatic_vyper___globals, "str", cpy_r_r330);
         goto CPyL368;
     }
     cpy_r_r332 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'REVERT' */
@@ -182290,7 +182290,7 @@ CPyL186: ;
     if (likely(PyList_Check(cpy_r_r334)))
         cpy_r_r335 = cpy_r_r334;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 427, CPyStatic_vyper___globals, "list", cpy_r_r334);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 426, CPyStatic_vyper___globals, "list", cpy_r_r334);
         goto CPyL370;
     }
     cpy_r_r336 = CPyDef_vyper____is_revert_jump(cpy_r_r335, cpy_r_revert_pc);
@@ -182322,7 +182322,7 @@ CPyL197: ;
     if (likely(PyDict_Check(cpy_r_r341)))
         cpy_r_r342 = cpy_r_r341;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 430, CPyStatic_vyper___globals, "dict", cpy_r_r341);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 429, CPyStatic_vyper___globals, "dict", cpy_r_r341);
         goto CPyL335;
     }
     cpy_r_r343 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -182335,7 +182335,7 @@ CPyL197: ;
     if (likely(PyUnicode_Check(cpy_r_r344)))
         cpy_r_r345 = cpy_r_r344;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 430, CPyStatic_vyper___globals, "str", cpy_r_r344);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 429, CPyStatic_vyper___globals, "str", cpy_r_r344);
         goto CPyL335;
     }
     cpy_r_r346 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -182355,7 +182355,7 @@ CPyL203: ;
     if (likely(PyDict_Check(cpy_r_r350)))
         cpy_r_r351 = cpy_r_r350;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 431, CPyStatic_vyper___globals, "dict", cpy_r_r350);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 430, CPyStatic_vyper___globals, "dict", cpy_r_r350);
         goto CPyL337;
     }
     cpy_r_r352 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -182368,7 +182368,7 @@ CPyL203: ;
     if (likely(PyUnicode_Check(cpy_r_r353)))
         cpy_r_r354 = cpy_r_r353;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 431, CPyStatic_vyper___globals, "str", cpy_r_r353);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 430, CPyStatic_vyper___globals, "str", cpy_r_r353);
         goto CPyL337;
     }
     cpy_r_r355 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'CALLVALUE' */
@@ -182420,7 +182420,7 @@ CPyL216: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r371 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 437, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 436, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL337;
     }
     cpy_r_r372 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'op' */
@@ -182433,7 +182433,7 @@ CPyL216: ;
     if (likely(PyDict_Check(cpy_r_r373)))
         cpy_r_r374 = cpy_r_r373;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 437, CPyStatic_vyper___globals, "dict", cpy_r_r373);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 436, CPyStatic_vyper___globals, "dict", cpy_r_r373);
         goto CPyL337;
     }
     cpy_r_r375 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ast_type' */
@@ -182446,7 +182446,7 @@ CPyL216: ;
     if (likely(PyUnicode_Check(cpy_r_r376)))
         cpy_r_r377 = cpy_r_r376;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 438, CPyStatic_vyper___globals, "str", cpy_r_r376);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 437, CPyStatic_vyper___globals, "str", cpy_r_r376);
         goto CPyL337;
     }
     cpy_r_r378 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Sub' */
@@ -182527,7 +182527,7 @@ CPyL232: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r406 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 451, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 450, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL381;
     }
     cpy_r_r407 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'value' */
@@ -182540,7 +182540,7 @@ CPyL232: ;
     if (likely(PyDict_Check(cpy_r_r408)))
         cpy_r_r409 = cpy_r_r408;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 451, CPyStatic_vyper___globals, "dict", cpy_r_r408);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 450, CPyStatic_vyper___globals, "dict", cpy_r_r408);
         goto CPyL381;
     }
     cpy_r_r410 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'func' */
@@ -182611,13 +182611,13 @@ CPyL242: ;
         cpy_r_r429 = NULL;
     }
     if (cpy_r_r429 != NULL) goto __LL1045;
-    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "str or None", cpy_r_r428);
+    CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 454, CPyStatic_vyper___globals, "str or None", cpy_r_r428);
     goto CPyL381;
 __LL1045: ;
     if (likely(cpy_r_r429 != Py_None))
         cpy_r_r430 = cpy_r_r429;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "str", cpy_r_r429);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 454, CPyStatic_vyper___globals, "str", cpy_r_r429);
         goto CPyL381;
     }
     cpy_r_this_fn = cpy_r_r430;
@@ -182625,7 +182625,7 @@ __LL1045: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r431 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 456, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 455, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL384;
     }
     cpy_r_r432 = CPyDict_SetDefaultWithEmptyDatatype(cpy_r_r81, cpy_r_r431, 2);
@@ -182647,7 +182647,7 @@ CPyL249: ;
     if (likely(cpy_r_r325 != Py_None))
         cpy_r_r435 = cpy_r_r325;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 458, CPyStatic_vyper___globals, "dict", cpy_r_r325);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "dict", cpy_r_r325);
         goto CPyL388;
     }
     cpy_r_r436 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'test' */
@@ -182660,7 +182660,7 @@ CPyL249: ;
     if (likely(PyDict_Check(cpy_r_r437)))
         cpy_r_r438 = cpy_r_r437;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 458, CPyStatic_vyper___globals, "dict", cpy_r_r437);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "dict", cpy_r_r437);
         goto CPyL388;
     }
     cpy_r_r439 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -182673,7 +182673,7 @@ CPyL249: ;
     if (likely(PyUnicode_Check(cpy_r_r440)))
         cpy_r_r441 = cpy_r_r440;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 458, CPyStatic_vyper___globals, "str", cpy_r_r440);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "str", cpy_r_r440);
         goto CPyL388;
     }
     cpy_r_r442 = CPyDef_vyper____convert_src(cpy_r_r441);
@@ -182763,7 +182763,7 @@ __LL1050: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r448 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 458, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL389;
     }
     cpy_r_r449 = CPyDict_GetItem(cpy_r_r81, cpy_r_r448);
@@ -182775,7 +182775,7 @@ __LL1050: ;
     if (likely(PyDict_Check(cpy_r_r449)))
         cpy_r_r450 = cpy_r_r449;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 458, CPyStatic_vyper___globals, "dict", cpy_r_r449);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 457, CPyStatic_vyper___globals, "dict", cpy_r_r449);
         goto CPyL389;
     }
     CPyTagged_INCREF(cpy_r_count);
@@ -182882,7 +182882,7 @@ __LL1064: ;
     if (likely(cpy_r_this_fn != Py_None))
         cpy_r_r460 = cpy_r_this_fn;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 460, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 459, CPyStatic_vyper___globals, "str", cpy_r_this_fn);
         goto CPyL390;
     }
     cpy_r_r461 = CPyDict_GetItem(cpy_r_r81, cpy_r_r460);
@@ -182894,7 +182894,7 @@ __LL1064: ;
     if (likely(PyDict_Check(cpy_r_r461)))
         cpy_r_r462 = cpy_r_r461;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 460, CPyStatic_vyper___globals, "dict", cpy_r_r461);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 459, CPyStatic_vyper___globals, "dict", cpy_r_r461);
         goto CPyL390;
     }
     CPyTagged_INCREF(cpy_r_count);
@@ -182932,7 +182932,7 @@ CPyL268: ;
     if (likely(PyDict_Check(cpy_r_r468)))
         cpy_r_r469 = cpy_r_r468;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 463, CPyStatic_vyper___globals, "dict", cpy_r_r468);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 462, CPyStatic_vyper___globals, "dict", cpy_r_r468);
         goto CPyL391;
     }
     cpy_r_r470 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '0' */
@@ -182951,7 +182951,7 @@ CPyL268: ;
     if (likely(PyDict_Check(cpy_r_r474)))
         cpy_r_r475 = cpy_r_r474;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 465, CPyStatic_vyper___globals, "dict", cpy_r_r474);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 464, CPyStatic_vyper___globals, "dict", cpy_r_r474);
         goto CPyL392;
     }
     cpy_r_r476 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -182964,7 +182964,7 @@ CPyL268: ;
     if (likely(PyUnicode_Check(cpy_r_r477)))
         cpy_r_r478 = cpy_r_r477;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 465, CPyStatic_vyper___globals, "str", cpy_r_r477);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 464, CPyStatic_vyper___globals, "str", cpy_r_r477);
         goto CPyL392;
     }
     cpy_r_r479 = CPyDef_vyper____convert_src(cpy_r_r478);
@@ -183041,7 +183041,7 @@ CPyL284: ;
     if (likely(PyDict_Check(cpy_r_r501)))
         cpy_r_r502 = cpy_r_r501;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 469, CPyStatic_vyper___globals, "dict", cpy_r_r501);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_generate_coverage_data", 468, CPyStatic_vyper___globals, "dict", cpy_r_r501);
         goto CPyL397;
     }
     cpy_r_r503 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pc' */
@@ -184081,7 +184081,7 @@ CPyL3: ;
     if (likely(PyList_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 477, CPyStatic_vyper___globals, "list", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 476, CPyStatic_vyper___globals, "list", cpy_r_r9);
         goto CPyL15;
     }
     cpy_r_r11 = CPyList_GetItemShort(cpy_r_r10, 0);
@@ -184092,7 +184092,7 @@ CPyL3: ;
     if (likely(PyUnicode_Check(cpy_r_r11)))
         cpy_r_r12 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 478, CPyStatic_vyper___globals, "str", cpy_r_r11);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 477, CPyStatic_vyper___globals, "str", cpy_r_r11);
         goto CPyL16;
     }
     cpy_r_r13 = CPyLong_FromStr(cpy_r_r12);
@@ -184120,7 +184120,7 @@ CPyL3: ;
     if (likely(PyUnicode_Check(cpy_r_r15)))
         cpy_r_r16 = cpy_r_r15;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 479, CPyStatic_vyper___globals, "str", cpy_r_r15);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_convert_src", 478, CPyStatic_vyper___globals, "str", cpy_r_r15);
         goto CPyL17;
     }
     cpy_r_r17 = CPyLong_FromStr(cpy_r_r16);
@@ -184280,7 +184280,7 @@ CPyL1: ;
     if (likely(PyDict_Check(cpy_r_r8)))
         cpy_r_r9 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 484, CPyStatic_vyper___globals, "dict", cpy_r_r8);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 483, CPyStatic_vyper___globals, "dict", cpy_r_r8);
         goto CPyL50;
     }
     cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'src' */
@@ -184292,7 +184292,7 @@ CPyL1: ;
     if (likely(PyUnicode_Check(cpy_r_r11)))
         cpy_r_r12 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 485, CPyStatic_vyper___globals, "str", cpy_r_r11);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 484, CPyStatic_vyper___globals, "str", cpy_r_r11);
         goto CPyL51;
     }
     cpy_r_r13 = CPyDef_vyper____convert_src(cpy_r_r12);
@@ -184381,7 +184381,7 @@ CPyL21: ;
     if (likely(PyDict_Check(cpy_r_r36)))
         cpy_r_r39 = cpy_r_r36;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 491, CPyStatic_vyper___globals, "dict", cpy_r_r36);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 490, CPyStatic_vyper___globals, "dict", cpy_r_r36);
         goto CPyL58;
     }
     cpy_r_r40 = PyDict_Contains(cpy_r_r39, cpy_r_r38);
@@ -184396,7 +184396,7 @@ CPyL21: ;
     if (likely(PyDict_Check(cpy_r_r36)))
         cpy_r_r43 = cpy_r_r36;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 492, CPyStatic_vyper___globals, "dict", cpy_r_r36);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 491, CPyStatic_vyper___globals, "dict", cpy_r_r36);
         goto CPyL59;
     }
     cpy_r_r44 = PyList_Append(cpy_r_r29, cpy_r_r43);
@@ -184440,7 +184440,7 @@ CPyL31: ;
     if (likely(PyList_Check(cpy_r_r54)))
         cpy_r_r56 = cpy_r_r54;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 495, CPyStatic_vyper___globals, "list", cpy_r_r54);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 494, CPyStatic_vyper___globals, "list", cpy_r_r54);
         goto CPyL62;
     }
     cpy_r_r57 = CPyList_Extend(cpy_r_r29, cpy_r_r56);
@@ -184498,7 +184498,7 @@ CPyL40: ;
     if (likely(PyList_Check(cpy_r_r67)))
         cpy_r_r68 = cpy_r_r67;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 499, CPyStatic_vyper___globals, "list", cpy_r_r67);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 498, CPyStatic_vyper___globals, "list", cpy_r_r67);
         goto CPyL50;
     }
     cpy_r_r69 = CPyDef_vyper____find_node_by_offset(cpy_r_r68, cpy_r_offset);
@@ -184515,7 +184515,7 @@ CPyL45: ;
     if (likely(cpy_r_result != Py_None))
         cpy_r_r72 = cpy_r_result;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 501, CPyStatic_vyper___globals, "dict", cpy_r_result);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_find_node_by_offset", 500, CPyStatic_vyper___globals, "dict", cpy_r_result);
         goto CPyL50;
     }
     return cpy_r_r72;
@@ -184724,7 +184724,7 @@ CPyL2: ;
     if (likely(PyDict_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 507, CPyStatic_vyper___globals, "dict", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 506, CPyStatic_vyper___globals, "dict", cpy_r_r9);
         goto CPyL23;
     }
     cpy_r_r11 = PyList_New(0);
@@ -184753,7 +184753,7 @@ CPyL6: ;
     if (likely(PyList_Check(cpy_r_r18)))
         cpy_r_r20 = cpy_r_r18;
     else {
-        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 508, CPyStatic_vyper___globals, "list", cpy_r_r18);
+        CPy_TypeErrorTraceback("brownie/project/compiler/vyper.py", "_get_statement_nodes", 507, CPyStatic_vyper___globals, "list", cpy_r_r18);
         goto CPyL28;
     }
     cpy_r_r21 = 0;
