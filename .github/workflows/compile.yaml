@@ -75,7 +75,8 @@ jobs:
       run: |
         uv build --wheel --python 3.15 --out-dir "${RUNNER_TEMP}/brownie-wheel"
         uv venv --python 3.15 "${RUNNER_TEMP}/brownie-315"
-        uv export --locked --only-group test --no-hashes --output-file "${RUNNER_TEMP}/brownie-test-requirements.txt"
+        uv export --locked --python "$(cat .python-version)" --only-group test --no-hashes \
+          --output-file "${RUNNER_TEMP}/brownie-test-requirements.txt"
         uv pip install --python "${RUNNER_TEMP}/brownie-315/bin/python" \
           "${RUNNER_TEMP}/brownie-wheel/"*.whl -r "${RUNNER_TEMP}/brownie-test-requirements.txt"
     - name: Validate installed extensions and run focused tests
