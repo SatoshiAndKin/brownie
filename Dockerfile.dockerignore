@@ -1,0 +1,5 @@
+# Compose bind-mounts the source at /code after the image builds.
+*
+!requirements.txt
+!pyproject.toml
+!uv.lock
