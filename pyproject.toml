@@ -103,7 +103,7 @@ docs = [
 [tool.uv]
 package = false
 required-version = ">=0.13.4,<0.14"
-exclude-newer = "7 days"
+exclude-newer = "3 days"
 
 # Brownie configuration for Black.
 
