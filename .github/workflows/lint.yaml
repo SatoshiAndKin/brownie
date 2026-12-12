@@ -1,12 +1,6 @@
 name: Lint All The Things
 
 on:
-  push:
-    branches:
-      - master
-    paths:
-      - '**.py'
-      - '.github/workflows/lint.yaml'
   pull_request:
     branches:
       - master
