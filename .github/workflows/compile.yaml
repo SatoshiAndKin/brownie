@@ -1,16 +1,6 @@
 name: Compile C Files
 
 on:
-  push:
-    branches:
-      - master
-    paths:
-      - 'brownie/**.py'
-      - '.github/workflows/compile.yaml'
-      - 'pyproject.toml'
-      - 'requirements.txt'
-      - 'uv.lock'
-      - 'setup.py'
   pull_request:
     branches:
       - master

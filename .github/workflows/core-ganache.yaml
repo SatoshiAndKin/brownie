@@ -1,16 +1,5 @@
 name: Core Ganache
 on:
-  push:
-    branches:
-      - master
-    paths:
-      - '**.py'
-      - '.github/workflows/core-ganache.yaml'
-      - 'pyproject.toml'
-      - 'setup.py'
-      - 'requirements.txt'
-      - 'uv.lock'
-      - 'tox.ini'
   pull_request:
     paths:
       - '**.py'
