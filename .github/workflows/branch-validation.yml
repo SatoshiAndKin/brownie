@@ -19,6 +19,9 @@ jobs:
     runs-on:
       group: ski-ci-public-tests
       labels: ski-kvm-public-shell-small
+    strategy:
+      matrix:
+        python-version: ["3.13", "3.15"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v6
@@ -34,11 +37,11 @@ jobs:
       - name: Install the compiled project and locked test dependencies
         run: |
           uv lock --check --python 3.10
-          uv sync --frozen --no-dev --group runtime --group test --python 3.13
+          uv sync --frozen --no-dev --group runtime --group test --python ${{ matrix.python-version }}
           uv pip install --no-deps .
       - name: Verify the compiled conversion module
         run: |
-          uv run --no-sync --python 3.13 python -I - <<'PY'
+          uv run --no-sync --python ${{ matrix.python-version }} python -I - <<'PY'
           from importlib.machinery import EXTENSION_SUFFIXES
           from brownie.convert import datatypes
 
@@ -46,4 +49,4 @@ jobs:
               raise SystemExit(f"Expected a native extension, found {datatypes.__file__}")
           PY
       - name: Run conversion and legacy receipt unit tests
-        run: uv run --no-sync --python 3.13 python pytest_patched.py tests/convert tests/network/transaction/test_legacy_receipts.py --ignore=tests/convert/test_return_value.py
+        run: uv run --no-sync --python ${{ matrix.python-version }} python pytest_patched.py tests/convert tests/network/transaction/test_legacy_receipts.py --ignore=tests/convert/test_return_value.py
