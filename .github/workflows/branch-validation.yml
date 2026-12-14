@@ -49,4 +49,4 @@ jobs:
               raise SystemExit(f"Expected a native extension, found {datatypes.__file__}")
           PY
       - name: Run conversion and legacy receipt unit tests
-        run: uv run --no-sync --python ${{ matrix.python-version }} python pytest_patched.py tests/convert tests/network/transaction/test_legacy_receipts.py --ignore=tests/convert/test_return_value.py
+        run: uv run --no-sync --python ${{ matrix.python-version }} python pytest_patched.py tests/convert tests/network/transaction/test_legacy_receipts.py tests/utils/test_color.py --ignore=tests/convert/test_return_value.py
