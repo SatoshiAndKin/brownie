@@ -5,6 +5,8 @@ from unittest.mock import Mock
 
 import pytest
 import requests
+from web3._utils.threads import Timeout as IPCTimeout
+from web3.exceptions import ProviderConnectionError
 
 from brownie._c_constants import HexBytes
 from brownie.exceptions import RPCRequestError
@@ -95,7 +97,15 @@ def test_root_only_requires_a_reliable_execution_result(receipt_case, response):
 
 
 @pytest.mark.parametrize(
-    "error", [requests.exceptions.Timeout, requests.exceptions.ConnectionError]
+    "error",
+    [
+        requests.exceptions.Timeout,
+        requests.exceptions.ConnectionError,
+        IPCTimeout,
+        OSError,
+        TimeoutError,
+        ProviderConnectionError,
+    ],
 )
 def test_root_only_trace_transport_failure(receipt_case, error):
     tx, receipt, request = receipt_case
@@ -190,3 +200,42 @@ def test_account_waiter_propagates_legacy_status_error(receipt_case, monkeypatch
     sender = account._PrivateKeyAccount.__new__(account._PrivateKeyAccount)
     with pytest.raises(RPCRequestError, match="debug namespace disabled"):
         sender._await_confirmation(result, 1, None, None)
+
+
+@pytest.mark.parametrize("error", [IPCTimeout, OSError, TimeoutError, ProviderConnectionError])
+def test_constructor_propagates_non_http_trace_failure(receipt_case, monkeypatch, error):
+    tx, receipt, request = receipt_case
+    receipt["root"] = ROOT
+    receipt["blockHash"] = "0xeceacbb73f2d33599fe1671daccde73b83fbf70d6d3ec84f1e1458332d69755c"
+    request.side_effect = error("unavailable")
+    _mock_mined_transaction(monkeypatch, tx, receipt)
+    with pytest.raises(RPCRequestError, match="debug_traceTransaction failed") as caught:
+        TransactionReceipt(TXID, silent=True, required_confs=0)
+    assert isinstance(caught.value.__cause__, error)
+
+
+def test_account_replacement_waiter_propagates_legacy_status_error(receipt_case, monkeypatch):
+    import threading
+
+    from brownie.network import account
+
+    tx, receipt, request = receipt_case
+    receipt["root"] = ROOT
+    receipt["blockHash"] = "0xeceacbb73f2d33599fe1671daccde73b83fbf70d6d3ec84f1e1458332d69755c"
+    request.side_effect = None
+    request.return_value = {"error": {"code": -32601, "message": "debug namespace disabled"}}
+    _mock_mined_transaction(monkeypatch, tx, receipt)
+    replacement = TransactionReceipt(TXID, silent=True, required_confs=0, is_blocking=False)
+    assert replacement._confirmed.wait(timeout=2)
+    confirmed = threading.Event()
+    confirmed.set()
+    original = SimpleNamespace(
+        _confirmed=confirmed, _receipt_exc=None, status=Status.Dropped, nonce=0
+    )
+    monkeypatch.setattr(
+        account, "history", SimpleNamespace(_add_tx=Mock(), filter=Mock(return_value=[replacement]))
+    )
+    sender = account._PrivateKeyAccount.__new__(account._PrivateKeyAccount)
+    with pytest.raises(RPCRequestError, match="debug namespace disabled"):
+        sender._await_confirmation(original, 1, None, None)
+    assert replacement.status is Status.Pending

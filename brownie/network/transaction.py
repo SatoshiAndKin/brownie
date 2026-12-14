@@ -645,7 +645,8 @@ class TransactionReceipt:
                     {"disableStorage": True, "disableStack": True, "enableMemory": False},
                 ),
             )
-        except requests.exceptions.RequestException as exc:
+        except Exception as exc:
+            # HTTP, IPC, and WebSocket providers use different exception types.
             raise RPCRequestError(
                 "Cannot determine pre-Byzantium transaction status: "
                 "debug_traceTransaction failed"

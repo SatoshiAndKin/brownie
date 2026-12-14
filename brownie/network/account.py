@@ -874,6 +874,8 @@ class _PrivateKeyAccount(PublicKeyAccount):
             else:
                 receipt = replacements[0]
                 receipt._await_confirmation(required_confs=required_confs)
+                if receipt._receipt_exc is not None:
+                    raise receipt._receipt_exc
                 return receipt
 
 
