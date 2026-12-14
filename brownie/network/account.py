@@ -854,6 +854,9 @@ class _PrivateKeyAccount(PublicKeyAccount):
                 receipt._silent = True
             raise exc.with_traceback(None)
 
+        if receipt._receipt_exc is not None:
+            raise receipt._receipt_exc
+
         if receipt.status != -2:
             return receipt
 
