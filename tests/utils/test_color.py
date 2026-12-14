@@ -65,3 +65,8 @@ def test_format_tb():
 def test_show_colors_config(config):
     config.settings["console"]["show_colors"] = False
     assert color("blue") == ""
+
+
+@pytest.mark.parametrize("value", [{1, 2}, (1, 2), [1, 2]])
+def test_pretty_sequence_collections(colorpatch, value):
+    assert eval(color.pretty_sequence(value)) == value
