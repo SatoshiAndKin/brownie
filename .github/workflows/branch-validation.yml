@@ -45,5 +45,5 @@ jobs:
           if not datatypes.__file__.endswith(tuple(EXTENSION_SUFFIXES)):
               raise SystemExit(f"Expected a native extension, found {datatypes.__file__}")
           PY
-      - name: Run conversion unit tests
-        run: uv run --no-sync --python 3.13 python pytest_patched.py tests/convert --ignore=tests/convert/test_return_value.py
+      - name: Run conversion and legacy receipt unit tests
+        run: uv run --no-sync --python 3.13 python pytest_patched.py tests/convert tests/network/transaction/test_legacy_receipts.py --ignore=tests/convert/test_return_value.py

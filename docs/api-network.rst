@@ -2745,6 +2745,12 @@ TransactionReceipt Attributes
         >>> tx.status
         1
 
+    For pre-Byzantium receipts that contain ``root`` instead of ``status``,
+    Brownie uses ``debug_traceTransaction`` to determine success or failure.
+    The connected node must support tracing the historical transaction and return
+    a boolean ``failed`` flag. A state root alone does not prove success.
+    If the execution result is unavailable, Brownie raises ``RPCRequestError``.
+
 .. py:attribute:: TransactionReceipt.timestamp
 
     The timestamp of the block that this transaction was included in.
