@@ -6,6 +6,7 @@ from unittest.mock import Mock
 import pytest
 import requests
 
+from brownie._c_constants import HexBytes
 from brownie.exceptions import RPCRequestError
 from brownie.network.transaction import Status, TransactionReceipt
 
@@ -138,7 +139,7 @@ def _mock_mined_transaction(monkeypatch, tx, receipt):
                 "value": tx.value,
                 "gasPrice": 21000000000,
                 "gas": tx.gas_limit,
-                "input": "0x",
+                "input": HexBytes("0x"),
                 "nonce": 0,
                 "blockNumber": 3703215,
             }
