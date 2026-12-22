@@ -73,6 +73,69 @@ def test_root_only_uses_execution_result(receipt_case, failed, expected):
     )
 
 
+@pytest.fixture
+def trace_root(receipt_case):
+    tx, receipt, request = receipt_case
+    receipt["root"] = ROOT
+    receipt["blockHash"] = HexBytes("0x" + "12" * 32)
+    root = {
+        "traceAddress": [],
+        "transactionHash": TXID,
+        "blockHash": "0x" + "12" * 32,
+        "blockNumber": receipt["blockNumber"],
+        "transactionPosition": receipt["transactionIndex"],
+        "action": {"callType": "call"},
+        "type": "call",
+        "result": {"output": "0x"},
+    }
+    return tx, receipt, request, root
+
+
+@pytest.mark.parametrize("failed", [False, True])
+def test_root_only_uses_transaction_trace_when_debug_unavailable(trace_root, failed):
+    tx, receipt, request, root = trace_root
+    if failed:
+        root.pop("result")
+        root["error"] = "Reverted"
+    request.side_effect = [
+        {"error": {"code": -32000, "message": "transaction not found"}},
+        {"result": [root, {"traceAddress": [0], "error": "Reverted"}]},
+    ]
+
+    tx._set_from_receipt(receipt)
+
+    assert tx.status is (Status.Reverted if failed else Status.Confirmed)
+    assert [call.args[0] for call in request.call_args_list] == [
+        "debug_traceTransaction",
+        "trace_transaction",
+    ]
+    assert request.call_args.args[1] == (TXID,)
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        {"transactionHash": "0x" + "ab" * 32},
+        {"blockHash": "0x" + "ab" * 32},
+        {"blockNumber": 3703216},
+        {"transactionPosition": 3},
+        {"traceAddress": [0]},
+        {"error": ""},
+        {"error": "Reverted"},
+        {"result": {"output": "unavailable"}},
+    ],
+)
+def test_root_only_rejects_unverified_transaction_trace(trace_root, change):
+    tx, receipt, request, root = trace_root
+    request.side_effect = [
+        {"error": {"code": -32000, "message": "transaction not found"}},
+        {"result": [{**root, **change}]},
+    ]
+    with pytest.raises(RPCRequestError, match="transaction not found"):
+        tx._set_from_receipt(receipt)
+    assert tx.status is Status.Pending
+
+
 @pytest.mark.parametrize(
     "response",
     [

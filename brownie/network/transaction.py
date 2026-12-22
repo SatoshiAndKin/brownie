@@ -651,18 +651,84 @@ class TransactionReceipt:
                 "Cannot determine pre-Byzantium transaction status: "
                 "debug_traceTransaction failed"
             ) from exc
-        if "error" in response:
-            raise RPCRequestError(
-                "Cannot determine pre-Byzantium transaction status: "
-                f"debug_traceTransaction returned {response['error']}"
-            )
         result = response.get("result")
-        if not isinstance(result, dict) or not isinstance(result.get("failed"), bool):
-            raise RPCRequestError(
-                "Cannot determine pre-Byzantium transaction status: "
-                "debug_traceTransaction did not return a boolean failed flag"
-            )
-        return Status.Reverted if result["failed"] else Status.Confirmed
+        if (
+            "error" not in response
+            and isinstance(result, dict)
+            and isinstance(result.get("failed"), bool)
+        ):
+            return Status.Reverted if result["failed"] else Status.Confirmed
+
+        status = self._status_from_transaction_trace(receipt)
+        if status is not None:
+            return status
+        detail = (
+            f"debug_traceTransaction returned {response['error']}"
+            if "error" in response
+            else "debug_traceTransaction did not return a boolean failed flag"
+        )
+        raise RPCRequestError(f"Cannot determine pre-Byzantium transaction status: {detail}")
+
+    def _status_from_transaction_trace(self, receipt: TxReceipt) -> Status | None:
+        if not receipt.get("blockHash"):
+            return None
+        try:
+            response = web3.provider.make_request("trace_transaction", (self.txid,))
+        except Exception:
+            return None
+        traces = response.get("result")
+        if "error" in response or not isinstance(traces, list):
+            return None
+
+        roots = [
+            frame for frame in traces if isinstance(frame, dict) and frame.get("traceAddress") == []
+        ]
+        if len(roots) != 1:
+            return None
+        root = roots[0]
+        block_hash = root.get("blockHash")
+        tx_hash = root.get("transactionHash")
+        if (
+            not isinstance(block_hash, str)
+            or block_hash.lower() != hexbytes_to_hexstring(HexBytes(receipt["blockHash"])).lower()
+            or not isinstance(tx_hash, str)
+            or tx_hash.lower() != self.txid.lower()
+            or type(root.get("blockNumber")) is not int
+            or root["blockNumber"] != receipt["blockNumber"]
+            or type(root.get("transactionPosition")) is not int
+            or root["transactionPosition"] != receipt["transactionIndex"]
+        ):
+            return None
+
+        action = root.get("action")
+        kind = "create" if self.receiver is None else "call"
+        if root.get("type") != kind or not isinstance(action, dict):
+            return None
+        if kind == "call" and action.get("callType") != "call":
+            return None
+
+        result = root.get("result")
+        if "error" in root:
+            error = root["error"]
+            return Status.Reverted if isinstance(error, str) and error and result is None else None
+        if not isinstance(result, dict):
+            return None
+        output = result.get("code" if kind == "create" else "output")
+        if not isinstance(output, str) or not regex_compile(
+            r"0x(?:[0-9a-fA-F]{2})*"
+        ).fullmatch(output):
+            return None
+        if kind == "call":
+            return Status.Confirmed
+        address = result.get("address")
+        created = receipt.get("contractAddress")
+        if (
+            isinstance(address, str)
+            and isinstance(created, str)
+            and address.lower() == created.lower()
+        ):
+            return Status.Confirmed
+        return None
 
     def _confirm_output(self) -> str:
         status = ""
