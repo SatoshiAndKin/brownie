@@ -714,9 +714,9 @@ class TransactionReceipt:
         if not isinstance(result, dict):
             return None
         output = result.get("code" if kind == "create" else "output")
-        if not isinstance(output, str) or not regex_compile(
-            r"0x(?:[0-9a-fA-F]{2})*"
-        ).fullmatch(output):
+        if not isinstance(output, str) or not regex_compile(r"0x(?:[0-9a-fA-F]{2})*").fullmatch(
+            output
+        ):
             return None
         if kind == "call":
             return Status.Confirmed
