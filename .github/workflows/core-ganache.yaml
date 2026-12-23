@@ -28,7 +28,7 @@ jobs:
     strategy:
       # we can increase concurrency beyond 9 (3 concurrent runners per-key) but we will need more keys first
       max-parallel: 9
-      fail-fast: false
+      fail-fast: true
       matrix:
         # Ganache 7.0.2 uses node-gyp 10, which cannot detect Visual Studio 18.
         os: [ubuntu-latest, macos-latest, windows-2022]
