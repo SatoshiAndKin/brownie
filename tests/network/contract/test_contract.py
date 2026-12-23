@@ -276,8 +276,9 @@ def test_from_explorer_unverified(mock_explorer):
 
 @pytest.mark.live_explorer
 @pytest.mark.skipif(
-    not os.getenv("ETHERSCAN_TOKEN") or not os.getenv("WEB3_INFURA_PROJECT_ID"),
-    reason="requires ETHERSCAN_TOKEN and WEB3_INFURA_PROJECT_ID",
+    not os.getenv("ETHERSCAN_TOKEN")
+    or not (os.getenv("BROWNIE_EXPLORER_SMOKE_RPC_URL") or os.getenv("WEB3_INFURA_PROJECT_ID")),
+    reason="requires ETHERSCAN_TOKEN and a mainnet RPC",
 )
 @auto_retry
 def test_from_explorer_live_smoke(connect_to_mainnet, monkeypatch):

@@ -213,6 +213,8 @@ class Chain(metaclass=_Singleton):
         # RPC snapshots rewind backend state, not Brownie's local Python-side clock offset.
         self._snapshot_time_offsets: dict[int | str, int] = {}
         self._undo_lock: Final = threading.Lock()
+        self._undo_registration_lock: Final = threading.Lock()
+        self._undo_registration: threading.Thread | None = None
         self._undo_buffer: Final[UndoBuffer] = []
         self._redo_buffer: Final[RedoBuffer] = []
         self._chainid: int | None = None
@@ -377,9 +379,43 @@ class Chain(metaclass=_Singleton):
         _notify_registry()
         return id_
 
-    def _add_to_undo_buffer(
+    def _queue_undo_registration(
         self, tx: TransactionReceipt, fn: Any, args: tuple[Any, ...], kwargs: dict[str, Any]
     ) -> None:
+        # Pending transactions keep their existing asynchronous confirmation behavior.
+        if not tx._confirmed.is_set():
+            threading.Thread(
+                target=self._add_to_undo_buffer, args=(tx, fn, args, kwargs), daemon=True
+            ).start()
+            return
+
+        with self._undo_registration_lock:
+            worker = threading.Thread(
+                target=self._add_to_undo_buffer,
+                args=(tx, fn, args, kwargs, self._undo_registration),
+                name="brownie-undo-registration",
+                daemon=True,
+            )
+            worker.start()
+            self._undo_registration = worker
+
+    def _wait_for_undo_registration(self) -> None:
+        # Join outside the snapshot lock. The worker needs that lock to register the undo.
+        with self._undo_registration_lock:
+            worker = self._undo_registration
+        if worker is not None:
+            worker.join()
+
+    def _add_to_undo_buffer(
+        self,
+        tx: TransactionReceipt,
+        fn: Any,
+        args: tuple[Any, ...],
+        kwargs: dict[str, Any],
+        previous: threading.Thread | None = None,
+    ) -> None:
+        if previous is not None:
+            previous.join()
         with self._undo_lock:
             tx._confirmed.wait()
             self._undo_buffer.append(
@@ -438,6 +474,7 @@ class Chain(metaclass=_Singleton):
         """
         if not isinstance(seconds, int):
             raise TypeError("seconds must be an integer value")
+        self._wait_for_undo_registration()
         with self._undo_lock:
             result = rpc.Rpc()._sleep(seconds)
             if seconds:
@@ -476,6 +513,7 @@ class Chain(metaclass=_Singleton):
         """
         if not isinstance(blocks, int):
             raise TypeError("`blocks` must be an integer value")
+        self._wait_for_undo_registration()
         with self._undo_lock:
             if timedelta is not None:
                 if timestamp is not None:
@@ -508,6 +546,7 @@ class Chain(metaclass=_Singleton):
 
         This action clears the undo buffer.
         """
+        self._wait_for_undo_registration()
         with self._undo_lock:
             self._undo_buffer.clear()
             self._redo_buffer.clear()
@@ -526,6 +565,7 @@ class Chain(metaclass=_Singleton):
         """
         if self._snapshot_id is None:
             raise ValueError("No snapshot set")
+        self._wait_for_undo_registration()
         with self._undo_lock:
             self._undo_buffer.clear()
             self._redo_buffer.clear()
@@ -543,6 +583,7 @@ class Chain(metaclass=_Singleton):
         BlockNumber
             Current block height
         """
+        self._wait_for_undo_registration()
         with self._undo_lock:
             self._snapshot_id = None
             self._undo_buffer.clear()
@@ -568,6 +609,7 @@ class Chain(metaclass=_Singleton):
         BlockNumber
             Current block height
         """
+        self._wait_for_undo_registration()
         with self._undo_lock:
             undo_buffer = self._undo_buffer
             if num < 1:
@@ -598,6 +640,7 @@ class Chain(metaclass=_Singleton):
         BlockNumber
             Current block height
         """
+        self._wait_for_undo_registration()
         with self._undo_lock:
             redo_buffer = self._redo_buffer
             if num < 1:

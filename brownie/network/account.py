@@ -552,24 +552,19 @@ class _PrivateKeyAccount(PublicKeyAccount):
         add_thread.start()
 
         if rpc.is_active():
-            undo_thread = threading.Thread(
-                target=Chain()._add_to_undo_buffer,
-                args=(
-                    receipt,
-                    self.deploy,
-                    (contract, *args),
-                    {
-                        "amount": amount,
-                        "gas_limit": gas_limit,
-                        "gas_buffer": gas_buffer,
-                        "gas_price": gas_price,
-                        "max_fee": max_fee,
-                        "priority_fee": priority_fee,
-                    },
-                ),
-                daemon=True,
+            Chain()._queue_undo_registration(
+                receipt,
+                self.deploy,
+                (contract, *args),
+                {
+                    "amount": amount,
+                    "gas_limit": gas_limit,
+                    "gas_buffer": gas_buffer,
+                    "gas_price": gas_price,
+                    "max_fee": max_fee,
+                    "priority_fee": priority_fee,
+                },
             )
-            undo_thread.start()
 
         if receipt.status != 1:
             receipt._raise_if_reverted(exc)
@@ -684,26 +679,21 @@ class _PrivateKeyAccount(PublicKeyAccount):
         )
 
         if rpc.is_active() and not skip_undo:
-            undo_thread = threading.Thread(
-                target=Chain()._add_to_undo_buffer,
-                args=(
-                    receipt,
-                    self.transfer,
-                    (),
-                    {
-                        "to": to,
-                        "amount": amount,
-                        "gas_limit": gas_limit,
-                        "gas_buffer": gas_buffer,
-                        "gas_price": gas_price,
-                        "max_fee": max_fee,
-                        "priority_fee": priority_fee,
-                        "data": data,
-                    },
-                ),
-                daemon=True,
+            Chain()._queue_undo_registration(
+                receipt,
+                self.transfer,
+                (),
+                {
+                    "to": to,
+                    "amount": amount,
+                    "gas_limit": gas_limit,
+                    "gas_buffer": gas_buffer,
+                    "gas_price": gas_price,
+                    "max_fee": max_fee,
+                    "priority_fee": priority_fee,
+                    "data": data,
+                },
             )
-            undo_thread.start()
 
         receipt._raise_if_reverted(exc)
         return receipt
