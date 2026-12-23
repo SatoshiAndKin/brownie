@@ -73,6 +73,51 @@ def test_does_not_undo_mining(accounts, chain, web3):
     assert web3.eth.block_number == height
 
 
+def test_sleep_waits_for_queued_confirmed_transfer(accounts, chain, monkeypatch):
+    delayed = threading.Event()
+    release = threading.Event()
+    waiting = threading.Event()
+    original_start = threading.Thread.start
+    original_join = threading.Thread.join
+
+    def start(thread, *args, **kwargs):
+        if thread.name == "brownie-undo-registration" and not delayed.is_set():
+            target = thread._target
+
+            def register(*args, **kwargs):
+                delayed.set()
+                if not release.wait(5):
+                    raise TimeoutError("timed out starting undo registration")
+                target(*args, **kwargs)
+
+            thread._target = register
+        return original_start(thread, *args, **kwargs)
+
+    def join(thread, *args, **kwargs):
+        if thread.name == "brownie-undo-registration":
+            waiting.set()
+        return original_join(thread, *args, **kwargs)
+
+    monkeypatch.setattr(threading.Thread, "start", start)
+    monkeypatch.setattr(threading.Thread, "join", join)
+    accounts[0].transfer(accounts[1], 100)
+    assert delayed.wait(5)
+    start_time = chain.time()
+    thread, errors = _run_in_thread(lambda: chain.sleep(100000))
+    try:
+        assert waiting.wait(5)
+        assert thread.is_alive()
+    finally:
+        release.set()
+    _assert_thread_finished(thread, errors)
+
+    advanced_time = chain.time()
+    assert advanced_time >= start_time + 100000
+    accounts[0].transfer(accounts[1], 100)
+    chain.undo()
+    assert chain.time() >= advanced_time
+
+
 def test_sleep_waits_for_pending_undo_registration(accounts, chain, monkeypatch):
     lock = _block_first_undo_lock(chain, monkeypatch)
     accounts[0].transfer(accounts[1], 100)
