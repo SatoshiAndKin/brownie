@@ -6,7 +6,7 @@
 
 int CPyGlobalsInit(void);
 
-extern PyObject *CPyStatics[2507];
+extern PyObject *CPyStatics[2513];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
@@ -1458,6 +1458,12 @@ extern CPyThreadLocal brownie___network___state____take_snapshot_Chain_objObject
 extern PyTypeObject *CPyType_state____revert_Chain_obj;
 extern PyObject *CPyDef_state____revert_Chain_obj(void);
 extern CPyThreadLocal brownie___network___state____revert_Chain_objObject *state____revert_Chain_obj_free_instance;
+extern PyTypeObject *CPyType_state____queue_undo_registration_Chain_obj;
+extern PyObject *CPyDef_state____queue_undo_registration_Chain_obj(void);
+extern CPyThreadLocal brownie___network___state____queue_undo_registration_Chain_objObject *state____queue_undo_registration_Chain_obj_free_instance;
+extern PyTypeObject *CPyType_state____wait_for_undo_registration_Chain_obj;
+extern PyObject *CPyDef_state____wait_for_undo_registration_Chain_obj(void);
+extern CPyThreadLocal brownie___network___state____wait_for_undo_registration_Chain_objObject *state____wait_for_undo_registration_Chain_obj_free_instance;
 extern PyTypeObject *CPyType_state____add_to_undo_buffer_Chain_obj;
 extern PyObject *CPyDef_state____add_to_undo_buffer_Chain_obj(void);
 extern CPyThreadLocal brownie___network___state____add_to_undo_buffer_Chain_objObject *state____add_to_undo_buffer_Chain_obj_free_instance;
@@ -1652,9 +1658,17 @@ extern PyObject *CPyDef_state____revert_Chain_obj_____get__(PyObject *cpy_r___my
 extern PyObject *CPyPy_state____revert_Chain_obj_____get__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern PyObject *CPyDef_state____revert_Chain_obj_____call__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_self, PyObject *cpy_r_id_);
 extern PyObject *CPyPy_state____revert_Chain_obj_____call__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_state____queue_undo_registration_Chain_obj_____get__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_instance, PyObject *cpy_r_owner);
+extern PyObject *CPyPy_state____queue_undo_registration_Chain_obj_____get__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_state____queue_undo_registration_Chain_obj_____call__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_self, PyObject *cpy_r_tx, PyObject *cpy_r_fn, PyObject *cpy_r_args, PyObject *cpy_r_kwargs);
+extern PyObject *CPyPy_state____queue_undo_registration_Chain_obj_____call__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_state____wait_for_undo_registration_Chain_obj_____get__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_instance, PyObject *cpy_r_owner);
+extern PyObject *CPyPy_state____wait_for_undo_registration_Chain_obj_____get__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_state____wait_for_undo_registration_Chain_obj_____call__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_self);
+extern PyObject *CPyPy_state____wait_for_undo_registration_Chain_obj_____call__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern PyObject *CPyDef_state____add_to_undo_buffer_Chain_obj_____get__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_instance, PyObject *cpy_r_owner);
 extern PyObject *CPyPy_state____add_to_undo_buffer_Chain_obj_____get__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
-extern char CPyDef_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_self, PyObject *cpy_r_tx, PyObject *cpy_r_fn, PyObject *cpy_r_args, PyObject *cpy_r_kwargs);
+extern char CPyDef_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_self, PyObject *cpy_r_tx, PyObject *cpy_r_fn, PyObject *cpy_r_args, PyObject *cpy_r_kwargs, PyObject *cpy_r_previous);
 extern PyObject *CPyPy_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern PyObject *CPyDef_state____network_connected_Chain_obj_____get__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_instance, PyObject *cpy_r_owner);
 extern PyObject *CPyPy_state____network_connected_Chain_obj_____get__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);

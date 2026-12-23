@@ -1273,6 +1273,18 @@ typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
     vectorcallfunc vectorcall;
+} brownie___network___state____queue_undo_registration_Chain_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___state____wait_for_undo_registration_Chain_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
 } brownie___network___state____add_to_undo_buffer_Chain_objObject;
 
 typedef struct {
