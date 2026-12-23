@@ -402,7 +402,10 @@ def network():  # sourcery skip: use-contextlib-suppress
 
 
 @pytest.fixture
-def connect_to_mainnet(network):
+def connect_to_mainnet(network, monkeypatch):
+    smoke_rpc = os.getenv("BROWNIE_EXPLORER_SMOKE_RPC_URL")
+    if smoke_rpc:
+        monkeypatch.setitem(brownie._config.CONFIG.networks["mainnet"], "host", smoke_rpc)
     _connect_to_mainnet(network)
     yield network
 

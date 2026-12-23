@@ -13,7 +13,7 @@ concurrency:
 
 env:
   ETHERSCAN_TOKEN: 9MKURTHE8FNA9NRUUJBHMUEVY6IQ5K1EGY
-  WEB3_INFURA_PROJECT_ID: 44c6300c5e5b4b2da5fc42b06bf18a8e
+  BROWNIE_EXPLORER_SMOKE_RPC_URL: https://ethereum-rpc.publicnode.com
 
 jobs:
   live-explorer:
