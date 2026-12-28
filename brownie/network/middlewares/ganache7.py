@@ -1,5 +1,6 @@
 from typing import Any, cast, final
 
+from mypy_extensions import mypyc_attr
 from web3 import Web3
 from web3.exceptions import Web3RPCError
 from web3.types import RPCEndpoint
@@ -8,6 +9,7 @@ from brownie.network.middlewares import BrownieMiddlewareABC, MakeRequestFn, RPC
 
 
 @final
+@mypyc_attr(native_class=False)
 class Ganache7MiddleWare(BrownieMiddlewareABC):
     @classmethod
     def get_layer(cls, w3: Web3, network_type: str) -> int | None:
