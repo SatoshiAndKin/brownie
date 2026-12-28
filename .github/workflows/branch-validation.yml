@@ -37,6 +37,8 @@ jobs:
       - name: Install the compiled project and locked test dependencies
         run: |
           uv lock --check --python 3.10
+          # Build the locked ABI wheel before eth-event requests it in build isolation.
+          uv sync --frozen --no-dev --group runtime --group test --python ${{ matrix.python-version }} --no-install-package eth-event
           uv sync --frozen --no-dev --group runtime --group test --python ${{ matrix.python-version }}
           uv pip install --no-deps .
       - name: Verify the compiled conversion module
