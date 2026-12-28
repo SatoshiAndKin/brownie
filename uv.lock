@@ -81,7 +81,7 @@ runtime = [
 ]
 test = [
     { name = "coverage", specifier = "==7.13.5" },
-    { name = "eth-retry", specifier = "==0.3.5" },
+    { name = "eth-retry", specifier = "==0.3.8" },
     { name = "pytest-cov", specifier = "==2.10.1" },
     { name = "pytest-mock", specifier = "==3.3.1" },
     { name = "setuptools", marker = "python_full_version >= '3.12'", specifier = ">=84.1.0" },
@@ -1666,14 +1666,11 @@ wheels = [
 
 [[package]]
 name = "eth-retry"
-version = "0.3.5"
+version = "0.3.8"
 source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "typing-extensions" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/6a/51/6b2cdbe2ff855f694a843c3447bc8f853e98d5484136bb6c2109dbea3d36/eth_retry-0.3.5.tar.gz", hash = "sha256:561af5c5b7679a6d3f547e36e7e6b50f1d01bed1da155f7884214aaece09f8b3", size = 5214, upload-time = "2025-05-24T01:05:01.186Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4e/9a/f5fcd9f3ab43428dbe70e189785d2858e4df1b0aea7d61b5759ab61d9cea/eth_retry-0.3.8.tar.gz", hash = "sha256:53fba6afd2b89f4450d1f4c0e6cd929d33bd88f3bbf3225526f56db299530f3f", size = 5287, upload-time = "2026-08-09T08:15:17.923Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e5/d2/b550c6260fe4bd36ba4345429c9bc65f72a9469c9b40a2bee1a9fc5a2078/eth_retry-0.3.5-py3-none-any.whl", hash = "sha256:6597bf1118362a5a66101db7fb7c699deb8c1e1500a7aff9ab63a0d8f2ff53db", size = 6624, upload-time = "2025-05-24T01:04:59.796Z" },
+    { url = "https://files.pythonhosted.org/packages/59/68/bc63b2081cede3dcc7421c42ee073df8376605161b70704e1432624ab142/eth_retry-0.3.8-py3-none-any.whl", hash = "sha256:5d1e188cddf2a1ec106faad57cb42d98694a21cea3e6fe3ca44c1fb37ff4f0c6", size = 6656, upload-time = "2026-08-09T08:15:18.71Z" },
 ]
 
 [[package]]
