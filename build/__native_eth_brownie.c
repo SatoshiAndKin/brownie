@@ -131,7 +131,7 @@ PyObject *CPyInit_brownie____c_constants(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____c_constants__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -910,7 +910,7 @@ PyObject *CPyInit_brownie____cli(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -1339,7 +1339,7 @@ PyObject *CPyInit_brownie____cli_____main__(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli_____main___3__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -1472,7 +1472,7 @@ __LL2: ;
         if (likely(PyUnicode_Check(__tmp3)))
             __tmp4 = __tmp3;
         else {
-            CPy_TypeError("str", __tmp3);
+            CPy_TypeError("str", __tmp3); 
             __tmp4 = NULL;
         }
         arg_k.f0 = __tmp4;
@@ -2258,7 +2258,7 @@ __LL14: ;
         if (likely(PyUnicode_Check(__tmp15)))
             __tmp16 = __tmp15;
         else {
-            CPy_TypeError("str", __tmp15);
+            CPy_TypeError("str", __tmp15); 
             __tmp16 = NULL;
         }
         cpy_r_r148.f0 = __tmp16;
@@ -2320,7 +2320,7 @@ __LL22: ;
         if (likely(PyUnicode_Check(__tmp23)))
             __tmp24 = __tmp23;
         else {
-            CPy_TypeError("str", __tmp23);
+            CPy_TypeError("str", __tmp23); 
             __tmp24 = NULL;
         }
         cpy_r_r153.f0 = __tmp24;
@@ -3096,7 +3096,7 @@ CPyL8: ;
         CPy_AddTraceback("brownie/_cli/__main__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic___main_____globals);
         goto CPyL41;
     }
-    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network' */
     cpy_r_r35 = CPyImport_ImportNative(cpy_r_r34, cpy_r_r25, cpy_r_r26, cpy_r_r27, cpy_r_r17, cpy_r_r18, cpy_r_r19, cpy_r_r32, cpy_r_r33, 1);
     CPy_DECREF(cpy_r_r32);
@@ -3146,7 +3146,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/_cli/__main__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic___main_____globals);
         goto CPyL41;
     }
-    cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r57 = CPyImport_ImportNative(cpy_r_r56, cpy_r_r47, cpy_r_r48, cpy_r_r49, cpy_r_r39, cpy_r_r40, cpy_r_r41, cpy_r_r54, cpy_r_r55, 0);
     CPy_DECREF(cpy_r_r54);
@@ -3198,7 +3198,7 @@ CPyL24: ;
         CPy_AddTraceback("brownie/_cli/__main__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic___main_____globals);
         goto CPyL41;
     }
-    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r79 = CPyImport_ImportNative(cpy_r_r78, cpy_r_r69, cpy_r_r70, cpy_r_r71, cpy_r_r61, cpy_r_r62, cpy_r_r63, cpy_r_r76, cpy_r_r77, 0);
     CPy_DECREF(cpy_r_r76);
@@ -3261,7 +3261,7 @@ CPyL33: ;
         CPy_AddTraceback("brownie/_cli/__main__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic___main_____globals);
         goto CPyL41;
     }
-    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r105 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r106 = CPyImport_ImportNative(cpy_r_r105, cpy_r_r96, cpy_r_r97, cpy_r_r98, cpy_r_r88, cpy_r_r89, cpy_r_r90, cpy_r_r103, cpy_r_r104, 1);
     CPy_DECREF(cpy_r_r103);
@@ -3387,7 +3387,7 @@ PyObject *CPyInit_brownie____cli___accounts(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___accounts__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -6357,7 +6357,7 @@ CPyL9: ;
         CPy_AddTraceback("brownie/_cli/accounts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_accounts___globals);
         goto CPyL49;
     }
-    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r39 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r40 = CPyImport_ImportNative(cpy_r_r39, cpy_r_r30, cpy_r_r31, cpy_r_r32, cpy_r_r22, cpy_r_r23, cpy_r_r24, cpy_r_r37, cpy_r_r38, 0);
     CPy_DECREF(cpy_r_r37);
@@ -6409,7 +6409,7 @@ CPyL17: ;
         CPy_AddTraceback("brownie/_cli/accounts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_accounts___globals);
         goto CPyL49;
     }
-    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r61 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r62 = CPyImport_ImportNative(cpy_r_r61, cpy_r_r52, cpy_r_r53, cpy_r_r54, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r59, cpy_r_r60, 0);
     CPy_DECREF(cpy_r_r59);
@@ -6461,7 +6461,7 @@ CPyL25: ;
         CPy_AddTraceback("brownie/_cli/accounts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_accounts___globals);
         goto CPyL49;
     }
-    cpy_r_r82 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r82 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r83 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert' */
     cpy_r_r84 = CPyImport_ImportNative(cpy_r_r83, cpy_r_r74, cpy_r_r75, cpy_r_r76, cpy_r_r66, cpy_r_r67, cpy_r_r68, cpy_r_r81, cpy_r_r82, 1);
     CPy_DECREF(cpy_r_r81);
@@ -6513,7 +6513,7 @@ CPyL33: ;
         CPy_AddTraceback("brownie/_cli/accounts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_accounts___globals);
         goto CPyL49;
     }
-    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r105 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r106 = CPyImport_ImportNative(cpy_r_r105, cpy_r_r96, cpy_r_r97, cpy_r_r98, cpy_r_r88, cpy_r_r89, cpy_r_r90, cpy_r_r103, cpy_r_r104, 1);
     CPy_DECREF(cpy_r_r103);
@@ -6565,7 +6565,7 @@ CPyL41: ;
         CPy_AddTraceback("brownie/_cli/accounts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_accounts___globals);
         goto CPyL49;
     }
-    cpy_r_r126 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r126 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r127 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r128 = CPyImport_ImportNative(cpy_r_r127, cpy_r_r118, cpy_r_r119, cpy_r_r120, cpy_r_r110, cpy_r_r111, cpy_r_r112, cpy_r_r125, cpy_r_r126, 0);
     CPy_DECREF(cpy_r_r125);
@@ -6690,7 +6690,7 @@ PyObject *CPyInit_brownie____cli___bake(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___bake__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -7042,7 +7042,7 @@ CPyL7: ;
         CPy_AddTraceback("brownie/_cli/bake.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_bake___globals);
         goto CPyL23;
     }
-    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r25 = CPyImport_ImportNative(cpy_r_r24, cpy_r_r15, cpy_r_r16, cpy_r_r17, cpy_r_r7, cpy_r_r8, cpy_r_r9, cpy_r_r22, cpy_r_r23, 1);
     CPy_DECREF(cpy_r_r22);
@@ -7092,7 +7092,7 @@ CPyL15: ;
         CPy_AddTraceback("brownie/_cli/bake.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_bake___globals);
         goto CPyL23;
     }
-    cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r46 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r47 = CPyImport_ImportNative(cpy_r_r46, cpy_r_r37, cpy_r_r38, cpy_r_r39, cpy_r_r29, cpy_r_r30, cpy_r_r31, cpy_r_r44, cpy_r_r45, 1);
     CPy_DECREF(cpy_r_r44);
@@ -7499,7 +7499,7 @@ PyObject *CPyInit_brownie____cli___compile(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___compile__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -8570,7 +8570,7 @@ __LL57: ;
         if (likely(PyUnicode_Check(__tmp61)))
             __tmp62 = __tmp61;
         else {
-            CPy_TypeError("str", __tmp61);
+            CPy_TypeError("str", __tmp61); 
             __tmp62 = NULL;
         }
         cpy_r_r184.f1 = __tmp62;
@@ -9367,7 +9367,7 @@ CPyL9: ;
         CPy_AddTraceback("brownie/_cli/compile.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compile___globals);
         goto CPyL44;
     }
-    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r39 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r40 = CPyImport_ImportNative(cpy_r_r39, cpy_r_r30, cpy_r_r31, cpy_r_r32, cpy_r_r22, cpy_r_r23, cpy_r_r24, cpy_r_r37, cpy_r_r38, 1);
     CPy_DECREF(cpy_r_r37);
@@ -9417,7 +9417,7 @@ CPyL17: ;
         CPy_AddTraceback("brownie/_cli/compile.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compile___globals);
         goto CPyL44;
     }
-    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r61 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r62 = CPyImport_ImportNative(cpy_r_r61, cpy_r_r52, cpy_r_r53, cpy_r_r54, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r59, cpy_r_r60, 0);
     CPy_DECREF(cpy_r_r59);
@@ -9480,7 +9480,7 @@ CPyL26: ;
         CPy_AddTraceback("brownie/_cli/compile.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compile___globals);
         goto CPyL44;
     }
-    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r88 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r89 = CPyImport_ImportNative(cpy_r_r88, cpy_r_r79, cpy_r_r80, cpy_r_r81, cpy_r_r71, cpy_r_r72, cpy_r_r73, cpy_r_r86, cpy_r_r87, 1);
     CPy_DECREF(cpy_r_r86);
@@ -9532,7 +9532,7 @@ CPyL34: ;
         CPy_AddTraceback("brownie/_cli/compile.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compile___globals);
         goto CPyL44;
     }
-    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r110 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r111 = CPyImport_ImportNative(cpy_r_r110, cpy_r_r101, cpy_r_r102, cpy_r_r103, cpy_r_r93, cpy_r_r94, cpy_r_r95, cpy_r_r108, cpy_r_r109, 0);
     CPy_DECREF(cpy_r_r108);
@@ -9707,7 +9707,7 @@ console____Quitter_vectorcall(PyObject *type, PyObject *const *args, size_t narg
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *retval = CPyDef_console____Quitter(arg_name);
@@ -10102,7 +10102,7 @@ console___Console_vectorcall(PyObject *type, PyObject *const *args, size_t nargs
         arg_project = NULL;
     }
     if (arg_project != NULL) goto __LL68;
-    CPy_TypeError("brownie.project.main.Project or None", obj_project);
+    CPy_TypeError("brownie.project.main.Project or None", obj_project); 
     goto fail;
 __LL68: ;
     PyObject *arg_extra_locals;
@@ -10122,7 +10122,7 @@ __LL68: ;
         arg_extra_locals = NULL;
     }
     if (arg_extra_locals != NULL) goto __LL69;
-    CPy_TypeError("dict or None", obj_extra_locals);
+    CPy_TypeError("dict or None", obj_extra_locals); 
     goto fail;
 __LL69: ;
     char arg_exit_on_continue;
@@ -10369,7 +10369,7 @@ console___Console_set_compile_mode(brownie____cli___console___ConsoleObject *sel
     if (likely(PyUnicode_Check(value)))
         tmp = value;
     else {
-        CPy_TypeError("str", value);
+        CPy_TypeError("str", value); 
         tmp = NULL;
     }
     if (!tmp)
@@ -10437,7 +10437,7 @@ console___Console_set_console_printer(brownie____cli___console___ConsoleObject *
     if (likely(Py_TYPE(value) == CPyType_console___ConsolePrinter))
         tmp = value;
     else {
-        CPy_TypeError("brownie._cli.console.ConsolePrinter", value);
+        CPy_TypeError("brownie._cli.console.ConsolePrinter", value); 
         tmp = NULL;
     }
     if (!tmp)
@@ -10533,7 +10533,7 @@ console___ConsoleCompleter_vectorcall(PyObject *type, PyObject *const *args, siz
     if (likely(PyDict_Check(obj_local_dict)))
         arg_local_dict = obj_local_dict;
     else {
-        CPy_TypeError("dict", obj_local_dict);
+        CPy_TypeError("dict", obj_local_dict); 
         goto fail;
     }
     PyObject *retval = CPyDef_console___ConsoleCompleter(arg_console, arg_local_dict);
@@ -10691,7 +10691,7 @@ console___ConsoleCompleter_set_locals(brownie____cli___console___ConsoleComplete
     if (likely(PyDict_Check(value)))
         tmp = value;
     else {
-        CPy_TypeError("dict", value);
+        CPy_TypeError("dict", value); 
         tmp = NULL;
     }
     if (!tmp)
@@ -10787,7 +10787,7 @@ console___ConsoleAutoSuggest_vectorcall(PyObject *type, PyObject *const *args, s
     if (likely(PyDict_Check(obj_local_dict)))
         arg_local_dict = obj_local_dict;
     else {
-        CPy_TypeError("dict", obj_local_dict);
+        CPy_TypeError("dict", obj_local_dict); 
         goto fail;
     }
     PyObject *retval = CPyDef_console___ConsoleAutoSuggest(arg_console, arg_local_dict);
@@ -10945,7 +10945,7 @@ console___ConsoleAutoSuggest_set_locals(brownie____cli___console___ConsoleAutoSu
     if (likely(PyDict_Check(value)))
         tmp = value;
     else {
-        CPy_TypeError("dict", value);
+        CPy_TypeError("dict", value); 
         tmp = NULL;
     }
     if (!tmp)
@@ -12379,7 +12379,7 @@ PyObject *CPyInit_brownie____cli___console(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___console__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -12858,14 +12858,14 @@ PyObject *CPyPy_console____Quitter_____init__(PyObject *self, PyObject *args, Py
     if (likely(Py_TYPE(obj_self) == CPyType_console____Quitter))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console._Quitter", obj_self);
+        CPy_TypeError("brownie._cli.console._Quitter", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     char retval = CPyDef_console____Quitter_____init__(arg_self, arg_name);
@@ -12974,7 +12974,7 @@ PyObject *CPyPy_console____Quitter_____call__(PyObject *self, PyObject *const *a
     if (obj_code == NULL) {
         arg_code = NULL;
     } else {
-        arg_code = obj_code;
+        arg_code = obj_code; 
     }
     PyObject *retval = CPyDef_console____Quitter_____call__(arg_self, arg_code);
     return retval;
@@ -13041,7 +13041,7 @@ PyObject *CPyPy_console___ConsolePrinter___start(PyObject *self, PyObject *const
     if (likely(Py_TYPE(obj_self) == CPyType_console___ConsolePrinter))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.ConsolePrinter", obj_self);
+        CPy_TypeError("brownie._cli.console.ConsolePrinter", obj_self); 
         goto fail;
     }
     char retval = CPyDef_console___ConsolePrinter___start(arg_self);
@@ -13575,25 +13575,25 @@ PyObject *CPyPy_console___ConsolePrinter_____call__(PyObject *self, PyObject *co
     if (obj_sep == NULL) {
         arg_sep = NULL;
     } else {
-        arg_sep = obj_sep;
+        arg_sep = obj_sep; 
     }
     PyObject *arg_end;
     if (obj_end == NULL) {
         arg_end = NULL;
     } else {
-        arg_end = obj_end;
+        arg_end = obj_end; 
     }
     PyObject *arg_file;
     if (obj_file == NULL) {
         arg_file = NULL;
     } else {
-        arg_file = obj_file;
+        arg_file = obj_file; 
     }
     PyObject *arg_flush;
     if (obj_flush == NULL) {
         arg_flush = NULL;
     } else {
-        arg_flush = obj_flush;
+        arg_flush = obj_flush; 
     }
     PyObject *retval = CPyDef_console___ConsolePrinter_____call__(arg_self, arg_values, arg_sep, arg_end, arg_file, arg_flush);
     CPy_DECREF(obj_values);
@@ -13647,7 +13647,7 @@ PyObject *CPyPy_console___ConsolePrinter___finish(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_console___ConsolePrinter))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.ConsolePrinter", obj_self);
+        CPy_TypeError("brownie._cli.console.ConsolePrinter", obj_self); 
         goto fail;
     }
     char retval = CPyDef_console___ConsolePrinter___finish(arg_self);
@@ -15653,7 +15653,7 @@ PyObject *CPyPy_console___Console_____init__(PyObject *self, PyObject *args, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_console___Console))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj_self);
+        CPy_TypeError("brownie._cli.console.Console", obj_self); 
         goto fail;
     }
     PyObject *arg_project;
@@ -15673,7 +15673,7 @@ PyObject *CPyPy_console___Console_____init__(PyObject *self, PyObject *args, PyO
         arg_project = NULL;
     }
     if (arg_project != NULL) goto __LL73;
-    CPy_TypeError("brownie.project.main.Project or None", obj_project);
+    CPy_TypeError("brownie.project.main.Project or None", obj_project); 
     goto fail;
 __LL73: ;
     PyObject *arg_extra_locals;
@@ -15693,7 +15693,7 @@ __LL73: ;
         arg_extra_locals = NULL;
     }
     if (arg_extra_locals != NULL) goto __LL74;
-    CPy_TypeError("dict or None", obj_extra_locals);
+    CPy_TypeError("dict or None", obj_extra_locals); 
     goto fail;
 __LL74: ;
     char arg_exit_on_continue;
@@ -15804,7 +15804,7 @@ __LL76: ;
         if (likely(PyUnicode_Check(__tmp77)))
             __tmp78 = __tmp77;
         else {
-            CPy_TypeError("str", __tmp77);
+            CPy_TypeError("str", __tmp77); 
             __tmp78 = NULL;
         }
         arg_k.f0 = __tmp78;
@@ -16273,7 +16273,7 @@ __LL88: ;
         if (likely(PyUnicode_Check(__tmp89)))
             __tmp90 = __tmp89;
         else {
-            CPy_TypeError("str", __tmp89);
+            CPy_TypeError("str", __tmp89); 
             __tmp90 = NULL;
         }
         cpy_r_r97.f0 = __tmp90;
@@ -16532,14 +16532,14 @@ PyObject *CPyPy_console___Console____dir(PyObject *self, PyObject *const *args, 
     if (likely(Py_TYPE(obj_self) == CPyType_console___Console))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj_self);
+        CPy_TypeError("brownie._cli.console.Console", obj_self); 
         goto fail;
     }
     PyObject *arg_obj;
     if (obj_obj == NULL) {
         arg_obj = NULL;
     } else {
-        arg_obj = obj_obj;
+        arg_obj = obj_obj; 
     }
     char retval = CPyDef_console___Console____dir(arg_self, arg_obj);
     if (retval == 2) {
@@ -16922,7 +16922,7 @@ PyObject *CPyPy_console___Console____console_write(PyObject *self, PyObject *con
     if (likely(Py_TYPE(obj_self) == CPyType_console___Console))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj_self);
+        CPy_TypeError("brownie._cli.console.Console", obj_self); 
         goto fail;
     }
     PyObject *arg_obj = obj_obj;
@@ -17190,7 +17190,7 @@ PyObject *CPyPy_console___Console___interact(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_self) == CPyType_console___Console))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj_self);
+        CPy_TypeError("brownie._cli.console.Console", obj_self); 
         goto fail;
     }
     PyObject *arg_args = obj_args;
@@ -17358,7 +17358,7 @@ PyObject *CPyPy_console___Console___raw_input(PyObject *self, PyObject *const *a
     if (obj_prompt == NULL) {
         arg_prompt = NULL;
     } else {
-        arg_prompt = obj_prompt;
+        arg_prompt = obj_prompt; 
     }
     PyObject *retval = CPyDef_console___Console___raw_input(arg_self, arg_prompt);
     return retval;
@@ -17461,7 +17461,7 @@ PyObject *CPyPy_console___Console___showsyntaxerror(PyObject *self, PyObject *co
     if (likely(Py_TYPE(obj_self) == CPyType_console___Console))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj_self);
+        CPy_TypeError("brownie._cli.console.Console", obj_self); 
         goto fail;
     }
     PyObject *arg_filename;
@@ -17481,7 +17481,7 @@ PyObject *CPyPy_console___Console___showsyntaxerror(PyObject *self, PyObject *co
         arg_filename = NULL;
     }
     if (arg_filename != NULL) goto __LL98;
-    CPy_TypeError("str or None", obj_filename);
+    CPy_TypeError("str or None", obj_filename); 
     goto fail;
 __LL98: ;
     PyObject *arg_source;
@@ -17490,7 +17490,7 @@ __LL98: ;
     } else if (likely(PyUnicode_Check(obj_source)))
         arg_source = obj_source;
     else {
-        CPy_TypeError("str", obj_source);
+        CPy_TypeError("str", obj_source); 
         goto fail;
     }
     char retval = CPyDef_console___Console___showsyntaxerror(arg_self, arg_filename, arg_source);
@@ -17584,7 +17584,7 @@ PyObject *CPyPy_console___Console___showtraceback(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_console___Console))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj_self);
+        CPy_TypeError("brownie._cli.console.Console", obj_self); 
         goto fail;
     }
     char retval = CPyDef_console___Console___showtraceback(arg_self);
@@ -17690,7 +17690,7 @@ PyObject *CPyPy_console___Console___resetbuffer(PyObject *self, PyObject *const 
     if (likely(Py_TYPE(obj_self) == CPyType_console___Console))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj_self);
+        CPy_TypeError("brownie._cli.console.Console", obj_self); 
         goto fail;
     }
     char retval = CPyDef_console___Console___resetbuffer(arg_self);
@@ -18232,13 +18232,13 @@ PyObject *CPyPy_console___Console___runsource(PyObject *self, PyObject *const *a
     if (obj_filename == NULL) {
         arg_filename = NULL;
     } else {
-        arg_filename = obj_filename;
+        arg_filename = obj_filename; 
     }
     PyObject *arg_symbol;
     if (obj_symbol == NULL) {
         arg_symbol = NULL;
     } else {
-        arg_symbol = obj_symbol;
+        arg_symbol = obj_symbol; 
     }
     PyObject *retval = CPyDef_console___Console___runsource(arg_self, arg_source, arg_filename, arg_symbol);
     return retval;
@@ -18551,7 +18551,7 @@ PyObject *CPyPy_console___Console_____mypyc_defaults_setup(PyObject *self, PyObj
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_console___Console))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie._cli.console.Console", obj___mypyc_self__);
+        CPy_TypeError("brownie._cli.console.Console", obj___mypyc_self__); 
         goto fail;
     }
     char retval = CPyDef_console___Console_____mypyc_defaults_setup(arg___mypyc_self__);
@@ -18997,21 +18997,21 @@ PyObject *CPyPy_console_____init___3_SanitizedFileHistory_obj_____call__(PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_console___SanitizedFileHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.SanitizedFileHistory", obj_self);
+        CPy_TypeError("brownie._cli.console.SanitizedFileHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_filename;
     if (likely(PyUnicode_Check(obj_filename)))
         arg_filename = obj_filename;
     else {
-        CPy_TypeError("str", obj_filename);
+        CPy_TypeError("str", obj_filename); 
         goto fail;
     }
     PyObject *arg_local_dict;
     if (likely(PyDict_Check(obj_local_dict)))
         arg_local_dict = obj_local_dict;
     else {
-        CPy_TypeError("dict", obj_local_dict);
+        CPy_TypeError("dict", obj_local_dict); 
         goto fail;
     }
     char retval = CPyDef_console_____init___3_SanitizedFileHistory_obj_____call__(arg___mypyc_self__, arg_self, arg_filename, arg_local_dict);
@@ -19402,14 +19402,14 @@ PyObject *CPyPy_console___store_string_SanitizedFileHistory_obj_____call__(PyObj
     if (likely(Py_TYPE(obj_self) == CPyType_console___SanitizedFileHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.SanitizedFileHistory", obj_self);
+        CPy_TypeError("brownie._cli.console.SanitizedFileHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_line;
     if (likely(PyUnicode_Check(obj_line)))
         arg_line = obj_line;
     else {
-        CPy_TypeError("str", obj_line);
+        CPy_TypeError("str", obj_line); 
         goto fail;
     }
     PyObject *retval = CPyDef_console___store_string_SanitizedFileHistory_obj_____call__(arg___mypyc_self__, arg_self, arg_line);
@@ -19504,7 +19504,7 @@ PyObject *CPyPy_console___ConsoleCompleter_____init__(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_console___ConsoleCompleter))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.ConsoleCompleter", obj_self);
+        CPy_TypeError("brownie._cli.console.ConsoleCompleter", obj_self); 
         goto fail;
     }
     PyObject *arg_console = obj_console;
@@ -19512,7 +19512,7 @@ PyObject *CPyPy_console___ConsoleCompleter_____init__(PyObject *self, PyObject *
     if (likely(PyDict_Check(obj_local_dict)))
         arg_local_dict = obj_local_dict;
     else {
-        CPy_TypeError("dict", obj_local_dict);
+        CPy_TypeError("dict", obj_local_dict); 
         goto fail;
     }
     char retval = CPyDef_console___ConsoleCompleter_____init__(arg_self, arg_console, arg_local_dict);
@@ -20505,7 +20505,7 @@ PyObject *CPyPy_console___get_completions_ConsoleCompleter_gen_____next__(PyObje
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_console___get_completions_ConsoleCompleter_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_console___get_completions_ConsoleCompleter_gen_____next__(arg___mypyc_self__);
@@ -20540,7 +20540,7 @@ PyObject *CPyPy_console___get_completions_ConsoleCompleter_gen___send(PyObject *
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_console___get_completions_ConsoleCompleter_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_arg = obj_arg;
@@ -20567,7 +20567,7 @@ PyObject *CPyPy_console___get_completions_ConsoleCompleter_gen_____iter__(PyObje
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_console___get_completions_ConsoleCompleter_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_console___get_completions_ConsoleCompleter_gen_____iter__(arg___mypyc_self__);
@@ -20627,7 +20627,7 @@ PyObject *CPyPy_console___get_completions_ConsoleCompleter_gen___throw(PyObject 
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_console___get_completions_ConsoleCompleter_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_type = obj_type;
@@ -20635,13 +20635,13 @@ PyObject *CPyPy_console___get_completions_ConsoleCompleter_gen___throw(PyObject 
     if (obj_value == NULL) {
         arg_value = NULL;
     } else {
-        arg_value = obj_value;
+        arg_value = obj_value; 
     }
     PyObject *arg_traceback;
     if (obj_traceback == NULL) {
         arg_traceback = NULL;
     } else {
-        arg_traceback = obj_traceback;
+        arg_traceback = obj_traceback; 
     }
     PyObject *retval = CPyDef_console___get_completions_ConsoleCompleter_gen___throw(arg___mypyc_self__, arg_type, arg_value, arg_traceback);
     return retval;
@@ -20740,7 +20740,7 @@ PyObject *CPyPy_console___get_completions_ConsoleCompleter_gen___close(PyObject 
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_console___get_completions_ConsoleCompleter_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie._cli.console.get_completions_ConsoleCompleter_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_console___get_completions_ConsoleCompleter_gen___close(arg___mypyc_self__);
@@ -20925,7 +20925,7 @@ PyObject *CPyPy_console___ConsoleAutoSuggest_____init__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_console___ConsoleAutoSuggest))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._cli.console.ConsoleAutoSuggest", obj_self);
+        CPy_TypeError("brownie._cli.console.ConsoleAutoSuggest", obj_self); 
         goto fail;
     }
     PyObject *arg_console = obj_console;
@@ -20933,7 +20933,7 @@ PyObject *CPyPy_console___ConsoleAutoSuggest_____init__(PyObject *self, PyObject
     if (likely(PyDict_Check(obj_local_dict)))
         arg_local_dict = obj_local_dict;
     else {
-        CPy_TypeError("dict", obj_local_dict);
+        CPy_TypeError("dict", obj_local_dict); 
         goto fail;
     }
     char retval = CPyDef_console___ConsoleAutoSuggest_____init__(arg_self, arg_console, arg_local_dict);
@@ -23846,7 +23846,7 @@ CPyL127: ;
     if (likely(PyList_Check(cpy_r_r201)))
         cpy_r_r202 = cpy_r_r201;
     else {
-        CPy_TypeError("list", cpy_r_r201);
+        CPy_TypeError("list", cpy_r_r201); 
         cpy_r_r202 = NULL;
     }
     if (unlikely(cpy_r_r202 == NULL)) {
@@ -23927,7 +23927,7 @@ CPyL141: ;
     if (likely(PyList_Check(cpy_r_r222)))
         cpy_r_r223 = cpy_r_r222;
     else {
-        CPy_TypeError("list", cpy_r_r222);
+        CPy_TypeError("list", cpy_r_r222); 
         cpy_r_r223 = NULL;
     }
     if (unlikely(cpy_r_r223 == NULL)) {
@@ -23995,7 +23995,7 @@ CPyL151: ;
     if (likely(PyList_Check(cpy_r_r235)))
         cpy_r_r236 = cpy_r_r235;
     else {
-        CPy_TypeError("list", cpy_r_r235);
+        CPy_TypeError("list", cpy_r_r235); 
         cpy_r_r236 = NULL;
     }
     if (unlikely(cpy_r_r236 == NULL)) {
@@ -26556,7 +26556,7 @@ CPyL25: ;
         CPy_AddTraceback("brownie/_cli/console.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_console___globals);
         goto CPyL167;
     }
-    cpy_r_r127 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r127 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r128 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network' */
     cpy_r_r129 = CPyImport_ImportNative(cpy_r_r128, cpy_r_r119, cpy_r_r120, cpy_r_r121, cpy_r_r111, cpy_r_r112, cpy_r_r113, cpy_r_r126, cpy_r_r127, 1);
     CPy_DECREF(cpy_r_r126);
@@ -26606,7 +26606,7 @@ CPyL33: ;
         CPy_AddTraceback("brownie/_cli/console.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_console___globals);
         goto CPyL167;
     }
-    cpy_r_r149 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r149 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r150 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r151 = CPyImport_ImportNative(cpy_r_r150, cpy_r_r141, cpy_r_r142, cpy_r_r143, cpy_r_r133, cpy_r_r134, cpy_r_r135, cpy_r_r148, cpy_r_r149, 1);
     CPy_DECREF(cpy_r_r148);
@@ -26656,7 +26656,7 @@ CPyL41: ;
         CPy_AddTraceback("brownie/_cli/console.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_console___globals);
         goto CPyL167;
     }
-    cpy_r_r171 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r171 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r172 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r173 = CPyImport_ImportNative(cpy_r_r172, cpy_r_r163, cpy_r_r164, cpy_r_r165, cpy_r_r155, cpy_r_r156, cpy_r_r157, cpy_r_r170, cpy_r_r171, 0);
     CPy_DECREF(cpy_r_r170);
@@ -26708,7 +26708,7 @@ CPyL49: ;
         CPy_AddTraceback("brownie/_cli/console.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_console___globals);
         goto CPyL167;
     }
-    cpy_r_r193 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r193 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r194 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r195 = CPyImport_ImportNative(cpy_r_r194, cpy_r_r185, cpy_r_r186, cpy_r_r187, cpy_r_r177, cpy_r_r178, cpy_r_r179, cpy_r_r192, cpy_r_r193, 0);
     CPy_DECREF(cpy_r_r192);
@@ -26760,7 +26760,7 @@ CPyL57: ;
         CPy_AddTraceback("brownie/_cli/console.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_console___globals);
         goto CPyL167;
     }
-    cpy_r_r215 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r215 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r216 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.main' */
     cpy_r_r217 = CPyImport_ImportNative(cpy_r_r216, cpy_r_r207, cpy_r_r208, cpy_r_r209, cpy_r_r199, cpy_r_r200, cpy_r_r201, cpy_r_r214, cpy_r_r215, 0);
     CPy_DECREF(cpy_r_r214);
@@ -26812,7 +26812,7 @@ CPyL65: ;
         CPy_AddTraceback("brownie/_cli/console.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_console___globals);
         goto CPyL167;
     }
-    cpy_r_r237 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r237 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r238 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r239 = CPyImport_ImportNative(cpy_r_r238, cpy_r_r229, cpy_r_r230, cpy_r_r231, cpy_r_r221, cpy_r_r222, cpy_r_r223, cpy_r_r236, cpy_r_r237, 1);
     CPy_DECREF(cpy_r_r236);
@@ -26864,7 +26864,7 @@ CPyL73: ;
         CPy_AddTraceback("brownie/_cli/console.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_console___globals);
         goto CPyL167;
     }
-    cpy_r_r259 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r259 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r260 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r261 = CPyImport_ImportNative(cpy_r_r260, cpy_r_r251, cpy_r_r252, cpy_r_r253, cpy_r_r243, cpy_r_r244, cpy_r_r245, cpy_r_r258, cpy_r_r259, 0);
     CPy_DECREF(cpy_r_r258);
@@ -27609,7 +27609,7 @@ PyObject *CPyInit_brownie____cli___gui(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___gui__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -27926,7 +27926,7 @@ CPyL7: ;
         CPy_AddTraceback("brownie/_cli/gui.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_gui___globals);
         goto CPyL16;
     }
-    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r25 = CPyImport_ImportNative(cpy_r_r24, cpy_r_r15, cpy_r_r16, cpy_r_r17, cpy_r_r7, cpy_r_r8, cpy_r_r9, cpy_r_r22, cpy_r_r23, 1);
     CPy_DECREF(cpy_r_r22);
@@ -28045,7 +28045,7 @@ PyObject *CPyInit_brownie____cli___init(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___init__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -28399,7 +28399,7 @@ CPyL7: ;
         CPy_AddTraceback("brownie/_cli/init.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_init___globals);
         goto CPyL23;
     }
-    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r25 = CPyImport_ImportNative(cpy_r_r24, cpy_r_r15, cpy_r_r16, cpy_r_r17, cpy_r_r7, cpy_r_r8, cpy_r_r9, cpy_r_r22, cpy_r_r23, 1);
     CPy_DECREF(cpy_r_r22);
@@ -28449,7 +28449,7 @@ CPyL15: ;
         CPy_AddTraceback("brownie/_cli/init.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_init___globals);
         goto CPyL23;
     }
-    cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r46 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r47 = CPyImport_ImportNative(cpy_r_r46, cpy_r_r37, cpy_r_r38, cpy_r_r39, cpy_r_r29, cpy_r_r30, cpy_r_r31, cpy_r_r44, cpy_r_r45, 1);
     CPy_DECREF(cpy_r_r44);
@@ -28595,7 +28595,7 @@ PyObject *CPyInit_brownie____cli___networks(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___networks__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -30090,7 +30090,7 @@ PyObject *CPyPy_networks____list(PyObject *self, PyObject *const *args, size_t n
         arg_verbose = NULL;
     }
     if (arg_verbose != NULL) goto __LL174;
-    CPy_TypeError("union[bool, str]", obj_verbose);
+    CPy_TypeError("union[bool, str]", obj_verbose); 
     goto fail;
 __LL174: ;
     char retval = CPyDef_networks____list(arg_verbose);
@@ -31688,14 +31688,14 @@ PyObject *CPyPy_networks____add(PyObject *self, PyObject *const *args, size_t na
     if (likely(PyUnicode_Check(obj_env)))
         arg_env = obj_env;
     else {
-        CPy_TypeError("str", obj_env);
+        CPy_TypeError("str", obj_env); 
         goto fail;
     }
     PyObject *arg_id_;
     if (likely(PyUnicode_Check(obj_id_)))
         arg_id_ = obj_id_;
     else {
-        CPy_TypeError("str", obj_id_);
+        CPy_TypeError("str", obj_id_); 
         goto fail;
     }
     PyObject *arg_args = obj_args;
@@ -33186,7 +33186,7 @@ PyObject *CPyPy_networks____modify(PyObject *self, PyObject *const *args, size_t
     if (likely(PyUnicode_Check(obj_id_)))
         arg_id_ = obj_id_;
     else {
-        CPy_TypeError("str", obj_id_);
+        CPy_TypeError("str", obj_id_); 
         goto fail;
     }
     PyObject *arg_args = obj_args;
@@ -34538,7 +34538,7 @@ PyObject *CPyPy_networks____delete(PyObject *self, PyObject *const *args, size_t
     if (likely(PyUnicode_Check(obj_id_)))
         arg_id_ = obj_id_;
     else {
-        CPy_TypeError("str", obj_id_);
+        CPy_TypeError("str", obj_id_); 
         goto fail;
     }
     char retval = CPyDef_networks____delete(arg_id_);
@@ -37088,7 +37088,7 @@ PyObject *CPyPy_networks____import(PyObject *self, PyObject *const *args, size_t
     if (likely(PyUnicode_Check(obj_path_str)))
         arg_path_str = obj_path_str;
     else {
-        CPy_TypeError("str", obj_path_str);
+        CPy_TypeError("str", obj_path_str); 
         goto fail;
     }
     char arg_replace;
@@ -37414,7 +37414,7 @@ PyObject *CPyPy_networks____export(PyObject *self, PyObject *const *args, size_t
     if (likely(PyUnicode_Check(obj_path_str)))
         arg_path_str = obj_path_str;
     else {
-        CPy_TypeError("str", obj_path_str);
+        CPy_TypeError("str", obj_path_str); 
         goto fail;
     }
     char retval = CPyDef_networks____export(arg_path_str);
@@ -38113,14 +38113,14 @@ PyObject *CPyPy_networks____update_provider(PyObject *self, PyObject *const *arg
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *arg_url;
     if (likely(PyUnicode_Check(obj_url)))
         arg_url = obj_url;
     else {
-        CPy_TypeError("str", obj_url);
+        CPy_TypeError("str", obj_url); 
         goto fail;
     }
     char retval = CPyDef_networks____update_provider(arg_name, arg_url);
@@ -38922,7 +38922,7 @@ PyObject *CPyPy_networks____delete_provider(PyObject *self, PyObject *const *arg
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     char retval = CPyDef_networks____delete_provider(arg_name);
@@ -40086,7 +40086,7 @@ PyObject *CPyPy_networks____set_provider(PyObject *self, PyObject *const *args, 
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     char retval = CPyDef_networks____set_provider(arg_name);
@@ -40398,7 +40398,7 @@ CPyL22: ;
     if (likely(PyDict_Check(cpy_r_r63)))
         cpy_r_r64 = cpy_r_r63;
     else {
-        CPy_TypeError("dict", cpy_r_r63);
+        CPy_TypeError("dict", cpy_r_r63); 
         cpy_r_r64 = NULL;
     }
     if (unlikely(cpy_r_r64 == NULL)) {
@@ -40720,7 +40720,7 @@ PyObject *CPyPy_networks____list_providers(PyObject *self, PyObject *const *args
         arg_verbose = NULL;
     }
     if (arg_verbose != NULL) goto __LL215;
-    CPy_TypeError("union[bool, str]", obj_verbose);
+    CPy_TypeError("union[bool, str]", obj_verbose); 
     goto fail;
 __LL215: ;
     PyObject *retval = CPyDef_networks____list_providers(arg_verbose);
@@ -41186,7 +41186,7 @@ PyObject *CPyPy_networks____parse_args(PyObject *self, PyObject *const *args, si
     if (likely(PyTuple_Check(obj_args)))
         arg_args = obj_args;
     else {
-        CPy_TypeError("tuple", obj_args);
+        CPy_TypeError("tuple", obj_args); 
         goto fail;
     }
     PyObject *retval = CPyDef_networks____parse_args(arg_args);
@@ -41446,7 +41446,7 @@ PyObject *CPyPy_networks____print_verbose_providers_description(PyObject *self, 
     if (likely(PyDict_Check(obj_providers)))
         arg_providers = obj_providers;
     else {
-        CPy_TypeError("dict", obj_providers);
+        CPy_TypeError("dict", obj_providers); 
         goto fail;
     }
     char retval = CPyDef_networks____print_verbose_providers_description(arg_providers);
@@ -41572,7 +41572,7 @@ PyObject *CPyPy_networks____print_simple_providers_description(PyObject *self, P
     if (likely(PyDict_Check(obj_providers)))
         arg_providers = obj_providers;
     else {
-        CPy_TypeError("dict", obj_providers);
+        CPy_TypeError("dict", obj_providers); 
         goto fail;
     }
     char retval = CPyDef_networks____print_simple_providers_description(arg_providers);
@@ -41769,7 +41769,7 @@ PyObject *CPyPy_networks____print_simple_network_description(PyObject *self, PyO
     if (likely(PyDict_Check(obj_network_dict)))
         arg_network_dict = obj_network_dict;
     else {
-        CPy_TypeError("dict", obj_network_dict);
+        CPy_TypeError("dict", obj_network_dict); 
         goto fail;
     }
     char arg_is_last;
@@ -42291,7 +42291,7 @@ PyObject *CPyPy_networks____print_verbose_network_description(PyObject *self, Py
     if (likely(PyDict_Check(obj_network_dict)))
         arg_network_dict = obj_network_dict;
     else {
-        CPy_TypeError("dict", obj_network_dict);
+        CPy_TypeError("dict", obj_network_dict); 
         goto fail;
     }
     char arg_is_last;
@@ -42844,14 +42844,14 @@ PyObject *CPyPy_networks____validate_network(PyObject *self, PyObject *const *ar
     if (likely(PyDict_Check(obj_network)))
         arg_network = obj_network;
     else {
-        CPy_TypeError("dict", obj_network);
+        CPy_TypeError("dict", obj_network); 
         goto fail;
     }
     PyObject * arg_required;
     if (likely(PyTuple_Check(obj_required)))
         arg_required = obj_required;
     else {
-        CPy_TypeError("tuple", obj_required);
+        CPy_TypeError("tuple", obj_required); 
         goto fail;
     }
     char retval = CPyDef_networks____validate_network(arg_network, arg_required);
@@ -43133,7 +43133,7 @@ CPyL10: ;
         CPy_AddTraceback("brownie/_cli/networks.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_networks___globals);
         goto CPyL48;
     }
-    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r51 = CPyImport_ImportNative(cpy_r_r50, cpy_r_r41, cpy_r_r42, cpy_r_r43, cpy_r_r33, cpy_r_r34, cpy_r_r35, cpy_r_r48, cpy_r_r49, 0);
     CPy_DECREF(cpy_r_r48);
@@ -43185,7 +43185,7 @@ CPyL18: ;
         CPy_AddTraceback("brownie/_cli/networks.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_networks___globals);
         goto CPyL48;
     }
-    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r73 = CPyImport_ImportNative(cpy_r_r72, cpy_r_r63, cpy_r_r64, cpy_r_r65, cpy_r_r55, cpy_r_r56, cpy_r_r57, cpy_r_r70, cpy_r_r71, 0);
     CPy_DECREF(cpy_r_r70);
@@ -43237,7 +43237,7 @@ CPyL26: ;
         CPy_AddTraceback("brownie/_cli/networks.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_networks___globals);
         goto CPyL48;
     }
-    cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r94 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r95 = CPyImport_ImportNative(cpy_r_r94, cpy_r_r85, cpy_r_r86, cpy_r_r87, cpy_r_r77, cpy_r_r78, cpy_r_r79, cpy_r_r92, cpy_r_r93, 1);
     CPy_DECREF(cpy_r_r92);
@@ -43289,7 +43289,7 @@ CPyL34: ;
         CPy_AddTraceback("brownie/_cli/networks.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_networks___globals);
         goto CPyL48;
     }
-    cpy_r_r115 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r115 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r116 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r117 = CPyImport_ImportNative(cpy_r_r116, cpy_r_r107, cpy_r_r108, cpy_r_r109, cpy_r_r99, cpy_r_r100, cpy_r_r101, cpy_r_r114, cpy_r_r115, 0);
     CPy_DECREF(cpy_r_r114);
@@ -43584,7 +43584,7 @@ PyObject *CPyInit_brownie____cli___pm(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___pm__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -45362,7 +45362,7 @@ PyObject *CPyPy_pm____clone(PyObject *self, PyObject *const *args, size_t nargs,
     if (obj_path_str == NULL) {
         arg_path_str = NULL;
     } else {
-        arg_path_str = obj_path_str;
+        arg_path_str = obj_path_str; 
     }
     PyObject *retval = CPyDef_pm____clone(arg_package_id, arg_path_str);
     return retval;
@@ -46637,7 +46637,7 @@ CPyL8: ;
         CPy_AddTraceback("brownie/_cli/pm.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_pm___globals);
         goto CPyL48;
     }
-    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r35 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r36 = CPyImport_ImportNative(cpy_r_r35, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r18, cpy_r_r19, cpy_r_r20, cpy_r_r33, cpy_r_r34, 1);
     CPy_DECREF(cpy_r_r33);
@@ -46687,7 +46687,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/_cli/pm.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_pm___globals);
         goto CPyL48;
     }
-    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r58 = CPyImport_ImportNative(cpy_r_r57, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r40, cpy_r_r41, cpy_r_r42, cpy_r_r55, cpy_r_r56, 0);
     CPy_DECREF(cpy_r_r55);
@@ -46739,7 +46739,7 @@ CPyL24: ;
         CPy_AddTraceback("brownie/_cli/pm.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_pm___globals);
         goto CPyL48;
     }
-    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r79 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r80 = CPyImport_ImportNative(cpy_r_r79, cpy_r_r70, cpy_r_r71, cpy_r_r72, cpy_r_r62, cpy_r_r63, cpy_r_r64, cpy_r_r77, cpy_r_r78, 0);
     CPy_DECREF(cpy_r_r77);
@@ -46791,7 +46791,7 @@ CPyL32: ;
         CPy_AddTraceback("brownie/_cli/pm.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_pm___globals);
         goto CPyL48;
     }
-    cpy_r_r100 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r100 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r102 = CPyImport_ImportNative(cpy_r_r101, cpy_r_r92, cpy_r_r93, cpy_r_r94, cpy_r_r84, cpy_r_r85, cpy_r_r86, cpy_r_r99, cpy_r_r100, 1);
     CPy_DECREF(cpy_r_r99);
@@ -46843,7 +46843,7 @@ CPyL40: ;
         CPy_AddTraceback("brownie/_cli/pm.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_pm___globals);
         goto CPyL48;
     }
-    cpy_r_r122 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r122 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r123 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r124 = CPyImport_ImportNative(cpy_r_r123, cpy_r_r114, cpy_r_r115, cpy_r_r116, cpy_r_r106, cpy_r_r107, cpy_r_r108, cpy_r_r121, cpy_r_r122, 0);
     CPy_DECREF(cpy_r_r121);
@@ -46965,7 +46965,7 @@ PyObject *CPyInit_brownie____cli___run(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___run__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -48947,7 +48947,7 @@ CPyL8: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r35 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network' */
     cpy_r_r36 = CPyImport_ImportNative(cpy_r_r35, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r18, cpy_r_r19, cpy_r_r20, cpy_r_r33, cpy_r_r34, 1);
     CPy_DECREF(cpy_r_r33);
@@ -48997,7 +48997,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r58 = CPyImport_ImportNative(cpy_r_r57, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r40, cpy_r_r41, cpy_r_r42, cpy_r_r55, cpy_r_r56, 1);
     CPy_DECREF(cpy_r_r55);
@@ -49047,7 +49047,7 @@ CPyL24: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r79 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r80 = CPyImport_ImportNative(cpy_r_r79, cpy_r_r70, cpy_r_r71, cpy_r_r72, cpy_r_r62, cpy_r_r63, cpy_r_r64, cpy_r_r77, cpy_r_r78, 0);
     CPy_DECREF(cpy_r_r77);
@@ -49099,7 +49099,7 @@ CPyL32: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r100 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r100 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._cli.console' */
     cpy_r_r102 = CPyImport_ImportNative(cpy_r_r101, cpy_r_r92, cpy_r_r93, cpy_r_r94, cpy_r_r84, cpy_r_r85, cpy_r_r86, cpy_r_r99, cpy_r_r100, 0);
     CPy_DECREF(cpy_r_r99);
@@ -49151,7 +49151,7 @@ CPyL40: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r122 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r122 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r123 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r124 = CPyImport_ImportNative(cpy_r_r123, cpy_r_r114, cpy_r_r115, cpy_r_r116, cpy_r_r106, cpy_r_r107, cpy_r_r108, cpy_r_r121, cpy_r_r122, 0);
     CPy_DECREF(cpy_r_r121);
@@ -49203,7 +49203,7 @@ CPyL48: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r144 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r144 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r145 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.scripts' */
     cpy_r_r146 = CPyImport_ImportNative(cpy_r_r145, cpy_r_r136, cpy_r_r137, cpy_r_r138, cpy_r_r128, cpy_r_r129, cpy_r_r130, cpy_r_r143, cpy_r_r144, 0);
     CPy_DECREF(cpy_r_r143);
@@ -49255,7 +49255,7 @@ CPyL56: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r166 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r166 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r167 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.test.output' */
     cpy_r_r168 = CPyImport_ImportNative(cpy_r_r167, cpy_r_r158, cpy_r_r159, cpy_r_r160, cpy_r_r150, cpy_r_r151, cpy_r_r152, cpy_r_r165, cpy_r_r166, 0);
     CPy_DECREF(cpy_r_r165);
@@ -49307,7 +49307,7 @@ CPyL64: ;
         CPy_AddTraceback("brownie/_cli/run.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_run___globals);
         goto CPyL81;
     }
-    cpy_r_r188 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r188 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r189 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r190 = CPyImport_ImportNative(cpy_r_r189, cpy_r_r180, cpy_r_r181, cpy_r_r182, cpy_r_r172, cpy_r_r173, cpy_r_r174, cpy_r_r187, cpy_r_r188, 1);
     CPy_DECREF(cpy_r_r187);
@@ -49485,7 +49485,7 @@ PyObject *CPyInit_brownie____cli___test(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____cli___test__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -50125,7 +50125,7 @@ CPyL8: ;
         CPy_AddTraceback("brownie/_cli/test.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___globals);
         goto CPyL34;
     }
-    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r35 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r36 = CPyImport_ImportNative(cpy_r_r35, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r18, cpy_r_r19, cpy_r_r20, cpy_r_r33, cpy_r_r34, 1);
     CPy_DECREF(cpy_r_r33);
@@ -50175,7 +50175,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/_cli/test.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___globals);
         goto CPyL34;
     }
-    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r58 = CPyImport_ImportNative(cpy_r_r57, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r40, cpy_r_r41, cpy_r_r42, cpy_r_r55, cpy_r_r56, 0);
     CPy_DECREF(cpy_r_r55);
@@ -50303,14 +50303,14 @@ static int CPyDunder___setitem___config___ConfigDict(PyObject *obj_self, PyObjec
     if (likely(PyDict_Check(obj_self)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("dict", obj_self);
+        CPy_TypeError("dict", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
     if (likely(PyUnicode_Check(obj_key)))
         arg_key = obj_key;
     else {
-        CPy_TypeError("str", obj_key);
+        CPy_TypeError("str", obj_key); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -51362,7 +51362,7 @@ PyObject *CPyInit_brownie____config(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____config__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -52381,7 +52381,7 @@ PyObject *CPyPy__config_____init___3_ConfigContainer_obj_____call__(PyObject *se
     if (likely((Py_TYPE(obj_self) == CPyType__config___Config) || (Py_TYPE(obj_self) == CPyType__config___ConfigContainer)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._config.ConfigContainer", obj_self);
+        CPy_TypeError("brownie._config.ConfigContainer", obj_self); 
         goto fail;
     }
     char retval = CPyDef__config_____init___3_ConfigContainer_obj_____call__(arg___mypyc_self__, arg_self);
@@ -53093,7 +53093,7 @@ PyObject *CPyPy__config___set_active_network_ConfigContainer_obj_____call__(PyOb
     if (likely((Py_TYPE(obj_self) == CPyType__config___Config) || (Py_TYPE(obj_self) == CPyType__config___ConfigContainer)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._config.ConfigContainer", obj_self);
+        CPy_TypeError("brownie._config.ConfigContainer", obj_self); 
         goto fail;
     }
     PyObject *arg_id_;
@@ -53113,7 +53113,7 @@ PyObject *CPyPy__config___set_active_network_ConfigContainer_obj_____call__(PyOb
         arg_id_ = NULL;
     }
     if (arg_id_ != NULL) goto __LL239;
-    CPy_TypeError("str or None", obj_id_);
+    CPy_TypeError("str or None", obj_id_); 
     goto fail;
 __LL239: ;
     PyObject *retval = CPyDef__config___set_active_network_ConfigContainer_obj_____call__(arg___mypyc_self__, arg_self, arg_id_);
@@ -53194,7 +53194,7 @@ PyObject *CPyPy__config___clear_active_ConfigContainer_obj_____call__(PyObject *
     if (likely((Py_TYPE(obj_self) == CPyType__config___Config) || (Py_TYPE(obj_self) == CPyType__config___ConfigContainer)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._config.ConfigContainer", obj_self);
+        CPy_TypeError("brownie._config.ConfigContainer", obj_self); 
         goto fail;
     }
     char retval = CPyDef__config___clear_active_ConfigContainer_obj_____call__(arg___mypyc_self__, arg_self);
@@ -53346,7 +53346,7 @@ PyObject *CPyPy__config___active_network_ConfigContainer_obj_____call__(PyObject
     if (likely((Py_TYPE(obj_self) == CPyType__config___Config) || (Py_TYPE(obj_self) == CPyType__config___ConfigContainer)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._config.ConfigContainer", obj_self);
+        CPy_TypeError("brownie._config.ConfigContainer", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef__config___active_network_ConfigContainer_obj_____call__(arg___mypyc_self__, arg_self);
@@ -53493,7 +53493,7 @@ PyObject *CPyPy__config___network_type_ConfigContainer_obj_____call__(PyObject *
     if (likely((Py_TYPE(obj_self) == CPyType__config___Config) || (Py_TYPE(obj_self) == CPyType__config___ConfigContainer)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._config.ConfigContainer", obj_self);
+        CPy_TypeError("brownie._config.ConfigContainer", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef__config___network_type_ConfigContainer_obj_____call__(arg___mypyc_self__, arg_self);
@@ -53602,7 +53602,7 @@ PyObject *CPyPy__config___mode_ConfigContainer_obj_____call__(PyObject *self, Py
     if (likely((Py_TYPE(obj_self) == CPyType__config___Config) || (Py_TYPE(obj_self) == CPyType__config___ConfigContainer)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie._config.ConfigContainer", obj_self);
+        CPy_TypeError("brownie._config.ConfigContainer", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef__config___mode_ConfigContainer_obj_____call__(arg___mypyc_self__, arg_self);
@@ -53707,7 +53707,7 @@ PyObject *CPyPy__config___ConfigDict_____init__(PyObject *self, PyObject *args, 
     if (likely(PyDict_Check(obj_self)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("dict", obj_self);
+        CPy_TypeError("dict", obj_self); 
         goto fail;
     }
     PyObject *arg_values;
@@ -53716,7 +53716,7 @@ PyObject *CPyPy__config___ConfigDict_____init__(PyObject *self, PyObject *args, 
     } else if (likely(PyDict_Check(obj_values)))
         arg_values = obj_values;
     else {
-        CPy_TypeError("dict", obj_values);
+        CPy_TypeError("dict", obj_values); 
         goto fail;
     }
     char retval = CPyDef__config___ConfigDict_____init__(arg_self, arg_values);
@@ -53917,14 +53917,14 @@ PyObject *CPyPy__config___ConfigDict_____setitem__(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_self)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("dict", obj_self);
+        CPy_TypeError("dict", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
     if (likely(PyUnicode_Check(obj_key)))
         arg_key = obj_key;
     else {
-        CPy_TypeError("str", obj_key);
+        CPy_TypeError("str", obj_key); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -54030,14 +54030,14 @@ PyObject *CPyPy__config___ConfigDict___update(PyObject *self, PyObject *const *a
     if (likely(PyDict_Check(obj_self)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("dict", obj_self);
+        CPy_TypeError("dict", obj_self); 
         goto fail;
     }
     PyObject *arg_arg;
     if (likely(PyDict_Check(obj_arg)))
         arg_arg = obj_arg;
     else {
-        CPy_TypeError("dict", obj_arg);
+        CPy_TypeError("dict", obj_arg); 
         goto fail;
     }
     char retval = CPyDef__config___ConfigDict___update(arg_self, arg_arg);
@@ -54167,7 +54167,7 @@ PyObject *CPyPy__config___ConfigDict____lock(PyObject *self, PyObject *const *ar
     if (likely(PyDict_Check(obj_self)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("dict", obj_self);
+        CPy_TypeError("dict", obj_self); 
         goto fail;
     }
     char retval = CPyDef__config___ConfigDict____lock(arg_self);
@@ -54297,7 +54297,7 @@ PyObject *CPyPy__config___ConfigDict____unlock(PyObject *self, PyObject *const *
     if (likely(PyDict_Check(obj_self)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("dict", obj_self);
+        CPy_TypeError("dict", obj_self); 
         goto fail;
     }
     char retval = CPyDef__config___ConfigDict____unlock(arg_self);
@@ -54462,7 +54462,7 @@ PyObject *CPyPy__config___ConfigDict____copy(PyObject *self, PyObject *const *ar
     if (likely(PyDict_Check(obj_self)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("dict", obj_self);
+        CPy_TypeError("dict", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef__config___ConfigDict____copy(arg_self);
@@ -54920,7 +54920,7 @@ CPyL26: ;
     if (likely(PyUnicode_Check(cpy_r_r43)))
         cpy_r_r44 = cpy_r_r43;
     else {
-        CPy_TypeError("str", cpy_r_r43);
+        CPy_TypeError("str", cpy_r_r43); 
         cpy_r_r44 = NULL;
     }
     if (unlikely(cpy_r_r44 == NULL)) {
@@ -57125,7 +57125,7 @@ PyObject *CPyPy__config____load_project_compiler_config(PyObject *self, PyObject
         arg_project_path = NULL;
     }
     if (arg_project_path != NULL) goto __LL247;
-    CPy_TypeError("object or None", obj_project_path);
+    CPy_TypeError("object or None", obj_project_path); 
     goto fail;
 __LL247: ;
     PyObject *retval = CPyDef__config____load_project_compiler_config(arg_project_path);
@@ -58367,7 +58367,7 @@ PyObject *CPyPy__config____modify_hypothesis_settings(PyObject *self, PyObject *
     if (obj_parent == NULL) {
         arg_parent = NULL;
     } else {
-        arg_parent = obj_parent;
+        arg_parent = obj_parent; 
     }
     PyObject *retval = CPyDef__config____modify_hypothesis_settings(arg_settings, arg_name, arg_parent);
     return retval;
@@ -58530,14 +58530,14 @@ PyObject *CPyPy__config____recursive_update(PyObject *self, PyObject *const *arg
     if (likely(PyDict_Check(obj_original)))
         arg_original = obj_original;
     else {
-        CPy_TypeError("dict", obj_original);
+        CPy_TypeError("dict", obj_original); 
         goto fail;
     }
     PyObject *arg_new;
     if (likely(PyDict_Check(obj_new)))
         arg_new = obj_new;
     else {
-        CPy_TypeError("dict", obj_new);
+        CPy_TypeError("dict", obj_new); 
         goto fail;
     }
     char retval = CPyDef__config____recursive_update(arg_original, arg_new);
@@ -58700,7 +58700,7 @@ PyObject *CPyPy__config____update_argv_from_docopt(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_args)))
         arg_args = obj_args;
     else {
-        CPy_TypeError("dict", obj_args);
+        CPy_TypeError("dict", obj_args); 
         goto fail;
     }
     char retval = CPyDef__config____update_argv_from_docopt(arg_args);
@@ -59715,7 +59715,7 @@ CPyL15: ;
         CPy_AddTraceback("brownie/_config.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__config___globals);
         goto CPyL169;
     }
-    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r79 = CPyImport_ImportNative(cpy_r_r78, cpy_r_r69, cpy_r_r70, cpy_r_r71, cpy_r_r61, cpy_r_r62, cpy_r_r63, cpy_r_r76, cpy_r_r77, 0);
     CPy_DECREF(cpy_r_r76);
@@ -59767,7 +59767,7 @@ CPyL23: ;
         CPy_AddTraceback("brownie/_config.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__config___globals);
         goto CPyL169;
     }
-    cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r100 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._expansion' */
     cpy_r_r101 = CPyImport_ImportNative(cpy_r_r100, cpy_r_r91, cpy_r_r92, cpy_r_r93, cpy_r_r83, cpy_r_r84, cpy_r_r85, cpy_r_r98, cpy_r_r99, 0);
     CPy_DECREF(cpy_r_r98);
@@ -59830,7 +59830,7 @@ CPyL32: ;
         CPy_AddTraceback("brownie/_config.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__config___globals);
         goto CPyL169;
     }
-    cpy_r_r126 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r126 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r127 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r128 = CPyImport_ImportNative(cpy_r_r127, cpy_r_r118, cpy_r_r119, cpy_r_r120, cpy_r_r110, cpy_r_r111, cpy_r_r112, cpy_r_r125, cpy_r_r126, 0);
     CPy_DECREF(cpy_r_r125);
@@ -61002,7 +61002,7 @@ PyObject *CPyInit_brownie____expansion(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie____expansion__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -61464,7 +61464,7 @@ PyObject *CPyPy__expansion____expand(PyObject *self, PyObject *const *args, size
     if (obj_variables == NULL) {
         arg_variables = NULL;
     } else {
-        arg_variables = obj_variables;
+        arg_variables = obj_variables; 
     }
     PyObject *retval = CPyDef__expansion____expand(arg_value, arg_variables);
     return retval;
@@ -61787,7 +61787,7 @@ CPyL10: ;
         CPy_AddTraceback("brownie/_expansion.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__expansion___globals);
         goto CPyL25;
     }
-    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r39 = CPyImport_ImportNative(cpy_r_r38, cpy_r_r29, cpy_r_r30, cpy_r_r31, cpy_r_r21, cpy_r_r22, cpy_r_r23, cpy_r_r36, cpy_r_r37, 0);
     CPy_DECREF(cpy_r_r36);
@@ -61941,7 +61941,7 @@ PyObject *CPyInit_brownie___convert(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___convert__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -62084,7 +62084,7 @@ CPyL7: ;
         CPy_AddTraceback("brownie/convert/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_convert___globals);
         goto CPyL21;
     }
-    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.datatypes' */
     cpy_r_r24 = CPyImport_ImportNative(cpy_r_r23, cpy_r_r14, cpy_r_r15, cpy_r_r16, cpy_r_r6, cpy_r_r7, cpy_r_r8, cpy_r_r21, cpy_r_r22, 0);
     CPy_DECREF(cpy_r_r21);
@@ -62136,7 +62136,7 @@ CPyL15: ;
         CPy_AddTraceback("brownie/convert/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_convert___globals);
         goto CPyL21;
     }
-    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.main' */
     cpy_r_r46 = CPyImport_ImportNative(cpy_r_r45, cpy_r_r36, cpy_r_r37, cpy_r_r38, cpy_r_r28, cpy_r_r29, cpy_r_r30, cpy_r_r43, cpy_r_r44, 0);
     CPy_DECREF(cpy_r_r43);
@@ -67967,7 +67967,7 @@ PyObject *CPyInit_brownie___convert___datatypes(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___convert___datatypes__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -68130,7 +68130,7 @@ PyObject *CPyPy_datatypes_____new___3_Wei_obj_____call__(PyObject *self, PyObjec
         arg_value = NULL;
     }
     if (arg_value != NULL) goto __LL261;
-    CPy_TypeError("union[str, float, int, bytes, object, None]", obj_value);
+    CPy_TypeError("union[str, float, int, bytes, object, None]", obj_value); 
     goto fail;
 __LL261: ;
     PyObject *retval = CPyDef_datatypes_____new___3_Wei_obj_____call__(arg___mypyc_self__, arg_cls, arg_value);
@@ -68248,7 +68248,7 @@ PyObject *CPyPy_datatypes_____hash___3_Wei_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_datatypes_____hash___3_Wei_obj_____call__(arg___mypyc_self__, arg_self);
@@ -68388,7 +68388,7 @@ PyObject *CPyPy_datatypes_____lt___3_Wei_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -68530,7 +68530,7 @@ PyObject *CPyPy_datatypes_____le___3_Wei_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -68716,7 +68716,7 @@ PyObject *CPyPy_datatypes_____eq___3_Wei_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -68902,7 +68902,7 @@ PyObject *CPyPy_datatypes_____ne___3_Wei_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -69044,7 +69044,7 @@ PyObject *CPyPy_datatypes_____ge___3_Wei_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -69186,7 +69186,7 @@ PyObject *CPyPy_datatypes_____gt___3_Wei_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -69353,7 +69353,7 @@ PyObject *CPyPy_datatypes_____add___3_Wei_obj_____call__(PyObject *self, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -69515,7 +69515,7 @@ PyObject *CPyPy_datatypes_____sub___3_Wei_obj_____call__(PyObject *self, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -69776,14 +69776,14 @@ PyObject *CPyPy_datatypes___to_Wei_obj_____call__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Wei))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Wei", obj_self); 
         goto fail;
     }
     PyObject *arg_unit;
     if (likely(PyUnicode_Check(obj_unit)))
         arg_unit = obj_unit;
     else {
-        CPy_TypeError("str", obj_unit);
+        CPy_TypeError("str", obj_unit); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes___to_Wei_obj_____call__(arg___mypyc_self__, arg_self, arg_unit);
@@ -70795,7 +70795,7 @@ PyObject *CPyPy_datatypes____to_wei(PyObject *self, PyObject *const *args, size_
         arg_value = NULL;
     }
     if (arg_value != NULL) goto __LL262;
-    CPy_TypeError("union[str, float, int, bytes, object, None]", obj_value);
+    CPy_TypeError("union[str, float, int, bytes, object, None]", obj_value); 
     goto fail;
 __LL262: ;
     CPyTagged retval = CPyDef_datatypes____to_wei(arg_value);
@@ -71157,7 +71157,7 @@ PyObject *CPyPy_datatypes_____repr___3_Fixed_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes_____repr___3_Fixed_obj_____call__(arg___mypyc_self__, arg_self);
@@ -71275,7 +71275,7 @@ PyObject *CPyPy_datatypes_____hash___3_Fixed_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_datatypes_____hash___3_Fixed_obj_____call__(arg___mypyc_self__, arg_self);
@@ -71413,7 +71413,7 @@ PyObject *CPyPy_datatypes_____lt___3_Fixed_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -71553,7 +71553,7 @@ PyObject *CPyPy_datatypes_____le___3_Fixed_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -71770,7 +71770,7 @@ PyObject *CPyPy_datatypes_____eq___3_Fixed_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -71987,7 +71987,7 @@ PyObject *CPyPy_datatypes_____ne___3_Fixed_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -72127,7 +72127,7 @@ PyObject *CPyPy_datatypes_____ge___3_Fixed_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -72267,7 +72267,7 @@ PyObject *CPyPy_datatypes_____gt___3_Fixed_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -72419,7 +72419,7 @@ PyObject *CPyPy_datatypes_____add___3_Fixed_obj_____call__(PyObject *self, PyObj
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -72566,7 +72566,7 @@ PyObject *CPyPy_datatypes_____sub___3_Fixed_obj_____call__(PyObject *self, PyObj
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___Fixed))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.Fixed", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -73469,7 +73469,7 @@ PyObject *CPyPy_datatypes_____hash___3_EthAddress_obj_____call__(PyObject *self,
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___EthAddress))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.EthAddress", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.EthAddress", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_datatypes_____hash___3_EthAddress_obj_____call__(arg___mypyc_self__, arg_self);
@@ -73558,7 +73558,7 @@ PyObject *CPyPy_datatypes_____eq___3_EthAddress_obj_____call__(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___EthAddress))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.EthAddress", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.EthAddress", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -73651,7 +73651,7 @@ PyObject *CPyPy_datatypes_____ne___3_EthAddress_obj_____call__(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___EthAddress))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.EthAddress", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.EthAddress", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -73819,7 +73819,7 @@ PyObject *CPyPy_datatypes____address_compare(PyObject *self, PyObject *const *ar
     if (likely(PyUnicode_Check(obj_a)))
         arg_a = obj_a;
     else {
-        CPy_TypeError("str", obj_a);
+        CPy_TypeError("str", obj_a); 
         goto fail;
     }
     PyObject *arg_b = obj_b;
@@ -73928,7 +73928,7 @@ PyObject *CPyPy_datatypes_____new___3_HexString_obj_____call__(PyObject *self, P
     if (likely(PyUnicode_Check(obj_type_str)))
         arg_type_str = obj_type_str;
     else {
-        CPy_TypeError("str", obj_type_str);
+        CPy_TypeError("str", obj_type_str); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes_____new___3_HexString_obj_____call__(arg___mypyc_self__, arg_cls, arg_value, arg_type_str);
@@ -74023,7 +74023,7 @@ PyObject *CPyPy_datatypes_____eq___3_HexString_obj_____call__(PyObject *self, Py
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___HexString))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -74126,7 +74126,7 @@ PyObject *CPyPy_datatypes_____ne___3_HexString_obj_____call__(PyObject *self, Py
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___HexString))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -74228,7 +74228,7 @@ PyObject *CPyPy_datatypes_____str___3_HexString_obj_____call__(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___HexString))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes_____str___3_HexString_obj_____call__(arg___mypyc_self__, arg_self);
@@ -74303,7 +74303,7 @@ PyObject *CPyPy_datatypes_____repr___3_HexString_obj_____call__(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___HexString))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.HexString", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes_____repr___3_HexString_obj_____call__(arg___mypyc_self__, arg_self);
@@ -74462,7 +74462,7 @@ PyObject *CPyPy_datatypes____hex_compare(PyObject *self, PyObject *const *args, 
     if (likely(PyUnicode_Check(obj_a)))
         arg_a = obj_a;
     else {
-        CPy_TypeError("str", obj_a);
+        CPy_TypeError("str", obj_a); 
         goto fail;
     }
     PyObject *arg_b = obj_b;
@@ -75012,7 +75012,7 @@ PyObject *CPyPy_datatypes____to_bytes(PyObject *self, PyObject *const *args, siz
     } else if (likely(PyUnicode_Check(obj_type_str)))
         arg_type_str = obj_type_str;
     else {
-        CPy_TypeError("str", obj_type_str);
+        CPy_TypeError("str", obj_type_str); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes____to_bytes(arg_value, arg_type_str);
@@ -76564,7 +76564,7 @@ PyObject *CPyPy_datatypes_____new___3_ReturnValue_obj_____call__(PyObject *self,
         arg_abi = NULL;
     }
     if (arg_abi != NULL) goto __LL270;
-    CPy_TypeError("object or None", obj_abi);
+    CPy_TypeError("object or None", obj_abi); 
     goto fail;
 __LL270: ;
     PyObject *retval = CPyDef_datatypes_____new___3_ReturnValue_obj_____call__(arg___mypyc_self__, arg_cls, arg_values, arg_abi);
@@ -76682,7 +76682,7 @@ PyObject *CPyPy_datatypes_____hash___3_ReturnValue_obj_____call__(PyObject *self
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_datatypes_____hash___3_ReturnValue_obj_____call__(arg___mypyc_self__, arg_self);
@@ -76762,7 +76762,7 @@ PyObject *CPyPy_datatypes_____eq___3_ReturnValue_obj_____call__(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -76846,7 +76846,7 @@ PyObject *CPyPy_datatypes_____ne___3_ReturnValue_obj_____call__(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -77232,7 +77232,7 @@ PyObject *CPyPy_datatypes_____getitem___3_ReturnValue_obj_____call__(PyObject *s
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
@@ -77250,7 +77250,7 @@ PyObject *CPyPy_datatypes_____getitem___3_ReturnValue_obj_____call__(PyObject *s
     if (arg_key != NULL) goto __LL272;
     arg_key = obj_key;
     if (arg_key != NULL) goto __LL272;
-    CPy_TypeError("union[str, int, object]", obj_key);
+    CPy_TypeError("union[str, int, object]", obj_key); 
     goto fail;
 __LL272: ;
     PyObject *retval = CPyDef_datatypes_____getitem___3_ReturnValue_obj_____call__(arg___mypyc_self__, arg_self, arg_key);
@@ -77364,7 +77364,7 @@ PyObject *CPyPy_datatypes_____contains___3_ReturnValue_obj_____call__(PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -77530,7 +77530,7 @@ PyObject *CPyPy_datatypes___count_ReturnValue_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -77833,7 +77833,7 @@ PyObject *CPyPy_datatypes___dict_ReturnValue_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes___dict_ReturnValue_obj_____call__(arg___mypyc_self__, arg_self);
@@ -78143,7 +78143,7 @@ PyObject *CPyPy_datatypes___index_ReturnValue_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -78159,7 +78159,7 @@ PyObject *CPyPy_datatypes___index_ReturnValue_obj_____call__(PyObject *self, PyO
     if (obj_stop == NULL) {
         arg_stop = NULL;
     } else {
-        arg_stop = obj_stop;
+        arg_stop = obj_stop; 
     }
     CPyTagged retval = CPyDef_datatypes___index_ReturnValue_obj_____call__(arg___mypyc_self__, arg_self, arg_value, arg_start, arg_stop);
     if (retval == CPY_INT_TAG) {
@@ -78253,7 +78253,7 @@ PyObject *CPyPy_datatypes___items_ReturnValue_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes___items_ReturnValue_obj_____call__(arg___mypyc_self__, arg_self);
@@ -78344,7 +78344,7 @@ PyObject *CPyPy_datatypes___keys_ReturnValue_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_datatypes___ReturnValue))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self);
+        CPy_TypeError("brownie.convert.datatypes.ReturnValue", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_datatypes___keys_ReturnValue_obj_____call__(arg___mypyc_self__, arg_self);
@@ -78993,7 +78993,7 @@ CPyL18: ;
     if (likely(Py_TYPE(cpy_r_r39) == CPyType_datatypes___Wei))
         cpy_r_r40 = cpy_r_r39;
     else {
-        CPy_TypeError("brownie.convert.datatypes.Wei", cpy_r_r39);
+        CPy_TypeError("brownie.convert.datatypes.Wei", cpy_r_r39); 
         cpy_r_r40 = NULL;
     }
     if (unlikely(cpy_r_r40 == NULL)) {
@@ -80004,7 +80004,7 @@ CPyL26: ;
         CPy_AddTraceback("brownie/convert/datatypes.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_datatypes___globals);
         goto CPyL295;
     }
-    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r88 = CPyImport_ImportNative(cpy_r_r87, cpy_r_r78, cpy_r_r79, cpy_r_r80, cpy_r_r70, cpy_r_r71, cpy_r_r72, cpy_r_r85, cpy_r_r86, 0);
     CPy_DECREF(cpy_r_r85);
@@ -80056,7 +80056,7 @@ CPyL34: ;
         CPy_AddTraceback("brownie/convert/datatypes.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_datatypes___globals);
         goto CPyL295;
     }
-    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r110 = CPyImport_ImportNative(cpy_r_r109, cpy_r_r100, cpy_r_r101, cpy_r_r102, cpy_r_r92, cpy_r_r93, cpy_r_r94, cpy_r_r107, cpy_r_r108, 1);
     CPy_DECREF(cpy_r_r107);
@@ -82047,7 +82047,7 @@ PyObject *CPyInit_brownie___convert___main(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___convert___main__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -82287,7 +82287,7 @@ PyObject *CPyPy_convert___main___to_uint(PyObject *self, PyObject *const *args, 
     } else if (likely(PyUnicode_Check(obj_type_str)))
         arg_type_str = obj_type_str;
     else {
-        CPy_TypeError("str", obj_type_str);
+        CPy_TypeError("str", obj_type_str); 
         goto fail;
     }
     PyObject *retval = CPyDef_convert___main___to_uint(arg_value, arg_type_str);
@@ -82496,7 +82496,7 @@ PyObject *CPyPy_convert___main___to_int(PyObject *self, PyObject *const *args, s
     } else if (likely(PyUnicode_Check(obj_type_str)))
         arg_type_str = obj_type_str;
     else {
-        CPy_TypeError("str", obj_type_str);
+        CPy_TypeError("str", obj_type_str); 
         goto fail;
     }
     PyObject *retval = CPyDef_convert___main___to_int(arg_value, arg_type_str);
@@ -82877,7 +82877,7 @@ PyObject *CPyPy_convert___main___to_bytes(PyObject *self, PyObject *const *args,
     } else if (likely(PyUnicode_Check(obj_type_str)))
         arg_type_str = obj_type_str;
     else {
-        CPy_TypeError("str", obj_type_str);
+        CPy_TypeError("str", obj_type_str); 
         goto fail;
     }
     PyObject *retval = CPyDef_convert___main___to_bytes(arg_value, arg_type_str);
@@ -83869,7 +83869,7 @@ CPyL10: ;
         CPy_AddTraceback("brownie/convert/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_convert___main___globals);
         goto CPyL43;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 0);
     CPy_DECREF(cpy_r_r41);
@@ -83921,7 +83921,7 @@ CPyL18: ;
         CPy_AddTraceback("brownie/convert/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_convert___main___globals);
         goto CPyL43;
     }
-    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.datatypes' */
     cpy_r_r66 = CPyImport_ImportNative(cpy_r_r65, cpy_r_r56, cpy_r_r57, cpy_r_r58, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r63, cpy_r_r64, 0);
     CPy_DECREF(cpy_r_r63);
@@ -83973,7 +83973,7 @@ CPyL26: ;
         CPy_AddTraceback("brownie/convert/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_convert___main___globals);
         goto CPyL43;
     }
-    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.utils' */
     cpy_r_r88 = CPyImport_ImportNative(cpy_r_r87, cpy_r_r78, cpy_r_r79, cpy_r_r80, cpy_r_r70, cpy_r_r71, cpy_r_r72, cpy_r_r85, cpy_r_r86, 0);
     CPy_DECREF(cpy_r_r85);
@@ -84371,7 +84371,7 @@ PyObject *CPyInit_brownie___convert___normalize(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___convert___normalize__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -84656,7 +84656,7 @@ PyObject *CPyPy_normalize___format_input(PyObject *self, PyObject *const *args, 
     if (likely(PyDict_Check(obj_abi)))
         arg_abi = obj_abi;
     else {
-        CPy_TypeError("dict", obj_abi);
+        CPy_TypeError("dict", obj_abi); 
         goto fail;
     }
     PyObject *arg_inputs;
@@ -84672,7 +84672,7 @@ PyObject *CPyPy_normalize___format_input(PyObject *self, PyObject *const *args, 
         arg_inputs = NULL;
     }
     if (arg_inputs != NULL) goto __LL285;
-    CPy_TypeError("union[list, tuple]", obj_inputs);
+    CPy_TypeError("union[list, tuple]", obj_inputs); 
     goto fail;
 __LL285: ;
     PyObject *retval = CPyDef_normalize___format_input(arg_abi, arg_inputs);
@@ -84750,7 +84750,7 @@ PyObject *CPyPy_normalize___format_output(PyObject *self, PyObject *const *args,
     if (likely(PyDict_Check(obj_abi)))
         arg_abi = obj_abi;
     else {
-        CPy_TypeError("dict", obj_abi);
+        CPy_TypeError("dict", obj_abi); 
         goto fail;
     }
     PyObject *arg_outputs;
@@ -84766,7 +84766,7 @@ PyObject *CPyPy_normalize___format_output(PyObject *self, PyObject *const *args,
         arg_outputs = NULL;
     }
     if (arg_outputs != NULL) goto __LL286;
-    CPy_TypeError("union[list, tuple]", obj_outputs);
+    CPy_TypeError("union[list, tuple]", obj_outputs); 
     goto fail;
 __LL286: ;
     PyObject *retval = CPyDef_normalize___format_output(arg_abi, arg_outputs);
@@ -85356,7 +85356,7 @@ PyObject *CPyPy_normalize___format_event(PyObject *self, PyObject *const *args, 
     if (likely(PyDict_Check(obj_event)))
         arg_event = obj_event;
     else {
-        CPy_TypeError("dict", obj_event);
+        CPy_TypeError("dict", obj_event); 
         goto fail;
     }
     PyObject *retval = CPyDef_normalize___format_event(arg_event);
@@ -85788,7 +85788,7 @@ PyObject *CPyPy_normalize____format_tuple(PyObject *self, PyObject *const *args,
         arg_values = NULL;
     }
     if (arg_values != NULL) goto __LL289;
-    CPy_TypeError("union[list, tuple]", obj_values);
+    CPy_TypeError("union[list, tuple]", obj_values); 
     goto fail;
 __LL289: ;
     PyObject *retval = CPyDef_normalize____format_tuple(arg_abi_types, arg_values);
@@ -86225,7 +86225,7 @@ PyObject *CPyPy_normalize____format_array(PyObject *self, PyObject *const *args,
         arg_values = NULL;
     }
     if (arg_values != NULL) goto __LL293;
-    CPy_TypeError("union[list, tuple]", obj_values);
+    CPy_TypeError("union[list, tuple]", obj_values); 
     goto fail;
 __LL293: ;
     PyObject *retval = CPyDef_normalize____format_array(arg_abi_type, arg_values);
@@ -86442,7 +86442,7 @@ PyObject *CPyPy_normalize____format_single(PyObject *self, PyObject *const *args
     if (likely(PyUnicode_Check(obj_type_str)))
         arg_type_str = obj_type_str;
     else {
-        CPy_TypeError("str", obj_type_str);
+        CPy_TypeError("str", obj_type_str); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -86706,7 +86706,7 @@ PyObject *CPyPy_normalize____check_array(PyObject *self, PyObject *const *args, 
         arg_values = NULL;
     }
     if (arg_values != NULL) goto __LL294;
-    CPy_TypeError("union[list, tuple]", obj_values);
+    CPy_TypeError("union[list, tuple]", obj_values); 
     goto fail;
 __LL294: ;
     PyObject *arg_length;
@@ -86722,7 +86722,7 @@ __LL294: ;
         arg_length = NULL;
     }
     if (arg_length != NULL) goto __LL295;
-    CPy_TypeError("int or None", obj_length);
+    CPy_TypeError("int or None", obj_length); 
     goto fail;
 __LL295: ;
     char retval = CPyDef_normalize____check_array(arg_values, arg_length);
@@ -87188,7 +87188,7 @@ PyObject *CPyPy_normalize____iter_event_topics_gen_____next__(PyObject *self, Py
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_normalize____iter_event_topics_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_normalize____iter_event_topics_gen_____next__(arg___mypyc_self__);
@@ -87223,7 +87223,7 @@ PyObject *CPyPy_normalize____iter_event_topics_gen___send(PyObject *self, PyObje
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_normalize____iter_event_topics_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_arg = obj_arg;
@@ -87250,7 +87250,7 @@ PyObject *CPyPy_normalize____iter_event_topics_gen_____iter__(PyObject *self, Py
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_normalize____iter_event_topics_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_normalize____iter_event_topics_gen_____iter__(arg___mypyc_self__);
@@ -87310,7 +87310,7 @@ PyObject *CPyPy_normalize____iter_event_topics_gen___throw(PyObject *self, PyObj
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_normalize____iter_event_topics_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_type = obj_type;
@@ -87318,13 +87318,13 @@ PyObject *CPyPy_normalize____iter_event_topics_gen___throw(PyObject *self, PyObj
     if (obj_value == NULL) {
         arg_value = NULL;
     } else {
-        arg_value = obj_value;
+        arg_value = obj_value; 
     }
     PyObject *arg_traceback;
     if (obj_traceback == NULL) {
         arg_traceback = NULL;
     } else {
-        arg_traceback = obj_traceback;
+        arg_traceback = obj_traceback; 
     }
     PyObject *retval = CPyDef_normalize____iter_event_topics_gen___throw(arg___mypyc_self__, arg_type, arg_value, arg_traceback);
     return retval;
@@ -87423,7 +87423,7 @@ PyObject *CPyPy_normalize____iter_event_topics_gen___close(PyObject *self, PyObj
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_normalize____iter_event_topics_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.convert.normalize._iter_event_topics_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_normalize____iter_event_topics_gen___close(arg___mypyc_self__);
@@ -87474,7 +87474,7 @@ PyObject *CPyPy_normalize____iter_event_topics(PyObject *self, PyObject *const *
     if (likely(PyDict_Check(obj_event)))
         arg_event = obj_event;
     else {
-        CPy_TypeError("dict", obj_event);
+        CPy_TypeError("dict", obj_event); 
         goto fail;
     }
     PyObject *retval = CPyDef_normalize____iter_event_topics(arg_event);
@@ -87742,7 +87742,7 @@ CPyL12: ;
         CPy_AddTraceback("brownie/convert/normalize.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_normalize___globals);
         goto CPyL52;
     }
-    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r49 = CPyImport_ImportNative(cpy_r_r48, cpy_r_r39, cpy_r_r40, cpy_r_r41, cpy_r_r31, cpy_r_r32, cpy_r_r33, cpy_r_r46, cpy_r_r47, 0);
     CPy_DECREF(cpy_r_r46);
@@ -87794,7 +87794,7 @@ CPyL20: ;
         CPy_AddTraceback("brownie/convert/normalize.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_normalize___globals);
         goto CPyL52;
     }
-    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.datatypes' */
     cpy_r_r71 = CPyImport_ImportNative(cpy_r_r70, cpy_r_r61, cpy_r_r62, cpy_r_r63, cpy_r_r53, cpy_r_r54, cpy_r_r55, cpy_r_r68, cpy_r_r69, 0);
     CPy_DECREF(cpy_r_r68);
@@ -87846,7 +87846,7 @@ CPyL28: ;
         CPy_AddTraceback("brownie/convert/normalize.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_normalize___globals);
         goto CPyL52;
     }
-    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.main' */
     cpy_r_r93 = CPyImport_ImportNative(cpy_r_r92, cpy_r_r83, cpy_r_r84, cpy_r_r85, cpy_r_r75, cpy_r_r76, cpy_r_r77, cpy_r_r90, cpy_r_r91, 0);
     CPy_DECREF(cpy_r_r90);
@@ -87898,7 +87898,7 @@ CPyL36: ;
         CPy_AddTraceback("brownie/convert/normalize.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_normalize___globals);
         goto CPyL52;
     }
-    cpy_r_r113 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r113 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.utils' */
     cpy_r_r115 = CPyImport_ImportNative(cpy_r_r114, cpy_r_r105, cpy_r_r106, cpy_r_r107, cpy_r_r97, cpy_r_r98, cpy_r_r99, cpy_r_r112, cpy_r_r113, 0);
     CPy_DECREF(cpy_r_r112);
@@ -88101,7 +88101,7 @@ PyObject *CPyInit_brownie___convert___utils(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___convert___utils__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -88617,7 +88617,7 @@ PyObject *CPyPy_convert___utils___get_int_bounds(PyObject *self, PyObject *const
     if (likely(PyUnicode_Check(obj_type_str)))
         arg_type_str = obj_type_str;
     else {
-        CPy_TypeError("str", obj_type_str);
+        CPy_TypeError("str", obj_type_str); 
         goto fail;
     }
     tuple_T2II retval = CPyDef_convert___utils___get_int_bounds(arg_type_str);
@@ -89016,7 +89016,7 @@ PyObject *CPyPy_convert___utils___get_type_strings(PyObject *self, PyObject *con
         arg_substitutions = NULL;
     }
     if (arg_substitutions != NULL) goto __LL319;
-    CPy_TypeError("dict or None", obj_substitutions);
+    CPy_TypeError("dict or None", obj_substitutions); 
     goto fail;
 __LL319: ;
     PyObject *retval = CPyDef_convert___utils___get_type_strings(arg_abi_params, arg_substitutions);
@@ -89104,7 +89104,7 @@ PyObject *CPyPy_convert___utils___build_function_signature(PyObject *self, PyObj
     if (likely(PyDict_Check(obj_abi)))
         arg_abi = obj_abi;
     else {
-        CPy_TypeError("dict", obj_abi);
+        CPy_TypeError("dict", obj_abi); 
         goto fail;
     }
     PyObject *retval = CPyDef_convert___utils___build_function_signature(arg_abi);
@@ -89230,7 +89230,7 @@ PyObject *CPyPy_convert___utils___build_function_selector(PyObject *self, PyObje
     if (likely(PyDict_Check(obj_abi)))
         arg_abi = obj_abi;
     else {
-        CPy_TypeError("dict", obj_abi);
+        CPy_TypeError("dict", obj_abi); 
         goto fail;
     }
     PyObject *retval = CPyDef_convert___utils___build_function_selector(arg_abi);
@@ -89456,7 +89456,7 @@ PyObject *CPyInit_brownie___network(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -89710,7 +89710,7 @@ CPyL11: ;
         CPy_AddTraceback("brownie/network/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_network___globals);
         goto CPyL34;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.state' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 0);
     CPy_DECREF(cpy_r_r41);
@@ -90811,7 +90811,7 @@ PyObject *CPyInit_brownie___network___alert(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___alert__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -91458,7 +91458,7 @@ PyObject *CPyPy_alert_____init___3_Alert_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_alert___Alert))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.alert.Alert", obj_self);
+        CPy_TypeError("brownie.network.alert.Alert", obj_self); 
         goto fail;
     }
     PyObject *arg_fn = obj_fn;
@@ -91479,7 +91479,7 @@ PyObject *CPyPy_alert_____init___3_Alert_obj_____call__(PyObject *self, PyObject
         arg_args = NULL;
     }
     if (arg_args != NULL) goto __LL328;
-    CPy_TypeError("tuple or None", obj_args);
+    CPy_TypeError("tuple or None", obj_args); 
     goto fail;
 __LL328: ;
     PyObject *arg_kwargs;
@@ -91499,7 +91499,7 @@ __LL328: ;
         arg_kwargs = NULL;
     }
     if (arg_kwargs != NULL) goto __LL329;
-    CPy_TypeError("dict or None", obj_kwargs);
+    CPy_TypeError("dict or None", obj_kwargs); 
     goto fail;
 __LL329: ;
     double arg_delay = -113.0;
@@ -91527,7 +91527,7 @@ __LL329: ;
         arg_msg = NULL;
     }
     if (arg_msg != NULL) goto __LL330;
-    CPy_TypeError("str or None", obj_msg);
+    CPy_TypeError("str or None", obj_msg); 
     goto fail;
 __LL330: ;
     PyObject *arg_callback;
@@ -91543,7 +91543,7 @@ __LL330: ;
         arg_callback = NULL;
     }
     if (arg_callback != NULL) goto __LL331;
-    CPy_TypeError("object or None", obj_callback);
+    CPy_TypeError("object or None", obj_callback); 
     goto fail;
 __LL331: ;
     PyObject *arg_repeat;
@@ -91563,7 +91563,7 @@ __LL331: ;
         arg_repeat = NULL;
     }
     if (arg_repeat != NULL) goto __LL332;
-    CPy_TypeError("union[int, bool]", obj_repeat);
+    CPy_TypeError("union[int, bool]", obj_repeat); 
     goto fail;
 __LL332: ;
     char retval = CPyDef_alert_____init___3_Alert_obj_____call__(arg___mypyc_self__, arg_self, arg_fn, arg_args, arg_kwargs, arg_delay, arg_msg, arg_callback, arg_repeat, __bitmap);
@@ -92188,7 +92188,7 @@ PyObject *CPyPy_alert____loop_Alert_obj_____call__(PyObject *self, PyObject *con
     if (likely(Py_TYPE(obj_self) == CPyType_alert___Alert))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.alert.Alert", obj_self);
+        CPy_TypeError("brownie.network.alert.Alert", obj_self); 
         goto fail;
     }
     PyObject *arg_fn = obj_fn;
@@ -92196,14 +92196,14 @@ PyObject *CPyPy_alert____loop_Alert_obj_____call__(PyObject *self, PyObject *con
     if (likely(PyTuple_Check(obj_args)))
         arg_args = obj_args;
     else {
-        CPy_TypeError("tuple", obj_args);
+        CPy_TypeError("tuple", obj_args); 
         goto fail;
     }
     PyObject *arg_kwargs;
     if (likely(PyDict_Check(obj_kwargs)))
         arg_kwargs = obj_kwargs;
     else {
-        CPy_TypeError("dict", obj_kwargs);
+        CPy_TypeError("dict", obj_kwargs); 
         goto fail;
     }
     PyObject *arg_start_value = obj_start_value;
@@ -92225,7 +92225,7 @@ PyObject *CPyPy_alert____loop_Alert_obj_____call__(PyObject *self, PyObject *con
         arg_msg = NULL;
     }
     if (arg_msg != NULL) goto __LL335;
-    CPy_TypeError("str or None", obj_msg);
+    CPy_TypeError("str or None", obj_msg); 
     goto fail;
 __LL335: ;
     PyObject *arg_callback;
@@ -92237,7 +92237,7 @@ __LL335: ;
         arg_callback = NULL;
     }
     if (arg_callback != NULL) goto __LL336;
-    CPy_TypeError("object or None", obj_callback);
+    CPy_TypeError("object or None", obj_callback); 
     goto fail;
 __LL336: ;
     PyObject *arg_repeat;
@@ -92263,7 +92263,7 @@ __LL336: ;
         arg_repeat = NULL;
     }
     if (arg_repeat != NULL) goto __LL337;
-    CPy_TypeError("union[int, bool, None]", obj_repeat);
+    CPy_TypeError("union[int, bool, None]", obj_repeat); 
     goto fail;
 __LL337: ;
     char retval = CPyDef_alert____loop_Alert_obj_____call__(arg___mypyc_self__, arg_self, arg_fn, arg_args, arg_kwargs, arg_start_value, arg_delay, arg_msg, arg_callback, arg_repeat);
@@ -92370,7 +92370,7 @@ PyObject *CPyPy_alert___is_alive_Alert_obj_____call__(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_alert___Alert))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.alert.Alert", obj_self);
+        CPy_TypeError("brownie.network.alert.Alert", obj_self); 
         goto fail;
     }
     char retval = CPyDef_alert___is_alive_Alert_obj_____call__(arg___mypyc_self__, arg_self);
@@ -92486,7 +92486,7 @@ PyObject *CPyPy_alert___wait_Alert_obj_____call__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_alert___Alert))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.alert.Alert", obj_self);
+        CPy_TypeError("brownie.network.alert.Alert", obj_self); 
         goto fail;
     }
     PyObject *arg_timeout;
@@ -92506,7 +92506,7 @@ PyObject *CPyPy_alert___wait_Alert_obj_____call__(PyObject *self, PyObject *cons
         arg_timeout = NULL;
     }
     if (arg_timeout != NULL) goto __LL338;
-    CPy_TypeError("float or None", obj_timeout);
+    CPy_TypeError("float or None", obj_timeout); 
     goto fail;
 __LL338: ;
     char retval = CPyDef_alert___wait_Alert_obj_____call__(arg___mypyc_self__, arg_self, arg_timeout);
@@ -92613,7 +92613,7 @@ PyObject *CPyPy_alert___stop_Alert_obj_____call__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_alert___Alert))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.alert.Alert", obj_self);
+        CPy_TypeError("brownie.network.alert.Alert", obj_self); 
         goto fail;
     }
     char arg_wait;
@@ -92719,7 +92719,7 @@ PyObject *CPyPy_alert____get_start_time_Alert_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_alert___Alert))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.alert.Alert", obj_self);
+        CPy_TypeError("brownie.network.alert.Alert", obj_self); 
         goto fail;
     }
     double retval = CPyDef_alert____get_start_time_Alert_obj_____call__(arg___mypyc_self__, arg_self);
@@ -92857,7 +92857,7 @@ PyObject *CPyPy_alert___new(PyObject *self, PyObject *const *args, size_t nargs,
         arg_args = NULL;
     }
     if (arg_args != NULL) goto __LL339;
-    CPy_TypeError("tuple or None", obj_args);
+    CPy_TypeError("tuple or None", obj_args); 
     goto fail;
 __LL339: ;
     PyObject *arg_kwargs;
@@ -92877,7 +92877,7 @@ __LL339: ;
         arg_kwargs = NULL;
     }
     if (arg_kwargs != NULL) goto __LL340;
-    CPy_TypeError("dict or None", obj_kwargs);
+    CPy_TypeError("dict or None", obj_kwargs); 
     goto fail;
 __LL340: ;
     double arg_delay = -113.0;
@@ -92905,7 +92905,7 @@ __LL340: ;
         arg_msg = NULL;
     }
     if (arg_msg != NULL) goto __LL341;
-    CPy_TypeError("str or None", obj_msg);
+    CPy_TypeError("str or None", obj_msg); 
     goto fail;
 __LL341: ;
     PyObject *arg_callback;
@@ -92921,7 +92921,7 @@ __LL341: ;
         arg_callback = NULL;
     }
     if (arg_callback != NULL) goto __LL342;
-    CPy_TypeError("object or None", obj_callback);
+    CPy_TypeError("object or None", obj_callback); 
     goto fail;
 __LL342: ;
     PyObject *arg_repeat;
@@ -92941,7 +92941,7 @@ __LL342: ;
         arg_repeat = NULL;
     }
     if (arg_repeat != NULL) goto __LL343;
-    CPy_TypeError("union[int, bool]", obj_repeat);
+    CPy_TypeError("union[int, bool]", obj_repeat); 
     goto fail;
 __LL343: ;
     PyObject *retval = CPyDef_alert___new(arg_fn, arg_args, arg_kwargs, arg_delay, arg_msg, arg_callback, arg_repeat, __bitmap);
@@ -93449,7 +93449,7 @@ CPyL12: ;
         CPy_AddTraceback("brownie/network/alert.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_alert___globals);
         goto CPyL66;
     }
-    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r54 = CPyImport_ImportNative(cpy_r_r53, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r36, cpy_r_r37, cpy_r_r38, cpy_r_r51, cpy_r_r52, 1);
     CPy_DECREF(cpy_r_r51);
@@ -93501,7 +93501,7 @@ CPyL20: ;
         CPy_AddTraceback("brownie/network/alert.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_alert___globals);
         goto CPyL66;
     }
-    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r76 = CPyImport_ImportNative(cpy_r_r75, cpy_r_r66, cpy_r_r67, cpy_r_r68, cpy_r_r58, cpy_r_r59, cpy_r_r60, cpy_r_r73, cpy_r_r74, 0);
     CPy_DECREF(cpy_r_r73);
@@ -93863,7 +93863,7 @@ static PyObject *CPyDunder___getitem__event___EventDict(PyObject *obj_self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         return NULL;
     }
     PyObject *arg_key;
@@ -93879,7 +93879,7 @@ static PyObject *CPyDunder___getitem__event___EventDict(PyObject *obj_self, PyOb
         arg_key = NULL;
     }
     if (arg_key != NULL) goto __LL344;
-    CPy_TypeError("union[str, int]", obj_key);
+    CPy_TypeError("union[str, int]", obj_key); 
     return NULL;
 __LL344: ;
     return CPyDef_event___EventDict_____getitem__(arg_self, arg_key);
@@ -93902,7 +93902,7 @@ static int CPyDunder___contains__event___EventDict(PyObject *self, PyObject *obj
     if (likely(PyUnicode_Check(obj_item)))
         arg_item = obj_item;
     else {
-        CPy_TypeError("str", obj_item);
+        CPy_TypeError("str", obj_item); 
         return -1;
     }
     char val = CPyDef_event___EventDict_____contains__(self, arg_item);
@@ -94004,7 +94004,7 @@ event___EventDict_vectorcall(PyObject *type, PyObject *const *args, size_t nargs
         arg_events = NULL;
     }
     if (arg_events != NULL) goto __LL345;
-    CPy_TypeError("object or None", obj_events);
+    CPy_TypeError("object or None", obj_events); 
     goto fail;
 __LL345: ;
     PyObject *retval = CPyDef_event___EventDict(arg_events);
@@ -94183,7 +94183,7 @@ static PyObject *CPyDunder___getitem__event____EventItem(PyObject *obj_self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         return NULL;
     }
     PyObject *arg_key;
@@ -94199,7 +94199,7 @@ static PyObject *CPyDunder___getitem__event____EventItem(PyObject *obj_self, PyO
         arg_key = NULL;
     }
     if (arg_key != NULL) goto __LL346;
-    CPy_TypeError("union[int, str]", obj_key);
+    CPy_TypeError("union[int, str]", obj_key); 
     return NULL;
 __LL346: ;
     return CPyDef_event____EventItem_____getitem__(arg_self, arg_key);
@@ -94222,7 +94222,7 @@ static int CPyDunder___contains__event____EventItem(PyObject *self, PyObject *ob
     if (likely(PyUnicode_Check(obj_item)))
         arg_item = obj_item;
     else {
-        CPy_TypeError("str", obj_item);
+        CPy_TypeError("str", obj_item); 
         return -1;
     }
     char val = CPyDef_event____EventItem_____contains__(self, arg_item);
@@ -94241,7 +94241,7 @@ static PyObject *CPyDunder__RichCompare_event____EventItem(PyObject *obj_lhs, Py
             if (likely(Py_TYPE(obj_lhs) == CPyType_event____EventItem))
                 arg_lhs = obj_lhs;
             else {
-                CPy_TypeError("brownie.network.event._EventItem", obj_lhs);
+                CPy_TypeError("brownie.network.event._EventItem", obj_lhs); 
                 return NULL;
             }
             PyObject *arg_rhs = obj_rhs;
@@ -94258,7 +94258,7 @@ static PyObject *CPyDunder__RichCompare_event____EventItem(PyObject *obj_lhs, Py
             if (likely(Py_TYPE(obj_lhs) == CPyType_event____EventItem))
                 arg_lhs = obj_lhs;
             else {
-                CPy_TypeError("brownie.network.event._EventItem", obj_lhs);
+                CPy_TypeError("brownie.network.event._EventItem", obj_lhs); 
                 return NULL;
             }
             PyObject *arg_rhs = obj_rhs;
@@ -94359,7 +94359,7 @@ event____EventItem_vectorcall(PyObject *type, PyObject *const *args, size_t narg
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *arg_address;
@@ -94375,21 +94375,21 @@ event____EventItem_vectorcall(PyObject *type, PyObject *const *args, size_t narg
         arg_address = NULL;
     }
     if (arg_address != NULL) goto __LL347;
-    CPy_TypeError("str or None", obj_address);
+    CPy_TypeError("str or None", obj_address); 
     goto fail;
 __LL347: ;
     PyObject *arg_event_data;
     if (likely(PyList_Check(obj_event_data)))
         arg_event_data = obj_event_data;
     else {
-        CPy_TypeError("list", obj_event_data);
+        CPy_TypeError("list", obj_event_data); 
         goto fail;
     }
     PyObject * arg_pos;
     if (likely(PyTuple_Check(obj_pos)))
         arg_pos = obj_pos;
     else {
-        CPy_TypeError("tuple", obj_pos);
+        CPy_TypeError("tuple", obj_pos); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventItem(arg_name, arg_address, arg_event_data, arg_pos);
@@ -94898,7 +94898,7 @@ event____EventWatchData_set__callbacks_list(brownie___network___event____EventWa
     if (likely(PyList_Check(value)))
         tmp = value;
     else {
-        CPy_TypeError("list", value);
+        CPy_TypeError("list", value); 
         tmp = NULL;
     }
     if (!tmp)
@@ -96816,7 +96816,7 @@ PyObject *CPyInit_brownie___network___event(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___event__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -97605,7 +97605,7 @@ PyObject *CPyPy_event___EventDict_____init__(PyObject *self, PyObject *args, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *arg_events;
@@ -97621,7 +97621,7 @@ PyObject *CPyPy_event___EventDict_____init__(PyObject *self, PyObject *args, PyO
         arg_events = NULL;
     }
     if (arg_events != NULL) goto __LL353;
-    CPy_TypeError("object or None", obj_events);
+    CPy_TypeError("object or None", obj_events); 
     goto fail;
 __LL353: ;
     char retval = CPyDef_event___EventDict_____init__(arg_self, arg_events);
@@ -97661,7 +97661,7 @@ PyObject *CPyPy_event___EventDict_____repr__(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event___EventDict_____repr__(arg_self);
@@ -97696,7 +97696,7 @@ PyObject *CPyPy_event___EventDict_____bool__(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event___EventDict_____bool__(arg_self);
@@ -97743,14 +97743,14 @@ PyObject *CPyPy_event___EventDict_____contains__(PyObject *self, PyObject *const
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     char retval = CPyDef_event___EventDict_____contains__(arg_self, arg_name);
@@ -98133,7 +98133,7 @@ PyObject *CPyPy_event___EventDict_____getitem__(PyObject *self, PyObject *const 
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
@@ -98149,7 +98149,7 @@ PyObject *CPyPy_event___EventDict_____getitem__(PyObject *self, PyObject *const 
         arg_key = NULL;
     }
     if (arg_key != NULL) goto __LL354;
-    CPy_TypeError("union[str, int]", obj_key);
+    CPy_TypeError("union[str, int]", obj_key); 
     goto fail;
 __LL354: ;
     PyObject *retval = CPyDef_event___EventDict_____getitem__(arg_self, arg_key);
@@ -98186,7 +98186,7 @@ PyObject *CPyPy_event___EventDict_____iter__(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event___EventDict_____iter__(arg_self);
@@ -98219,7 +98219,7 @@ PyObject *CPyPy_event___EventDict_____len__(PyObject *self, PyObject *const *arg
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_event___EventDict_____len__(arg_self);
@@ -98453,7 +98453,7 @@ PyObject *CPyPy_event___EventDict_____str__(PyObject *self, PyObject *const *arg
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event___EventDict_____str__(arg_self);
@@ -98520,14 +98520,14 @@ PyObject *CPyPy_event___EventDict___count(PyObject *self, PyObject *const *args,
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     CPyTagged retval = CPyDef_event___EventDict___count(arg_self, arg_name);
@@ -98568,7 +98568,7 @@ PyObject *CPyPy_event___EventDict___items(PyObject *self, PyObject *const *args,
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event___EventDict___items(arg_self);
@@ -98605,7 +98605,7 @@ PyObject *CPyPy_event___EventDict___keys(PyObject *self, PyObject *const *args, 
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event___EventDict___keys(arg_self);
@@ -98642,7 +98642,7 @@ PyObject *CPyPy_event___EventDict___values(PyObject *self, PyObject *const *args
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventDict))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventDict", obj_self);
+        CPy_TypeError("brownie.network.event.EventDict", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event___EventDict___values(arg_self);
@@ -98718,14 +98718,14 @@ PyObject *CPyPy_event____EventItem_____init__(PyObject *self, PyObject *args, Py
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *arg_address;
@@ -98741,21 +98741,21 @@ PyObject *CPyPy_event____EventItem_____init__(PyObject *self, PyObject *args, Py
         arg_address = NULL;
     }
     if (arg_address != NULL) goto __LL357;
-    CPy_TypeError("str or None", obj_address);
+    CPy_TypeError("str or None", obj_address); 
     goto fail;
 __LL357: ;
     PyObject *arg_event_data;
     if (likely(PyList_Check(obj_event_data)))
         arg_event_data = obj_event_data;
     else {
-        CPy_TypeError("list", obj_event_data);
+        CPy_TypeError("list", obj_event_data); 
         goto fail;
     }
     PyObject * arg_pos;
     if (likely(PyTuple_Check(obj_pos)))
         arg_pos = obj_pos;
     else {
-        CPy_TypeError("tuple", obj_pos);
+        CPy_TypeError("tuple", obj_pos); 
         goto fail;
     }
     char retval = CPyDef_event____EventItem_____init__(arg_self, arg_name, arg_address, arg_event_data, arg_pos);
@@ -99223,7 +99223,7 @@ PyObject *CPyPy_event____EventItem_____getitem__(PyObject *self, PyObject *const
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
@@ -99239,7 +99239,7 @@ PyObject *CPyPy_event____EventItem_____getitem__(PyObject *self, PyObject *const
         arg_key = NULL;
     }
     if (arg_key != NULL) goto __LL358;
-    CPy_TypeError("union[int, str]", obj_key);
+    CPy_TypeError("union[int, str]", obj_key); 
     goto fail;
 __LL358: ;
     PyObject *retval = CPyDef_event____EventItem_____getitem__(arg_self, arg_key);
@@ -99293,14 +99293,14 @@ PyObject *CPyPy_event____EventItem_____contains__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     char retval = CPyDef_event____EventItem_____contains__(arg_self, arg_name);
@@ -99347,7 +99347,7 @@ PyObject *CPyPy_event____EventItem_____len__(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_event____EventItem_____len__(arg_self);
@@ -99386,7 +99386,7 @@ PyObject *CPyPy_event____EventItem_____repr__(PyObject *self, PyObject *const *a
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventItem_____repr__(arg_self);
@@ -99527,7 +99527,7 @@ PyObject *CPyPy_event____EventItem_____str__(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventItem_____str__(arg_self);
@@ -99569,7 +99569,7 @@ PyObject *CPyPy_event____EventItem_____iter__(PyObject *self, PyObject *const *a
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventItem_____iter__(arg_self);
@@ -99765,7 +99765,7 @@ PyObject *CPyPy_event____EventItem_____eq__(PyObject *self, PyObject *const *arg
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *arg_other = obj_other;
@@ -99919,7 +99919,7 @@ PyObject *CPyPy_event____EventItem___items(PyObject *self, PyObject *const *args
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventItem___items(arg_self);
@@ -100077,7 +100077,7 @@ PyObject *CPyPy_event____EventItem___keys(PyObject *self, PyObject *const *args,
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventItem___keys(arg_self);
@@ -100156,7 +100156,7 @@ PyObject *CPyPy_event____EventItem___values(PyObject *self, PyObject *const *arg
     if (likely(Py_TYPE(obj_self) == CPyType_event____EventItem))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj_self);
+        CPy_TypeError("brownie.network.event._EventItem", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventItem___values(arg_self);
@@ -100191,7 +100191,7 @@ PyObject *CPyPy_event____EventItem_____ne__(PyObject *self, PyObject *const *arg
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_event____EventItem))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.event._EventItem", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.event._EventItem", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_rhs = obj_rhs;
@@ -100409,7 +100409,7 @@ PyObject *CPyPy_event____EventWatchData_____init__(PyObject *self, PyObject *arg
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *arg_event = obj_event;
@@ -100591,7 +100591,7 @@ PyObject *CPyPy_event____EventWatchData_____init___3___EventWatchData_glue(PyObj
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *arg_event = obj_event;
@@ -100667,7 +100667,7 @@ PyObject *CPyPy_event____EventWatchData___get_new_events(PyObject *self, PyObjec
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventWatchData___get_new_events(arg_self);
@@ -100691,7 +100691,7 @@ PyObject *CPyDef_event____EventWatchData___get_new_events___3_EventWatchData_glu
     if (likely(PyList_Check(cpy_r_r3)))
         cpy_r_r4 = cpy_r_r3;
     else {
-        CPy_TypeError("list", cpy_r_r3);
+        CPy_TypeError("list", cpy_r_r3); 
         cpy_r_r4 = NULL;
     }
     if (cpy_r_r4 == NULL) goto CPyL3;
@@ -100712,7 +100712,7 @@ PyObject *CPyPy_event____EventWatchData___get_new_events___3_EventWatchData_glue
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventWatchData___get_new_events___3_EventWatchData_glue(arg_self);
@@ -100788,7 +100788,7 @@ PyObject *CPyPy_event____EventWatchData___reset_timer(PyObject *self, PyObject *
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event____EventWatchData___reset_timer(arg_self);
@@ -100837,7 +100837,7 @@ PyObject *CPyPy_event____EventWatchData___reset_timer___3_EventWatchData_glue(Py
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event____EventWatchData___reset_timer___3_EventWatchData_glue(arg_self);
@@ -100970,7 +100970,7 @@ PyObject *CPyPy_event____EventWatchData___add_callback(PyObject *self, PyObject 
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *arg_callback = obj_callback;
@@ -101080,7 +101080,7 @@ PyObject *CPyPy_event____EventWatchData___add_callback___3_EventWatchData_glue(P
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *arg_callback = obj_callback;
@@ -101163,7 +101163,7 @@ PyObject *CPyPy_event____EventWatchData___update_delay(PyObject *self, PyObject 
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     double arg_new_delay;
@@ -101224,7 +101224,7 @@ PyObject *CPyPy_event____EventWatchData___update_delay___3_EventWatchData_glue(P
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     double arg_new_delay;
@@ -101344,7 +101344,7 @@ PyObject *CPyPy_event____map_callback_on_list__trigger_callbacks__EventWatchData
     if (likely(PyList_Check(obj_data_to_map)))
         arg_data_to_map = obj_data_to_map;
     else {
-        CPy_TypeError("list", obj_data_to_map);
+        CPy_TypeError("list", obj_data_to_map); 
         goto fail;
     }
     char retval = CPyDef_event____map_callback_on_list__trigger_callbacks__EventWatchData_obj_____call__(arg___mypyc_self__, arg_callback, arg_data_to_map);
@@ -101656,14 +101656,14 @@ PyObject *CPyPy_event____EventWatchData____trigger_callbacks(PyObject *self, PyO
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *arg_events_data;
     if (likely(PyList_Check(obj_events_data)))
         arg_events_data = obj_events_data;
     else {
-        CPy_TypeError("list", obj_events_data);
+        CPy_TypeError("list", obj_events_data); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventWatchData____trigger_callbacks(arg_self, arg_events_data);
@@ -101687,7 +101687,7 @@ PyObject *CPyDef_event____EventWatchData____trigger_callbacks___3_EventWatchData
     if (likely(PyList_Check(cpy_r_r3)))
         cpy_r_r4 = cpy_r_r3;
     else {
-        CPy_TypeError("list", cpy_r_r3);
+        CPy_TypeError("list", cpy_r_r3); 
         cpy_r_r4 = NULL;
     }
     if (cpy_r_r4 == NULL) goto CPyL3;
@@ -101709,14 +101709,14 @@ PyObject *CPyPy_event____EventWatchData____trigger_callbacks___3_EventWatchData_
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     PyObject *arg_events_data;
     if (likely(PyList_Check(obj_events_data)))
         arg_events_data = obj_events_data;
     else {
-        CPy_TypeError("list", obj_events_data);
+        CPy_TypeError("list", obj_events_data); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____EventWatchData____trigger_callbacks___3_EventWatchData_glue(arg_self, arg_events_data);
@@ -101836,7 +101836,7 @@ PyObject *CPyPy_event____EventWatchData___time_left(PyObject *self, PyObject *co
     if (likely(PyObject_TypeCheck(obj_self, CPyType_event____EventWatchData)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj_self);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj_self); 
         goto fail;
     }
     double retval = CPyDef_event____EventWatchData___time_left(arg_self);
@@ -101888,7 +101888,7 @@ PyObject *CPyPy_event____EventWatchData___time_left___3_EventWatchData_glue(PyOb
     if (likely(PyObject_TypeCheck(obj___mypyc_self__, CPyType_event____EventWatchData)))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.event._EventWatchData", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.event._EventWatchData", obj___mypyc_self__); 
         goto fail;
     }
     double retval = CPyDef_event____EventWatchData___time_left___3_EventWatchData_glue(arg___mypyc_self__);
@@ -102118,7 +102118,7 @@ PyObject *CPyPy_event_____init___3_EventWatcher_obj_____call__(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event_____init___3_EventWatcher_obj_____call__(arg___mypyc_self__, arg_self);
@@ -102212,7 +102212,7 @@ PyObject *CPyPy_event_____del___3_EventWatcher_obj_____call__(PyObject *self, Py
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event_____del___3_EventWatcher_obj_____call__(arg___mypyc_self__, arg_self);
@@ -102537,7 +102537,7 @@ PyObject *CPyPy_event___stop_EventWatcher_obj_____call__(PyObject *self, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     char arg_wait;
@@ -102650,7 +102650,7 @@ PyObject *CPyPy_event___reset_EventWatcher_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event___reset_EventWatcher_obj_____call__(arg___mypyc_self__, arg_self);
@@ -103003,7 +103003,7 @@ CPyL25: ;
         cpy_r_r43 = NULL;
     }
     if (cpy_r_r43 != NULL) goto __LL367;
-    CPy_TypeError("brownie.network.event._EventWatchData or None", cpy_r_r42);
+    CPy_TypeError("brownie.network.event._EventWatchData or None", cpy_r_r42); 
     cpy_r_r43 = NULL;
 __LL367: ;
     if (unlikely(cpy_r_r43 == NULL)) {
@@ -103593,7 +103593,7 @@ PyObject *CPyPy_event___add_event_callback_EventWatcher_obj_____call__(PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     PyObject *arg_event = obj_event;
@@ -104018,7 +104018,7 @@ PyObject *CPyPy_event____setup_EventWatcher_obj_____call__(PyObject *self, PyObj
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event____setup_EventWatcher_obj_____call__(arg___mypyc_self__, arg_self);
@@ -104275,7 +104275,7 @@ PyObject *CPyPy_event____start_watch_EventWatcher_obj_____call__(PyObject *self,
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     char retval = CPyDef_event____start_watch_EventWatcher_obj_____call__(arg___mypyc_self__, arg_self);
@@ -104934,7 +104934,7 @@ __LL379: ;
         if (likely(PyUnicode_Check(__tmp380)))
             __tmp381 = __tmp380;
         else {
-            CPy_TypeError("str", __tmp380);
+            CPy_TypeError("str", __tmp380); 
             __tmp381 = NULL;
         }
         cpy_r_r75.f0 = __tmp381;
@@ -104944,7 +104944,7 @@ __LL379: ;
         if (likely(PyObject_TypeCheck(__tmp382, CPyType_event____EventWatchData)))
             __tmp383 = __tmp382;
         else {
-            CPy_TypeError("brownie.network.event._EventWatchData", __tmp382);
+            CPy_TypeError("brownie.network.event._EventWatchData", __tmp382); 
             __tmp383 = NULL;
         }
         cpy_r_r75.f1 = __tmp383;
@@ -105764,7 +105764,7 @@ PyObject *CPyPy_event____loop_EventWatcher_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_event___EventWatcher))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.event.EventWatcher", obj_self);
+        CPy_TypeError("brownie.network.event.EventWatcher", obj_self); 
         goto fail;
     }
     PyObject *arg_stop_event = obj_stop_event;
@@ -106634,7 +106634,7 @@ PyObject *CPyPy_event____get_topics(PyObject *self, PyObject *const *args, size_
     if (likely(PyList_Check(obj_abi)))
         arg_abi = obj_abi;
     else {
-        CPy_TypeError("list", obj_abi);
+        CPy_TypeError("list", obj_abi); 
         goto fail;
     }
     PyObject *retval = CPyDef_event____get_topics(arg_abi);
@@ -106719,14 +106719,14 @@ PyObject *CPyPy_event____add_deployment_topics(PyObject *self, PyObject *const *
     if (likely(PyUnicode_Check(obj_address)))
         arg_address = obj_address;
     else {
-        CPy_TypeError("str", obj_address);
+        CPy_TypeError("str", obj_address); 
         goto fail;
     }
     PyObject *arg_abi;
     if (likely(PyList_Check(obj_abi)))
         arg_abi = obj_abi;
     else {
-        CPy_TypeError("list", obj_abi);
+        CPy_TypeError("list", obj_abi); 
         goto fail;
     }
     char retval = CPyDef_event____add_deployment_topics(arg_address, arg_abi);
@@ -107034,7 +107034,7 @@ CPyL29: ;
     if (likely(PyList_Check(cpy_r_r41)))
         cpy_r_r42 = cpy_r_r41;
     else {
-        CPy_TypeError("list", cpy_r_r41);
+        CPy_TypeError("list", cpy_r_r41); 
         cpy_r_r42 = NULL;
     }
     if (unlikely(cpy_r_r42 == NULL)) {
@@ -107596,7 +107596,7 @@ PyObject *CPyPy_event____decode_logs(PyObject *self, PyObject *const *args, size
     if (likely(PyList_Check(obj_logs)))
         arg_logs = obj_logs;
     else {
-        CPy_TypeError("list", obj_logs);
+        CPy_TypeError("list", obj_logs); 
         goto fail;
     }
     PyObject *arg_contracts;
@@ -107616,7 +107616,7 @@ PyObject *CPyPy_event____decode_logs(PyObject *self, PyObject *const *args, size
         arg_contracts = NULL;
     }
     if (arg_contracts != NULL) goto __LL387;
-    CPy_TypeError("dict or None", obj_contracts);
+    CPy_TypeError("dict or None", obj_contracts); 
     goto fail;
 __LL387: ;
     PyObject *retval = CPyDef_event____decode_logs(arg_logs, arg_contracts);
@@ -108156,7 +108156,7 @@ __LL389: ;
         if (likely(PyUnicode_Check(__tmp390)))
             __tmp391 = __tmp390;
         else {
-            CPy_TypeError("str", __tmp390);
+            CPy_TypeError("str", __tmp390); 
             __tmp391 = NULL;
         }
         cpy_r_r104.f0 = __tmp391;
@@ -108585,7 +108585,7 @@ PyObject *CPyPy_event____decode_ds_note(PyObject *self, PyObject *const *args, s
     if (arg_log != NULL) goto __LL394;
     arg_log = obj_log;
     if (arg_log != NULL) goto __LL394;
-    CPy_TypeError("union[brownie.network.event._EventItem, object]", obj_log);
+    CPy_TypeError("union[brownie.network.event._EventItem, object]", obj_log); 
     goto fail;
 __LL394: ;
     PyObject *arg_contract = obj_contract;
@@ -108979,7 +108979,7 @@ PyObject *CPyPy_event____create_event_filter(PyObject *self, PyObject *const *ar
         arg_from_block = NULL;
     }
     if (arg_from_block != NULL) goto __LL395;
-    CPy_TypeError("int or None", obj_from_block);
+    CPy_TypeError("int or None", obj_from_block); 
     goto fail;
 __LL395: ;
     PyObject *arg_to_block;
@@ -108999,7 +108999,7 @@ __LL395: ;
         arg_to_block = NULL;
     }
     if (arg_to_block != NULL) goto __LL396;
-    CPy_TypeError("int or None", obj_to_block);
+    CPy_TypeError("int or None", obj_to_block); 
     goto fail;
 __LL396: ;
     PyObject *retval = CPyDef_event____create_event_filter(arg_event, arg_from_block, arg_to_block);
@@ -109886,7 +109886,7 @@ CPyL21: ;
         CPy_AddTraceback("brownie/network/event.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_event___globals);
         goto CPyL207;
     }
-    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r105 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r106 = CPyImport_ImportNative(cpy_r_r105, cpy_r_r96, cpy_r_r97, cpy_r_r98, cpy_r_r88, cpy_r_r89, cpy_r_r90, cpy_r_r103, cpy_r_r104, 0);
     CPy_DECREF(cpy_r_r103);
@@ -109938,7 +109938,7 @@ CPyL29: ;
         CPy_AddTraceback("brownie/network/event.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_event___globals);
         goto CPyL207;
     }
-    cpy_r_r126 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r126 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r127 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r128 = CPyImport_ImportNative(cpy_r_r127, cpy_r_r118, cpy_r_r119, cpy_r_r120, cpy_r_r110, cpy_r_r111, cpy_r_r112, cpy_r_r125, cpy_r_r126, 0);
     CPy_DECREF(cpy_r_r125);
@@ -110001,7 +110001,7 @@ CPyL38: ;
         CPy_AddTraceback("brownie/network/event.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_event___globals);
         goto CPyL207;
     }
-    cpy_r_r153 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r153 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r154 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.datatypes' */
     cpy_r_r155 = CPyImport_ImportNative(cpy_r_r154, cpy_r_r145, cpy_r_r146, cpy_r_r147, cpy_r_r137, cpy_r_r138, cpy_r_r139, cpy_r_r152, cpy_r_r153, 0);
     CPy_DECREF(cpy_r_r152);
@@ -110053,7 +110053,7 @@ CPyL46: ;
         CPy_AddTraceback("brownie/network/event.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_event___globals);
         goto CPyL207;
     }
-    cpy_r_r175 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r175 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r176 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert.normalize' */
     cpy_r_r177 = CPyImport_ImportNative(cpy_r_r176, cpy_r_r167, cpy_r_r168, cpy_r_r169, cpy_r_r159, cpy_r_r160, cpy_r_r161, cpy_r_r174, cpy_r_r175, 0);
     CPy_DECREF(cpy_r_r174);
@@ -110116,7 +110116,7 @@ CPyL55: ;
         CPy_AddTraceback("brownie/network/event.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_event___globals);
         goto CPyL207;
     }
-    cpy_r_r202 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r202 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r203 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r204 = CPyImport_ImportNative(cpy_r_r203, cpy_r_r194, cpy_r_r195, cpy_r_r196, cpy_r_r186, cpy_r_r187, cpy_r_r188, cpy_r_r201, cpy_r_r202, 0);
     CPy_DECREF(cpy_r_r201);
@@ -110168,7 +110168,7 @@ CPyL63: ;
         CPy_AddTraceback("brownie/network/event.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_event___globals);
         goto CPyL207;
     }
-    cpy_r_r224 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r224 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r225 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r226 = CPyImport_ImportNative(cpy_r_r225, cpy_r_r216, cpy_r_r217, cpy_r_r218, cpy_r_r208, cpy_r_r209, cpy_r_r210, cpy_r_r223, cpy_r_r224, 1);
     CPy_DECREF(cpy_r_r223);
@@ -111516,7 +111516,7 @@ PyObject *CPyInit_brownie___network___middlewares(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___middlewares__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -111633,7 +111633,7 @@ PyObject *CPyPy_middlewares___BrownieMiddlewareABC_____init__(PyObject *self, Py
     if (likely(PyObject_TypeCheck(obj_self, CPyType_middlewares___BrownieMiddlewareABC)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self);
+        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self); 
         goto fail;
     }
     PyObject *arg_w3 = obj_w3;
@@ -111688,7 +111688,7 @@ PyObject *CPyPy_middlewares___BrownieMiddlewareABC___get_layer(PyObject *self, P
     if (likely(PyUnicode_Check(obj_network_type)))
         arg_network_type = obj_network_type;
     else {
-        CPy_TypeError("str", obj_network_type);
+        CPy_TypeError("str", obj_network_type); 
         goto fail;
     }
     PyObject *retval = CPyDef_middlewares___BrownieMiddlewareABC___get_layer(arg_cls, arg_w3, arg_network_type);
@@ -111758,7 +111758,7 @@ PyObject *CPyPy_middlewares___BrownieMiddlewareABC___wrap_make_request(PyObject 
     if (likely(PyObject_TypeCheck(obj_self, CPyType_middlewares___BrownieMiddlewareABC)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self);
+        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self); 
         goto fail;
     }
     PyObject *arg_make_request = obj_make_request;
@@ -111786,7 +111786,7 @@ PyObject *CPyPy_middlewares___BrownieMiddlewareABC___wrap_make_batch_request(PyO
     if (likely(PyObject_TypeCheck(obj_self, CPyType_middlewares___BrownieMiddlewareABC)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self);
+        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self); 
         goto fail;
     }
     PyObject *arg_make_batch_request = obj_make_batch_request;
@@ -111835,7 +111835,7 @@ PyObject *CPyPy_middlewares___BrownieMiddlewareABC___process_request(PyObject *s
     if (likely(PyObject_TypeCheck(obj_self, CPyType_middlewares___BrownieMiddlewareABC)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self);
+        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self); 
         goto fail;
     }
     PyObject *arg_make_request = obj_make_request;
@@ -111843,7 +111843,7 @@ PyObject *CPyPy_middlewares___BrownieMiddlewareABC___process_request(PyObject *s
     if (likely(PyUnicode_Check(obj_method)))
         arg_method = obj_method;
     else {
-        CPy_TypeError("str", obj_method);
+        CPy_TypeError("str", obj_method); 
         goto fail;
     }
     PyObject *arg_params = obj_params;
@@ -111869,7 +111869,7 @@ PyObject *CPyPy_middlewares___BrownieMiddlewareABC___uninstall(PyObject *self, P
     if (likely(PyObject_TypeCheck(obj_self, CPyType_middlewares___BrownieMiddlewareABC)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self);
+        CPy_TypeError("brownie.network.middlewares.BrownieMiddlewareABC", obj_self); 
         goto fail;
     }
     char retval = CPyDef_middlewares___BrownieMiddlewareABC___uninstall(arg_self);
@@ -112037,7 +112037,7 @@ PyObject *CPyPy_middlewares___get_middlewares(PyObject *self, PyObject *const *a
     if (likely(PyUnicode_Check(obj_network_type)))
         arg_network_type = obj_network_type;
     else {
-        CPy_TypeError("str", obj_network_type);
+        CPy_TypeError("str", obj_network_type); 
         goto fail;
     }
     PyObject *retval = CPyDef_middlewares___get_middlewares(arg_web3, arg_network_type);
@@ -113304,7 +113304,7 @@ caching___RequestCachingMiddleware_set_block_cache(brownie___network___middlewar
     if (likely(PyDict_Check(value)))
         tmp = value;
     else {
-        CPy_TypeError("dict", value);
+        CPy_TypeError("dict", value); 
         tmp = NULL;
     }
     if (!tmp)
@@ -113574,7 +113574,7 @@ PyObject *CPyInit_brownie___network___middlewares___caching(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___middlewares___caching__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -113929,7 +113929,7 @@ PyObject *CPyPy_caching____strip_push_data(PyObject *self, PyObject *const *args
     if (likely(PyBytes_Check(obj_bytecode)))
         arg_bytecode = obj_bytecode;
     else {
-        CPy_TypeError("bytes", obj_bytecode);
+        CPy_TypeError("bytes", obj_bytecode); 
         goto fail;
     }
     PyObject *retval = CPyDef_caching____strip_push_data(arg_bytecode);
@@ -115107,7 +115107,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware_____init__(PyObject *self, Py
     if (likely(Py_TYPE(obj_self) == CPyType_caching___RequestCachingMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self); 
         goto fail;
     }
     PyObject *arg_w3 = obj_w3;
@@ -115570,7 +115570,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware___get_layer(PyObject *self, P
     if (likely(PyUnicode_Check(obj_network_type)))
         arg_network_type = obj_network_type;
     else {
-        CPy_TypeError("str", obj_network_type);
+        CPy_TypeError("str", obj_network_type); 
         goto fail;
     }
     PyObject *retval = CPyDef_caching___RequestCachingMiddleware___get_layer(arg_cls, arg_w3, arg_network_type);
@@ -115655,7 +115655,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware___time_since(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_caching___RequestCachingMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self); 
         goto fail;
     }
     double retval = CPyDef_caching___RequestCachingMiddleware___time_since(arg_self);
@@ -115845,7 +115845,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware___loop_exception_handler(PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_caching___RequestCachingMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self); 
         goto fail;
     }
     char retval = CPyDef_caching___RequestCachingMiddleware___loop_exception_handler(arg_self);
@@ -116614,7 +116614,7 @@ CPyL81: ;
     if (likely(PyList_Check(cpy_r_r129)))
         cpy_r_r130 = cpy_r_r129;
     else {
-        CPy_TypeError("list", cpy_r_r129);
+        CPy_TypeError("list", cpy_r_r129); 
         cpy_r_r130 = NULL;
     }
     if (unlikely(cpy_r_r130 == NULL)) {
@@ -117332,7 +117332,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware___block_filter_loop(PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_caching___RequestCachingMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self); 
         goto fail;
     }
     char retval = CPyDef_caching___RequestCachingMiddleware___block_filter_loop(arg_self);
@@ -118806,7 +118806,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware___process_request(PyObject *s
     if (likely(Py_TYPE(obj_self) == CPyType_caching___RequestCachingMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self); 
         goto fail;
     }
     PyObject *arg_make_request = obj_make_request;
@@ -118814,7 +118814,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware___process_request(PyObject *s
     if (likely(PyUnicode_Check(obj_method)))
         arg_method = obj_method;
     else {
-        CPy_TypeError("str", obj_method);
+        CPy_TypeError("str", obj_method); 
         goto fail;
     }
     PyObject *arg_params = obj_params;
@@ -119110,7 +119110,7 @@ PyObject *CPyPy_caching___RequestCachingMiddleware___uninstall(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_caching___RequestCachingMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.caching.RequestCachingMiddleware", obj_self); 
         goto fail;
     }
     char retval = CPyDef_caching___RequestCachingMiddleware___uninstall(arg_self);
@@ -119419,7 +119419,7 @@ CPyL13: ;
         CPy_AddTraceback("brownie/network/middlewares/caching.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_caching___globals);
         goto CPyL55;
     }
-    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r66 = CPyImport_ImportNative(cpy_r_r65, cpy_r_r56, cpy_r_r57, cpy_r_r58, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r63, cpy_r_r64, 0);
     CPy_DECREF(cpy_r_r63);
@@ -119471,7 +119471,7 @@ CPyL21: ;
         CPy_AddTraceback("brownie/network/middlewares/caching.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_caching___globals);
         goto CPyL55;
     }
-    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r86 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r88 = CPyImport_ImportNative(cpy_r_r87, cpy_r_r78, cpy_r_r79, cpy_r_r80, cpy_r_r70, cpy_r_r71, cpy_r_r72, cpy_r_r85, cpy_r_r86, 0);
     CPy_DECREF(cpy_r_r85);
@@ -119523,7 +119523,7 @@ CPyL29: ;
         CPy_AddTraceback("brownie/network/middlewares/caching.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_caching___globals);
         goto CPyL55;
     }
-    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.middlewares' */
     cpy_r_r110 = CPyImport_ImportNative(cpy_r_r109, cpy_r_r100, cpy_r_r101, cpy_r_r102, cpy_r_r92, cpy_r_r93, cpy_r_r94, cpy_r_r107, cpy_r_r108, 1);
     CPy_DECREF(cpy_r_r107);
@@ -119575,7 +119575,7 @@ CPyL37: ;
         CPy_AddTraceback("brownie/network/middlewares/caching.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_caching___globals);
         goto CPyL55;
     }
-    cpy_r_r130 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r130 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r131 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils.sql' */
     cpy_r_r132 = CPyImport_ImportNative(cpy_r_r131, cpy_r_r122, cpy_r_r123, cpy_r_r124, cpy_r_r114, cpy_r_r115, cpy_r_r116, cpy_r_r129, cpy_r_r130, 0);
     CPy_DECREF(cpy_r_r129);
@@ -119942,7 +119942,7 @@ PyObject *CPyInit_brownie___network___middlewares___catch_tx_revert(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___middlewares___catch_tx_revert__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -120004,7 +120004,7 @@ PyObject *CPyPy_catch_tx_revert___TxRevertCatcherMiddleware___get_layer(PyObject
     if (likely(PyUnicode_Check(obj_network_type)))
         arg_network_type = obj_network_type;
     else {
-        CPy_TypeError("str", obj_network_type);
+        CPy_TypeError("str", obj_network_type); 
         goto fail;
     }
     PyObject *retval = CPyDef_catch_tx_revert___TxRevertCatcherMiddleware___get_layer(arg_cls, arg_w3, arg_network_type);
@@ -120465,7 +120465,7 @@ PyObject *CPyPy_catch_tx_revert___TxRevertCatcherMiddleware___process_request(Py
     if (likely(Py_TYPE(obj_self) == CPyType_catch_tx_revert___TxRevertCatcherMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.catch_tx_revert.TxRevertCatcherMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.catch_tx_revert.TxRevertCatcherMiddleware", obj_self); 
         goto fail;
     }
     PyObject *arg_make_request = obj_make_request;
@@ -120473,7 +120473,7 @@ PyObject *CPyPy_catch_tx_revert___TxRevertCatcherMiddleware___process_request(Py
     if (likely(PyUnicode_Check(obj_method)))
         arg_method = obj_method;
     else {
-        CPy_TypeError("str", obj_method);
+        CPy_TypeError("str", obj_method); 
         goto fail;
     }
     PyObject *arg_params = obj_params;
@@ -120646,7 +120646,7 @@ CPyL11: ;
         CPy_AddTraceback("brownie/network/middlewares/catch_tx_revert.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_catch_tx_revert___globals);
         goto CPyL25;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.middlewares' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 1);
     CPy_DECREF(cpy_r_r41);
@@ -120959,7 +120959,7 @@ PyObject *CPyInit_brownie___network___middlewares___ganache7(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___middlewares___ganache7__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -121086,7 +121086,7 @@ PyObject *CPyPy_ganache7___Ganache7MiddleWare___get_layer(PyObject *self, PyObje
     if (likely(PyUnicode_Check(obj_network_type)))
         arg_network_type = obj_network_type;
     else {
-        CPy_TypeError("str", obj_network_type);
+        CPy_TypeError("str", obj_network_type); 
         goto fail;
     }
     PyObject *retval = CPyDef_ganache7___Ganache7MiddleWare___get_layer(arg_cls, arg_w3, arg_network_type);
@@ -121640,7 +121640,7 @@ PyObject *CPyPy_ganache7___Ganache7MiddleWare___process_request(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_ganache7___Ganache7MiddleWare))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.ganache7.Ganache7MiddleWare", obj_self);
+        CPy_TypeError("brownie.network.middlewares.ganache7.Ganache7MiddleWare", obj_self); 
         goto fail;
     }
     PyObject *arg_make_request = obj_make_request;
@@ -121648,7 +121648,7 @@ PyObject *CPyPy_ganache7___Ganache7MiddleWare___process_request(PyObject *self, 
     if (likely(PyUnicode_Check(obj_method)))
         arg_method = obj_method;
     else {
-        CPy_TypeError("str", obj_method);
+        CPy_TypeError("str", obj_method); 
         goto fail;
     }
     PyObject *arg_params = obj_params;
@@ -121821,7 +121821,7 @@ CPyL11: ;
         CPy_AddTraceback("brownie/network/middlewares/ganache7.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_ganache7___globals);
         goto CPyL25;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.middlewares' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 1);
     CPy_DECREF(cpy_r_r41);
@@ -122134,7 +122134,7 @@ PyObject *CPyInit_brownie___network___middlewares___geth_poa(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___middlewares___geth_poa__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -122360,7 +122360,7 @@ PyObject *CPyPy_geth_poa___GethPOAMiddleware___get_layer(PyObject *self, PyObjec
     if (likely(PyUnicode_Check(obj_network_type)))
         arg_network_type = obj_network_type;
     else {
-        CPy_TypeError("str", obj_network_type);
+        CPy_TypeError("str", obj_network_type); 
         goto fail;
     }
     PyObject *retval = CPyDef_geth_poa___GethPOAMiddleware___get_layer(arg_cls, arg_w3, arg_network_type);
@@ -122451,7 +122451,7 @@ PyObject *CPyPy_geth_poa___GethPOAMiddleware___process_request(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_geth_poa___GethPOAMiddleware))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.geth_poa.GethPOAMiddleware", obj_self);
+        CPy_TypeError("brownie.network.middlewares.geth_poa.GethPOAMiddleware", obj_self); 
         goto fail;
     }
     PyObject *arg_make_request = obj_make_request;
@@ -122459,7 +122459,7 @@ PyObject *CPyPy_geth_poa___GethPOAMiddleware___process_request(PyObject *self, P
     if (likely(PyUnicode_Check(obj_method)))
         arg_method = obj_method;
     else {
-        CPy_TypeError("str", obj_method);
+        CPy_TypeError("str", obj_method); 
         goto fail;
     }
     PyObject *arg_params = obj_params;
@@ -122648,7 +122648,7 @@ CPyL12: ;
         CPy_AddTraceback("brownie/network/middlewares/geth_poa.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_geth_poa___globals);
         goto CPyL26;
     }
-    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.middlewares' */
     cpy_r_r49 = CPyImport_ImportNative(cpy_r_r48, cpy_r_r39, cpy_r_r40, cpy_r_r41, cpy_r_r31, cpy_r_r32, cpy_r_r33, cpy_r_r46, cpy_r_r47, 1);
     CPy_DECREF(cpy_r_r46);
@@ -122961,7 +122961,7 @@ PyObject *CPyInit_brownie___network___middlewares___hardhat(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___middlewares___hardhat__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -123084,7 +123084,7 @@ PyObject *CPyPy_hardhat___HardhatMiddleWare___get_layer(PyObject *self, PyObject
     if (likely(PyUnicode_Check(obj_network_type)))
         arg_network_type = obj_network_type;
     else {
-        CPy_TypeError("str", obj_network_type);
+        CPy_TypeError("str", obj_network_type); 
         goto fail;
     }
     PyObject *retval = CPyDef_hardhat___HardhatMiddleWare___get_layer(arg_cls, arg_w3, arg_network_type);
@@ -123602,7 +123602,7 @@ PyObject *CPyPy_hardhat___HardhatMiddleWare___process_request(PyObject *self, Py
     if (likely(Py_TYPE(obj_self) == CPyType_hardhat___HardhatMiddleWare))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.middlewares.hardhat.HardhatMiddleWare", obj_self);
+        CPy_TypeError("brownie.network.middlewares.hardhat.HardhatMiddleWare", obj_self); 
         goto fail;
     }
     PyObject *arg_make_request = obj_make_request;
@@ -123610,7 +123610,7 @@ PyObject *CPyPy_hardhat___HardhatMiddleWare___process_request(PyObject *self, Py
     if (likely(PyUnicode_Check(obj_method)))
         arg_method = obj_method;
     else {
-        CPy_TypeError("str", obj_method);
+        CPy_TypeError("str", obj_method); 
         goto fail;
     }
     PyObject *arg_params = obj_params;
@@ -123789,7 +123789,7 @@ CPyL10: ;
         CPy_AddTraceback("brownie/network/middlewares/hardhat.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hardhat___globals);
         goto CPyL32;
     }
-    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r39 = CPyImport_ImportNative(cpy_r_r38, cpy_r_r29, cpy_r_r30, cpy_r_r31, cpy_r_r21, cpy_r_r22, cpy_r_r23, cpy_r_r36, cpy_r_r37, 0);
     CPy_DECREF(cpy_r_r36);
@@ -123841,7 +123841,7 @@ CPyL18: ;
         CPy_AddTraceback("brownie/network/middlewares/hardhat.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hardhat___globals);
         goto CPyL32;
     }
-    cpy_r_r59 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r59 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.middlewares' */
     cpy_r_r61 = CPyImport_ImportNative(cpy_r_r60, cpy_r_r51, cpy_r_r52, cpy_r_r53, cpy_r_r43, cpy_r_r44, cpy_r_r45, cpy_r_r58, cpy_r_r59, 1);
     CPy_DECREF(cpy_r_r58);
@@ -131002,7 +131002,7 @@ PyObject *CPyInit_brownie___network___state(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___network___state__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -131142,7 +131142,7 @@ PyObject *CPyPy_state_____init___3_TxHistory_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state_____init___3_TxHistory_obj_____call__(arg___mypyc_self__, arg_self);
@@ -131342,7 +131342,7 @@ PyObject *CPyPy_state_____repr___3_TxHistory_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____repr___3_TxHistory_obj_____call__(arg___mypyc_self__, arg_self);
@@ -131605,14 +131605,14 @@ PyObject *CPyPy_state_____getattribute___3_TxHistory_obj_____call__(PyObject *se
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____getattribute___3_TxHistory_obj_____call__(arg___mypyc_self__, arg_self, arg_name);
@@ -131705,7 +131705,7 @@ PyObject *CPyPy_state_____bool___3_TxHistory_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state_____bool___3_TxHistory_obj_____call__(arg___mypyc_self__, arg_self);
@@ -131806,7 +131806,7 @@ PyObject *CPyPy_state_____contains___3_TxHistory_obj_____call__(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_item = obj_item;
@@ -131903,7 +131903,7 @@ PyObject *CPyPy_state_____iter___3_TxHistory_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____iter___3_TxHistory_obj_____call__(arg___mypyc_self__, arg_self);
@@ -131998,7 +131998,7 @@ PyObject *CPyPy_state_____getitem___3_TxHistory_obj_____call__(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     CPyTagged arg_key;
@@ -132098,7 +132098,7 @@ PyObject *CPyPy_state_____len___3_TxHistory_obj_____call__(PyObject *self, PyObj
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_state_____len___3_TxHistory_obj_____call__(arg___mypyc_self__, arg_self);
@@ -132193,7 +132193,7 @@ PyObject *CPyPy_state____reset_TxHistory_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state____reset_TxHistory_obj_____call__(arg___mypyc_self__, arg_self);
@@ -132414,7 +132414,7 @@ PyObject *CPyPy_state____revert_TxHistory_obj_____call__(PyObject *self, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     CPyTagged arg_height;
@@ -132549,7 +132549,7 @@ PyObject *CPyPy_state____add_tx_TxHistory_obj_____call__(PyObject *self, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_tx = obj_tx;
@@ -132768,7 +132768,7 @@ PyObject *CPyPy_state___clear_TxHistory_obj_____call__(PyObject *self, PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     char arg_only_confirmed;
@@ -132871,7 +132871,7 @@ PyObject *CPyPy_state___copy_TxHistory_obj_____call__(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state___copy_TxHistory_obj_____call__(arg___mypyc_self__, arg_self);
@@ -133206,7 +133206,7 @@ PyObject *CPyPy_state___filter_TxHistory_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
@@ -133222,7 +133222,7 @@ PyObject *CPyPy_state___filter_TxHistory_obj_____call__(PyObject *self, PyObject
         arg_key = NULL;
     }
     if (arg_key != NULL) goto __LL437;
-    CPy_TypeError("object or None", obj_key);
+    CPy_TypeError("object or None", obj_key); 
     goto fail;
 __LL437: ;
     PyObject *arg_kwargs = obj_kwargs;
@@ -133453,7 +133453,7 @@ PyObject *CPyPy_state___wait_TxHistory_obj_____call__(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
@@ -133469,7 +133469,7 @@ PyObject *CPyPy_state___wait_TxHistory_obj_____call__(PyObject *self, PyObject *
         arg_key = NULL;
     }
     if (arg_key != NULL) goto __LL438;
-    CPy_TypeError("object or None", obj_key);
+    CPy_TypeError("object or None", obj_key); 
     goto fail;
 __LL438: ;
     PyObject *arg_kwargs = obj_kwargs;
@@ -133649,7 +133649,7 @@ PyObject *CPyPy_state___from_sender_TxHistory_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_account;
@@ -133661,7 +133661,7 @@ PyObject *CPyPy_state___from_sender_TxHistory_obj_____call__(PyObject *self, PyO
     if (arg_account != NULL) goto __LL439;
     arg_account = obj_account;
     if (arg_account != NULL) goto __LL439;
-    CPy_TypeError("union[str, object]", obj_account);
+    CPy_TypeError("union[str, object]", obj_account); 
     goto fail;
 __LL439: ;
     PyObject *retval = CPyDef_state___from_sender_TxHistory_obj_____call__(arg___mypyc_self__, arg_self, arg_account);
@@ -133848,7 +133848,7 @@ PyObject *CPyPy_state___to_receiver_TxHistory_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_account;
@@ -133860,7 +133860,7 @@ PyObject *CPyPy_state___to_receiver_TxHistory_obj_____call__(PyObject *self, PyO
     if (arg_account != NULL) goto __LL441;
     arg_account = obj_account;
     if (arg_account != NULL) goto __LL441;
-    CPy_TypeError("union[str, object]", obj_account);
+    CPy_TypeError("union[str, object]", obj_account); 
     goto fail;
 __LL441: ;
     PyObject *retval = CPyDef_state___to_receiver_TxHistory_obj_____call__(arg___mypyc_self__, arg_self, arg_account);
@@ -134082,7 +134082,7 @@ PyObject *CPyPy_state___of_address_TxHistory_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_account;
@@ -134094,7 +134094,7 @@ PyObject *CPyPy_state___of_address_TxHistory_obj_____call__(PyObject *self, PyOb
     if (arg_account != NULL) goto __LL443;
     arg_account = obj_account;
     if (arg_account != NULL) goto __LL443;
-    CPy_TypeError("union[str, object]", obj_account);
+    CPy_TypeError("union[str, object]", obj_account); 
     goto fail;
 __LL443: ;
     PyObject *retval = CPyDef_state___of_address_TxHistory_obj_____call__(arg___mypyc_self__, arg_self, arg_account);
@@ -134694,14 +134694,14 @@ PyObject *CPyPy_state____gas_TxHistory_obj_____call__(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_state___TxHistory))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.TxHistory", obj_self);
+        CPy_TypeError("brownie.network.state.TxHistory", obj_self); 
         goto fail;
     }
     PyObject *arg_fn_name;
     if (likely(PyUnicode_Check(obj_fn_name)))
         arg_fn_name = obj_fn_name;
     else {
-        CPy_TypeError("str", obj_fn_name);
+        CPy_TypeError("str", obj_fn_name); 
         goto fail;
     }
     CPyTagged arg_gas_used;
@@ -134989,7 +134989,7 @@ PyObject *CPyPy_state_____init___3_Chain_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state_____init___3_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -135179,7 +135179,7 @@ PyObject *CPyPy_state_____repr___3_Chain_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____repr___3_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -135296,7 +135296,7 @@ PyObject *CPyPy_state_____len___3_Chain_obj_____call__(PyObject *self, PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_state_____len___3_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -135649,7 +135649,7 @@ PyObject *CPyPy_state_____getitem___3_Chain_obj_____call__(PyObject *self, PyObj
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged arg_block_number;
@@ -136050,7 +136050,7 @@ PyObject *CPyPy_state_____iter___3_Chain_gen_____next__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state_____iter___3_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____iter___3_Chain_gen_____next__(arg___mypyc_self__);
@@ -136085,7 +136085,7 @@ PyObject *CPyPy_state_____iter___3_Chain_gen___send(PyObject *self, PyObject *co
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state_____iter___3_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_arg = obj_arg;
@@ -136112,7 +136112,7 @@ PyObject *CPyPy_state_____iter___3_Chain_gen_____iter__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state_____iter___3_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____iter___3_Chain_gen_____iter__(arg___mypyc_self__);
@@ -136172,7 +136172,7 @@ PyObject *CPyPy_state_____iter___3_Chain_gen___throw(PyObject *self, PyObject *c
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state_____iter___3_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_type = obj_type;
@@ -136180,13 +136180,13 @@ PyObject *CPyPy_state_____iter___3_Chain_gen___throw(PyObject *self, PyObject *c
     if (obj_value == NULL) {
         arg_value = NULL;
     } else {
-        arg_value = obj_value;
+        arg_value = obj_value; 
     }
     PyObject *arg_traceback;
     if (obj_traceback == NULL) {
         arg_traceback = NULL;
     } else {
-        arg_traceback = obj_traceback;
+        arg_traceback = obj_traceback; 
     }
     PyObject *retval = CPyDef_state_____iter___3_Chain_gen___throw(arg___mypyc_self__, arg_type, arg_value, arg_traceback);
     return retval;
@@ -136285,7 +136285,7 @@ PyObject *CPyPy_state_____iter___3_Chain_gen___close(PyObject *self, PyObject *c
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state_____iter___3_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.__iter___Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____iter___3_Chain_gen___close(arg___mypyc_self__);
@@ -136338,7 +136338,7 @@ PyObject *CPyPy_state_____iter___3_Chain_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state_____iter___3_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -136997,7 +136997,7 @@ PyObject *CPyPy_state___new_blocks_Chain_gen_____next__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state___new_blocks_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_state___new_blocks_Chain_gen_____next__(arg___mypyc_self__);
@@ -137032,7 +137032,7 @@ PyObject *CPyPy_state___new_blocks_Chain_gen___send(PyObject *self, PyObject *co
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state___new_blocks_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_arg = obj_arg;
@@ -137059,7 +137059,7 @@ PyObject *CPyPy_state___new_blocks_Chain_gen_____iter__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state___new_blocks_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_state___new_blocks_Chain_gen_____iter__(arg___mypyc_self__);
@@ -137119,7 +137119,7 @@ PyObject *CPyPy_state___new_blocks_Chain_gen___throw(PyObject *self, PyObject *c
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state___new_blocks_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_type = obj_type;
@@ -137127,13 +137127,13 @@ PyObject *CPyPy_state___new_blocks_Chain_gen___throw(PyObject *self, PyObject *c
     if (obj_value == NULL) {
         arg_value = NULL;
     } else {
-        arg_value = obj_value;
+        arg_value = obj_value; 
     }
     PyObject *arg_traceback;
     if (obj_traceback == NULL) {
         arg_traceback = NULL;
     } else {
-        arg_traceback = obj_traceback;
+        arg_traceback = obj_traceback; 
     }
     PyObject *retval = CPyDef_state___new_blocks_Chain_gen___throw(arg___mypyc_self__, arg_type, arg_value, arg_traceback);
     return retval;
@@ -137232,7 +137232,7 @@ PyObject *CPyPy_state___new_blocks_Chain_gen___close(PyObject *self, PyObject *c
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_state___new_blocks_Chain_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.network.state.new_blocks_Chain_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_state___new_blocks_Chain_gen___close(arg___mypyc_self__);
@@ -137332,7 +137332,7 @@ PyObject *CPyPy_state___new_blocks_Chain_obj_____call__(PyObject *self, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged arg_height_buffer;
@@ -137456,7 +137456,7 @@ PyObject *CPyPy_state___height_Chain_obj_____call__(PyObject *self, PyObject *co
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_state___height_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -137621,7 +137621,7 @@ PyObject *CPyPy_state___id_Chain_obj_____call__(PyObject *self, PyObject *const 
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_state___id_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -137909,7 +137909,7 @@ PyObject *CPyPy_state___block_gas_limit_Chain_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state___block_gas_limit_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -138051,7 +138051,7 @@ PyObject *CPyPy_state___base_fee_Chain_obj_____call__(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state___base_fee_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -138170,7 +138170,7 @@ PyObject *CPyPy_state___priority_fee_Chain_obj_____call__(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state___priority_fee_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -138379,7 +138379,7 @@ PyObject *CPyPy_state____set_time_offset_from_block_Chain_obj_____call__(PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state____set_time_offset_from_block_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -138534,7 +138534,7 @@ PyObject *CPyPy_state____set_time_offset_from_rpc_Chain_obj_____call__(PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -138710,7 +138710,7 @@ PyObject *CPyPy_state____take_snapshot_Chain_obj_____call__(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_state____take_snapshot_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -139137,7 +139137,7 @@ PyObject *CPyPy_state____revert_Chain_obj_____call__(PyObject *self, PyObject *c
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *arg_id_;
@@ -139153,7 +139153,7 @@ PyObject *CPyPy_state____revert_Chain_obj_____call__(PyObject *self, PyObject *c
         arg_id_ = NULL;
     }
     if (arg_id_ != NULL) goto __LL453;
-    CPy_TypeError("union[int, str]", obj_id_);
+    CPy_TypeError("union[int, str]", obj_id_); 
     goto fail;
 __LL453: ;
     PyObject *retval = CPyDef_state____revert_Chain_obj_____call__(arg___mypyc_self__, arg_self, arg_id_);
@@ -139665,7 +139665,7 @@ PyObject *CPyPy_state____queue_undo_registration_Chain_obj_____call__(PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *arg_tx = obj_tx;
@@ -139674,14 +139674,14 @@ PyObject *CPyPy_state____queue_undo_registration_Chain_obj_____call__(PyObject *
     if (likely(PyTuple_Check(obj_args)))
         arg_args = obj_args;
     else {
-        CPy_TypeError("tuple", obj_args);
+        CPy_TypeError("tuple", obj_args); 
         goto fail;
     }
     PyObject *arg_kwargs;
     if (likely(PyDict_Check(obj_kwargs)))
         arg_kwargs = obj_kwargs;
     else {
-        CPy_TypeError("dict", obj_kwargs);
+        CPy_TypeError("dict", obj_kwargs); 
         goto fail;
     }
     char retval = CPyDef_state____queue_undo_registration_Chain_obj_____call__(arg___mypyc_self__, arg_self, arg_tx, arg_fn, arg_args, arg_kwargs);
@@ -140045,7 +140045,7 @@ PyObject *CPyPy_state____wait_for_undo_registration_Chain_obj_____call__(PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state____wait_for_undo_registration_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -140394,7 +140394,7 @@ __LL471: ;
         if (likely(PyTuple_Check(__tmp474)))
             __tmp475 = __tmp474;
         else {
-            CPy_TypeError("tuple", __tmp474);
+            CPy_TypeError("tuple", __tmp474); 
             __tmp475 = NULL;
         }
         cpy_r_r45.f1 = __tmp475;
@@ -140404,7 +140404,7 @@ __LL471: ;
         if (likely(PyDict_Check(__tmp476)))
             __tmp477 = __tmp476;
         else {
-            CPy_TypeError("dict", __tmp476);
+            CPy_TypeError("dict", __tmp476); 
             __tmp477 = NULL;
         }
         cpy_r_r45.f2 = __tmp477;
@@ -140523,7 +140523,7 @@ __LL479: ;
         if (likely(PyTuple_Check(__tmp482)))
             __tmp483 = __tmp482;
         else {
-            CPy_TypeError("tuple", __tmp482);
+            CPy_TypeError("tuple", __tmp482); 
             __tmp483 = NULL;
         }
         cpy_r_r64.f1 = __tmp483;
@@ -140533,7 +140533,7 @@ __LL479: ;
         if (likely(PyDict_Check(__tmp484)))
             __tmp485 = __tmp484;
         else {
-            CPy_TypeError("dict", __tmp484);
+            CPy_TypeError("dict", __tmp484); 
             __tmp485 = NULL;
         }
         cpy_r_r64.f2 = __tmp485;
@@ -140815,7 +140815,7 @@ PyObject *CPyPy_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *self,
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *arg_tx = obj_tx;
@@ -140824,14 +140824,14 @@ PyObject *CPyPy_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *self,
     if (likely(PyTuple_Check(obj_args)))
         arg_args = obj_args;
     else {
-        CPy_TypeError("tuple", obj_args);
+        CPy_TypeError("tuple", obj_args); 
         goto fail;
     }
     PyObject *arg_kwargs;
     if (likely(PyDict_Check(obj_kwargs)))
         arg_kwargs = obj_kwargs;
     else {
-        CPy_TypeError("dict", obj_kwargs);
+        CPy_TypeError("dict", obj_kwargs); 
         goto fail;
     }
     PyObject *arg_previous;
@@ -140847,7 +140847,7 @@ PyObject *CPyPy_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *self,
         arg_previous = NULL;
     }
     if (arg_previous != NULL) goto __LL488;
-    CPy_TypeError("object or None", obj_previous);
+    CPy_TypeError("object or None", obj_previous); 
     goto fail;
 __LL488: ;
     char retval = CPyDef_state____add_to_undo_buffer_Chain_obj_____call__(arg___mypyc_self__, arg_self, arg_tx, arg_fn, arg_args, arg_kwargs, arg_previous);
@@ -141001,7 +141001,7 @@ PyObject *CPyPy_state____network_connected_Chain_obj_____call__(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state____network_connected_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -141209,7 +141209,7 @@ PyObject *CPyPy_state____network_disconnected_Chain_obj_____call__(PyObject *sel
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state____network_disconnected_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -141513,7 +141513,7 @@ PyObject *CPyPy_state___get_transaction_Chain_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     PyObject *arg_txid;
@@ -141529,7 +141529,7 @@ PyObject *CPyPy_state___get_transaction_Chain_obj_____call__(PyObject *self, PyO
         arg_txid = NULL;
     }
     if (arg_txid != NULL) goto __LL489;
-    CPy_TypeError("union[str, bytes]", obj_txid);
+    CPy_TypeError("union[str, bytes]", obj_txid); 
     goto fail;
 __LL489: ;
     PyObject *retval = CPyDef_state___get_transaction_Chain_obj_____call__(arg___mypyc_self__, arg_self, arg_txid);
@@ -141679,7 +141679,7 @@ PyObject *CPyPy_state___time_Chain_obj_____call__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_state___time_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -142182,7 +142182,7 @@ PyObject *CPyPy_state___sleep_Chain_obj_____call__(PyObject *self, PyObject *con
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged arg_seconds;
@@ -143248,7 +143248,7 @@ PyObject *CPyPy_state___mine_Chain_obj_____call__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged arg_blocks;
@@ -143276,7 +143276,7 @@ PyObject *CPyPy_state___mine_Chain_obj_____call__(PyObject *self, PyObject *cons
         arg_timestamp = NULL;
     }
     if (arg_timestamp != NULL) goto __LL494;
-    CPy_TypeError("int or None", obj_timestamp);
+    CPy_TypeError("int or None", obj_timestamp); 
     goto fail;
 __LL494: ;
     PyObject *arg_timedelta;
@@ -143296,7 +143296,7 @@ __LL494: ;
         arg_timedelta = NULL;
     }
     if (arg_timedelta != NULL) goto __LL495;
-    CPy_TypeError("int or None", obj_timedelta);
+    CPy_TypeError("int or None", obj_timedelta); 
     goto fail;
 __LL495: ;
     CPyTagged retval = CPyDef_state___mine_Chain_obj_____call__(arg___mypyc_self__, arg_self, arg_blocks, arg_timestamp, arg_timedelta);
@@ -143680,7 +143680,7 @@ PyObject *CPyPy_state___snapshot_Chain_obj_____call__(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     char retval = CPyDef_state___snapshot_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -144222,7 +144222,7 @@ PyObject *CPyPy_state___revert_Chain_obj_____call__(PyObject *self, PyObject *co
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_state___revert_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -144807,7 +144807,7 @@ PyObject *CPyPy_state___reset_Chain_obj_____call__(PyObject *self, PyObject *con
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_state___reset_Chain_obj_____call__(arg___mypyc_self__, arg_self);
@@ -145272,7 +145272,7 @@ __LL508: ;
             __tmp511 = NULL;
         }
         if (__tmp511 != NULL) goto __LL512;
-        CPy_TypeError("union[int, str]", __tmp510);
+        CPy_TypeError("union[int, str]", __tmp510); 
         __tmp511 = NULL;
 __LL512: ;
         cpy_r_r74.f0 = __tmp511;
@@ -145287,7 +145287,7 @@ __LL512: ;
         if (likely(PyTuple_Check(__tmp515)))
             __tmp516 = __tmp515;
         else {
-            CPy_TypeError("tuple", __tmp515);
+            CPy_TypeError("tuple", __tmp515); 
             __tmp516 = NULL;
         }
         cpy_r_r74.f2 = __tmp516;
@@ -145297,7 +145297,7 @@ __LL512: ;
         if (likely(PyDict_Check(__tmp517)))
             __tmp518 = __tmp517;
         else {
-            CPy_TypeError("dict", __tmp517);
+            CPy_TypeError("dict", __tmp517); 
             __tmp518 = NULL;
         }
         cpy_r_r74.f3 = __tmp518;
@@ -145710,7 +145710,7 @@ PyObject *CPyPy_state___undo_Chain_obj_____call__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged arg_num;
@@ -146141,7 +146141,7 @@ __LL525: ;
         if (likely(PyTuple_Check(__tmp528)))
             __tmp529 = __tmp528;
         else {
-            CPy_TypeError("tuple", __tmp528);
+            CPy_TypeError("tuple", __tmp528); 
             __tmp529 = NULL;
         }
         cpy_r_r73.f1 = __tmp529;
@@ -146151,7 +146151,7 @@ __LL525: ;
         if (likely(PyDict_Check(__tmp530)))
             __tmp531 = __tmp530;
         else {
-            CPy_TypeError("dict", __tmp530);
+            CPy_TypeError("dict", __tmp530); 
             __tmp531 = NULL;
         }
         cpy_r_r73.f2 = __tmp531;
@@ -146458,7 +146458,7 @@ PyObject *CPyPy_state___redo_Chain_obj_____call__(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_state___Chain))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.network.state.Chain", obj_self);
+        CPy_TypeError("brownie.network.state.Chain", obj_self); 
         goto fail;
     }
     CPyTagged arg_num;
@@ -146844,7 +146844,7 @@ PyObject *CPyPy_state____notify_registry(PyObject *self, PyObject *const *args, 
         arg_height = NULL;
     }
     if (arg_height != NULL) goto __LL534;
-    CPy_TypeError("int or None", obj_height);
+    CPy_TypeError("int or None", obj_height); 
     goto fail;
 __LL534: ;
     char retval = CPyDef_state____notify_registry(arg_height);
@@ -147192,7 +147192,7 @@ PyObject *CPyPy_state____find_contract(PyObject *self, PyObject *const *args, si
         arg_address = NULL;
     }
     if (arg_address != NULL) goto __LL537;
-    CPy_TypeError("str or None", obj_address);
+    CPy_TypeError("str or None", obj_address); 
     goto fail;
 __LL537: ;
     PyObject *retval = CPyDef_state____find_contract(arg_address);
@@ -148371,7 +148371,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp558)))
             __tmp559 = __tmp558;
         else {
-            CPy_TypeError("str", __tmp558);
+            CPy_TypeError("str", __tmp558); 
             __tmp559 = NULL;
         }
         cpy_r_r99.f0 = __tmp559;
@@ -148381,7 +148381,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp560)))
             __tmp561 = __tmp560;
         else {
-            CPy_TypeError("str", __tmp560);
+            CPy_TypeError("str", __tmp560); 
             __tmp561 = NULL;
         }
         cpy_r_r99.f1 = __tmp561;
@@ -148391,7 +148391,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp562)))
             __tmp563 = __tmp562;
         else {
-            CPy_TypeError("str", __tmp562);
+            CPy_TypeError("str", __tmp562); 
             __tmp563 = NULL;
         }
         cpy_r_r99.f2 = __tmp563;
@@ -148401,7 +148401,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp564)))
             __tmp565 = __tmp564;
         else {
-            CPy_TypeError("str", __tmp564);
+            CPy_TypeError("str", __tmp564); 
             __tmp565 = NULL;
         }
         cpy_r_r99.f3 = __tmp565;
@@ -148411,7 +148411,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp566)))
             __tmp567 = __tmp566;
         else {
-            CPy_TypeError("str", __tmp566);
+            CPy_TypeError("str", __tmp566); 
             __tmp567 = NULL;
         }
         cpy_r_r99.f4 = __tmp567;
@@ -148421,7 +148421,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp568)))
             __tmp569 = __tmp568;
         else {
-            CPy_TypeError("str", __tmp568);
+            CPy_TypeError("str", __tmp568); 
             __tmp569 = NULL;
         }
         cpy_r_r99.f5 = __tmp569;
@@ -148431,7 +148431,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp570)))
             __tmp571 = __tmp570;
         else {
-            CPy_TypeError("str", __tmp570);
+            CPy_TypeError("str", __tmp570); 
             __tmp571 = NULL;
         }
         cpy_r_r99.f6 = __tmp571;
@@ -148441,7 +148441,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp572)))
             __tmp573 = __tmp572;
         else {
-            CPy_TypeError("str", __tmp572);
+            CPy_TypeError("str", __tmp572); 
             __tmp573 = NULL;
         }
         cpy_r_r99.f7 = __tmp573;
@@ -148451,7 +148451,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp574)))
             __tmp575 = __tmp574;
         else {
-            CPy_TypeError("str", __tmp574);
+            CPy_TypeError("str", __tmp574); 
             __tmp575 = NULL;
         }
         cpy_r_r99.f8 = __tmp575;
@@ -148461,7 +148461,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp576)))
             __tmp577 = __tmp576;
         else {
-            CPy_TypeError("str", __tmp576);
+            CPy_TypeError("str", __tmp576); 
             __tmp577 = NULL;
         }
         cpy_r_r99.f9 = __tmp577;
@@ -148471,7 +148471,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp578)))
             __tmp579 = __tmp578;
         else {
-            CPy_TypeError("str", __tmp578);
+            CPy_TypeError("str", __tmp578); 
             __tmp579 = NULL;
         }
         cpy_r_r99.f10 = __tmp579;
@@ -148481,7 +148481,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp580)))
             __tmp581 = __tmp580;
         else {
-            CPy_TypeError("str", __tmp580);
+            CPy_TypeError("str", __tmp580); 
             __tmp581 = NULL;
         }
         cpy_r_r99.f11 = __tmp581;
@@ -148491,7 +148491,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp582)))
             __tmp583 = __tmp582;
         else {
-            CPy_TypeError("str", __tmp582);
+            CPy_TypeError("str", __tmp582); 
             __tmp583 = NULL;
         }
         cpy_r_r99.f12 = __tmp583;
@@ -148501,7 +148501,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp584)))
             __tmp585 = __tmp584;
         else {
-            CPy_TypeError("str", __tmp584);
+            CPy_TypeError("str", __tmp584); 
             __tmp585 = NULL;
         }
         cpy_r_r99.f13 = __tmp585;
@@ -148511,7 +148511,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp586)))
             __tmp587 = __tmp586;
         else {
-            CPy_TypeError("str", __tmp586);
+            CPy_TypeError("str", __tmp586); 
             __tmp587 = NULL;
         }
         cpy_r_r99.f14 = __tmp587;
@@ -148521,7 +148521,7 @@ __LL557: ;
         if (likely(PyUnicode_Check(__tmp588)))
             __tmp589 = __tmp588;
         else {
-            CPy_TypeError("str", __tmp588);
+            CPy_TypeError("str", __tmp588); 
             __tmp589 = NULL;
         }
         cpy_r_r99.f15 = __tmp589;
@@ -148767,7 +148767,7 @@ __LL607: ;
         if (likely(PyUnicode_Check(__tmp608)))
             __tmp609 = __tmp608;
         else {
-            CPy_TypeError("str", __tmp608);
+            CPy_TypeError("str", __tmp608); 
             __tmp609 = NULL;
         }
         cpy_r_r144.f0 = __tmp609;
@@ -148777,7 +148777,7 @@ __LL607: ;
         if (likely(PyUnicode_Check(__tmp610)))
             __tmp611 = __tmp610;
         else {
-            CPy_TypeError("str", __tmp610);
+            CPy_TypeError("str", __tmp610); 
             __tmp611 = NULL;
         }
         cpy_r_r144.f1 = __tmp611;
@@ -148914,7 +148914,7 @@ __LL614: ;
         if (likely(PyUnicode_Check(__tmp615)))
             __tmp616 = __tmp615;
         else {
-            CPy_TypeError("str", __tmp615);
+            CPy_TypeError("str", __tmp615); 
             __tmp616 = NULL;
         }
         cpy_r_r171.f0 = __tmp616;
@@ -148924,7 +148924,7 @@ __LL614: ;
         if (likely(PyUnicode_Check(__tmp617)))
             __tmp618 = __tmp617;
         else {
-            CPy_TypeError("str", __tmp617);
+            CPy_TypeError("str", __tmp617); 
             __tmp618 = NULL;
         }
         cpy_r_r171.f1 = __tmp618;
@@ -149463,7 +149463,7 @@ PyObject *CPyPy_state____get_deployment(PyObject *self, PyObject *const *args, s
         arg_address = NULL;
     }
     if (arg_address != NULL) goto __LL623;
-    CPy_TypeError("str or None", obj_address);
+    CPy_TypeError("str or None", obj_address); 
     goto fail;
 __LL623: ;
     PyObject *arg_alias;
@@ -149483,7 +149483,7 @@ __LL623: ;
         arg_alias = NULL;
     }
     if (arg_alias != NULL) goto __LL624;
-    CPy_TypeError("str or None", obj_alias);
+    CPy_TypeError("str or None", obj_alias); 
     goto fail;
 __LL624: ;
     PyObject *retval = CPyDef_state____get_deployment(arg_address, arg_alias);
@@ -150692,7 +150692,7 @@ PyObject *CPyPy_state____add_deployment(PyObject *self, PyObject *const *args, s
         arg_alias = NULL;
     }
     if (arg_alias != NULL) goto __LL639;
-    CPy_TypeError("str or None", obj_alias);
+    CPy_TypeError("str or None", obj_alias); 
     goto fail;
 __LL639: ;
     char retval = CPyDef_state____add_deployment(arg_contract, arg_alias);
@@ -151595,7 +151595,7 @@ PyObject *CPyPy_state____remove_deployment(PyObject *self, PyObject *const *args
         arg_address = NULL;
     }
     if (arg_address != NULL) goto __LL640;
-    CPy_TypeError("str or None", obj_address);
+    CPy_TypeError("str or None", obj_address); 
     goto fail;
 __LL640: ;
     PyObject *arg_alias;
@@ -151615,7 +151615,7 @@ __LL640: ;
         arg_alias = NULL;
     }
     if (arg_alias != NULL) goto __LL641;
-    CPy_TypeError("str or None", obj_alias);
+    CPy_TypeError("str or None", obj_alias); 
     goto fail;
 __LL641: ;
     PyObject *retval = CPyDef_state____remove_deployment(arg_address, arg_alias);
@@ -152448,7 +152448,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/network/state.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
         goto CPyL258;
     }
-    cpy_r_r80 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r80 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r81 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r82 = CPyImport_ImportNative(cpy_r_r81, cpy_r_r72, cpy_r_r73, cpy_r_r74, cpy_r_r64, cpy_r_r65, cpy_r_r66, cpy_r_r79, cpy_r_r80, 0);
     CPy_DECREF(cpy_r_r79);
@@ -152500,7 +152500,7 @@ CPyL24: ;
         CPy_AddTraceback("brownie/network/state.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
         goto CPyL258;
     }
-    cpy_r_r102 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r102 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r103 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r104 = CPyImport_ImportNative(cpy_r_r103, cpy_r_r94, cpy_r_r95, cpy_r_r96, cpy_r_r86, cpy_r_r87, cpy_r_r88, cpy_r_r101, cpy_r_r102, 0);
     CPy_DECREF(cpy_r_r101);
@@ -152563,7 +152563,7 @@ CPyL33: ;
         CPy_AddTraceback("brownie/network/state.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
         goto CPyL258;
     }
-    cpy_r_r129 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r129 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r130 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.convert' */
     cpy_r_r131 = CPyImport_ImportNative(cpy_r_r130, cpy_r_r121, cpy_r_r122, cpy_r_r123, cpy_r_r113, cpy_r_r114, cpy_r_r115, cpy_r_r128, cpy_r_r129, 1);
     CPy_DECREF(cpy_r_r128);
@@ -152626,7 +152626,7 @@ CPyL42: ;
         CPy_AddTraceback("brownie/network/state.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
         goto CPyL258;
     }
-    cpy_r_r156 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r156 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r157 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.build' */
     cpy_r_r158 = CPyImport_ImportNative(cpy_r_r157, cpy_r_r148, cpy_r_r149, cpy_r_r150, cpy_r_r140, cpy_r_r141, cpy_r_r142, cpy_r_r155, cpy_r_r156, 0);
     CPy_DECREF(cpy_r_r155);
@@ -152678,7 +152678,7 @@ CPyL50: ;
         CPy_AddTraceback("brownie/network/state.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
         goto CPyL258;
     }
-    cpy_r_r178 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r178 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r179 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r180 = CPyImport_ImportNative(cpy_r_r179, cpy_r_r170, cpy_r_r171, cpy_r_r172, cpy_r_r162, cpy_r_r163, cpy_r_r164, cpy_r_r177, cpy_r_r178, 0);
     CPy_DECREF(cpy_r_r177);
@@ -152730,7 +152730,7 @@ CPyL58: ;
         CPy_AddTraceback("brownie/network/state.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
         goto CPyL258;
     }
-    cpy_r_r200 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r200 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r201 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r202 = CPyImport_ImportNative(cpy_r_r201, cpy_r_r192, cpy_r_r193, cpy_r_r194, cpy_r_r184, cpy_r_r185, cpy_r_r186, cpy_r_r199, cpy_r_r200, 1);
     CPy_DECREF(cpy_r_r199);
@@ -152782,7 +152782,7 @@ CPyL66: ;
         CPy_AddTraceback("brownie/network/state.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
         goto CPyL258;
     }
-    cpy_r_r222 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r222 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r223 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils.sql' */
     cpy_r_r224 = CPyImport_ImportNative(cpy_r_r223, cpy_r_r214, cpy_r_r215, cpy_r_r216, cpy_r_r206, cpy_r_r207, cpy_r_r208, cpy_r_r221, cpy_r_r222, 0);
     CPy_DECREF(cpy_r_r221);
@@ -154379,7 +154379,7 @@ PyObject *CPyInit_brownie___project(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -154546,7 +154546,7 @@ CPyL7: ;
         CPy_AddTraceback("brownie/project/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___globals);
         goto CPyL25;
     }
-    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.main' */
     cpy_r_r24 = CPyImport_ImportNative(cpy_r_r23, cpy_r_r14, cpy_r_r15, cpy_r_r16, cpy_r_r6, cpy_r_r7, cpy_r_r8, cpy_r_r21, cpy_r_r22, 0);
     CPy_DECREF(cpy_r_r21);
@@ -154598,7 +154598,7 @@ CPyL15: ;
         CPy_AddTraceback("brownie/project/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___globals);
         goto CPyL25;
     }
-    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.scripts' */
     cpy_r_r46 = CPyImport_ImportNative(cpy_r_r45, cpy_r_r36, cpy_r_r37, cpy_r_r38, cpy_r_r28, cpy_r_r29, cpy_r_r30, cpy_r_r43, cpy_r_r44, 0);
     CPy_DECREF(cpy_r_r43);
@@ -154763,7 +154763,7 @@ build___Build_vectorcall(PyObject *type, PyObject *const *args, size_t nargs, Py
     if (likely(Py_TYPE(obj_sources) == CPyType_sources___Sources))
         arg_sources = obj_sources;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_sources);
+        CPy_TypeError("brownie.project.sources.Sources", obj_sources); 
         goto fail;
     }
     PyObject *retval = CPyDef_build___Build(arg_sources);
@@ -155049,7 +155049,7 @@ PyObject *CPyInit_brownie___project___build(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___build__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -155125,14 +155125,14 @@ PyObject *CPyPy_build___Build_____init__(PyObject *self, PyObject *args, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_sources;
     if (likely(Py_TYPE(obj_sources) == CPyType_sources___Sources))
         arg_sources = obj_sources;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_sources);
+        CPy_TypeError("brownie.project.sources.Sources", obj_sources); 
         goto fail;
     }
     char retval = CPyDef_build___Build_____init__(arg_self, arg_sources);
@@ -156108,14 +156108,14 @@ PyObject *CPyPy_build___Build____add_contract(PyObject *self, PyObject *const *a
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_build_json;
     if (likely(PyDict_Check(obj_build_json)))
         arg_build_json = obj_build_json;
     else {
-        CPy_TypeError("dict", obj_build_json);
+        CPy_TypeError("dict", obj_build_json); 
         goto fail;
     }
     PyObject *arg_alias;
@@ -156135,7 +156135,7 @@ PyObject *CPyPy_build___Build____add_contract(PyObject *self, PyObject *const *a
         arg_alias = NULL;
     }
     if (arg_alias != NULL) goto __LL668;
-    CPy_TypeError("str or None", obj_alias);
+    CPy_TypeError("str or None", obj_alias); 
     goto fail;
 __LL668: ;
     char retval = CPyDef_build___Build____add_contract(arg_self, arg_build_json, arg_alias);
@@ -156198,14 +156198,14 @@ PyObject *CPyPy_build___Build____add_interface(PyObject *self, PyObject *const *
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_build_json;
     if (likely(PyDict_Check(obj_build_json)))
         arg_build_json = obj_build_json;
     else {
-        CPy_TypeError("dict", obj_build_json);
+        CPy_TypeError("dict", obj_build_json); 
         goto fail;
     }
     char retval = CPyDef_build___Build____add_interface(arg_self, arg_build_json);
@@ -157037,7 +157037,7 @@ __LL701: ;
         if (likely(PyUnicode_Check(__tmp704)))
             __tmp705 = __tmp704;
         else {
-            CPy_TypeError("str", __tmp704);
+            CPy_TypeError("str", __tmp704); 
             __tmp705 = NULL;
         }
         cpy_r_r122.f0 = __tmp705;
@@ -157105,7 +157105,7 @@ __LL717: ;
             __tmp719 = NULL;
         }
         if (__tmp719 != NULL) goto __LL720;
-        CPy_TypeError("str or None", __tmp718);
+        CPy_TypeError("str or None", __tmp718); 
         __tmp719 = NULL;
 __LL720: ;
         cpy_r_r122.f2 = __tmp719;
@@ -157115,7 +157115,7 @@ __LL720: ;
         if (likely(PyUnicode_Check(__tmp721)))
             __tmp722 = __tmp721;
         else {
-            CPy_TypeError("str", __tmp721);
+            CPy_TypeError("str", __tmp721); 
             __tmp722 = NULL;
         }
         cpy_r_r122.f3 = __tmp722;
@@ -157555,28 +157555,28 @@ PyObject *CPyPy_build___Build____generate_revert_map(PyObject *self, PyObject *c
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_pcMap;
     if (likely(PyDict_Check(obj_pcMap)))
         arg_pcMap = obj_pcMap;
     else {
-        CPy_TypeError("dict", obj_pcMap);
+        CPy_TypeError("dict", obj_pcMap); 
         goto fail;
     }
     PyObject *arg_source_map;
     if (likely(PyDict_Check(obj_source_map)))
         arg_source_map = obj_source_map;
     else {
-        CPy_TypeError("dict", obj_source_map);
+        CPy_TypeError("dict", obj_source_map); 
         goto fail;
     }
     PyObject *arg_language;
     if (likely(PyUnicode_Check(obj_language)))
         arg_language = obj_language;
     else {
-        CPy_TypeError("str", obj_language);
+        CPy_TypeError("str", obj_language); 
         goto fail;
     }
     char retval = CPyDef_build___Build____generate_revert_map(arg_self, arg_pcMap, arg_source_map, arg_language);
@@ -157650,14 +157650,14 @@ PyObject *CPyPy_build___Build____remove_contract(PyObject *self, PyObject *const
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     char retval = CPyDef_build___Build____remove_contract(arg_self, arg_contract_name);
@@ -157731,14 +157731,14 @@ PyObject *CPyPy_build___Build____remove_interface(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     char retval = CPyDef_build___Build____remove_interface(arg_self, arg_contract_name);
@@ -157829,14 +157829,14 @@ PyObject *CPyPy_build___Build___get(PyObject *self, PyObject *const *args, size_
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *retval = CPyDef_build___Build___get(arg_self, arg_contract_name);
@@ -157972,7 +157972,7 @@ __LL739: ;
         if (likely(PyUnicode_Check(__tmp740)))
             __tmp741 = __tmp740;
         else {
-            CPy_TypeError("str", __tmp740);
+            CPy_TypeError("str", __tmp740); 
             __tmp741 = NULL;
         }
         cpy_r_r20.f0 = __tmp741;
@@ -157982,7 +157982,7 @@ __LL739: ;
         if (likely(PyDict_Check(__tmp742)))
             __tmp743 = __tmp742;
         else {
-            CPy_TypeError("dict", __tmp742);
+            CPy_TypeError("dict", __tmp742); 
             __tmp743 = NULL;
         }
         cpy_r_r20.f1 = __tmp743;
@@ -158132,7 +158132,7 @@ PyObject *CPyPy_build___Build___items(PyObject *self, PyObject *const *args, siz
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_path;
@@ -158152,7 +158152,7 @@ PyObject *CPyPy_build___Build___items(PyObject *self, PyObject *const *args, siz
         arg_path = NULL;
     }
     if (arg_path != NULL) goto __LL746;
-    CPy_TypeError("str or None", obj_path);
+    CPy_TypeError("str or None", obj_path); 
     goto fail;
 __LL746: ;
     PyObject *retval = CPyDef_build___Build___items(arg_self, arg_path);
@@ -158230,14 +158230,14 @@ PyObject *CPyPy_build___Build___contains(PyObject *self, PyObject *const *args, 
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     char retval = CPyDef_build___Build___contains(arg_self, arg_contract_name);
@@ -158416,14 +158416,14 @@ PyObject *CPyPy_build___Build___get_dependents(PyObject *self, PyObject *const *
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *retval = CPyDef_build___Build___get_dependents(arg_self, arg_contract_name);
@@ -158463,14 +158463,14 @@ PyObject *CPyPy_build___Build____stem(PyObject *self, PyObject *const *args, siz
     if (likely(Py_TYPE(obj_self) == CPyType_build___Build))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_self);
+        CPy_TypeError("brownie.project.build.Build", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *retval = CPyDef_build___Build____stem(arg_self, arg_contract_name);
@@ -158951,7 +158951,7 @@ __LL768: ;
         if (likely(PyUnicode_Check(__tmp770)))
             __tmp771 = __tmp770;
         else {
-            CPy_TypeError("str", __tmp770);
+            CPy_TypeError("str", __tmp770); 
             __tmp771 = NULL;
         }
         cpy_r_r32.f0 = __tmp771;
@@ -159010,7 +159010,7 @@ __LL783: ;
         if (likely(PyUnicode_Check(__tmp784)))
             __tmp785 = __tmp784;
         else {
-            CPy_TypeError("str", __tmp784);
+            CPy_TypeError("str", __tmp784); 
             __tmp785 = NULL;
         }
         cpy_r_r32.f2 = __tmp785;
@@ -159020,7 +159020,7 @@ __LL783: ;
         if (likely(PyUnicode_Check(__tmp786)))
             __tmp787 = __tmp786;
         else {
-            CPy_TypeError("str", __tmp786);
+            CPy_TypeError("str", __tmp786); 
             __tmp787 = NULL;
         }
         cpy_r_r32.f3 = __tmp787;
@@ -159030,7 +159030,7 @@ __LL783: ;
         if (likely(Py_TYPE(__tmp788) == CPyType_sources___Sources))
             __tmp789 = __tmp788;
         else {
-            CPy_TypeError("brownie.project.sources.Sources", __tmp788);
+            CPy_TypeError("brownie.project.sources.Sources", __tmp788); 
             __tmp789 = NULL;
         }
         cpy_r_r32.f4 = __tmp789;
@@ -159362,7 +159362,7 @@ CPyL8: ;
         CPy_AddTraceback("brownie/project/build.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
         goto CPyL39;
     }
-    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r29 = CPyImport_ImportNative(cpy_r_r28, cpy_r_r19, cpy_r_r20, cpy_r_r21, cpy_r_r11, cpy_r_r12, cpy_r_r13, cpy_r_r26, cpy_r_r27, 0);
     CPy_DECREF(cpy_r_r26);
@@ -159414,7 +159414,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/project/build.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_build___globals);
         goto CPyL39;
     }
-    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r49 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.sources' */
     cpy_r_r51 = CPyImport_ImportNative(cpy_r_r50, cpy_r_r41, cpy_r_r42, cpy_r_r43, cpy_r_r33, cpy_r_r34, cpy_r_r35, cpy_r_r48, cpy_r_r49, 0);
     CPy_DECREF(cpy_r_r48);
@@ -159810,7 +159810,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp836)))
             __tmp837 = __tmp836;
         else {
-            CPy_TypeError("str", __tmp836);
+            CPy_TypeError("str", __tmp836); 
             __tmp837 = NULL;
         }
         cpy_r_r98.f0 = __tmp837;
@@ -159820,7 +159820,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp838)))
             __tmp839 = __tmp838;
         else {
-            CPy_TypeError("str", __tmp838);
+            CPy_TypeError("str", __tmp838); 
             __tmp839 = NULL;
         }
         cpy_r_r98.f1 = __tmp839;
@@ -159830,7 +159830,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp840)))
             __tmp841 = __tmp840;
         else {
-            CPy_TypeError("str", __tmp840);
+            CPy_TypeError("str", __tmp840); 
             __tmp841 = NULL;
         }
         cpy_r_r98.f2 = __tmp841;
@@ -159840,7 +159840,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp842)))
             __tmp843 = __tmp842;
         else {
-            CPy_TypeError("str", __tmp842);
+            CPy_TypeError("str", __tmp842); 
             __tmp843 = NULL;
         }
         cpy_r_r98.f3 = __tmp843;
@@ -159850,7 +159850,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp844)))
             __tmp845 = __tmp844;
         else {
-            CPy_TypeError("str", __tmp844);
+            CPy_TypeError("str", __tmp844); 
             __tmp845 = NULL;
         }
         cpy_r_r98.f4 = __tmp845;
@@ -159860,7 +159860,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp846)))
             __tmp847 = __tmp846;
         else {
-            CPy_TypeError("str", __tmp846);
+            CPy_TypeError("str", __tmp846); 
             __tmp847 = NULL;
         }
         cpy_r_r98.f5 = __tmp847;
@@ -159870,7 +159870,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp848)))
             __tmp849 = __tmp848;
         else {
-            CPy_TypeError("str", __tmp848);
+            CPy_TypeError("str", __tmp848); 
             __tmp849 = NULL;
         }
         cpy_r_r98.f6 = __tmp849;
@@ -159880,7 +159880,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp850)))
             __tmp851 = __tmp850;
         else {
-            CPy_TypeError("str", __tmp850);
+            CPy_TypeError("str", __tmp850); 
             __tmp851 = NULL;
         }
         cpy_r_r98.f7 = __tmp851;
@@ -159890,7 +159890,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp852)))
             __tmp853 = __tmp852;
         else {
-            CPy_TypeError("str", __tmp852);
+            CPy_TypeError("str", __tmp852); 
             __tmp853 = NULL;
         }
         cpy_r_r98.f8 = __tmp853;
@@ -159900,7 +159900,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp854)))
             __tmp855 = __tmp854;
         else {
-            CPy_TypeError("str", __tmp854);
+            CPy_TypeError("str", __tmp854); 
             __tmp855 = NULL;
         }
         cpy_r_r98.f9 = __tmp855;
@@ -159910,7 +159910,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp856)))
             __tmp857 = __tmp856;
         else {
-            CPy_TypeError("str", __tmp856);
+            CPy_TypeError("str", __tmp856); 
             __tmp857 = NULL;
         }
         cpy_r_r98.f10 = __tmp857;
@@ -159920,7 +159920,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp858)))
             __tmp859 = __tmp858;
         else {
-            CPy_TypeError("str", __tmp858);
+            CPy_TypeError("str", __tmp858); 
             __tmp859 = NULL;
         }
         cpy_r_r98.f11 = __tmp859;
@@ -159930,7 +159930,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp860)))
             __tmp861 = __tmp860;
         else {
-            CPy_TypeError("str", __tmp860);
+            CPy_TypeError("str", __tmp860); 
             __tmp861 = NULL;
         }
         cpy_r_r98.f12 = __tmp861;
@@ -159940,7 +159940,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp862)))
             __tmp863 = __tmp862;
         else {
-            CPy_TypeError("str", __tmp862);
+            CPy_TypeError("str", __tmp862); 
             __tmp863 = NULL;
         }
         cpy_r_r98.f13 = __tmp863;
@@ -159950,7 +159950,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp864)))
             __tmp865 = __tmp864;
         else {
-            CPy_TypeError("str", __tmp864);
+            CPy_TypeError("str", __tmp864); 
             __tmp865 = NULL;
         }
         cpy_r_r98.f14 = __tmp865;
@@ -159960,7 +159960,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp866)))
             __tmp867 = __tmp866;
         else {
-            CPy_TypeError("str", __tmp866);
+            CPy_TypeError("str", __tmp866); 
             __tmp867 = NULL;
         }
         cpy_r_r98.f15 = __tmp867;
@@ -159970,7 +159970,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp868)))
             __tmp869 = __tmp868;
         else {
-            CPy_TypeError("str", __tmp868);
+            CPy_TypeError("str", __tmp868); 
             __tmp869 = NULL;
         }
         cpy_r_r98.f16 = __tmp869;
@@ -159980,7 +159980,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp870)))
             __tmp871 = __tmp870;
         else {
-            CPy_TypeError("str", __tmp870);
+            CPy_TypeError("str", __tmp870); 
             __tmp871 = NULL;
         }
         cpy_r_r98.f17 = __tmp871;
@@ -159990,7 +159990,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp872)))
             __tmp873 = __tmp872;
         else {
-            CPy_TypeError("str", __tmp872);
+            CPy_TypeError("str", __tmp872); 
             __tmp873 = NULL;
         }
         cpy_r_r98.f18 = __tmp873;
@@ -160000,7 +160000,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp874)))
             __tmp875 = __tmp874;
         else {
-            CPy_TypeError("str", __tmp874);
+            CPy_TypeError("str", __tmp874); 
             __tmp875 = NULL;
         }
         cpy_r_r98.f19 = __tmp875;
@@ -160010,7 +160010,7 @@ __LL835: ;
         if (likely(PyUnicode_Check(__tmp876)))
             __tmp877 = __tmp876;
         else {
-            CPy_TypeError("str", __tmp876);
+            CPy_TypeError("str", __tmp876); 
             __tmp877 = NULL;
         }
         cpy_r_r98.f20 = __tmp877;
@@ -160262,7 +160262,7 @@ PyObject *CPyInit_brownie___project___compiler(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___compiler__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -163086,7 +163086,7 @@ PyObject *CPyPy_compiler___compile_and_format(PyObject *self, PyObject *const *a
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     PyObject *arg_solc_version;
@@ -163106,7 +163106,7 @@ PyObject *CPyPy_compiler___compile_and_format(PyObject *self, PyObject *const *a
         arg_solc_version = NULL;
     }
     if (arg_solc_version != NULL) goto __LL901;
-    CPy_TypeError("str or None", obj_solc_version);
+    CPy_TypeError("str or None", obj_solc_version); 
     goto fail;
 __LL901: ;
     PyObject *arg_vyper_version;
@@ -163126,7 +163126,7 @@ __LL901: ;
         arg_vyper_version = NULL;
     }
     if (arg_vyper_version != NULL) goto __LL902;
-    CPy_TypeError("str or None", obj_vyper_version);
+    CPy_TypeError("str or None", obj_vyper_version); 
     goto fail;
 __LL902: ;
     PyObject *arg_optimize;
@@ -163146,7 +163146,7 @@ __LL902: ;
         arg_optimize = NULL;
     }
     if (arg_optimize != NULL) goto __LL903;
-    CPy_TypeError("bool or None", obj_optimize);
+    CPy_TypeError("bool or None", obj_optimize); 
     goto fail;
 __LL903: ;
     PyObject *arg_runs;
@@ -163166,7 +163166,7 @@ __LL903: ;
         arg_runs = NULL;
     }
     if (arg_runs != NULL) goto __LL904;
-    CPy_TypeError("int or None", obj_runs);
+    CPy_TypeError("int or None", obj_runs); 
     goto fail;
 __LL904: ;
     PyObject *arg_evm_version;
@@ -163192,7 +163192,7 @@ __LL904: ;
         arg_evm_version = NULL;
     }
     if (arg_evm_version != NULL) goto __LL905;
-    CPy_TypeError("union[str, dict, None]", obj_evm_version);
+    CPy_TypeError("union[str, dict, None]", obj_evm_version); 
     goto fail;
 __LL905: ;
     char arg_silent;
@@ -163219,7 +163219,7 @@ __LL905: ;
         arg_allow_paths = NULL;
     }
     if (arg_allow_paths != NULL) goto __LL906;
-    CPy_TypeError("str or None", obj_allow_paths);
+    CPy_TypeError("str or None", obj_allow_paths); 
     goto fail;
 __LL906: ;
     PyObject *arg_interface_sources;
@@ -163239,7 +163239,7 @@ __LL906: ;
         arg_interface_sources = NULL;
     }
     if (arg_interface_sources != NULL) goto __LL907;
-    CPy_TypeError("dict or None", obj_interface_sources);
+    CPy_TypeError("dict or None", obj_interface_sources); 
     goto fail;
 __LL907: ;
     PyObject *arg_remappings;
@@ -163265,7 +163265,7 @@ __LL907: ;
         arg_remappings = NULL;
     }
     if (arg_remappings != NULL) goto __LL908;
-    CPy_TypeError("union[list, str, None]", obj_remappings);
+    CPy_TypeError("union[list, str, None]", obj_remappings); 
     goto fail;
 __LL908: ;
     PyObject *arg_optimizer;
@@ -163285,7 +163285,7 @@ __LL908: ;
         arg_optimizer = NULL;
     }
     if (arg_optimizer != NULL) goto __LL909;
-    CPy_TypeError("dict or None", obj_optimizer);
+    CPy_TypeError("dict or None", obj_optimizer); 
     goto fail;
 __LL909: ;
     PyObject *arg_viaIR;
@@ -163305,7 +163305,7 @@ __LL909: ;
         arg_viaIR = NULL;
     }
     if (arg_viaIR != NULL) goto __LL910;
-    CPy_TypeError("bool or None", obj_viaIR);
+    CPy_TypeError("bool or None", obj_viaIR); 
     goto fail;
 __LL910: ;
     PyObject *retval = CPyDef_compiler___compile_and_format(arg_contract_sources, arg_solc_version, arg_vyper_version, arg_optimize, arg_runs, arg_evm_version, arg_silent, arg_allow_paths, arg_interface_sources, arg_remappings, arg_optimizer, arg_viaIR);
@@ -164075,7 +164075,7 @@ PyObject *CPyPy_compiler___generate_input_json(PyObject *self, PyObject *const *
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     char arg_optimize;
@@ -164110,7 +164110,7 @@ PyObject *CPyPy_compiler___generate_input_json(PyObject *self, PyObject *const *
         arg_evm_version = NULL;
     }
     if (arg_evm_version != NULL) goto __LL912;
-    CPy_TypeError("str or None", obj_evm_version);
+    CPy_TypeError("str or None", obj_evm_version); 
     goto fail;
 __LL912: ;
     PyObject *arg_language;
@@ -164119,7 +164119,7 @@ __LL912: ;
     } else if (likely(PyUnicode_Check(obj_language)))
         arg_language = obj_language;
     else {
-        CPy_TypeError("str", obj_language);
+        CPy_TypeError("str", obj_language); 
         goto fail;
     }
     PyObject *arg_interface_sources;
@@ -164139,7 +164139,7 @@ __LL912: ;
         arg_interface_sources = NULL;
     }
     if (arg_interface_sources != NULL) goto __LL913;
-    CPy_TypeError("dict or None", obj_interface_sources);
+    CPy_TypeError("dict or None", obj_interface_sources); 
     goto fail;
 __LL913: ;
     PyObject *arg_remappings;
@@ -164165,7 +164165,7 @@ __LL913: ;
         arg_remappings = NULL;
     }
     if (arg_remappings != NULL) goto __LL914;
-    CPy_TypeError("union[list, str, None]", obj_remappings);
+    CPy_TypeError("union[list, str, None]", obj_remappings); 
     goto fail;
 __LL914: ;
     PyObject *arg_optimizer;
@@ -164185,7 +164185,7 @@ __LL914: ;
         arg_optimizer = NULL;
     }
     if (arg_optimizer != NULL) goto __LL915;
-    CPy_TypeError("dict or None", obj_optimizer);
+    CPy_TypeError("dict or None", obj_optimizer); 
     goto fail;
 __LL915: ;
     PyObject *arg_viaIR;
@@ -164205,7 +164205,7 @@ __LL915: ;
         arg_viaIR = NULL;
     }
     if (arg_viaIR != NULL) goto __LL916;
-    CPy_TypeError("bool or None", obj_viaIR);
+    CPy_TypeError("bool or None", obj_viaIR); 
     goto fail;
 __LL916: ;
     PyObject *retval = CPyDef_compiler___generate_input_json(arg_contract_sources, arg_optimize, arg_runs, arg_evm_version, arg_language, arg_interface_sources, arg_remappings, arg_optimizer, arg_viaIR);
@@ -165194,7 +165194,7 @@ PyObject *CPyPy_compiler____get_solc_remappings(PyObject *self, PyObject *const 
         arg_remappings = NULL;
     }
     if (arg_remappings != NULL) goto __LL917;
-    CPy_TypeError("union[list, str, None]", obj_remappings);
+    CPy_TypeError("union[list, str, None]", obj_remappings); 
     goto fail;
 __LL917: ;
     PyObject *retval = CPyDef_compiler____get_solc_remappings(arg_remappings);
@@ -165541,14 +165541,14 @@ PyObject *CPyPy_compiler____get_allow_paths(PyObject *self, PyObject *const *arg
         arg_allow_paths = NULL;
     }
     if (arg_allow_paths != NULL) goto __LL918;
-    CPy_TypeError("str or None", obj_allow_paths);
+    CPy_TypeError("str or None", obj_allow_paths); 
     goto fail;
 __LL918: ;
     PyObject *arg_remappings;
     if (likely(PyList_Check(obj_remappings)))
         arg_remappings = obj_remappings;
     else {
-        CPy_TypeError("list", obj_remappings);
+        CPy_TypeError("list", obj_remappings); 
         goto fail;
     }
     PyObject *retval = CPyDef_compiler____get_allow_paths(arg_allow_paths, arg_remappings);
@@ -165746,7 +165746,7 @@ PyObject *CPyPy_compiler___compile_from_input_json(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_input_json)))
         arg_input_json = obj_input_json;
     else {
-        CPy_TypeError("dict", obj_input_json);
+        CPy_TypeError("dict", obj_input_json); 
         goto fail;
     }
     char arg_silent;
@@ -165773,7 +165773,7 @@ PyObject *CPyPy_compiler___compile_from_input_json(PyObject *self, PyObject *con
         arg_allow_paths = NULL;
     }
     if (arg_allow_paths != NULL) goto __LL920;
-    CPy_TypeError("str or None", obj_allow_paths);
+    CPy_TypeError("str or None", obj_allow_paths); 
     goto fail;
 __LL920: ;
     PyObject *retval = CPyDef_compiler___compile_from_input_json(arg_input_json, arg_silent, arg_allow_paths);
@@ -166547,7 +166547,7 @@ CPyL63: ;
     if (likely(PyUnicode_Check(cpy_r_r120)))
         cpy_r_r121 = cpy_r_r120;
     else {
-        CPy_TypeError("str", cpy_r_r120);
+        CPy_TypeError("str", cpy_r_r120); 
         cpy_r_r121 = NULL;
     }
     if (unlikely(cpy_r_r121 == NULL)) {
@@ -168592,14 +168592,14 @@ PyObject *CPyPy_compiler___generate_build_json(PyObject *self, PyObject *const *
     if (likely(PyDict_Check(obj_input_json)))
         arg_input_json = obj_input_json;
     else {
-        CPy_TypeError("dict", obj_input_json);
+        CPy_TypeError("dict", obj_input_json); 
         goto fail;
     }
     PyObject *arg_output_json;
     if (likely(PyDict_Check(obj_output_json)))
         arg_output_json = obj_output_json;
     else {
-        CPy_TypeError("dict", obj_output_json);
+        CPy_TypeError("dict", obj_output_json); 
         goto fail;
     }
     PyObject *arg_compiler_data;
@@ -168619,7 +168619,7 @@ PyObject *CPyPy_compiler___generate_build_json(PyObject *self, PyObject *const *
         arg_compiler_data = NULL;
     }
     if (arg_compiler_data != NULL) goto __LL925;
-    CPy_TypeError("dict or None", obj_compiler_data);
+    CPy_TypeError("dict or None", obj_compiler_data); 
     goto fail;
 __LL925: ;
     char arg_silent;
@@ -168884,14 +168884,14 @@ PyObject *CPyPy_compiler____sources_dict(PyObject *self, PyObject *const *args, 
     if (likely(PyDict_Check(obj_original)))
         arg_original = obj_original;
     else {
-        CPy_TypeError("dict", obj_original);
+        CPy_TypeError("dict", obj_original); 
         goto fail;
     }
     PyObject *arg_language;
     if (likely(PyUnicode_Check(obj_language)))
         arg_language = obj_language;
     else {
-        CPy_TypeError("str", obj_language);
+        CPy_TypeError("str", obj_language); 
         goto fail;
     }
     PyObject *retval = CPyDef_compiler____sources_dict(arg_original, arg_language);
@@ -171977,7 +171977,7 @@ PyObject *CPyPy_compiler___get_abi(PyObject *self, PyObject *const *args, size_t
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     PyObject *arg_solc_version;
@@ -171997,7 +171997,7 @@ PyObject *CPyPy_compiler___get_abi(PyObject *self, PyObject *const *args, size_t
         arg_solc_version = NULL;
     }
     if (arg_solc_version != NULL) goto __LL928;
-    CPy_TypeError("str or None", obj_solc_version);
+    CPy_TypeError("str or None", obj_solc_version); 
     goto fail;
 __LL928: ;
     PyObject *arg_allow_paths;
@@ -172017,7 +172017,7 @@ __LL928: ;
         arg_allow_paths = NULL;
     }
     if (arg_allow_paths != NULL) goto __LL929;
-    CPy_TypeError("str or None", obj_allow_paths);
+    CPy_TypeError("str or None", obj_allow_paths); 
     goto fail;
 __LL929: ;
     PyObject *arg_remappings;
@@ -172037,7 +172037,7 @@ __LL929: ;
         arg_remappings = NULL;
     }
     if (arg_remappings != NULL) goto __LL930;
-    CPy_TypeError("list or None", obj_remappings);
+    CPy_TypeError("list or None", obj_remappings); 
     goto fail;
 __LL930: ;
     char arg_silent;
@@ -172461,7 +172461,7 @@ CPyL10: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 0);
     CPy_DECREF(cpy_r_r41);
@@ -172513,7 +172513,7 @@ CPyL18: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r66 = CPyImport_ImportNative(cpy_r_r65, cpy_r_r56, cpy_r_r57, cpy_r_r58, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r63, cpy_r_r64, 0);
     CPy_DECREF(cpy_r_r63);
@@ -172577,7 +172577,7 @@ CPyL27: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.sources' */
     cpy_r_r94 = CPyImport_ImportNative(cpy_r_r93, cpy_r_r84, cpy_r_r85, cpy_r_r86, cpy_r_r76, cpy_r_r77, cpy_r_r78, cpy_r_r91, cpy_r_r92, 0);
     CPy_DECREF(cpy_r_r91);
@@ -172627,7 +172627,7 @@ CPyL35: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r115 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.solidity' */
     cpy_r_r116 = CPyImport_ImportNative(cpy_r_r115, cpy_r_r106, cpy_r_r107, cpy_r_r108, cpy_r_r98, cpy_r_r99, cpy_r_r100, cpy_r_r113, cpy_r_r114, 0);
     CPy_DECREF(cpy_r_r113);
@@ -172679,7 +172679,7 @@ CPyL43: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r136 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r136 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r137 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.utils' */
     cpy_r_r138 = CPyImport_ImportNative(cpy_r_r137, cpy_r_r128, cpy_r_r129, cpy_r_r130, cpy_r_r120, cpy_r_r121, cpy_r_r122, cpy_r_r135, cpy_r_r136, 0);
     CPy_DECREF(cpy_r_r135);
@@ -172731,7 +172731,7 @@ CPyL51: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r158 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r158 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r159 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.vyper' */
     cpy_r_r160 = CPyImport_ImportNative(cpy_r_r159, cpy_r_r150, cpy_r_r151, cpy_r_r152, cpy_r_r142, cpy_r_r143, cpy_r_r144, cpy_r_r157, cpy_r_r158, 0);
     CPy_DECREF(cpy_r_r157);
@@ -172783,7 +172783,7 @@ CPyL59: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r180 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r180 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r181 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r182 = CPyImport_ImportNative(cpy_r_r181, cpy_r_r172, cpy_r_r173, cpy_r_r174, cpy_r_r164, cpy_r_r165, cpy_r_r166, cpy_r_r179, cpy_r_r180, 0);
     CPy_DECREF(cpy_r_r179);
@@ -172835,7 +172835,7 @@ CPyL67: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r202 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r202 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r203 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r204 = CPyImport_ImportNative(cpy_r_r203, cpy_r_r194, cpy_r_r195, cpy_r_r196, cpy_r_r186, cpy_r_r187, cpy_r_r188, cpy_r_r201, cpy_r_r202, 1);
     CPy_DECREF(cpy_r_r201);
@@ -172888,7 +172888,7 @@ CPyL75: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r225 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r225 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r226 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.solidity' */
     cpy_r_r227 = CPyImport_ImportNative(cpy_r_r226, cpy_r_r217, cpy_r_r218, cpy_r_r219, cpy_r_r209, cpy_r_r210, cpy_r_r211, cpy_r_r224, cpy_r_r225, 0);
     CPy_DECREF(cpy_r_r224);
@@ -172938,7 +172938,7 @@ CPyL83: ;
         CPy_AddTraceback("brownie/project/compiler/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___globals);
         goto CPyL109;
     }
-    cpy_r_r247 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r247 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r248 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.vyper' */
     cpy_r_r249 = CPyImport_ImportNative(cpy_r_r248, cpy_r_r239, cpy_r_r240, cpy_r_r241, cpy_r_r231, cpy_r_r232, cpy_r_r233, cpy_r_r246, cpy_r_r247, 0);
     CPy_DECREF(cpy_r_r246);
@@ -173295,7 +173295,7 @@ PyObject *CPyInit_brownie___project___compiler___solidity(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___compiler___solidity__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -173424,7 +173424,7 @@ PyObject *CPyPy_solidity____as_version(PyObject *self, PyObject *const *args, si
     if (arg_version != NULL) goto __LL935;
     arg_version = obj_version;
     if (arg_version != NULL) goto __LL935;
-    CPy_TypeError("union[str, object]", obj_version);
+    CPy_TypeError("union[str, object]", obj_version); 
     goto fail;
 __LL935: ;
     PyObject *retval = CPyDef_solidity____as_version(arg_version);
@@ -173629,7 +173629,7 @@ CPyL4: ;
         cpy_r_r7 = NULL;
     }
     if (cpy_r_r7 != NULL) goto __LL936;
-    CPy_TypeError("str or None", cpy_r_r6);
+    CPy_TypeError("str or None", cpy_r_r6); 
     cpy_r_r7 = NULL;
 __LL936: ;
     if (unlikely(cpy_r_r7 == NULL)) {
@@ -174136,7 +174136,7 @@ PyObject *CPyPy_solidity___compile_from_input_json(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_input_json)))
         arg_input_json = obj_input_json;
     else {
-        CPy_TypeError("dict", obj_input_json);
+        CPy_TypeError("dict", obj_input_json); 
         goto fail;
     }
     char arg_silent;
@@ -174163,7 +174163,7 @@ PyObject *CPyPy_solidity___compile_from_input_json(PyObject *self, PyObject *con
         arg_allow_paths = NULL;
     }
     if (arg_allow_paths != NULL) goto __LL939;
-    CPy_TypeError("str or None", obj_allow_paths);
+    CPy_TypeError("str or None", obj_allow_paths); 
     goto fail;
 __LL939: ;
     PyObject *retval = CPyDef_solidity___compile_from_input_json(arg_input_json, arg_silent, arg_allow_paths);
@@ -174642,7 +174642,7 @@ PyObject *CPyPy_solidity___set_solc_version(PyObject *self, PyObject *const *arg
     if (arg_version != NULL) goto __LL940;
     arg_version = obj_version;
     if (arg_version != NULL) goto __LL940;
-    CPy_TypeError("union[str, object]", obj_version);
+    CPy_TypeError("union[str, object]", obj_version); 
     goto fail;
 __LL940: ;
     PyObject *retval = CPyDef_solidity___set_solc_version(arg_version);
@@ -175004,7 +175004,7 @@ PyObject *CPyPy_solidity___get_abi(PyObject *self, PyObject *const *args, size_t
     if (likely(PyUnicode_Check(obj_contract_source)))
         arg_contract_source = obj_contract_source;
     else {
-        CPy_TypeError("str", obj_contract_source);
+        CPy_TypeError("str", obj_contract_source); 
         goto fail;
     }
     PyObject *arg_allow_paths;
@@ -175024,7 +175024,7 @@ PyObject *CPyPy_solidity___get_abi(PyObject *self, PyObject *const *args, size_t
         arg_allow_paths = NULL;
     }
     if (arg_allow_paths != NULL) goto __LL941;
-    CPy_TypeError("str or None", obj_allow_paths);
+    CPy_TypeError("str or None", obj_allow_paths); 
     goto fail;
 __LL941: ;
     PyObject *retval = CPyDef_solidity___get_abi(arg_contract_source, arg_allow_paths);
@@ -175976,7 +175976,7 @@ PyObject *CPyPy_solidity___find_solc_versions(PyObject *self, PyObject *const *a
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     char arg_install_needed;
@@ -176739,7 +176739,7 @@ PyObject *CPyPy_solidity___find_best_solc_version(PyObject *self, PyObject *cons
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     char arg_install_needed;
@@ -177934,7 +177934,7 @@ PyObject *CPyPy_solidity____get_unique_build_json(PyObject *self, PyObject *cons
     if (likely(PyDict_Check(obj_output_evm)))
         arg_output_evm = obj_output_evm;
     else {
-        CPy_TypeError("dict", obj_output_evm);
+        CPy_TypeError("dict", obj_output_evm); 
         goto fail;
     }
     PyObject *arg_contract_node = obj_contract_node;
@@ -177942,14 +177942,14 @@ PyObject *CPyPy_solidity____get_unique_build_json(PyObject *self, PyObject *cons
     if (likely(PyDict_Check(obj_stmt_nodes)))
         arg_stmt_nodes = obj_stmt_nodes;
     else {
-        CPy_TypeError("dict", obj_stmt_nodes);
+        CPy_TypeError("dict", obj_stmt_nodes); 
         goto fail;
     }
     PyObject *arg_branch_nodes;
     if (likely(PyDict_Check(obj_branch_nodes)))
         arg_branch_nodes = obj_branch_nodes;
     else {
-        CPy_TypeError("dict", obj_branch_nodes);
+        CPy_TypeError("dict", obj_branch_nodes); 
         goto fail;
     }
     char arg_has_fallback;
@@ -178693,7 +178693,7 @@ PyObject *CPyPy_solidity____format_link_references(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_evm)))
         arg_evm = obj_evm;
     else {
-        CPy_TypeError("dict", obj_evm);
+        CPy_TypeError("dict", obj_evm); 
         goto fail;
     }
     PyObject *retval = CPyDef_solidity____format_link_references(arg_evm);
@@ -178788,7 +178788,7 @@ PyObject *CPyPy_solidity____remove_metadata(PyObject *self, PyObject *const *arg
     if (likely(PyUnicode_Check(obj_bytecode)))
         arg_bytecode = obj_bytecode;
     else {
-        CPy_TypeError("str", obj_bytecode);
+        CPy_TypeError("str", obj_bytecode); 
         goto fail;
     }
     PyObject *retval = CPyDef_solidity____remove_metadata(arg_bytecode);
@@ -180295,7 +180295,7 @@ __LL963: ;
         if (likely(PyUnicode_Check(__tmp973)))
             __tmp974 = __tmp973;
         else {
-            CPy_TypeError("str", __tmp973);
+            CPy_TypeError("str", __tmp973); 
             __tmp974 = NULL;
         }
         cpy_r_r158.f3 = __tmp974;
@@ -180398,7 +180398,7 @@ __LL977: ;
         if (likely(PyUnicode_Check(__tmp987)))
             __tmp988 = __tmp987;
         else {
-            CPy_TypeError("str", __tmp987);
+            CPy_TypeError("str", __tmp987); 
             __tmp988 = NULL;
         }
         cpy_r_r164.f3 = __tmp988;
@@ -180521,7 +180521,7 @@ __LL991: ;
         if (likely(PyUnicode_Check(__tmp1001)))
             __tmp1002 = __tmp1001;
         else {
-            CPy_TypeError("str", __tmp1001);
+            CPy_TypeError("str", __tmp1001); 
             __tmp1002 = NULL;
         }
         cpy_r_r178.f3 = __tmp1002;
@@ -182334,7 +182334,7 @@ __LL1073: ;
         if (likely(PyUnicode_Check(__tmp1075)))
             __tmp1076 = __tmp1075;
         else {
-            CPy_TypeError("str", __tmp1075);
+            CPy_TypeError("str", __tmp1075); 
             __tmp1076 = NULL;
         }
         cpy_r_r618.f0 = __tmp1076;
@@ -185589,14 +185589,14 @@ PyObject *CPyPy_solidity____generate_coverage_data(PyObject *self, PyObject *con
     if (likely(PyUnicode_Check(obj_source_map_str)))
         arg_source_map_str = obj_source_map_str;
     else {
-        CPy_TypeError("str", obj_source_map_str);
+        CPy_TypeError("str", obj_source_map_str); 
         goto fail;
     }
     PyObject *arg_opcodes_str;
     if (likely(PyUnicode_Check(obj_opcodes_str)))
         arg_opcodes_str = obj_opcodes_str;
     else {
-        CPy_TypeError("str", obj_opcodes_str);
+        CPy_TypeError("str", obj_opcodes_str); 
         goto fail;
     }
     PyObject *arg_contract_node = obj_contract_node;
@@ -185604,14 +185604,14 @@ PyObject *CPyPy_solidity____generate_coverage_data(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_stmt_nodes)))
         arg_stmt_nodes = obj_stmt_nodes;
     else {
-        CPy_TypeError("dict", obj_stmt_nodes);
+        CPy_TypeError("dict", obj_stmt_nodes); 
         goto fail;
     }
     PyObject *arg_branch_nodes;
     if (likely(PyDict_Check(obj_branch_nodes)))
         arg_branch_nodes = obj_branch_nodes;
     else {
-        CPy_TypeError("dict", obj_branch_nodes);
+        CPy_TypeError("dict", obj_branch_nodes); 
         goto fail;
     }
     char arg_has_fallback;
@@ -186067,7 +186067,7 @@ __LL1161: ;
         if (likely(PyUnicode_Check(__tmp1171)))
             __tmp1172 = __tmp1171;
         else {
-            CPy_TypeError("str", __tmp1171);
+            CPy_TypeError("str", __tmp1171); 
             __tmp1172 = NULL;
         }
         cpy_r_r47.f3 = __tmp1172;
@@ -186766,7 +186766,7 @@ PyObject *CPyPy_solidity____find_revert_offset(PyObject *self, PyObject *const *
     if (likely(PyList_Check(obj_pc_list)))
         arg_pc_list = obj_pc_list;
     else {
-        CPy_TypeError("list", obj_pc_list);
+        CPy_TypeError("list", obj_pc_list); 
         goto fail;
     }
     PyObject *arg_source_map = obj_source_map;
@@ -186785,7 +186785,7 @@ PyObject *CPyPy_solidity____find_revert_offset(PyObject *self, PyObject *const *
         arg_fn_name = NULL;
     }
     if (arg_fn_name != NULL) goto __LL1218;
-    CPy_TypeError("str or None", obj_fn_name);
+    CPy_TypeError("str or None", obj_fn_name); 
     goto fail;
 __LL1218: ;
     char retval = CPyDef_solidity____find_revert_offset(arg_pc_list, arg_source_map, arg_source_node, arg_fn_node, arg_fn_name);
@@ -187080,7 +187080,7 @@ PyObject *CPyPy_solidity____set_invalid_error_string(PyObject *self, PyObject *c
     if (likely(PyDict_Check(obj_pc_map)))
         arg_pc_map = obj_pc_map;
     else {
-        CPy_TypeError("dict", obj_pc_map);
+        CPy_TypeError("dict", obj_pc_map); 
         goto fail;
     }
     char retval = CPyDef_solidity____set_invalid_error_string(arg_source_node, arg_pc_map);
@@ -187574,7 +187574,7 @@ PyObject *CPyPy_solidity____get_nodes(PyObject *self, PyObject *const *args, siz
     if (likely(PyDict_Check(obj_output_json)))
         arg_output_json = obj_output_json;
     else {
-        CPy_TypeError("dict", obj_output_json);
+        CPy_TypeError("dict", obj_output_json); 
         goto fail;
     }
     tuple_T3OOO retval = CPyDef_solidity____get_nodes(arg_output_json);
@@ -187800,7 +187800,7 @@ PyObject *CPyPy_solidity____get_statement_nodes(PyObject *self, PyObject *const 
     if (likely(PyList_Check(obj_source_nodes)))
         arg_source_nodes = obj_source_nodes;
     else {
-        CPy_TypeError("list", obj_source_nodes);
+        CPy_TypeError("list", obj_source_nodes); 
         goto fail;
     }
     PyObject *retval = CPyDef_solidity____get_statement_nodes(arg_source_nodes);
@@ -188151,7 +188151,7 @@ PyObject *CPyPy_solidity____get_branch_nodes(PyObject *self, PyObject *const *ar
     if (likely(PyList_Check(obj_source_nodes)))
         arg_source_nodes = obj_source_nodes;
     else {
-        CPy_TypeError("list", obj_source_nodes);
+        CPy_TypeError("list", obj_source_nodes); 
         goto fail;
     }
     PyObject *retval = CPyDef_solidity____get_branch_nodes(arg_source_nodes);
@@ -189789,7 +189789,7 @@ CPyL14: ;
         CPy_AddTraceback("brownie/project/compiler/solidity.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_solidity___globals);
         goto CPyL137;
     }
-    cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r72 = CPyImport_ImportNative(cpy_r_r71, cpy_r_r62, cpy_r_r63, cpy_r_r64, cpy_r_r54, cpy_r_r55, cpy_r_r56, cpy_r_r69, cpy_r_r70, 0);
     CPy_DECREF(cpy_r_r69);
@@ -189841,7 +189841,7 @@ CPyL22: ;
         CPy_AddTraceback("brownie/project/compiler/solidity.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_solidity___globals);
         goto CPyL137;
     }
-    cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r94 = CPyImport_ImportNative(cpy_r_r93, cpy_r_r84, cpy_r_r85, cpy_r_r86, cpy_r_r76, cpy_r_r77, cpy_r_r78, cpy_r_r91, cpy_r_r92, 0);
     CPy_DECREF(cpy_r_r91);
@@ -189904,7 +189904,7 @@ CPyL31: ;
         CPy_AddTraceback("brownie/project/compiler/solidity.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_solidity___globals);
         goto CPyL137;
     }
-    cpy_r_r119 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r119 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r120 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.utils' */
     cpy_r_r121 = CPyImport_ImportNative(cpy_r_r120, cpy_r_r111, cpy_r_r112, cpy_r_r113, cpy_r_r103, cpy_r_r104, cpy_r_r105, cpy_r_r118, cpy_r_r119, 0);
     CPy_DECREF(cpy_r_r118);
@@ -189956,7 +189956,7 @@ CPyL39: ;
         CPy_AddTraceback("brownie/project/compiler/solidity.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_solidity___globals);
         goto CPyL137;
     }
-    cpy_r_r141 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r141 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r142 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r143 = CPyImport_ImportNative(cpy_r_r142, cpy_r_r133, cpy_r_r134, cpy_r_r135, cpy_r_r125, cpy_r_r126, cpy_r_r127, cpy_r_r140, cpy_r_r141, 0);
     CPy_DECREF(cpy_r_r140);
@@ -190008,7 +190008,7 @@ CPyL47: ;
         CPy_AddTraceback("brownie/project/compiler/solidity.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_solidity___globals);
         goto CPyL137;
     }
-    cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r164 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler' */
     cpy_r_r165 = CPyImport_ImportNative(cpy_r_r164, cpy_r_r155, cpy_r_r156, cpy_r_r157, cpy_r_r147, cpy_r_r148, cpy_r_r149, cpy_r_r162, cpy_r_r163, 1);
     CPy_DECREF(cpy_r_r162);
@@ -191002,7 +191002,7 @@ PyObject *CPyInit_brownie___project___compiler___utils(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___compiler___utils__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -191365,7 +191365,7 @@ __LL1283: ;
             __tmp1289 = NULL;
         }
         if (__tmp1289 != NULL) goto __LL1290;
-        CPy_TypeError("list or None", __tmp1288);
+        CPy_TypeError("list or None", __tmp1288); 
         __tmp1289 = NULL;
 __LL1290: ;
         cpy_r_r48.f1 = __tmp1289;
@@ -191702,7 +191702,7 @@ PyObject *CPyPy_compiler___utils___expand_source_map(PyObject *self, PyObject *c
         arg_source_map_str = NULL;
     }
     if (arg_source_map_str != NULL) goto __LL1304;
-    CPy_TypeError("union[str, dict]", obj_source_map_str);
+    CPy_TypeError("union[str, dict]", obj_source_map_str); 
     goto fail;
 __LL1304: ;
     PyObject *retval = CPyDef_compiler___utils___expand_source_map(arg_source_map_str);
@@ -191872,7 +191872,7 @@ PyObject *CPyPy_compiler___utils____expand_row(PyObject *self, PyObject *const *
     if (likely(PyUnicode_Check(obj_row)))
         arg_row = obj_row;
     else {
-        CPy_TypeError("str", obj_row);
+        CPy_TypeError("str", obj_row); 
         goto fail;
     }
     PyObject *retval = CPyDef_compiler___utils____expand_row(arg_row);
@@ -192170,7 +192170,7 @@ PyObject *CPyPy_compiler___utils____to_source(PyObject *self, PyObject *const *a
         arg_row = NULL;
     }
     if (arg_row != NULL) goto __LL1310;
-    CPy_TypeError("list or None", obj_row);
+    CPy_TypeError("list or None", obj_row); 
     goto fail;
 __LL1310: ;
     tuple_T4IIIO retval = CPyDef_compiler___utils____to_source(arg_row);
@@ -192539,14 +192539,14 @@ PyObject *CPyPy_compiler___utils___merge_natspec(PyObject *self, PyObject *const
     if (likely(PyDict_Check(obj_devdoc)))
         arg_devdoc = obj_devdoc;
     else {
-        CPy_TypeError("dict", obj_devdoc);
+        CPy_TypeError("dict", obj_devdoc); 
         goto fail;
     }
     PyObject *arg_userdoc;
     if (likely(PyDict_Check(obj_userdoc)))
         arg_userdoc = obj_userdoc;
     else {
-        CPy_TypeError("dict", obj_userdoc);
+        CPy_TypeError("dict", obj_userdoc); 
         goto fail;
     }
     PyObject *retval = CPyDef_compiler___utils___merge_natspec(arg_devdoc, arg_userdoc);
@@ -192746,14 +192746,14 @@ PyObject *CPyPy_compiler___utils____get_alias(PyObject *self, PyObject *const *a
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *arg_path_str;
     if (likely(PyUnicode_Check(obj_path_str)))
         arg_path_str = obj_path_str;
     else {
-        CPy_TypeError("str", obj_path_str);
+        CPy_TypeError("str", obj_path_str); 
         goto fail;
     }
     PyObject *retval = CPyDef_compiler___utils____get_alias(arg_contract_name, arg_path_str);
@@ -192953,7 +192953,7 @@ CPyL9: ;
         CPy_AddTraceback("brownie/project/compiler/utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___utils___globals);
         goto CPyL42;
     }
-    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r34 = CPyImport_ImportNative(cpy_r_r33, cpy_r_r24, cpy_r_r25, cpy_r_r26, cpy_r_r16, cpy_r_r17, cpy_r_r18, cpy_r_r31, cpy_r_r32, 0);
     CPy_DECREF(cpy_r_r31);
@@ -193005,7 +193005,7 @@ CPyL17: ;
         CPy_AddTraceback("brownie/project/compiler/utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___utils___globals);
         goto CPyL42;
     }
-    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r56 = CPyImport_ImportNative(cpy_r_r55, cpy_r_r46, cpy_r_r47, cpy_r_r48, cpy_r_r38, cpy_r_r39, cpy_r_r40, cpy_r_r53, cpy_r_r54, 0);
     CPy_DECREF(cpy_r_r53);
@@ -193057,7 +193057,7 @@ CPyL25: ;
         CPy_AddTraceback("brownie/project/compiler/utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_compiler___utils___globals);
         goto CPyL42;
     }
-    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r78 = CPyImport_ImportNative(cpy_r_r77, cpy_r_r68, cpy_r_r69, cpy_r_r70, cpy_r_r60, cpy_r_r61, cpy_r_r62, cpy_r_r75, cpy_r_r76, 0);
     CPy_DECREF(cpy_r_r75);
@@ -193283,7 +193283,7 @@ PyObject *CPyInit_brownie___project___compiler___vyper(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___compiler___vyper__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -193708,7 +193708,7 @@ PyObject *CPyPy_vyper___set_vyper_version(PyObject *self, PyObject *const *args,
     if (arg_version != NULL) goto __LL1317;
     arg_version = obj_version;
     if (arg_version != NULL) goto __LL1317;
-    CPy_TypeError("union[str, object]", obj_version);
+    CPy_TypeError("union[str, object]", obj_version); 
     goto fail;
 __LL1317: ;
     PyObject *retval = CPyDef_vyper___set_vyper_version(arg_version);
@@ -194212,14 +194212,14 @@ PyObject *CPyPy_vyper___get_abi(PyObject *self, PyObject *const *args, size_t na
     if (likely(PyUnicode_Check(obj_contract_source)))
         arg_contract_source = obj_contract_source;
     else {
-        CPy_TypeError("str", obj_contract_source);
+        CPy_TypeError("str", obj_contract_source); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *retval = CPyDef_vyper___get_abi(arg_contract_source, arg_name);
@@ -195717,7 +195717,7 @@ PyObject *CPyPy_vyper___find_vyper_versions(PyObject *self, PyObject *const *arg
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     char arg_install_needed;
@@ -196480,7 +196480,7 @@ PyObject *CPyPy_vyper___find_best_vyper_version(PyObject *self, PyObject *const 
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     char arg_install_needed;
@@ -197187,7 +197187,7 @@ PyObject *CPyPy_vyper___compile_from_input_json(PyObject *self, PyObject *const 
     if (likely(PyDict_Check(obj_input_json)))
         arg_input_json = obj_input_json;
     else {
-        CPy_TypeError("dict", obj_input_json);
+        CPy_TypeError("dict", obj_input_json); 
         goto fail;
     }
     char arg_silent;
@@ -197214,7 +197214,7 @@ PyObject *CPyPy_vyper___compile_from_input_json(PyObject *self, PyObject *const 
         arg_allow_paths = NULL;
     }
     if (arg_allow_paths != NULL) goto __LL1324;
-    CPy_TypeError("str or None", obj_allow_paths);
+    CPy_TypeError("str or None", obj_allow_paths); 
     goto fail;
 __LL1324: ;
     PyObject *retval = CPyDef_vyper___compile_from_input_json(arg_input_json, arg_silent, arg_allow_paths);
@@ -197594,21 +197594,21 @@ PyObject *CPyPy_vyper____get_unique_build_json(PyObject *self, PyObject *const *
     if (likely(PyDict_Check(obj_output_evm)))
         arg_output_evm = obj_output_evm;
     else {
-        CPy_TypeError("dict", obj_output_evm);
+        CPy_TypeError("dict", obj_output_evm); 
         goto fail;
     }
     PyObject *arg_path_str;
     if (likely(PyUnicode_Check(obj_path_str)))
         arg_path_str = obj_path_str;
     else {
-        CPy_TypeError("str", obj_path_str);
+        CPy_TypeError("str", obj_path_str); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *arg_ast_json;
@@ -197624,7 +197624,7 @@ PyObject *CPyPy_vyper____get_unique_build_json(PyObject *self, PyObject *const *
         arg_ast_json = NULL;
     }
     if (arg_ast_json != NULL) goto __LL1328;
-    CPy_TypeError("union[dict, list]", obj_ast_json);
+    CPy_TypeError("union[dict, list]", obj_ast_json); 
     goto fail;
 __LL1328: ;
     tuple_T2II arg_offset;
@@ -197914,7 +197914,7 @@ PyObject *CPyPy_vyper____get_dependencies(PyObject *self, PyObject *const *args,
     if (likely(PyList_Check(obj_ast_json)))
         arg_ast_json = obj_ast_json;
     else {
-        CPy_TypeError("list", obj_ast_json);
+        CPy_TypeError("list", obj_ast_json); 
         goto fail;
     }
     PyObject *retval = CPyDef_vyper____get_dependencies(arg_ast_json);
@@ -198050,7 +198050,7 @@ PyObject *CPyPy_vyper____is_revert_jump(PyObject *self, PyObject *const *args, s
     if (likely(PyList_Check(obj_pc_list)))
         arg_pc_list = obj_pc_list;
     else {
-        CPy_TypeError("list", obj_pc_list);
+        CPy_TypeError("list", obj_pc_list); 
         goto fail;
     }
     CPyTagged arg_revert_pc;
@@ -199078,7 +199078,7 @@ __LL1343: ;
         if (likely(PyUnicode_Check(__tmp1353)))
             __tmp1354 = __tmp1353;
         else {
-            CPy_TypeError("str", __tmp1353);
+            CPy_TypeError("str", __tmp1353); 
             __tmp1354 = NULL;
         }
         cpy_r_r120.f3 = __tmp1354;
@@ -201720,28 +201720,28 @@ PyObject *CPyPy_vyper____generate_coverage_data(PyObject *self, PyObject *const 
         arg_source_map_str = NULL;
     }
     if (arg_source_map_str != NULL) goto __LL1437;
-    CPy_TypeError("union[str, dict]", obj_source_map_str);
+    CPy_TypeError("union[str, dict]", obj_source_map_str); 
     goto fail;
 __LL1437: ;
     PyObject *arg_opcodes_str;
     if (likely(PyUnicode_Check(obj_opcodes_str)))
         arg_opcodes_str = obj_opcodes_str;
     else {
-        CPy_TypeError("str", obj_opcodes_str);
+        CPy_TypeError("str", obj_opcodes_str); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *arg_ast_json;
     if (likely(PyList_Check(obj_ast_json)))
         arg_ast_json = obj_ast_json;
     else {
-        CPy_TypeError("list", obj_ast_json);
+        CPy_TypeError("list", obj_ast_json); 
         goto fail;
     }
     tuple_T3OOO retval = CPyDef_vyper____generate_coverage_data(arg_source_map_str, arg_opcodes_str, arg_contract_name, arg_ast_json);
@@ -201956,7 +201956,7 @@ PyObject *CPyPy_vyper____convert_src(PyObject *self, PyObject *const *args, size
     if (likely(PyUnicode_Check(obj_src)))
         arg_src = obj_src;
     else {
-        CPy_TypeError("str", obj_src);
+        CPy_TypeError("str", obj_src); 
         goto fail;
     }
     tuple_T2II retval = CPyDef_vyper____convert_src(arg_src);
@@ -202395,7 +202395,7 @@ PyObject *CPyPy_vyper____find_node_by_offset(PyObject *self, PyObject *const *ar
     if (likely(PyList_Check(obj_ast_json)))
         arg_ast_json = obj_ast_json;
     else {
-        CPy_TypeError("list", obj_ast_json);
+        CPy_TypeError("list", obj_ast_json); 
         goto fail;
     }
     tuple_T2II arg_offset;
@@ -202683,7 +202683,7 @@ PyObject *CPyPy_vyper____get_statement_nodes(PyObject *self, PyObject *const *ar
     if (likely(PyList_Check(obj_ast_json)))
         arg_ast_json = obj_ast_json;
     else {
-        CPy_TypeError("list", obj_ast_json);
+        CPy_TypeError("list", obj_ast_json); 
         goto fail;
     }
     PyObject *retval = CPyDef_vyper____get_statement_nodes(arg_ast_json);
@@ -203191,7 +203191,7 @@ CPyL14: ;
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL141;
     }
-    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r71 = CPyImport_ImportNative(cpy_r_r70, cpy_r_r61, cpy_r_r62, cpy_r_r63, cpy_r_r53, cpy_r_r54, cpy_r_r55, cpy_r_r68, cpy_r_r69, 0);
     CPy_DECREF(cpy_r_r68);
@@ -203255,7 +203255,7 @@ CPyL23: ;
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL141;
     }
-    cpy_r_r97 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r97 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.sources' */
     cpy_r_r99 = CPyImport_ImportNative(cpy_r_r98, cpy_r_r89, cpy_r_r90, cpy_r_r91, cpy_r_r81, cpy_r_r82, cpy_r_r83, cpy_r_r96, cpy_r_r97, 0);
     CPy_DECREF(cpy_r_r96);
@@ -203305,7 +203305,7 @@ CPyL31: ;
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL141;
     }
-    cpy_r_r119 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r119 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r120 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler.utils' */
     cpy_r_r121 = CPyImport_ImportNative(cpy_r_r120, cpy_r_r111, cpy_r_r112, cpy_r_r113, cpy_r_r103, cpy_r_r104, cpy_r_r105, cpy_r_r118, cpy_r_r119, 0);
     CPy_DECREF(cpy_r_r118);
@@ -203357,7 +203357,7 @@ CPyL39: ;
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL141;
     }
-    cpy_r_r141 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r141 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r142 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.sources' */
     cpy_r_r143 = CPyImport_ImportNative(cpy_r_r142, cpy_r_r133, cpy_r_r134, cpy_r_r135, cpy_r_r125, cpy_r_r126, cpy_r_r127, cpy_r_r140, cpy_r_r141, 0);
     CPy_DECREF(cpy_r_r140);
@@ -203409,7 +203409,7 @@ CPyL47: ;
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL141;
     }
-    cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r163 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r164 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r165 = CPyImport_ImportNative(cpy_r_r164, cpy_r_r155, cpy_r_r156, cpy_r_r157, cpy_r_r147, cpy_r_r148, cpy_r_r149, cpy_r_r162, cpy_r_r163, 0);
     CPy_DECREF(cpy_r_r162);
@@ -203461,7 +203461,7 @@ CPyL55: ;
         CPy_AddTraceback("brownie/project/compiler/vyper.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_vyper___globals);
         goto CPyL141;
     }
-    cpy_r_r185 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r185 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r186 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r187 = CPyImport_ImportNative(cpy_r_r186, cpy_r_r177, cpy_r_r178, cpy_r_r179, cpy_r_r169, cpy_r_r170, cpy_r_r171, cpy_r_r184, cpy_r_r185, 1);
     CPy_DECREF(cpy_r_r184);
@@ -204338,28 +204338,28 @@ flattener___Flattener_vectorcall(PyObject *type, PyObject *const *args, size_t n
     if (likely(PyUnicode_Check(obj_primary_source_fp)))
         arg_primary_source_fp = obj_primary_source_fp;
     else {
-        CPy_TypeError("str", obj_primary_source_fp);
+        CPy_TypeError("str", obj_primary_source_fp); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *arg_remappings;
     if (likely(PyDict_Check(obj_remappings)))
         arg_remappings = obj_remappings;
     else {
-        CPy_TypeError("dict", obj_remappings);
+        CPy_TypeError("dict", obj_remappings); 
         goto fail;
     }
     PyObject *arg_compiler_settings;
     if (likely(PyDict_Check(obj_compiler_settings)))
         arg_compiler_settings = obj_compiler_settings;
     else {
-        CPy_TypeError("dict", obj_compiler_settings);
+        CPy_TypeError("dict", obj_compiler_settings); 
         goto fail;
     }
     PyObject *retval = CPyDef_flattener___Flattener(arg_primary_source_fp, arg_contract_name, arg_remappings, arg_compiler_settings);
@@ -205160,7 +205160,7 @@ PyObject *CPyInit_brownie___project___flattener(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___flattener__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -205404,35 +205404,35 @@ PyObject *CPyPy_flattener___Flattener_____init__(PyObject *self, PyObject *args,
     if (likely(Py_TYPE(obj_self) == CPyType_flattener___Flattener))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.flattener.Flattener", obj_self);
+        CPy_TypeError("brownie.project.flattener.Flattener", obj_self); 
         goto fail;
     }
     PyObject *arg_primary_source_fp;
     if (likely(PyUnicode_Check(obj_primary_source_fp)))
         arg_primary_source_fp = obj_primary_source_fp;
     else {
-        CPy_TypeError("str", obj_primary_source_fp);
+        CPy_TypeError("str", obj_primary_source_fp); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     PyObject *arg_remappings;
     if (likely(PyDict_Check(obj_remappings)))
         arg_remappings = obj_remappings;
     else {
-        CPy_TypeError("dict", obj_remappings);
+        CPy_TypeError("dict", obj_remappings); 
         goto fail;
     }
     PyObject *arg_compiler_settings;
     if (likely(PyDict_Check(obj_compiler_settings)))
         arg_compiler_settings = obj_compiler_settings;
     else {
-        CPy_TypeError("dict", obj_compiler_settings);
+        CPy_TypeError("dict", obj_compiler_settings); 
         goto fail;
     }
     char retval = CPyDef_flattener___Flattener_____init__(arg_self, arg_primary_source_fp, arg_contract_name, arg_remappings, arg_compiler_settings);
@@ -205499,7 +205499,7 @@ PyObject *CPyPy_flattener___Flattener___path_to_name(PyObject *self, PyObject *c
     if (likely(PyUnicode_Check(obj_pth)))
         arg_pth = obj_pth;
     else {
-        CPy_TypeError("str", obj_pth);
+        CPy_TypeError("str", obj_pth); 
         goto fail;
     }
     PyObject *retval = CPyDef_flattener___Flattener___path_to_name(arg_cls, arg_pth);
@@ -206475,14 +206475,14 @@ PyObject *CPyPy_flattener___Flattener___traverse(PyObject *self, PyObject *const
     if (likely(Py_TYPE(obj_self) == CPyType_flattener___Flattener))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.flattener.Flattener", obj_self);
+        CPy_TypeError("brownie.project.flattener.Flattener", obj_self); 
         goto fail;
     }
     PyObject *arg_fp;
     if (likely(PyUnicode_Check(obj_fp)))
         arg_fp = obj_fp;
     else {
-        CPy_TypeError("str", obj_fp);
+        CPy_TypeError("str", obj_fp); 
         goto fail;
     }
     char retval = CPyDef_flattener___Flattener___traverse(arg_self, arg_fp);
@@ -207022,7 +207022,7 @@ PyObject *CPyPy_flattener___Flattener___flattened_source(PyObject *self, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_flattener___Flattener))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.flattener.Flattener", obj_self);
+        CPy_TypeError("brownie.project.flattener.Flattener", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_flattener___Flattener___flattened_source(arg_self);
@@ -207177,7 +207177,7 @@ PyObject *CPyPy_flattener___Flattener___standard_input_json(PyObject *self, PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_flattener___Flattener))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.flattener.Flattener", obj_self);
+        CPy_TypeError("brownie.project.flattener.Flattener", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_flattener___Flattener___standard_input_json(arg_self);
@@ -207321,14 +207321,14 @@ PyObject *CPyPy_flattener___Flattener___remap_import(PyObject *self, PyObject *c
     if (likely(Py_TYPE(obj_self) == CPyType_flattener___Flattener))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.flattener.Flattener", obj_self);
+        CPy_TypeError("brownie.project.flattener.Flattener", obj_self); 
         goto fail;
     }
     PyObject *arg_import_path;
     if (likely(PyUnicode_Check(obj_import_path)))
         arg_import_path = obj_import_path;
     else {
-        CPy_TypeError("str", obj_import_path);
+        CPy_TypeError("str", obj_import_path); 
         goto fail;
     }
     PyObject *retval = CPyDef_flattener___Flattener___remap_import(arg_self, arg_import_path);
@@ -207694,14 +207694,14 @@ PyObject *CPyPy_flattener___Flattener___make_import_absolute(PyObject *self, PyO
     if (likely(PyUnicode_Check(obj_import_path)))
         arg_import_path = obj_import_path;
     else {
-        CPy_TypeError("str", obj_import_path);
+        CPy_TypeError("str", obj_import_path); 
         goto fail;
     }
     PyObject *arg_source_file_dir;
     if (likely(PyUnicode_Check(obj_source_file_dir)))
         arg_source_file_dir = obj_source_file_dir;
     else {
-        CPy_TypeError("str", obj_source_file_dir);
+        CPy_TypeError("str", obj_source_file_dir); 
         goto fail;
     }
     PyObject *retval = CPyDef_flattener___Flattener___make_import_absolute(arg_import_path, arg_source_file_dir);
@@ -207842,7 +207842,7 @@ PyObject *CPyPy_flattener____wipe(PyObject *self, PyObject *const *args, size_t 
     if (likely(PyUnicode_Check(obj_src)))
         arg_src = obj_src;
     else {
-        CPy_TypeError("str", obj_src);
+        CPy_TypeError("str", obj_src); 
         goto fail;
     }
     PyObject *retval = CPyDef_flattener____wipe(arg_src);
@@ -208108,7 +208108,7 @@ CPyL10: ;
         CPy_AddTraceback("brownie/project/flattener.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_flattener___globals);
         goto CPyL78;
     }
-    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r42 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r44 = CPyImport_ImportNative(cpy_r_r43, cpy_r_r34, cpy_r_r35, cpy_r_r36, cpy_r_r26, cpy_r_r27, cpy_r_r28, cpy_r_r41, cpy_r_r42, 0);
     CPy_DECREF(cpy_r_r41);
@@ -208160,7 +208160,7 @@ CPyL18: ;
         CPy_AddTraceback("brownie/project/flattener.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_flattener___globals);
         goto CPyL78;
     }
-    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r64 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils.toposort' */
     cpy_r_r66 = CPyImport_ImportNative(cpy_r_r65, cpy_r_r56, cpy_r_r57, cpy_r_r58, cpy_r_r48, cpy_r_r49, cpy_r_r50, cpy_r_r63, cpy_r_r64, 0);
     CPy_DECREF(cpy_r_r63);
@@ -213178,7 +213178,7 @@ PyObject *CPyInit_brownie___project___main(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___main__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -214704,21 +214704,21 @@ PyObject *CPyPy_project___main____compile__ProjectBase_obj_____call__(PyObject *
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_sources;
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     PyObject *arg_compiler_config;
     if (likely(PyDict_Check(obj_compiler_config)))
         arg_compiler_config = obj_compiler_config;
     else {
-        CPy_TypeError("dict", obj_compiler_config);
+        CPy_TypeError("dict", obj_compiler_config); 
         goto fail;
     }
     char arg_silent;
@@ -214939,7 +214939,7 @@ __LL1491: ;
         if (likely(PyUnicode_Check(__tmp1492)))
             __tmp1493 = __tmp1492;
         else {
-            CPy_TypeError("str", __tmp1492);
+            CPy_TypeError("str", __tmp1492); 
             __tmp1493 = NULL;
         }
         cpy_r_r27.f0 = __tmp1493;
@@ -214949,7 +214949,7 @@ __LL1491: ;
         if (likely(PyDict_Check(__tmp1494)))
             __tmp1495 = __tmp1494;
         else {
-            CPy_TypeError("dict", __tmp1494);
+            CPy_TypeError("dict", __tmp1494); 
             __tmp1495 = NULL;
         }
         cpy_r_r27.f1 = __tmp1495;
@@ -215168,7 +215168,7 @@ PyObject *CPyPy_project___main____create_containers__ProjectBase_obj_____call__(
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     char retval = CPyDef_project___main____create_containers__ProjectBase_obj_____call__(arg___mypyc_self__, arg_self);
@@ -215265,14 +215265,14 @@ PyObject *CPyPy_project___main_____getitem___3__ProjectBase_obj_____call__(PyObj
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
     if (likely(PyUnicode_Check(obj_key)))
         arg_key = obj_key;
     else {
-        CPy_TypeError("str", obj_key);
+        CPy_TypeError("str", obj_key); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main_____getitem___3__ProjectBase_obj_____call__(arg___mypyc_self__, arg_self, arg_key);
@@ -215623,7 +215623,7 @@ PyObject *CPyPy_project___main_____iter___3__ProjectBase_gen_____next__(PyObject
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_project___main_____iter___3__ProjectBase_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main_____iter___3__ProjectBase_gen_____next__(arg___mypyc_self__);
@@ -215658,7 +215658,7 @@ PyObject *CPyPy_project___main_____iter___3__ProjectBase_gen___send(PyObject *se
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_project___main_____iter___3__ProjectBase_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_arg = obj_arg;
@@ -215685,7 +215685,7 @@ PyObject *CPyPy_project___main_____iter___3__ProjectBase_gen_____iter__(PyObject
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_project___main_____iter___3__ProjectBase_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main_____iter___3__ProjectBase_gen_____iter__(arg___mypyc_self__);
@@ -215745,7 +215745,7 @@ PyObject *CPyPy_project___main_____iter___3__ProjectBase_gen___throw(PyObject *s
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_project___main_____iter___3__ProjectBase_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_type = obj_type;
@@ -215753,13 +215753,13 @@ PyObject *CPyPy_project___main_____iter___3__ProjectBase_gen___throw(PyObject *s
     if (obj_value == NULL) {
         arg_value = NULL;
     } else {
-        arg_value = obj_value;
+        arg_value = obj_value; 
     }
     PyObject *arg_traceback;
     if (obj_traceback == NULL) {
         arg_traceback = NULL;
     } else {
-        arg_traceback = obj_traceback;
+        arg_traceback = obj_traceback; 
     }
     PyObject *retval = CPyDef_project___main_____iter___3__ProjectBase_gen___throw(arg___mypyc_self__, arg_type, arg_value, arg_traceback);
     return retval;
@@ -215858,7 +215858,7 @@ PyObject *CPyPy_project___main_____iter___3__ProjectBase_gen___close(PyObject *s
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_project___main_____iter___3__ProjectBase_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.project.main.__iter____ProjectBase_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main_____iter___3__ProjectBase_gen___close(arg___mypyc_self__);
@@ -215911,7 +215911,7 @@ PyObject *CPyPy_project___main_____iter___3__ProjectBase_obj_____call__(PyObject
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main_____iter___3__ProjectBase_obj_____call__(arg___mypyc_self__, arg_self);
@@ -216000,7 +216000,7 @@ PyObject *CPyPy_project___main_____len___3__ProjectBase_obj_____call__(PyObject 
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     CPyTagged retval = CPyDef_project___main_____len___3__ProjectBase_obj_____call__(arg___mypyc_self__, arg_self);
@@ -216100,14 +216100,14 @@ PyObject *CPyPy_project___main_____contains___3__ProjectBase_obj_____call__(PyOb
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     PyObject *arg_item;
     if (likely(PyUnicode_Check(obj_item)))
         arg_item = obj_item;
     else {
-        CPy_TypeError("str", obj_item);
+        CPy_TypeError("str", obj_item); 
         goto fail;
     }
     char retval = CPyDef_project___main_____contains___3__ProjectBase_obj_____call__(arg___mypyc_self__, arg_self, arg_item);
@@ -216203,7 +216203,7 @@ PyObject *CPyPy_project___main___dict__ProjectBase_obj_____call__(PyObject *self
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main___dict__ProjectBase_obj_____call__(arg___mypyc_self__, arg_self);
@@ -216294,7 +216294,7 @@ PyObject *CPyPy_project___main___keys__ProjectBase_obj_____call__(PyObject *self
     if (likely((Py_TYPE(obj_self) == CPyType_project___main___Project) || (Py_TYPE(obj_self) == CPyType_project___main___TempProject) || (Py_TYPE(obj_self) == CPyType_project___main____ProjectBase)))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main._ProjectBase", obj_self);
+        CPy_TypeError("brownie.project.main._ProjectBase", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main___keys__ProjectBase_obj_____call__(arg___mypyc_self__, arg_self);
@@ -216524,14 +216524,14 @@ PyObject *CPyPy_project___main_____init___3_Project_obj_____call__(PyObject *sel
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *arg_project_path = obj_project_path;
@@ -217403,7 +217403,7 @@ __LL1522: ;
         if (likely(PyDict_Check(__tmp1525)))
             __tmp1526 = __tmp1525;
         else {
-            CPy_TypeError("dict", __tmp1525);
+            CPy_TypeError("dict", __tmp1525); 
             __tmp1526 = NULL;
         }
         cpy_r_r123.f1 = __tmp1526;
@@ -218480,7 +218480,7 @@ PyObject *CPyPy_project___main___load_Project_obj_____call__(PyObject *self, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char arg_raise_if_loaded;
@@ -219174,14 +219174,14 @@ PyObject *CPyPy_project___main____get_changed_contracts_Project_obj_____call__(P
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_compiled_hashes;
     if (likely(PyDict_Check(obj_compiled_hashes)))
         arg_compiled_hashes = obj_compiled_hashes;
     else {
-        CPy_TypeError("dict", obj_compiled_hashes);
+        CPy_TypeError("dict", obj_compiled_hashes); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main____get_changed_contracts_Project_obj_____call__(arg___mypyc_self__, arg_self, arg_compiled_hashes);
@@ -219698,14 +219698,14 @@ PyObject *CPyPy_project___main____compare_build_json_Project_obj_____call__(PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     char retval = CPyDef_project___main____compare_build_json_Project_obj_____call__(arg___mypyc_self__, arg_self, arg_contract_name);
@@ -220746,14 +220746,14 @@ PyObject *CPyPy_project___main____compile_interfaces_Project_obj_____call__(PyOb
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_compiled_hashes;
     if (likely(PyDict_Check(obj_compiled_hashes)))
         arg_compiled_hashes = obj_compiled_hashes;
     else {
-        CPy_TypeError("dict", obj_compiled_hashes);
+        CPy_TypeError("dict", obj_compiled_hashes); 
         goto fail;
     }
     char retval = CPyDef_project___main____compile_interfaces_Project_obj_____call__(arg___mypyc_self__, arg_self, arg_compiled_hashes);
@@ -221607,7 +221607,7 @@ PyObject *CPyPy_project___main____load_dependency_artifacts_Project_obj_____call
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char retval = CPyDef_project___main____load_dependency_artifacts_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -222285,7 +222285,7 @@ CPyL57: ;
     if (likely(PyDict_Check(cpy_r_r102)))
         cpy_r_r103 = cpy_r_r102;
     else {
-        CPy_TypeError("dict", cpy_r_r102);
+        CPy_TypeError("dict", cpy_r_r102); 
         cpy_r_r103 = NULL;
     }
     if (unlikely(cpy_r_r103 == NULL)) {
@@ -223013,7 +223013,7 @@ PyObject *CPyPy_project___main____load_deployments_Project_obj_____call__(PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char retval = CPyDef_project___main____load_deployments_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -223216,7 +223216,7 @@ CPyL14: ;
     if (likely(PyDict_Check(cpy_r_r33)))
         cpy_r_r34 = cpy_r_r33;
     else {
-        CPy_TypeError("dict", cpy_r_r33);
+        CPy_TypeError("dict", cpy_r_r33); 
         cpy_r_r34 = NULL;
     }
     if (unlikely(cpy_r_r34 == NULL)) {
@@ -223424,7 +223424,7 @@ PyObject *CPyPy_project___main____load_deployment_map_Project_obj_____call__(PyO
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main____load_deployment_map_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -223792,14 +223792,14 @@ PyObject *CPyPy_project___main____save_deployment_map_Project_obj_____call__(PyO
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_deployment_map;
     if (likely(PyDict_Check(obj_deployment_map)))
         arg_deployment_map = obj_deployment_map;
     else {
-        CPy_TypeError("dict", obj_deployment_map);
+        CPy_TypeError("dict", obj_deployment_map); 
         goto fail;
     }
     char retval = CPyDef_project___main____save_deployment_map_Project_obj_____call__(arg___mypyc_self__, arg_self, arg_deployment_map);
@@ -224416,7 +224416,7 @@ PyObject *CPyPy_project___main____remove_from_deployment_map_Project_obj_____cal
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_contract = obj_contract;
@@ -224976,7 +224976,7 @@ PyObject *CPyPy_project___main____add_to_deployment_map_Project_obj_____call__(P
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_contract = obj_contract;
@@ -225119,14 +225119,14 @@ PyObject *CPyPy_project___main____update_and_register_Project_obj_____call__(PyO
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *arg_dict_;
     if (likely(PyDict_Check(obj_dict_)))
         arg_dict_ = obj_dict_;
     else {
-        CPy_TypeError("dict", obj_dict_);
+        CPy_TypeError("dict", obj_dict_); 
         goto fail;
     }
     char retval = CPyDef_project___main____update_and_register_Project_obj_____call__(arg___mypyc_self__, arg_self, arg_dict_);
@@ -225393,7 +225393,7 @@ PyObject *CPyPy_project___main____add_to_main_namespace_Project_obj_____call__(P
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char retval = CPyDef_project___main____add_to_main_namespace_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -225820,7 +225820,7 @@ PyObject *CPyPy_project___main____remove_from_main_namespace_Project_obj_____cal
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char retval = CPyDef_project___main____remove_from_main_namespace_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -225920,7 +225920,7 @@ PyObject *CPyPy_project___main_____repr___3_Project_obj_____call__(PyObject *sel
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main_____repr___3_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -226044,7 +226044,7 @@ PyObject *CPyPy_project___main___load_config_Project_obj_____call__(PyObject *se
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char retval = CPyDef_project___main___load_config_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -226891,7 +226891,7 @@ PyObject *CPyPy_project___main___close_Project_obj_____call__(PyObject *self, Py
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char arg_raises;
@@ -227219,7 +227219,7 @@ CPyL21: ;
     if (likely(PyDict_Check(cpy_r_r50)))
         cpy_r_r51 = cpy_r_r50;
     else {
-        CPy_TypeError("dict", cpy_r_r50);
+        CPy_TypeError("dict", cpy_r_r50); 
         cpy_r_r51 = NULL;
     }
     if (unlikely(cpy_r_r51 == NULL)) {
@@ -227818,7 +227818,7 @@ PyObject *CPyPy_project___main____clear_dev_deployments_Project_obj_____call__(P
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     CPyTagged arg_height;
@@ -227922,7 +227922,7 @@ PyObject *CPyPy_project___main____revert_Project_obj_____call__(PyObject *self, 
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     CPyTagged arg_height;
@@ -228020,7 +228020,7 @@ PyObject *CPyPy_project___main____reset_Project_obj_____call__(PyObject *self, P
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___Project))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.Project", obj_self);
+        CPy_TypeError("brownie.project.main.Project", obj_self); 
         goto fail;
     }
     char retval = CPyDef_project___main____reset_Project_obj_____call__(arg___mypyc_self__, arg_self);
@@ -229089,28 +229089,28 @@ PyObject *CPyPy_project___main_____init___3_TempProject_obj_____call__(PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___TempProject))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.TempProject", obj_self);
+        CPy_TypeError("brownie.project.main.TempProject", obj_self); 
         goto fail;
     }
     PyObject *arg_name;
     if (likely(PyUnicode_Check(obj_name)))
         arg_name = obj_name;
     else {
-        CPy_TypeError("str", obj_name);
+        CPy_TypeError("str", obj_name); 
         goto fail;
     }
     PyObject *arg_contract_sources;
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     PyObject *arg_compiler_config;
     if (likely(PyDict_Check(obj_compiler_config)))
         arg_compiler_config = obj_compiler_config;
     else {
-        CPy_TypeError("dict", obj_compiler_config);
+        CPy_TypeError("dict", obj_compiler_config); 
         goto fail;
     }
     char retval = CPyDef_project___main_____init___3_TempProject_obj_____call__(arg___mypyc_self__, arg_self, arg_name, arg_contract_sources, arg_compiler_config);
@@ -229210,7 +229210,7 @@ PyObject *CPyPy_project___main_____repr___3_TempProject_obj_____call__(PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_project___main___TempProject))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.main.TempProject", obj_self);
+        CPy_TypeError("brownie.project.main.TempProject", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main_____repr___3_TempProject_obj_____call__(arg___mypyc_self__, arg_self);
@@ -229998,7 +229998,7 @@ PyObject *CPyPy_project___main___check_for_project(PyObject *self, PyObject *con
         arg_path = NULL;
     }
     if (arg_path != NULL) goto __LL1555;
-    CPy_TypeError("union[object, str]", obj_path);
+    CPy_TypeError("union[object, str]", obj_path); 
     goto fail;
 __LL1555: ;
     PyObject *retval = CPyDef_project___main___check_for_project(arg_path);
@@ -230288,7 +230288,7 @@ PyObject *CPyPy_project___main___new(PyObject *self, PyObject *const *args, size
         arg_project_path_str = NULL;
     }
     if (arg_project_path_str != NULL) goto __LL1556;
-    CPy_TypeError("union[object, str]", obj_project_path_str);
+    CPy_TypeError("union[object, str]", obj_project_path_str); 
     goto fail;
 __LL1556: ;
     char arg_ignore_subfolder;
@@ -230879,7 +230879,7 @@ PyObject *CPyPy_project___main___from_brownie_mix(PyObject *self, PyObject *cons
     if (likely(PyUnicode_Check(obj_project_name)))
         arg_project_name = obj_project_name;
     else {
-        CPy_TypeError("str", obj_project_name);
+        CPy_TypeError("str", obj_project_name); 
         goto fail;
     }
     PyObject *arg_project_path;
@@ -230901,7 +230901,7 @@ PyObject *CPyPy_project___main___from_brownie_mix(PyObject *self, PyObject *cons
         arg_project_path = NULL;
     }
     if (arg_project_path != NULL) goto __LL1557;
-    CPy_TypeError("union[object, str, None]", obj_project_path);
+    CPy_TypeError("union[object, str, None]", obj_project_path); 
     goto fail;
 __LL1557: ;
     char arg_ignore_subfolder;
@@ -231283,7 +231283,7 @@ CPyL42: ;
     if (likely(Py_TYPE(cpy_r_r64) == CPyType_project___main___TempProject))
         cpy_r_r65 = cpy_r_r64;
     else {
-        CPy_TypeError("brownie.project.main.TempProject", cpy_r_r64);
+        CPy_TypeError("brownie.project.main.TempProject", cpy_r_r64); 
         cpy_r_r65 = NULL;
     }
     if (unlikely(cpy_r_r65 == NULL)) {
@@ -231491,7 +231491,7 @@ CPyL78: ;
     if (likely(Py_TYPE(cpy_r_r111) == CPyType_project___main___TempProject))
         cpy_r_r112 = cpy_r_r111;
     else {
-        CPy_TypeError("brownie.project.main.TempProject", cpy_r_r111);
+        CPy_TypeError("brownie.project.main.TempProject", cpy_r_r111); 
         cpy_r_r112 = NULL;
     }
     if (unlikely(cpy_r_r112 == NULL)) {
@@ -231794,7 +231794,7 @@ PyObject *CPyPy_project___main___compile_source(PyObject *self, PyObject *const 
     if (likely(PyUnicode_Check(obj_source)))
         arg_source = obj_source;
     else {
-        CPy_TypeError("str", obj_source);
+        CPy_TypeError("str", obj_source); 
         goto fail;
     }
     PyObject *arg_solc_version;
@@ -231814,7 +231814,7 @@ PyObject *CPyPy_project___main___compile_source(PyObject *self, PyObject *const 
         arg_solc_version = NULL;
     }
     if (arg_solc_version != NULL) goto __LL1562;
-    CPy_TypeError("str or None", obj_solc_version);
+    CPy_TypeError("str or None", obj_solc_version); 
     goto fail;
 __LL1562: ;
     PyObject *arg_vyper_version;
@@ -231834,7 +231834,7 @@ __LL1562: ;
         arg_vyper_version = NULL;
     }
     if (arg_vyper_version != NULL) goto __LL1563;
-    CPy_TypeError("str or None", obj_vyper_version);
+    CPy_TypeError("str or None", obj_vyper_version); 
     goto fail;
 __LL1563: ;
     char arg_optimize;
@@ -231861,7 +231861,7 @@ __LL1563: ;
         arg_runs = NULL;
     }
     if (arg_runs != NULL) goto __LL1564;
-    CPy_TypeError("int or None", obj_runs);
+    CPy_TypeError("int or None", obj_runs); 
     goto fail;
 __LL1564: ;
     PyObject *arg_evm_version;
@@ -231881,7 +231881,7 @@ __LL1564: ;
         arg_evm_version = NULL;
     }
     if (arg_evm_version != NULL) goto __LL1565;
-    CPy_TypeError("str or None", obj_evm_version);
+    CPy_TypeError("str or None", obj_evm_version); 
     goto fail;
 __LL1565: ;
     PyObject *retval = CPyDef_project___main___compile_source(arg_source, arg_solc_version, arg_vyper_version, arg_optimize, arg_runs, arg_evm_version);
@@ -232846,7 +232846,7 @@ PyObject *CPyPy_project___main___load(PyObject *self, PyObject *const *args, siz
         arg_project_path = NULL;
     }
     if (arg_project_path != NULL) goto __LL1567;
-    CPy_TypeError("union[object, str, None]", obj_project_path);
+    CPy_TypeError("union[object, str, None]", obj_project_path); 
     goto fail;
 __LL1567: ;
     PyObject *arg_name;
@@ -232866,7 +232866,7 @@ __LL1567: ;
         arg_name = NULL;
     }
     if (arg_name != NULL) goto __LL1568;
-    CPy_TypeError("str or None", obj_name);
+    CPy_TypeError("str or None", obj_name); 
     goto fail;
 __LL1568: ;
     char arg_raise_if_loaded;
@@ -233052,7 +233052,7 @@ PyObject *CPyPy_project___main___install_package(PyObject *self, PyObject *const
     if (likely(PyUnicode_Check(obj_package_id)))
         arg_package_id = obj_package_id;
     else {
-        CPy_TypeError("str", obj_package_id);
+        CPy_TypeError("str", obj_package_id); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main___install_package(arg_package_id);
@@ -235120,7 +235120,7 @@ PyObject *CPyPy_project___main____install_from_github(PyObject *self, PyObject *
     if (likely(PyUnicode_Check(obj_package_id)))
         arg_package_id = obj_package_id;
     else {
-        CPy_TypeError("str", obj_package_id);
+        CPy_TypeError("str", obj_package_id); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main____install_from_github(arg_package_id);
@@ -235839,28 +235839,28 @@ PyObject *CPyPy_project___main____get_download_url_from_tag(PyObject *self, PyOb
     if (likely(PyUnicode_Check(obj_org)))
         arg_org = obj_org;
     else {
-        CPy_TypeError("str", obj_org);
+        CPy_TypeError("str", obj_org); 
         goto fail;
     }
     PyObject *arg_repo;
     if (likely(PyUnicode_Check(obj_repo)))
         arg_repo = obj_repo;
     else {
-        CPy_TypeError("str", obj_repo);
+        CPy_TypeError("str", obj_repo); 
         goto fail;
     }
     PyObject *arg_version;
     if (likely(PyUnicode_Check(obj_version)))
         arg_version = obj_version;
     else {
-        CPy_TypeError("str", obj_version);
+        CPy_TypeError("str", obj_version); 
         goto fail;
     }
     PyObject *arg_headers;
     if (likely(PyDict_Check(obj_headers)))
         arg_headers = obj_headers;
     else {
-        CPy_TypeError("dict", obj_headers);
+        CPy_TypeError("dict", obj_headers); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main____get_download_url_from_tag(arg_org, arg_repo, arg_version, arg_headers);
@@ -236952,14 +236952,14 @@ PyObject *CPyPy_project___main____compare_settings(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_left)))
         arg_left = obj_left;
     else {
-        CPy_TypeError("dict", obj_left);
+        CPy_TypeError("dict", obj_left); 
         goto fail;
     }
     PyObject *arg_right;
     if (likely(PyDict_Check(obj_right)))
         arg_right = obj_right;
     else {
-        CPy_TypeError("dict", obj_right);
+        CPy_TypeError("dict", obj_right); 
         goto fail;
     }
     char retval = CPyDef_project___main____compare_settings(arg_left, arg_right);
@@ -237015,7 +237015,7 @@ PyObject *CPyPy_project___main____normalize_solidity_version(PyObject *self, PyO
     if (likely(PyUnicode_Check(obj_version)))
         arg_version = obj_version;
     else {
-        CPy_TypeError("str", obj_version);
+        CPy_TypeError("str", obj_version); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main____normalize_solidity_version(arg_version);
@@ -237190,14 +237190,14 @@ PyObject *CPyPy_project___main____solidity_compiler_equal(PyObject *self, PyObje
     if (likely(PyDict_Check(obj_config)))
         arg_config = obj_config;
     else {
-        CPy_TypeError("dict", obj_config);
+        CPy_TypeError("dict", obj_config); 
         goto fail;
     }
     PyObject *arg_build;
     if (likely(PyDict_Check(obj_build)))
         arg_build = obj_build;
     else {
-        CPy_TypeError("dict", obj_build);
+        CPy_TypeError("dict", obj_build); 
         goto fail;
     }
     char retval = CPyDef_project___main____solidity_compiler_equal(arg_config, arg_build);
@@ -237305,14 +237305,14 @@ PyObject *CPyPy_project___main____vyper_compiler_equal(PyObject *self, PyObject 
     if (likely(PyDict_Check(obj_config)))
         arg_config = obj_config;
     else {
-        CPy_TypeError("dict", obj_config);
+        CPy_TypeError("dict", obj_config); 
         goto fail;
     }
     PyObject *arg_build;
     if (likely(PyDict_Check(obj_build)))
         arg_build = obj_build;
     else {
-        CPy_TypeError("dict", obj_build);
+        CPy_TypeError("dict", obj_build); 
         goto fail;
     }
     char retval = CPyDef_project___main____vyper_compiler_equal(arg_config, arg_build);
@@ -237697,7 +237697,7 @@ CPyL31: ;
     if (likely(PyUnicode_Check(cpy_r_r82)))
         cpy_r_r83 = cpy_r_r82;
     else {
-        CPy_TypeError("str", cpy_r_r82);
+        CPy_TypeError("str", cpy_r_r82); 
         cpy_r_r83 = NULL;
     }
     if (unlikely(cpy_r_r83 == NULL)) {
@@ -238153,7 +238153,7 @@ PyObject *CPyPy_project___main____load_sources(PyObject *self, PyObject *const *
     if (likely(PyUnicode_Check(obj_subfolder)))
         arg_subfolder = obj_subfolder;
     else {
-        CPy_TypeError("str", obj_subfolder);
+        CPy_TypeError("str", obj_subfolder); 
         goto fail;
     }
     char arg_allow_json;
@@ -238895,14 +238895,14 @@ PyObject *CPyPy_project___main____stream_download(PyObject *self, PyObject *cons
     if (likely(PyUnicode_Check(obj_download_url)))
         arg_download_url = obj_download_url;
     else {
-        CPy_TypeError("str", obj_download_url);
+        CPy_TypeError("str", obj_download_url); 
         goto fail;
     }
     PyObject *arg_target_path;
     if (likely(PyUnicode_Check(obj_target_path)))
         arg_target_path = obj_target_path;
     else {
-        CPy_TypeError("str", obj_target_path);
+        CPy_TypeError("str", obj_target_path); 
         goto fail;
     }
     PyObject *arg_headers;
@@ -238911,7 +238911,7 @@ PyObject *CPyPy_project___main____stream_download(PyObject *self, PyObject *cons
     } else if (likely(PyDict_Check(obj_headers)))
         arg_headers = obj_headers;
     else {
-        CPy_TypeError("dict", obj_headers);
+        CPy_TypeError("dict", obj_headers); 
         goto fail;
     }
     char retval = CPyDef_project___main____stream_download(arg_download_url, arg_target_path, arg_headers);
@@ -239346,7 +239346,7 @@ PyObject *CPyPy_project___main____get_mix_default_branch(PyObject *self, PyObjec
     if (likely(PyUnicode_Check(obj_mix_name)))
         arg_mix_name = obj_mix_name;
     else {
-        CPy_TypeError("str", obj_mix_name);
+        CPy_TypeError("str", obj_mix_name); 
         goto fail;
     }
     PyObject *arg_headers;
@@ -239355,7 +239355,7 @@ PyObject *CPyPy_project___main____get_mix_default_branch(PyObject *self, PyObjec
     } else if (likely(PyDict_Check(obj_headers)))
         arg_headers = obj_headers;
     else {
-        CPy_TypeError("dict", obj_headers);
+        CPy_TypeError("dict", obj_headers); 
         goto fail;
     }
     PyObject *retval = CPyDef_project___main____get_mix_default_branch(arg_mix_name, arg_headers);
@@ -240237,7 +240237,7 @@ CPyL21: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r108 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r110 = CPyImport_ImportNative(cpy_r_r109, cpy_r_r100, cpy_r_r101, cpy_r_r102, cpy_r_r92, cpy_r_r93, cpy_r_r94, cpy_r_r107, cpy_r_r108, 0);
     CPy_DECREF(cpy_r_r107);
@@ -240289,7 +240289,7 @@ CPyL29: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r130 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r130 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r131 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r132 = CPyImport_ImportNative(cpy_r_r131, cpy_r_r122, cpy_r_r123, cpy_r_r124, cpy_r_r114, cpy_r_r115, cpy_r_r116, cpy_r_r129, cpy_r_r130, 0);
     CPy_DECREF(cpy_r_r129);
@@ -240341,7 +240341,7 @@ CPyL37: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r152 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r152 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r153 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._expansion' */
     cpy_r_r154 = CPyImport_ImportNative(cpy_r_r153, cpy_r_r144, cpy_r_r145, cpy_r_r146, cpy_r_r136, cpy_r_r137, cpy_r_r138, cpy_r_r151, cpy_r_r152, 0);
     CPy_DECREF(cpy_r_r151);
@@ -240415,7 +240415,7 @@ CPyL47: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r184 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r184 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r185 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.state' */
     cpy_r_r186 = CPyImport_ImportNative(cpy_r_r185, cpy_r_r176, cpy_r_r177, cpy_r_r178, cpy_r_r168, cpy_r_r169, cpy_r_r170, cpy_r_r183, cpy_r_r184, 0);
     CPy_DECREF(cpy_r_r183);
@@ -240468,7 +240468,7 @@ CPyL55: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r207 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r207 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r208 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.compiler' */
     cpy_r_r209 = CPyImport_ImportNative(cpy_r_r208, cpy_r_r199, cpy_r_r200, cpy_r_r201, cpy_r_r191, cpy_r_r192, cpy_r_r193, cpy_r_r206, cpy_r_r207, 1);
     CPy_DECREF(cpy_r_r206);
@@ -240518,7 +240518,7 @@ CPyL63: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r229 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r229 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r230 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.build' */
     cpy_r_r231 = CPyImport_ImportNative(cpy_r_r230, cpy_r_r221, cpy_r_r222, cpy_r_r223, cpy_r_r213, cpy_r_r214, cpy_r_r215, cpy_r_r228, cpy_r_r229, 0);
     CPy_DECREF(cpy_r_r228);
@@ -240570,7 +240570,7 @@ CPyL71: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r251 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r251 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r252 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.sources' */
     cpy_r_r253 = CPyImport_ImportNative(cpy_r_r252, cpy_r_r243, cpy_r_r244, cpy_r_r245, cpy_r_r235, cpy_r_r236, cpy_r_r237, cpy_r_r250, cpy_r_r251, 0);
     CPy_DECREF(cpy_r_r250);
@@ -240622,7 +240622,7 @@ CPyL79: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r273 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r273 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r274 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r275 = CPyImport_ImportNative(cpy_r_r274, cpy_r_r265, cpy_r_r266, cpy_r_r267, cpy_r_r257, cpy_r_r258, cpy_r_r259, cpy_r_r272, cpy_r_r273, 0);
     CPy_DECREF(cpy_r_r272);
@@ -240674,7 +240674,7 @@ CPyL87: ;
         CPy_AddTraceback("brownie/project/main.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_project___main___globals);
         goto CPyL244;
     }
-    cpy_r_r295 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r295 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r296 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r297 = CPyImport_ImportNative(cpy_r_r296, cpy_r_r287, cpy_r_r288, cpy_r_r289, cpy_r_r279, cpy_r_r280, cpy_r_r281, cpy_r_r294, cpy_r_r295, 1);
     CPy_DECREF(cpy_r_r294);
@@ -241926,7 +241926,7 @@ PyObject *CPyInit_brownie___project___scripts(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___scripts__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -243857,7 +243857,7 @@ PyObject *CPyPy_scripts___run(PyObject *self, PyObject *const *args, size_t narg
     if (likely(PyUnicode_Check(obj_script_path)))
         arg_script_path = obj_script_path;
     else {
-        CPy_TypeError("str", obj_script_path);
+        CPy_TypeError("str", obj_script_path); 
         goto fail;
     }
     PyObject *arg_method_name;
@@ -243866,7 +243866,7 @@ PyObject *CPyPy_scripts___run(PyObject *self, PyObject *const *args, size_t narg
     } else if (likely(PyUnicode_Check(obj_method_name)))
         arg_method_name = obj_method_name;
     else {
-        CPy_TypeError("str", obj_method_name);
+        CPy_TypeError("str", obj_method_name); 
         goto fail;
     }
     PyObject *arg_args;
@@ -243882,7 +243882,7 @@ PyObject *CPyPy_scripts___run(PyObject *self, PyObject *const *args, size_t narg
         arg_args = NULL;
     }
     if (arg_args != NULL) goto __LL1603;
-    CPy_TypeError("object or None", obj_args);
+    CPy_TypeError("object or None", obj_args); 
     goto fail;
 __LL1603: ;
     PyObject *arg_kwargs;
@@ -243902,7 +243902,7 @@ __LL1603: ;
         arg_kwargs = NULL;
     }
     if (arg_kwargs != NULL) goto __LL1604;
-    CPy_TypeError("dict or None", obj_kwargs);
+    CPy_TypeError("dict or None", obj_kwargs); 
     goto fail;
 __LL1604: ;
     PyObject *arg_project;
@@ -243922,7 +243922,7 @@ __LL1604: ;
         arg_project = NULL;
     }
     if (arg_project != NULL) goto __LL1605;
-    CPy_TypeError("brownie.project.main.Project or None", obj_project);
+    CPy_TypeError("brownie.project.main.Project or None", obj_project); 
     goto fail;
 __LL1605: ;
     char arg__include_frame;
@@ -244709,7 +244709,7 @@ PyObject *CPyPy_scripts____get_path(PyObject *self, PyObject *const *args, size_
     if (likely(PyUnicode_Check(obj_path_str)))
         arg_path_str = obj_path_str;
     else {
-        CPy_TypeError("str", obj_path_str);
+        CPy_TypeError("str", obj_path_str); 
         goto fail;
     }
     tuple_T2OO retval = CPyDef_scripts____get_path(arg_path_str);
@@ -246412,7 +246412,7 @@ PyObject *CPyPy_scripts____get_ast_hash(PyObject *self, PyObject *const *args, s
     if (arg_path != NULL) goto __LL1613;
     arg_path = obj_path;
     if (arg_path != NULL) goto __LL1613;
-    CPy_TypeError("union[str, object]", obj_path);
+    CPy_TypeError("union[str, object]", obj_path); 
     goto fail;
 __LL1613: ;
     PyObject *retval = CPyDef_scripts____get_ast_hash(arg_path);
@@ -246800,7 +246800,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/project/scripts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_scripts___globals);
         goto CPyL74;
     }
-    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r76 = CPyImport_ImportNative(cpy_r_r75, cpy_r_r66, cpy_r_r67, cpy_r_r68, cpy_r_r58, cpy_r_r59, cpy_r_r60, cpy_r_r73, cpy_r_r74, 0);
     CPy_DECREF(cpy_r_r73);
@@ -246863,7 +246863,7 @@ CPyL25: ;
         CPy_AddTraceback("brownie/project/scripts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_scripts___globals);
         goto CPyL74;
     }
-    cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r102 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.main' */
     cpy_r_r103 = CPyImport_ImportNative(cpy_r_r102, cpy_r_r93, cpy_r_r94, cpy_r_r95, cpy_r_r85, cpy_r_r86, cpy_r_r87, cpy_r_r100, cpy_r_r101, 0);
     CPy_DECREF(cpy_r_r100);
@@ -246915,7 +246915,7 @@ CPyL33: ;
         CPy_AddTraceback("brownie/project/scripts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_scripts___globals);
         goto CPyL74;
     }
-    cpy_r_r123 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r123 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r124 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r125 = CPyImport_ImportNative(cpy_r_r124, cpy_r_r115, cpy_r_r116, cpy_r_r117, cpy_r_r107, cpy_r_r108, cpy_r_r109, cpy_r_r122, cpy_r_r123, 1);
     CPy_DECREF(cpy_r_r122);
@@ -246967,7 +246967,7 @@ CPyL41: ;
         CPy_AddTraceback("brownie/project/scripts.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_scripts___globals);
         goto CPyL74;
     }
-    cpy_r_r145 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r145 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r146 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r147 = CPyImport_ImportNative(cpy_r_r146, cpy_r_r137, cpy_r_r138, cpy_r_r139, cpy_r_r129, cpy_r_r130, cpy_r_r131, cpy_r_r144, cpy_r_r145, 0);
     CPy_DECREF(cpy_r_r144);
@@ -247297,14 +247297,14 @@ sources___Sources_vectorcall(PyObject *type, PyObject *const *args, size_t nargs
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     PyObject *arg_interface_sources;
     if (likely(PyDict_Check(obj_interface_sources)))
         arg_interface_sources = obj_interface_sources;
     else {
-        CPy_TypeError("dict", obj_interface_sources);
+        CPy_TypeError("dict", obj_interface_sources); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___Sources(arg_contract_sources, arg_interface_sources);
@@ -247556,7 +247556,7 @@ PyObject *CPyInit_brownie___project___sources(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___project___sources__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -248032,7 +248032,7 @@ __LL1617: ;
         if (likely(PyUnicode_Check(__tmp1618)))
             __tmp1619 = __tmp1618;
         else {
-            CPy_TypeError("str", __tmp1618);
+            CPy_TypeError("str", __tmp1618); 
             __tmp1619 = NULL;
         }
         cpy_r_r54.f0 = __tmp1619;
@@ -248042,7 +248042,7 @@ __LL1617: ;
         if (likely(PyUnicode_Check(__tmp1620)))
             __tmp1621 = __tmp1620;
         else {
-            CPy_TypeError("str", __tmp1620);
+            CPy_TypeError("str", __tmp1620); 
             __tmp1621 = NULL;
         }
         cpy_r_r54.f1 = __tmp1621;
@@ -248104,7 +248104,7 @@ __LL1623: ;
         if (likely(PyUnicode_Check(__tmp1624)))
             __tmp1625 = __tmp1624;
         else {
-            CPy_TypeError("str", __tmp1624);
+            CPy_TypeError("str", __tmp1624); 
             __tmp1625 = NULL;
         }
         cpy_r_r63.f0 = __tmp1625;
@@ -248114,7 +248114,7 @@ __LL1623: ;
         if (likely(PyUnicode_Check(__tmp1626)))
             __tmp1627 = __tmp1626;
         else {
-            CPy_TypeError("str", __tmp1626);
+            CPy_TypeError("str", __tmp1626); 
             __tmp1627 = NULL;
         }
         cpy_r_r63.f1 = __tmp1627;
@@ -248177,7 +248177,7 @@ __LL1629: ;
         if (likely(PyUnicode_Check(__tmp1630)))
             __tmp1631 = __tmp1630;
         else {
-            CPy_TypeError("str", __tmp1630);
+            CPy_TypeError("str", __tmp1630); 
             __tmp1631 = NULL;
         }
         cpy_r_r71.f0 = __tmp1631;
@@ -248187,7 +248187,7 @@ __LL1629: ;
         if (likely(PyUnicode_Check(__tmp1632)))
             __tmp1633 = __tmp1632;
         else {
-            CPy_TypeError("str", __tmp1632);
+            CPy_TypeError("str", __tmp1632); 
             __tmp1633 = NULL;
         }
         cpy_r_r71.f1 = __tmp1633;
@@ -248311,7 +248311,7 @@ __LL1637: ;
         if (likely(PyUnicode_Check(__tmp1638)))
             __tmp1639 = __tmp1638;
         else {
-            CPy_TypeError("str", __tmp1638);
+            CPy_TypeError("str", __tmp1638); 
             __tmp1639 = NULL;
         }
         cpy_r_r97.f0 = __tmp1639;
@@ -248321,7 +248321,7 @@ __LL1637: ;
         if (likely(PyUnicode_Check(__tmp1640)))
             __tmp1641 = __tmp1640;
         else {
-            CPy_TypeError("str", __tmp1640);
+            CPy_TypeError("str", __tmp1640); 
             __tmp1641 = NULL;
         }
         cpy_r_r97.f1 = __tmp1641;
@@ -248547,7 +248547,7 @@ __LL1645: ;
         if (likely(PyUnicode_Check(__tmp1646)))
             __tmp1647 = __tmp1646;
         else {
-            CPy_TypeError("str", __tmp1646);
+            CPy_TypeError("str", __tmp1646); 
             __tmp1647 = NULL;
         }
         cpy_r_r152.f0 = __tmp1647;
@@ -248557,7 +248557,7 @@ __LL1645: ;
         if (likely(PyUnicode_Check(__tmp1648)))
             __tmp1649 = __tmp1648;
         else {
-            CPy_TypeError("str", __tmp1648);
+            CPy_TypeError("str", __tmp1648); 
             __tmp1649 = NULL;
         }
         cpy_r_r152.f1 = __tmp1649;
@@ -249054,21 +249054,21 @@ PyObject *CPyPy_sources___Sources_____init__(PyObject *self, PyObject *args, PyO
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_sources;
     if (likely(PyDict_Check(obj_contract_sources)))
         arg_contract_sources = obj_contract_sources;
     else {
-        CPy_TypeError("dict", obj_contract_sources);
+        CPy_TypeError("dict", obj_contract_sources); 
         goto fail;
     }
     PyObject *arg_interface_sources;
     if (likely(PyDict_Check(obj_interface_sources)))
         arg_interface_sources = obj_interface_sources;
     else {
-        CPy_TypeError("dict", obj_interface_sources);
+        CPy_TypeError("dict", obj_interface_sources); 
         goto fail;
     }
     char retval = CPyDef_sources___Sources_____init__(arg_self, arg_contract_sources, arg_interface_sources);
@@ -249518,14 +249518,14 @@ PyObject *CPyPy_sources___Sources___get(PyObject *self, PyObject *const *args, s
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *arg_key;
     if (likely(PyUnicode_Check(obj_key)))
         arg_key = obj_key;
     else {
-        CPy_TypeError("str", obj_key);
+        CPy_TypeError("str", obj_key); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___Sources___get(arg_self, arg_key);
@@ -249569,7 +249569,7 @@ PyObject *CPyPy_sources___Sources___get_path_list(PyObject *self, PyObject *cons
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___Sources___get_path_list(arg_self);
@@ -249613,7 +249613,7 @@ PyObject *CPyPy_sources___Sources___get_contract_list(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___Sources___get_contract_list(arg_self);
@@ -249657,7 +249657,7 @@ PyObject *CPyPy_sources___Sources___get_interface_list(PyObject *self, PyObject 
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___Sources___get_interface_list(arg_self);
@@ -249872,7 +249872,7 @@ PyObject *CPyPy_sources___Sources___get_interface_hashes(PyObject *self, PyObjec
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___Sources___get_interface_hashes(arg_self);
@@ -249994,7 +249994,7 @@ PyObject *CPyPy_sources___Sources___get_interface_sources(PyObject *self, PyObje
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___Sources___get_interface_sources(arg_self);
@@ -250115,14 +250115,14 @@ PyObject *CPyPy_sources___Sources___get_source_path(PyObject *self, PyObject *co
     if (likely(Py_TYPE(obj_self) == CPyType_sources___Sources))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.project.sources.Sources", obj_self);
+        CPy_TypeError("brownie.project.sources.Sources", obj_self); 
         goto fail;
     }
     PyObject *arg_contract_name;
     if (likely(PyUnicode_Check(obj_contract_name)))
         arg_contract_name = obj_contract_name;
     else {
-        CPy_TypeError("str", obj_contract_name);
+        CPy_TypeError("str", obj_contract_name); 
         goto fail;
     }
     char arg_is_interface;
@@ -251557,7 +251557,7 @@ PyObject *CPyPy_sources___highlight_source(PyObject *self, PyObject *const *args
     if (likely(PyUnicode_Check(obj_source)))
         arg_source = obj_source;
     else {
-        CPy_TypeError("str", obj_source);
+        CPy_TypeError("str", obj_source); 
         goto fail;
     }
     tuple_T2II arg_offset;
@@ -251994,7 +251994,7 @@ PyObject *CPyPy_sources___get_contract_names(PyObject *self, PyObject *const *ar
     if (likely(PyUnicode_Check(obj_full_source)))
         arg_full_source = obj_full_source;
     else {
-        CPy_TypeError("str", obj_full_source);
+        CPy_TypeError("str", obj_full_source); 
         goto fail;
     }
     PyObject *retval = CPyDef_sources___get_contract_names(arg_full_source);
@@ -252231,7 +252231,7 @@ PyObject *CPyPy_sources___get_pragma_spec(PyObject *self, PyObject *const *args,
     if (likely(PyUnicode_Check(obj_source)))
         arg_source = obj_source;
     else {
-        CPy_TypeError("str", obj_source);
+        CPy_TypeError("str", obj_source); 
         goto fail;
     }
     PyObject *arg_path;
@@ -252251,7 +252251,7 @@ PyObject *CPyPy_sources___get_pragma_spec(PyObject *self, PyObject *const *args,
         arg_path = NULL;
     }
     if (arg_path != NULL) goto __LL1685;
-    CPy_TypeError("str or None", obj_path);
+    CPy_TypeError("str or None", obj_path); 
     goto fail;
 __LL1685: ;
     PyObject *retval = CPyDef_sources___get_pragma_spec(arg_source, arg_path);
@@ -252812,7 +252812,7 @@ PyObject *CPyPy_sources___get_vyper_pragma_spec(PyObject *self, PyObject *const 
     if (likely(PyUnicode_Check(obj_source)))
         arg_source = obj_source;
     else {
-        CPy_TypeError("str", obj_source);
+        CPy_TypeError("str", obj_source); 
         goto fail;
     }
     PyObject *arg_path;
@@ -252832,7 +252832,7 @@ PyObject *CPyPy_sources___get_vyper_pragma_spec(PyObject *self, PyObject *const 
         arg_path = NULL;
     }
     if (arg_path != NULL) goto __LL1686;
-    CPy_TypeError("str or None", obj_path);
+    CPy_TypeError("str or None", obj_path); 
     goto fail;
 __LL1686: ;
     PyObject *retval = CPyDef_sources___get_vyper_pragma_spec(arg_source, arg_path);
@@ -253098,7 +253098,7 @@ CPyL12: ;
         CPy_AddTraceback("brownie/project/sources.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL50;
     }
-    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r59 = CPyImport_ImportNative(cpy_r_r58, cpy_r_r49, cpy_r_r50, cpy_r_r51, cpy_r_r41, cpy_r_r42, cpy_r_r43, cpy_r_r56, cpy_r_r57, 0);
     CPy_DECREF(cpy_r_r56);
@@ -253161,7 +253161,7 @@ CPyL21: ;
         CPy_AddTraceback("brownie/project/sources.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL50;
     }
-    cpy_r_r84 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r84 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r85 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r86 = CPyImport_ImportNative(cpy_r_r85, cpy_r_r76, cpy_r_r77, cpy_r_r78, cpy_r_r68, cpy_r_r69, cpy_r_r70, cpy_r_r83, cpy_r_r84, 0);
     CPy_DECREF(cpy_r_r83);
@@ -253213,7 +253213,7 @@ CPyL29: ;
         CPy_AddTraceback("brownie/project/sources.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL50;
     }
-    cpy_r_r106 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r106 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r107 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r108 = CPyImport_ImportNative(cpy_r_r107, cpy_r_r98, cpy_r_r99, cpy_r_r100, cpy_r_r90, cpy_r_r91, cpy_r_r92, cpy_r_r105, cpy_r_r106, 1);
     CPy_DECREF(cpy_r_r105);
@@ -253265,7 +253265,7 @@ CPyL37: ;
         CPy_AddTraceback("brownie/project/sources.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_sources___globals);
         goto CPyL50;
     }
-    cpy_r_r128 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r128 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r129 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r130 = CPyImport_ImportNative(cpy_r_r129, cpy_r_r120, cpy_r_r121, cpy_r_r122, cpy_r_r112, cpy_r_r113, cpy_r_r114, cpy_r_r127, cpy_r_r128, 0);
     CPy_DECREF(cpy_r_r127);
@@ -253435,7 +253435,7 @@ PyObject *CPyInit_brownie___test___coverage(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___test___coverage__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -254184,7 +254184,7 @@ PyObject *CPyPy_coverage___get_merged_coverage_eval(PyObject *self, PyObject *co
         arg_cov_eval = NULL;
     }
     if (arg_cov_eval != NULL) goto __LL1687;
-    CPy_TypeError("dict or None", obj_cov_eval);
+    CPy_TypeError("dict or None", obj_cov_eval); 
     goto fail;
 __LL1687: ;
     PyObject *retval = CPyDef_coverage___get_merged_coverage_eval(arg_cov_eval);
@@ -254650,7 +254650,7 @@ PyObject *CPyPy_coverage____normalize_coverage_eval(PyObject *self, PyObject *co
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *retval = CPyDef_coverage____normalize_coverage_eval(arg_coverage_eval);
@@ -254734,14 +254734,14 @@ PyObject *CPyPy_coverage____add_transaction(PyObject *self, PyObject *const *arg
     if (likely(PyUnicode_Check(obj_coverage_hash)))
         arg_coverage_hash = obj_coverage_hash;
     else {
-        CPy_TypeError("str", obj_coverage_hash);
+        CPy_TypeError("str", obj_coverage_hash); 
         goto fail;
     }
     PyObject *arg_coverage_eval;
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     char retval = CPyDef_coverage____add_transaction(arg_coverage_hash, arg_coverage_eval);
@@ -254810,14 +254810,14 @@ PyObject *CPyPy_coverage____add_cached_transaction(PyObject *self, PyObject *con
     if (likely(PyUnicode_Check(obj_coverage_hash)))
         arg_coverage_hash = obj_coverage_hash;
     else {
-        CPy_TypeError("str", obj_coverage_hash);
+        CPy_TypeError("str", obj_coverage_hash); 
         goto fail;
     }
     PyObject *arg_coverage_eval;
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     char retval = CPyDef_coverage____add_cached_transaction(arg_coverage_hash, arg_coverage_eval);
@@ -254980,7 +254980,7 @@ PyObject *CPyPy_coverage____check_cached(PyObject *self, PyObject *const *args, 
     if (likely(PyUnicode_Check(obj_coverage_hash)))
         arg_coverage_hash = obj_coverage_hash;
     else {
-        CPy_TypeError("str", obj_coverage_hash);
+        CPy_TypeError("str", obj_coverage_hash); 
         goto fail;
     }
     char arg_active;
@@ -255265,7 +255265,7 @@ CPyL9: ;
         CPy_AddTraceback("brownie/test/coverage.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_coverage___globals);
         goto CPyL38;
     }
-    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r34 = CPyImport_ImportNative(cpy_r_r33, cpy_r_r24, cpy_r_r25, cpy_r_r26, cpy_r_r16, cpy_r_r17, cpy_r_r18, cpy_r_r31, cpy_r_r32, 0);
     CPy_DECREF(cpy_r_r31);
@@ -255317,7 +255317,7 @@ CPyL17: ;
         CPy_AddTraceback("brownie/test/coverage.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_coverage___globals);
         goto CPyL38;
     }
-    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r56 = CPyImport_ImportNative(cpy_r_r55, cpy_r_r46, cpy_r_r47, cpy_r_r48, cpy_r_r38, cpy_r_r39, cpy_r_r40, cpy_r_r53, cpy_r_r54, 0);
     CPy_DECREF(cpy_r_r53);
@@ -255570,7 +255570,7 @@ PyObject *CPyInit_brownie___test___managers___utils(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___test___managers___utils__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -255743,7 +255743,7 @@ __LL1711: ;
         if (likely(PyUnicode_Check(__tmp1712)))
             __tmp1713 = __tmp1712;
         else {
-            CPy_TypeError("str", __tmp1712);
+            CPy_TypeError("str", __tmp1712); 
             __tmp1713 = NULL;
         }
         cpy_r_r5.f0 = __tmp1713;
@@ -255753,7 +255753,7 @@ __LL1711: ;
         if (likely(PyUnicode_Check(__tmp1714)))
             __tmp1715 = __tmp1714;
         else {
-            CPy_TypeError("str", __tmp1714);
+            CPy_TypeError("str", __tmp1714); 
             __tmp1715 = NULL;
         }
         cpy_r_r5.f1 = __tmp1715;
@@ -255887,7 +255887,7 @@ PyObject *CPyPy_managers___utils___convert_outcome(PyObject *self, PyObject *con
     if (likely(PyUnicode_Check(obj_value)))
         arg_value = obj_value;
     else {
-        CPy_TypeError("str", obj_value);
+        CPy_TypeError("str", obj_value); 
         goto fail;
     }
     PyObject *retval = CPyDef_managers___utils___convert_outcome(arg_value);
@@ -256749,7 +256749,7 @@ PyObject *CPyInit_brownie___test___output(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___test___output__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -257382,14 +257382,14 @@ PyObject *CPyPy_test___output____save_coverage_report(PyObject *self, PyObject *
     if (likely(Py_TYPE(obj_build) == CPyType_build___Build))
         arg_build = obj_build;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_build);
+        CPy_TypeError("brownie.project.build.Build", obj_build); 
         goto fail;
     }
     PyObject *arg_coverage_eval;
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_report_path = obj_report_path;
@@ -257949,7 +257949,7 @@ PyObject *CPyPy_test___output____load_report_exclude_data(PyObject *self, PyObje
     if (likely(PyDict_Check(obj_settings)))
         arg_settings = obj_settings;
     else {
-        CPy_TypeError("dict", obj_settings);
+        CPy_TypeError("dict", obj_settings); 
         goto fail;
     }
     tuple_T2OO retval = CPyDef_test___output____load_report_exclude_data(arg_settings);
@@ -258087,7 +258087,7 @@ __LL1742: ;
         if (likely(PyUnicode_Check(__tmp1743)))
             __tmp1744 = __tmp1743;
         else {
-            CPy_TypeError("str", __tmp1743);
+            CPy_TypeError("str", __tmp1743); 
             __tmp1744 = NULL;
         }
         arg_value.f0 = __tmp1744;
@@ -258096,7 +258096,7 @@ __LL1742: ;
         if (likely(PyDict_Check(__tmp1745)))
             __tmp1746 = __tmp1745;
         else {
-            CPy_TypeError("dict", __tmp1745);
+            CPy_TypeError("dict", __tmp1745); 
             __tmp1746 = NULL;
         }
         arg_value.f1 = __tmp1746;
@@ -258665,7 +258665,7 @@ __LL1748: ;
         if (likely(PyUnicode_Check(__tmp1749)))
             __tmp1750 = __tmp1749;
         else {
-            CPy_TypeError("str", __tmp1749);
+            CPy_TypeError("str", __tmp1749); 
             __tmp1750 = NULL;
         }
         cpy_r_r56.f0 = __tmp1750;
@@ -258675,7 +258675,7 @@ __LL1748: ;
         if (likely(PyDict_Check(__tmp1751)))
             __tmp1752 = __tmp1751;
         else {
-            CPy_TypeError("dict", __tmp1751);
+            CPy_TypeError("dict", __tmp1751); 
             __tmp1752 = NULL;
         }
         cpy_r_r56.f1 = __tmp1752;
@@ -260426,7 +260426,7 @@ __LL1759: ;
         if (likely(PyUnicode_Check(__tmp1760)))
             __tmp1761 = __tmp1760;
         else {
-            CPy_TypeError("str", __tmp1760);
+            CPy_TypeError("str", __tmp1760); 
             __tmp1761 = NULL;
         }
         arg_k.f0 = __tmp1761;
@@ -260978,7 +260978,7 @@ __LL1769: ;
         if (likely(Py_TYPE(__tmp1770) == CPyType_project___main___Project))
             __tmp1771 = __tmp1770;
         else {
-            CPy_TypeError("brownie.project.main.Project", __tmp1770);
+            CPy_TypeError("brownie.project.main.Project", __tmp1770); 
             __tmp1771 = NULL;
         }
         cpy_r_r70.f0 = __tmp1771;
@@ -260988,7 +260988,7 @@ __LL1769: ;
         if (likely(PyDict_Check(__tmp1772)))
             __tmp1773 = __tmp1772;
         else {
-            CPy_TypeError("dict", __tmp1772);
+            CPy_TypeError("dict", __tmp1772); 
             __tmp1773 = NULL;
         }
         cpy_r_r70.f1 = __tmp1773;
@@ -261562,7 +261562,7 @@ __LL1780: ;
         if (likely(PyUnicode_Check(__tmp1781)))
             __tmp1782 = __tmp1781;
         else {
-            CPy_TypeError("str", __tmp1781);
+            CPy_TypeError("str", __tmp1781); 
             __tmp1782 = NULL;
         }
         cpy_r_r239.f0 = __tmp1782;
@@ -262360,7 +262360,7 @@ PyObject *CPyPy_test___output____build_coverage_output(PyObject *self, PyObject 
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *retval = CPyDef_test___output____build_coverage_output(arg_coverage_eval);
@@ -262446,7 +262446,7 @@ __LL1786: ;
         if (likely(PyUnicode_Check(__tmp1790)))
             __tmp1791 = __tmp1790;
         else {
-            CPy_TypeError("str", __tmp1790);
+            CPy_TypeError("str", __tmp1790); 
             __tmp1791 = NULL;
         }
         cpy_r_r11.f1 = __tmp1791;
@@ -263466,14 +263466,14 @@ PyObject *CPyPy_test___output____get_totals(PyObject *self, PyObject *const *arg
     if (likely(Py_TYPE(obj_build) == CPyType_build___Build))
         arg_build = obj_build;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_build);
+        CPy_TypeError("brownie.project.build.Build", obj_build); 
         goto fail;
     }
     PyObject *arg_coverage_eval;
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_exclude_contracts;
@@ -263493,7 +263493,7 @@ PyObject *CPyPy_test___output____get_totals(PyObject *self, PyObject *const *arg
         arg_exclude_contracts = NULL;
     }
     if (arg_exclude_contracts != NULL) goto __LL1798;
-    CPy_TypeError("list or None", obj_exclude_contracts);
+    CPy_TypeError("list or None", obj_exclude_contracts); 
     goto fail;
 __LL1798: ;
     PyObject *retval = CPyDef_test___output____get_totals(arg_build, arg_coverage_eval, arg_exclude_contracts);
@@ -263965,14 +263965,14 @@ PyObject *CPyPy_test___output____split_by_fn(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_build) == CPyType_build___Build))
         arg_build = obj_build;
     else {
-        CPy_TypeError("brownie.project.build.Build", obj_build);
+        CPy_TypeError("brownie.project.build.Build", obj_build); 
         goto fail;
     }
     PyObject *arg_coverage_eval;
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *retval = CPyDef_test___output____split_by_fn(arg_build, arg_coverage_eval);
@@ -264723,21 +264723,21 @@ PyObject *CPyPy_test___output____split(PyObject *self, PyObject *const *args, si
     if (likely(PyList_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("list", obj_coverage_eval);
+        CPy_TypeError("list", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_coverage_map;
     if (likely(PyDict_Check(obj_coverage_map)))
         arg_coverage_map = obj_coverage_map;
     else {
-        CPy_TypeError("dict", obj_coverage_map);
+        CPy_TypeError("dict", obj_coverage_map); 
         goto fail;
     }
     PyObject *arg_key;
     if (likely(PyUnicode_Check(obj_key)))
         arg_key = obj_key;
     else {
-        CPy_TypeError("str", obj_key);
+        CPy_TypeError("str", obj_key); 
         goto fail;
     }
     PyObject *retval = CPyDef_test___output____split(arg_coverage_eval, arg_coverage_map, arg_key);
@@ -264969,7 +264969,7 @@ __LL1803: ;
         if (likely(PyList_Check(__tmp1804)))
             __tmp1805 = __tmp1804;
         else {
-            CPy_TypeError("list", __tmp1804);
+            CPy_TypeError("list", __tmp1804); 
             __tmp1805 = NULL;
         }
         cpy_r_r35.f0 = __tmp1805;
@@ -264979,7 +264979,7 @@ __LL1803: ;
         if (likely(PyList_Check(__tmp1806)))
             __tmp1807 = __tmp1806;
         else {
-            CPy_TypeError("list", __tmp1806);
+            CPy_TypeError("list", __tmp1806); 
             __tmp1807 = NULL;
         }
         cpy_r_r35.f1 = __tmp1807;
@@ -264989,7 +264989,7 @@ __LL1803: ;
         if (likely(PyList_Check(__tmp1808)))
             __tmp1809 = __tmp1808;
         else {
-            CPy_TypeError("list", __tmp1808);
+            CPy_TypeError("list", __tmp1808); 
             __tmp1809 = NULL;
         }
         cpy_r_r35.f2 = __tmp1809;
@@ -265196,14 +265196,14 @@ PyObject *CPyPy_test___output____statement_totals(PyObject *self, PyObject *cons
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_coverage_map;
     if (likely(PyDict_Check(obj_coverage_map)))
         arg_coverage_map = obj_coverage_map;
     else {
-        CPy_TypeError("dict", obj_coverage_map);
+        CPy_TypeError("dict", obj_coverage_map); 
         goto fail;
     }
     PyObject *arg_exclude_contracts = obj_exclude_contracts;
@@ -265484,7 +265484,7 @@ __LL1818: ;
         if (likely(PyList_Check(__tmp1819)))
             __tmp1820 = __tmp1819;
         else {
-            CPy_TypeError("list", __tmp1819);
+            CPy_TypeError("list", __tmp1819); 
             __tmp1820 = NULL;
         }
         cpy_r_r39.f0 = __tmp1820;
@@ -265494,7 +265494,7 @@ __LL1818: ;
         if (likely(PyList_Check(__tmp1821)))
             __tmp1822 = __tmp1821;
         else {
-            CPy_TypeError("list", __tmp1821);
+            CPy_TypeError("list", __tmp1821); 
             __tmp1822 = NULL;
         }
         cpy_r_r39.f1 = __tmp1822;
@@ -265504,7 +265504,7 @@ __LL1818: ;
         if (likely(PyList_Check(__tmp1823)))
             __tmp1824 = __tmp1823;
         else {
-            CPy_TypeError("list", __tmp1823);
+            CPy_TypeError("list", __tmp1823); 
             __tmp1824 = NULL;
         }
         cpy_r_r39.f2 = __tmp1824;
@@ -265729,21 +265729,21 @@ PyObject *CPyPy_test___output____branch_totals(PyObject *self, PyObject *const *
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_coverage_map;
     if (likely(PyDict_Check(obj_coverage_map)))
         arg_coverage_map = obj_coverage_map;
     else {
-        CPy_TypeError("dict", obj_coverage_map);
+        CPy_TypeError("dict", obj_coverage_map); 
         goto fail;
     }
     PyObject *arg_exclude_contracts;
     if (likely(PyList_Check(obj_exclude_contracts)))
         arg_exclude_contracts = obj_exclude_contracts;
     else {
-        CPy_TypeError("list", obj_exclude_contracts);
+        CPy_TypeError("list", obj_exclude_contracts); 
         goto fail;
     }
     tuple_T2OT3III retval = CPyDef_test___output____branch_totals(arg_coverage_eval, arg_coverage_map, arg_exclude_contracts);
@@ -266744,14 +266744,14 @@ PyObject *CPyPy_test___output____statement_highlights(PyObject *self, PyObject *
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_coverage_map;
     if (likely(PyDict_Check(obj_coverage_map)))
         arg_coverage_map = obj_coverage_map;
     else {
-        CPy_TypeError("dict", obj_coverage_map);
+        CPy_TypeError("dict", obj_coverage_map); 
         goto fail;
     }
     PyObject *retval = CPyDef_test___output____statement_highlights(arg_coverage_eval, arg_coverage_map);
@@ -266850,14 +266850,14 @@ PyObject *CPyPy_test___output____statement_color(PyObject *self, PyObject *const
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_path;
     if (likely(PyUnicode_Check(obj_path)))
         arg_path = obj_path;
     else {
-        CPy_TypeError("str", obj_path);
+        CPy_TypeError("str", obj_path); 
         goto fail;
     }
     PyObject *retval = CPyDef_test___output____statement_color(arg_i, arg_coverage_eval, arg_path);
@@ -267463,14 +267463,14 @@ PyObject *CPyPy_test___output____branch_highlights(PyObject *self, PyObject *con
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_coverage_map;
     if (likely(PyDict_Check(obj_coverage_map)))
         arg_coverage_map = obj_coverage_map;
     else {
-        CPy_TypeError("dict", obj_coverage_map);
+        CPy_TypeError("dict", obj_coverage_map); 
         goto fail;
     }
     PyObject *retval = CPyDef_test___output____branch_highlights(arg_coverage_eval, arg_coverage_map);
@@ -267669,14 +267669,14 @@ PyObject *CPyPy_test___output____branch_color(PyObject *self, PyObject *const *a
     if (likely(PyDict_Check(obj_coverage_eval)))
         arg_coverage_eval = obj_coverage_eval;
     else {
-        CPy_TypeError("dict", obj_coverage_eval);
+        CPy_TypeError("dict", obj_coverage_eval); 
         goto fail;
     }
     PyObject *arg_path;
     if (likely(PyUnicode_Check(obj_path)))
         arg_path = obj_path;
     else {
-        CPy_TypeError("str", obj_path);
+        CPy_TypeError("str", obj_path); 
         goto fail;
     }
     char arg_jump;
@@ -268007,7 +268007,7 @@ CPyL9: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r39 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r40 = CPyImport_ImportNative(cpy_r_r39, cpy_r_r30, cpy_r_r31, cpy_r_r32, cpy_r_r22, cpy_r_r23, cpy_r_r24, cpy_r_r37, cpy_r_r38, 0);
     CPy_DECREF(cpy_r_r37);
@@ -268059,7 +268059,7 @@ CPyL17: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r61 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r62 = CPyImport_ImportNative(cpy_r_r61, cpy_r_r52, cpy_r_r53, cpy_r_r54, cpy_r_r44, cpy_r_r45, cpy_r_r46, cpy_r_r59, cpy_r_r60, 0);
     CPy_DECREF(cpy_r_r59);
@@ -268122,7 +268122,7 @@ CPyL26: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r88 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.network.state' */
     cpy_r_r89 = CPyImport_ImportNative(cpy_r_r88, cpy_r_r79, cpy_r_r80, cpy_r_r81, cpy_r_r71, cpy_r_r72, cpy_r_r73, cpy_r_r86, cpy_r_r87, 0);
     CPy_DECREF(cpy_r_r86);
@@ -268174,7 +268174,7 @@ CPyL34: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r110 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project' */
     cpy_r_r111 = CPyImport_ImportNative(cpy_r_r110, cpy_r_r101, cpy_r_r102, cpy_r_r103, cpy_r_r93, cpy_r_r94, cpy_r_r95, cpy_r_r108, cpy_r_r109, 1);
     CPy_DECREF(cpy_r_r108);
@@ -268226,7 +268226,7 @@ CPyL42: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r131 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r131 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r132 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.project.build' */
     cpy_r_r133 = CPyImport_ImportNative(cpy_r_r132, cpy_r_r123, cpy_r_r124, cpy_r_r125, cpy_r_r115, cpy_r_r116, cpy_r_r117, cpy_r_r130, cpy_r_r131, 0);
     CPy_DECREF(cpy_r_r130);
@@ -268278,7 +268278,7 @@ CPyL50: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r153 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r153 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r154 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.typing' */
     cpy_r_r155 = CPyImport_ImportNative(cpy_r_r154, cpy_r_r145, cpy_r_r146, cpy_r_r147, cpy_r_r137, cpy_r_r138, cpy_r_r139, cpy_r_r152, cpy_r_r153, 0);
     CPy_DECREF(cpy_r_r152);
@@ -268330,7 +268330,7 @@ CPyL58: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r175 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r175 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r176 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils' */
     cpy_r_r177 = CPyImport_ImportNative(cpy_r_r176, cpy_r_r167, cpy_r_r168, cpy_r_r169, cpy_r_r159, cpy_r_r160, cpy_r_r161, cpy_r_r174, cpy_r_r175, 1);
     CPy_DECREF(cpy_r_r174);
@@ -268382,7 +268382,7 @@ CPyL66: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r197 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r197 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r198 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r199 = CPyImport_ImportNative(cpy_r_r198, cpy_r_r189, cpy_r_r190, cpy_r_r191, cpy_r_r181, cpy_r_r182, cpy_r_r183, cpy_r_r196, cpy_r_r197, 0);
     CPy_DECREF(cpy_r_r196);
@@ -268434,7 +268434,7 @@ CPyL74: ;
         CPy_AddTraceback("brownie/test/output.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_test___output___globals);
         goto CPyL82;
     }
-    cpy_r_r219 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r219 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r220 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.test.coverage' */
     cpy_r_r221 = CPyImport_ImportNative(cpy_r_r220, cpy_r_r211, cpy_r_r212, cpy_r_r213, cpy_r_r203, cpy_r_r204, cpy_r_r205, cpy_r_r218, cpy_r_r219, 0);
     CPy_DECREF(cpy_r_r218);
@@ -269321,7 +269321,7 @@ PyObject *CPyInit_brownie___test___stateful(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___test___stateful__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -270555,7 +270555,7 @@ __LL1842: ;
         if (likely(PyUnicode_Check(__tmp1843)))
             __tmp1844 = __tmp1843;
         else {
-            CPy_TypeError("str", __tmp1843);
+            CPy_TypeError("str", __tmp1843); 
             __tmp1844 = NULL;
         }
         arg_member.f0 = __tmp1844;
@@ -270618,14 +270618,14 @@ PyObject *CPyPy_stateful____attr_filter(PyObject *self, PyObject *const *args, s
     if (likely(PyUnicode_Check(obj_attr)))
         arg_attr = obj_attr;
     else {
-        CPy_TypeError("str", obj_attr);
+        CPy_TypeError("str", obj_attr); 
         goto fail;
     }
     PyObject *arg_pattern;
     if (likely(PyUnicode_Check(obj_pattern)))
         arg_pattern = obj_pattern;
     else {
-        CPy_TypeError("str", obj_pattern);
+        CPy_TypeError("str", obj_pattern); 
         goto fail;
     }
     char retval = CPyDef_stateful____attr_filter(arg_attr, arg_pattern);
@@ -270934,7 +270934,7 @@ __LL1851: ;
         if (likely(PyUnicode_Check(__tmp1852)))
             __tmp1853 = __tmp1852;
         else {
-            CPy_TypeError("str", __tmp1852);
+            CPy_TypeError("str", __tmp1852); 
             __tmp1853 = NULL;
         }
         cpy_r_r31.f0 = __tmp1853;
@@ -271041,7 +271041,7 @@ __LL1857: ;
         if (likely(PyUnicode_Check(__tmp1858)))
             __tmp1859 = __tmp1858;
         else {
-            CPy_TypeError("str", __tmp1858);
+            CPy_TypeError("str", __tmp1858); 
             __tmp1859 = NULL;
         }
         cpy_r_r59.f0 = __tmp1859;
@@ -272350,7 +272350,7 @@ PyObject *CPyPy_stateful___state_machine(PyObject *self, PyObject *const *args, 
         arg_settings = NULL;
     }
     if (arg_settings != NULL) goto __LL1863;
-    CPy_TypeError("dict or None", obj_settings);
+    CPy_TypeError("dict or None", obj_settings); 
     goto fail;
 __LL1863: ;
     PyObject *arg_kwargs = obj_kwargs;
@@ -272714,7 +272714,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/test/stateful.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_stateful___globals);
         goto CPyL65;
     }
-    cpy_r_r79 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r79 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r80 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r81 = CPyImport_ImportNative(cpy_r_r80, cpy_r_r71, cpy_r_r72, cpy_r_r73, cpy_r_r63, cpy_r_r64, cpy_r_r65, cpy_r_r78, cpy_r_r79, 0);
     CPy_DECREF(cpy_r_r78);
@@ -272766,7 +272766,7 @@ CPyL24: ;
         CPy_AddTraceback("brownie/test/stateful.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_stateful___globals);
         goto CPyL65;
     }
-    cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r102 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r103 = CPyImport_ImportNative(cpy_r_r102, cpy_r_r93, cpy_r_r94, cpy_r_r95, cpy_r_r85, cpy_r_r86, cpy_r_r87, cpy_r_r100, cpy_r_r101, 0);
     CPy_DECREF(cpy_r_r100);
@@ -273139,7 +273139,7 @@ PyObject *CPyInit_brownie___typing(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___typing__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -282349,7 +282349,7 @@ PyObject *CPyInit_brownie___utils(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 1;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___utils__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -282516,7 +282516,7 @@ __LL1900: ;
         if (likely(PyUnicode_Check(__tmp1901)))
             __tmp1902 = __tmp1901;
         else {
-            CPy_TypeError("str", __tmp1901);
+            CPy_TypeError("str", __tmp1901); 
             __tmp1902 = NULL;
         }
         cpy_r_r9.f0 = __tmp1902;
@@ -282903,7 +282903,7 @@ CPyL11: ;
         CPy_AddTraceback("brownie/utils/__init__.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_brownie___utils___globals);
         goto CPyL27;
     }
-    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie.utils._color' */
     cpy_r_r45 = CPyImport_ImportNative(cpy_r_r44, cpy_r_r35, cpy_r_r36, cpy_r_r37, cpy_r_r27, cpy_r_r28, cpy_r_r29, cpy_r_r42, cpy_r_r43, 0);
     CPy_DECREF(cpy_r_r42);
@@ -283257,7 +283257,7 @@ PyObject *CPyInit_brownie___utils____color(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___utils____color__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -283471,7 +283471,7 @@ CPyL15: ;
     if (likely(PyUnicode_Check(cpy_r_r16)))
         cpy_r_r17 = cpy_r_r16;
     else {
-        CPy_TypeError("str", cpy_r_r16);
+        CPy_TypeError("str", cpy_r_r16); 
         cpy_r_r17 = NULL;
     }
     if (unlikely(cpy_r_r17 == NULL)) {
@@ -283589,7 +283589,7 @@ CPyL25: ;
         cpy_r_r49 = NULL;
     }
     if (cpy_r_r49 != NULL) goto __LL1909;
-    CPy_TypeError("str or None", cpy_r_r47);
+    CPy_TypeError("str or None", cpy_r_r47); 
     cpy_r_r49 = NULL;
 __LL1909: ;
     if (unlikely(cpy_r_r49 == NULL)) {
@@ -283951,7 +283951,7 @@ PyObject *CPyPy__color___Color_____call__(PyObject *self, PyObject *const *args,
     if (likely(Py_TYPE(obj_self) == CPyType__color___Color))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils._color.Color", obj_self);
+        CPy_TypeError("brownie.utils._color.Color", obj_self); 
         goto fail;
     }
     PyObject *arg_color_str;
@@ -283971,7 +283971,7 @@ PyObject *CPyPy__color___Color_____call__(PyObject *self, PyObject *const *args,
         arg_color_str = NULL;
     }
     if (arg_color_str != NULL) goto __LL1912;
-    CPy_TypeError("str or None", obj_color_str);
+    CPy_TypeError("str or None", obj_color_str); 
     goto fail;
 __LL1912: ;
     PyObject *retval = CPyDef__color___Color_____call__(arg_self, arg_color_str);
@@ -284462,14 +284462,14 @@ PyObject *CPyPy__color___Color___pretty_dict(PyObject *self, PyObject *const *ar
     if (likely(Py_TYPE(obj_self) == CPyType__color___Color))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils._color.Color", obj_self);
+        CPy_TypeError("brownie.utils._color.Color", obj_self); 
         goto fail;
     }
     PyObject *arg_value;
     if (likely(PyDict_Check(obj_value)))
         arg_value = obj_value;
     else {
-        CPy_TypeError("dict", obj_value);
+        CPy_TypeError("dict", obj_value); 
         goto fail;
     }
     CPyTagged arg__indent;
@@ -285209,7 +285209,7 @@ PyObject *CPyPy__color___Color___pretty_sequence(PyObject *self, PyObject *const
     if (likely(Py_TYPE(obj_self) == CPyType__color___Color))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils._color.Color", obj_self);
+        CPy_TypeError("brownie.utils._color.Color", obj_self); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -285282,7 +285282,7 @@ PyObject *CPyPy__color___Color____write(PyObject *self, PyObject *const *args, s
     if (likely(Py_TYPE(obj_self) == CPyType__color___Color))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils._color.Color", obj_self);
+        CPy_TypeError("brownie.utils._color.Color", obj_self); 
         goto fail;
     }
     PyObject *arg_value = obj_value;
@@ -286753,7 +286753,7 @@ PyObject *CPyPy__color___Color___format_tb(PyObject *self, PyObject *const *args
     if (likely(Py_TYPE(obj_self) == CPyType__color___Color))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils._color.Color", obj_self);
+        CPy_TypeError("brownie.utils._color.Color", obj_self); 
         goto fail;
     }
     PyObject *arg_exc = obj_exc;
@@ -286774,7 +286774,7 @@ PyObject *CPyPy__color___Color___format_tb(PyObject *self, PyObject *const *args
         arg_filename = NULL;
     }
     if (arg_filename != NULL) goto __LL1916;
-    CPy_TypeError("str or None", obj_filename);
+    CPy_TypeError("str or None", obj_filename); 
     goto fail;
 __LL1916: ;
     PyObject *arg_start;
@@ -286794,7 +286794,7 @@ __LL1916: ;
         arg_start = NULL;
     }
     if (arg_start != NULL) goto __LL1917;
-    CPy_TypeError("int or None", obj_start);
+    CPy_TypeError("int or None", obj_start); 
     goto fail;
 __LL1917: ;
     PyObject *arg_stop;
@@ -286814,7 +286814,7 @@ __LL1917: ;
         arg_stop = NULL;
     }
     if (arg_stop != NULL) goto __LL1918;
-    CPy_TypeError("int or None", obj_stop);
+    CPy_TypeError("int or None", obj_stop); 
     goto fail;
 __LL1918: ;
     PyObject *retval = CPyDef__color___Color___format_tb(arg_self, arg_exc, arg_filename, arg_start, arg_stop);
@@ -287139,7 +287139,7 @@ PyObject *CPyPy__color___Color___format_syntaxerror(PyObject *self, PyObject *co
     if (likely(Py_TYPE(obj_self) == CPyType__color___Color))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils._color.Color", obj_self);
+        CPy_TypeError("brownie.utils._color.Color", obj_self); 
         goto fail;
     }
     PyObject *arg_exc = obj_exc;
@@ -287232,7 +287232,7 @@ PyObject *CPyPy__color___Color___highlight(PyObject *self, PyObject *const *args
     if (obj_lexer == NULL) {
         arg_lexer = NULL;
     } else {
-        arg_lexer = obj_lexer;
+        arg_lexer = obj_lexer; 
     }
     PyObject *retval = CPyDef__color___Color___highlight(arg_self, arg_text, arg_lexer);
     return retval;
@@ -287373,7 +287373,7 @@ PyObject *CPyPy__color___notify(PyObject *self, PyObject *const *args, size_t na
     if (likely(PyUnicode_Check(obj_type_)))
         arg_type_ = obj_type_;
     else {
-        CPy_TypeError("str", obj_type_);
+        CPy_TypeError("str", obj_type_); 
         goto fail;
     }
     PyObject *arg_msg = obj_msg;
@@ -287891,7 +287891,7 @@ CPyL16: ;
         CPy_AddTraceback("brownie/utils/_color.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__color___globals);
         goto CPyL116;
     }
-    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r79 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r80 = CPyImport_ImportNative(cpy_r_r79, cpy_r_r70, cpy_r_r71, cpy_r_r72, cpy_r_r62, cpy_r_r63, cpy_r_r64, cpy_r_r77, cpy_r_r78, 0);
     CPy_DECREF(cpy_r_r77);
@@ -287943,7 +287943,7 @@ CPyL24: ;
         CPy_AddTraceback("brownie/utils/_color.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__color___globals);
         goto CPyL116;
     }
-    cpy_r_r100 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r100 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._config' */
     cpy_r_r102 = CPyImport_ImportNative(cpy_r_r101, cpy_r_r92, cpy_r_r93, cpy_r_r94, cpy_r_r84, cpy_r_r85, cpy_r_r86, cpy_r_r99, cpy_r_r100, 0);
     CPy_DECREF(cpy_r_r99);
@@ -288732,7 +288732,7 @@ PyObject *CPyInit_brownie___utils___output(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___utils___output__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -290177,7 +290177,7 @@ PyObject *CPyPy_utils___output___build_tree(PyObject *self, PyObject *const *arg
         arg_pad_depth = NULL;
     }
     if (arg_pad_depth != NULL) goto __LL1933;
-    CPy_TypeError("list or None", obj_pad_depth);
+    CPy_TypeError("list or None", obj_pad_depth); 
     goto fail;
 __LL1933: ;
     PyObject *arg__indent_data;
@@ -290197,7 +290197,7 @@ __LL1933: ;
         arg__indent_data = NULL;
     }
     if (arg__indent_data != NULL) goto __LL1934;
-    CPy_TypeError("list or None", obj__indent_data);
+    CPy_TypeError("list or None", obj__indent_data); 
     goto fail;
 __LL1934: ;
     PyObject *retval = CPyDef_utils___output___build_tree(arg_tree_structure, arg_multiline_pad, arg_pad_depth, arg__indent_data);
@@ -290711,7 +290711,7 @@ PyObject *CPyInit_brownie___utils___sql(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___utils___sql__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -290795,7 +290795,7 @@ PyObject *CPyPy_sql___Cursor_____init__(PyObject *self, PyObject *args, PyObject
     if (likely(Py_TYPE(obj_self) == CPyType_sql___Cursor))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils.sql.Cursor", obj_self);
+        CPy_TypeError("brownie.utils.sql.Cursor", obj_self); 
         goto fail;
     }
     PyObject *arg_filename = obj_filename;
@@ -290991,7 +290991,7 @@ PyObject *CPyPy_sql___Cursor___connect(PyObject *self, PyObject *const *args, si
     if (likely(Py_TYPE(obj_self) == CPyType_sql___Cursor))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils.sql.Cursor", obj_self);
+        CPy_TypeError("brownie.utils.sql.Cursor", obj_self); 
         goto fail;
     }
     PyObject *arg_filename = obj_filename;
@@ -291398,14 +291398,14 @@ PyObject *CPyPy_sql___Cursor___insert(PyObject *self, PyObject *const *args, siz
     if (likely(Py_TYPE(obj_self) == CPyType_sql___Cursor))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils.sql.Cursor", obj_self);
+        CPy_TypeError("brownie.utils.sql.Cursor", obj_self); 
         goto fail;
     }
     PyObject *arg_table;
     if (likely(PyUnicode_Check(obj_table)))
         arg_table = obj_table;
     else {
-        CPy_TypeError("str", obj_table);
+        CPy_TypeError("str", obj_table); 
         goto fail;
     }
     PyObject *arg_values = obj_values;
@@ -291695,14 +291695,14 @@ PyObject *CPyPy_sql___Cursor___execute(PyObject *self, PyObject *const *args, si
     if (likely(Py_TYPE(obj_self) == CPyType_sql___Cursor))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils.sql.Cursor", obj_self);
+        CPy_TypeError("brownie.utils.sql.Cursor", obj_self); 
         goto fail;
     }
     PyObject *arg_cmd;
     if (likely(PyUnicode_Check(obj_cmd)))
         arg_cmd = obj_cmd;
     else {
-        CPy_TypeError("str", obj_cmd);
+        CPy_TypeError("str", obj_cmd); 
         goto fail;
     }
     PyObject *arg_args = obj_args;
@@ -292201,14 +292201,14 @@ PyObject *CPyPy_sql___Cursor___fetchone(PyObject *self, PyObject *const *args, s
     if (likely(Py_TYPE(obj_self) == CPyType_sql___Cursor))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils.sql.Cursor", obj_self);
+        CPy_TypeError("brownie.utils.sql.Cursor", obj_self); 
         goto fail;
     }
     PyObject *arg_cmd;
     if (likely(PyUnicode_Check(obj_cmd)))
         arg_cmd = obj_cmd;
     else {
-        CPy_TypeError("str", obj_cmd);
+        CPy_TypeError("str", obj_cmd); 
         goto fail;
     }
     PyObject *arg_args = obj_args;
@@ -292540,14 +292540,14 @@ PyObject *CPyPy_sql___Cursor___fetchall(PyObject *self, PyObject *const *args, s
     if (likely(Py_TYPE(obj_self) == CPyType_sql___Cursor))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils.sql.Cursor", obj_self);
+        CPy_TypeError("brownie.utils.sql.Cursor", obj_self); 
         goto fail;
     }
     PyObject *arg_cmd;
     if (likely(PyUnicode_Check(obj_cmd)))
         arg_cmd = obj_cmd;
     else {
-        CPy_TypeError("str", obj_cmd);
+        CPy_TypeError("str", obj_cmd); 
         goto fail;
     }
     PyObject *arg_args = obj_args;
@@ -292635,7 +292635,7 @@ PyObject *CPyPy_sql___Cursor___close(PyObject *self, PyObject *const *args, size
     if (likely(Py_TYPE(obj_self) == CPyType_sql___Cursor))
         arg_self = obj_self;
     else {
-        CPy_TypeError("brownie.utils.sql.Cursor", obj_self);
+        CPy_TypeError("brownie.utils.sql.Cursor", obj_self); 
         goto fail;
     }
     char retval = CPyDef_sql___Cursor___close(arg_self);
@@ -292804,7 +292804,7 @@ CPyL10: ;
         CPy_AddTraceback("brownie/utils/sql.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_sql___globals);
         goto CPyL23;
     }
-    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-darwin.so' */
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
     cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'brownie._c_constants' */
     cpy_r_r45 = CPyImport_ImportNative(cpy_r_r44, cpy_r_r35, cpy_r_r36, cpy_r_r37, cpy_r_r27, cpy_r_r28, cpy_r_r29, cpy_r_r42, cpy_r_r43, 0);
     CPy_DECREF(cpy_r_r42);
@@ -293170,7 +293170,7 @@ PyObject *CPyInit_brownie___utils___toposort(void)
     if (rv < 0) goto fail;
     PyObject *shared_lib_file = PyObject_GetAttrString(shared_lib, "__file__");
     if (shared_lib_file == NULL) goto fail;
-    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-darwin.so");
+    PyObject *ext_suffix = PyUnicode_FromString(".cpython-313-x86_64-linux-gnu.so");
     if (ext_suffix == NULL) CPyError_OutOfMemory();
     Py_ssize_t is_pkg = 0;
     rv = CPyImport_SetDunderAttrs(CPyModule_brownie___utils___toposort__internal, modname, shared_lib_file, ext_suffix, is_pkg);
@@ -294340,7 +294340,7 @@ PyObject *CPyPy_toposort___toposort_gen_____next__(PyObject *self, PyObject *con
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_toposort___toposort_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_toposort___toposort_gen_____next__(arg___mypyc_self__);
@@ -294375,7 +294375,7 @@ PyObject *CPyPy_toposort___toposort_gen___send(PyObject *self, PyObject *const *
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_toposort___toposort_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_arg = obj_arg;
@@ -294402,7 +294402,7 @@ PyObject *CPyPy_toposort___toposort_gen_____iter__(PyObject *self, PyObject *con
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_toposort___toposort_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_toposort___toposort_gen_____iter__(arg___mypyc_self__);
@@ -294462,7 +294462,7 @@ PyObject *CPyPy_toposort___toposort_gen___throw(PyObject *self, PyObject *const 
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_toposort___toposort_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *arg_type = obj_type;
@@ -294470,13 +294470,13 @@ PyObject *CPyPy_toposort___toposort_gen___throw(PyObject *self, PyObject *const 
     if (obj_value == NULL) {
         arg_value = NULL;
     } else {
-        arg_value = obj_value;
+        arg_value = obj_value; 
     }
     PyObject *arg_traceback;
     if (obj_traceback == NULL) {
         arg_traceback = NULL;
     } else {
-        arg_traceback = obj_traceback;
+        arg_traceback = obj_traceback; 
     }
     PyObject *retval = CPyDef_toposort___toposort_gen___throw(arg___mypyc_self__, arg_type, arg_value, arg_traceback);
     return retval;
@@ -294575,7 +294575,7 @@ PyObject *CPyPy_toposort___toposort_gen___close(PyObject *self, PyObject *const 
     if (likely(Py_TYPE(obj___mypyc_self__) == CPyType_toposort___toposort_gen))
         arg___mypyc_self__ = obj___mypyc_self__;
     else {
-        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__);
+        CPy_TypeError("brownie.utils.toposort.toposort_gen", obj___mypyc_self__); 
         goto fail;
     }
     PyObject *retval = CPyDef_toposort___toposort_gen___close(arg___mypyc_self__);
@@ -294626,7 +294626,7 @@ PyObject *CPyPy_toposort___toposort(PyObject *self, PyObject *const *args, size_
     if (likely(PyDict_Check(obj_data)))
         arg_data = obj_data;
     else {
-        CPy_TypeError("dict", obj_data);
+        CPy_TypeError("dict", obj_data); 
         goto fail;
     }
     PyObject *retval = CPyDef_toposort___toposort(arg_data);
@@ -294807,7 +294807,7 @@ PyObject *CPyPy_toposort___toposort_flatten(PyObject *self, PyObject *const *arg
     if (likely(PyDict_Check(obj_data)))
         arg_data = obj_data;
     else {
-        CPy_TypeError("dict", obj_data);
+        CPy_TypeError("dict", obj_data); 
         goto fail;
     }
     char arg_sort;
@@ -295046,7 +295046,7 @@ int CPyGlobalsInit(void)
 {
     static int is_initialized = 0;
     if (is_initialized) return 0;
-
+    
     CPy_Init();
     CPyModule_brownie____c_constants = (CPyModuleCache)Py_None;
     CPyModule_builtins = (CPyModuleCache)Py_None;
@@ -295622,9 +295622,9 @@ const char * const CPyLit_Str[] = {
     "\001;Brownie environment has not been initiated for this folder.",
     "\0041Type \'brownie init\' to create the file structure.\tException\002-r\003sys",
     "\003\030brownie/_cli/__main__.py\017brownie.network\022eth_brownie__mypyc",
-    "\004\026.cpython-313-darwin.so\anetwork\024brownie._c_constants\017brownie._config",
-    "\006\006CONFIG\v__version__\022brownie.exceptions\rbrownie.utils\005color\006notify",
-    "\001\024brownie.utils.docopt",
+    "\003 .cpython-313-x86_64-linux-gnu.so\anetwork\024brownie._c_constants",
+    "\005\017brownie._config\006CONFIG\v__version__\022brownie.exceptions\rbrownie.utils",
+    "\003\005color\006notify\024brownie.utils.docopt",
     "\001\206\026Usage:  brownie <command> [<args>...] [options <args>]\n\nCommands:\n  init               Initialize a new brownie project\n  bake               Initialize from a brownie-mix template\n  pm                 Install and manage external packages\n  compile            Compile the contract source files\n  console            Load the console\n  test               Run test cases in the tests/ folder\n  run                Run a script in the scripts/ folder\n  accounts           Manage local accounts\n  networks           Manage network settings\n  gui                Load the GUI to view opcodes and test coverage\n\nOptions:\n  --help -h          Display this message\n  --version          Show version and exit\n\nType \'brownie <command> --help\' for specific options and more information about\neach command.",
     "\004\b__name__\001_\t<command>\016AttributeError",
     "\003,Invalid command. Try brownie accounts --help\v<arguments>\tTypeError",
@@ -298898,14 +298898,14 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     int res;
     PyObject *capsule;
     PyObject *tmp;
-
+    
     if (CPyModuleLockAPI_eth_brownie == NULL) {
         CPyModuleLockAPI_eth_brownie = CPyModuleLockAPI_Alloc();
         if (CPyModuleLockAPI_eth_brownie == NULL) goto fail;
     }
     if (intern_strings() < 0) goto fail;
     if (CPyGlobalsInit() < 0) goto fail;
-
+    
     extern PyObject *CPyInit_brownie____c_constants(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____c_constants, "eth_brownie__mypyc.init_brownie____c_constants", NULL);
     if (!capsule) {
@@ -298916,7 +298916,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli, "eth_brownie__mypyc.init_brownie____cli", NULL);
     if (!capsule) {
@@ -298927,7 +298927,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli_____main__(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli_____main__, "eth_brownie__mypyc.init_brownie____cli_____main__", NULL);
     if (!capsule) {
@@ -298938,7 +298938,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___accounts(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___accounts, "eth_brownie__mypyc.init_brownie____cli___accounts", NULL);
     if (!capsule) {
@@ -298949,7 +298949,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___bake(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___bake, "eth_brownie__mypyc.init_brownie____cli___bake", NULL);
     if (!capsule) {
@@ -298960,7 +298960,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___compile(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___compile, "eth_brownie__mypyc.init_brownie____cli___compile", NULL);
     if (!capsule) {
@@ -298971,7 +298971,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___console(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___console, "eth_brownie__mypyc.init_brownie____cli___console", NULL);
     if (!capsule) {
@@ -298982,7 +298982,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___gui(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___gui, "eth_brownie__mypyc.init_brownie____cli___gui", NULL);
     if (!capsule) {
@@ -298993,7 +298993,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___init(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___init, "eth_brownie__mypyc.init_brownie____cli___init", NULL);
     if (!capsule) {
@@ -299004,7 +299004,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___networks(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___networks, "eth_brownie__mypyc.init_brownie____cli___networks", NULL);
     if (!capsule) {
@@ -299015,7 +299015,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___pm(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___pm, "eth_brownie__mypyc.init_brownie____cli___pm", NULL);
     if (!capsule) {
@@ -299026,7 +299026,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___run(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___run, "eth_brownie__mypyc.init_brownie____cli___run", NULL);
     if (!capsule) {
@@ -299037,7 +299037,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____cli___test(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____cli___test, "eth_brownie__mypyc.init_brownie____cli___test", NULL);
     if (!capsule) {
@@ -299048,7 +299048,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____config(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____config, "eth_brownie__mypyc.init_brownie____config", NULL);
     if (!capsule) {
@@ -299059,7 +299059,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie____expansion(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie____expansion, "eth_brownie__mypyc.init_brownie____expansion", NULL);
     if (!capsule) {
@@ -299070,7 +299070,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___convert(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___convert, "eth_brownie__mypyc.init_brownie___convert", NULL);
     if (!capsule) {
@@ -299081,7 +299081,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___convert___datatypes(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___convert___datatypes, "eth_brownie__mypyc.init_brownie___convert___datatypes", NULL);
     if (!capsule) {
@@ -299092,7 +299092,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___convert___main(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___convert___main, "eth_brownie__mypyc.init_brownie___convert___main", NULL);
     if (!capsule) {
@@ -299103,7 +299103,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___convert___normalize(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___convert___normalize, "eth_brownie__mypyc.init_brownie___convert___normalize", NULL);
     if (!capsule) {
@@ -299114,7 +299114,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___convert___utils(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___convert___utils, "eth_brownie__mypyc.init_brownie___convert___utils", NULL);
     if (!capsule) {
@@ -299125,7 +299125,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network, "eth_brownie__mypyc.init_brownie___network", NULL);
     if (!capsule) {
@@ -299136,7 +299136,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___alert(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___alert, "eth_brownie__mypyc.init_brownie___network___alert", NULL);
     if (!capsule) {
@@ -299147,7 +299147,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___event(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___event, "eth_brownie__mypyc.init_brownie___network___event", NULL);
     if (!capsule) {
@@ -299158,7 +299158,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___middlewares(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___middlewares, "eth_brownie__mypyc.init_brownie___network___middlewares", NULL);
     if (!capsule) {
@@ -299169,7 +299169,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___middlewares___caching(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___middlewares___caching, "eth_brownie__mypyc.init_brownie___network___middlewares___caching", NULL);
     if (!capsule) {
@@ -299180,7 +299180,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___middlewares___catch_tx_revert(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___middlewares___catch_tx_revert, "eth_brownie__mypyc.init_brownie___network___middlewares___catch_tx_revert", NULL);
     if (!capsule) {
@@ -299191,7 +299191,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___middlewares___ganache7(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___middlewares___ganache7, "eth_brownie__mypyc.init_brownie___network___middlewares___ganache7", NULL);
     if (!capsule) {
@@ -299202,7 +299202,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___middlewares___geth_poa(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___middlewares___geth_poa, "eth_brownie__mypyc.init_brownie___network___middlewares___geth_poa", NULL);
     if (!capsule) {
@@ -299213,7 +299213,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___middlewares___hardhat(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___middlewares___hardhat, "eth_brownie__mypyc.init_brownie___network___middlewares___hardhat", NULL);
     if (!capsule) {
@@ -299224,7 +299224,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___network___state(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___network___state, "eth_brownie__mypyc.init_brownie___network___state", NULL);
     if (!capsule) {
@@ -299235,7 +299235,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project, "eth_brownie__mypyc.init_brownie___project", NULL);
     if (!capsule) {
@@ -299246,7 +299246,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___build(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___build, "eth_brownie__mypyc.init_brownie___project___build", NULL);
     if (!capsule) {
@@ -299257,7 +299257,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___compiler(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___compiler, "eth_brownie__mypyc.init_brownie___project___compiler", NULL);
     if (!capsule) {
@@ -299268,7 +299268,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___compiler___solidity(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___compiler___solidity, "eth_brownie__mypyc.init_brownie___project___compiler___solidity", NULL);
     if (!capsule) {
@@ -299279,7 +299279,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___compiler___utils(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___compiler___utils, "eth_brownie__mypyc.init_brownie___project___compiler___utils", NULL);
     if (!capsule) {
@@ -299290,7 +299290,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___compiler___vyper(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___compiler___vyper, "eth_brownie__mypyc.init_brownie___project___compiler___vyper", NULL);
     if (!capsule) {
@@ -299301,7 +299301,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___flattener(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___flattener, "eth_brownie__mypyc.init_brownie___project___flattener", NULL);
     if (!capsule) {
@@ -299312,7 +299312,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___main(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___main, "eth_brownie__mypyc.init_brownie___project___main", NULL);
     if (!capsule) {
@@ -299323,7 +299323,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___scripts(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___scripts, "eth_brownie__mypyc.init_brownie___project___scripts", NULL);
     if (!capsule) {
@@ -299334,7 +299334,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___project___sources(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___project___sources, "eth_brownie__mypyc.init_brownie___project___sources", NULL);
     if (!capsule) {
@@ -299345,7 +299345,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___test___coverage(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___test___coverage, "eth_brownie__mypyc.init_brownie___test___coverage", NULL);
     if (!capsule) {
@@ -299356,7 +299356,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___test___managers___utils(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___test___managers___utils, "eth_brownie__mypyc.init_brownie___test___managers___utils", NULL);
     if (!capsule) {
@@ -299367,7 +299367,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___test___output(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___test___output, "eth_brownie__mypyc.init_brownie___test___output", NULL);
     if (!capsule) {
@@ -299378,7 +299378,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___test___stateful(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___test___stateful, "eth_brownie__mypyc.init_brownie___test___stateful", NULL);
     if (!capsule) {
@@ -299389,7 +299389,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___typing(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___typing, "eth_brownie__mypyc.init_brownie___typing", NULL);
     if (!capsule) {
@@ -299400,7 +299400,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___utils(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___utils, "eth_brownie__mypyc.init_brownie___utils", NULL);
     if (!capsule) {
@@ -299411,7 +299411,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___utils____color(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___utils____color, "eth_brownie__mypyc.init_brownie___utils____color", NULL);
     if (!capsule) {
@@ -299422,7 +299422,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___utils___output(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___utils___output, "eth_brownie__mypyc.init_brownie___utils___output", NULL);
     if (!capsule) {
@@ -299433,7 +299433,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___utils___sql(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___utils___sql, "eth_brownie__mypyc.init_brownie___utils___sql", NULL);
     if (!capsule) {
@@ -299444,7 +299444,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     extern PyObject *CPyInit_brownie___utils___toposort(void);
     capsule = PyCapsule_New((void *)CPyInit_brownie___utils___toposort, "eth_brownie__mypyc.init_brownie___utils___toposort", NULL);
     if (!capsule) {
@@ -299455,7 +299455,7 @@ static int exec_eth_brownie__mypyc(PyObject *module)
     if (res < 0) {
         goto fail;
     }
-
+    
     return 0;
     fail:
     return -1;
