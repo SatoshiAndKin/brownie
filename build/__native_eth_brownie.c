@@ -131486,41 +131486,79 @@ char CPyDef_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *cpy_r___m
     tuple_T3OOO cpy_r_r65;
     char cpy_r_r66;
     PyObject *cpy_r_r67;
-    PyObject **cpy_r_r69;
+    PyObject *cpy_r_r68;
+    PyObject *cpy_r_r69;
     PyObject *cpy_r_r70;
     PyObject *cpy_r_r71;
-    PyObject **cpy_r_r73;
-    PyObject *cpy_r_r74;
-    PyObject *cpy_r_r75;
+    PyObject *cpy_r_r72;
+    PyObject *cpy_r_r73;
+    PyObject **cpy_r_r75;
     PyObject *cpy_r_r76;
-    int32_t cpy_r_r77;
-    char cpy_r_r78;
-    tuple_T3OOO cpy_r_r79;
-    tuple_T3OOO cpy_r_r80;
+    PyObject *cpy_r_block;
+    PyObject *cpy_r_r77;
+    PyObject *cpy_r_r78;
+    PyObject *cpy_r_r79;
+    PyObject *cpy_r_r80;
     PyObject *cpy_r_r81;
-    PyObject *cpy_r_r82;
-    PyObject *cpy_r_r83;
-    PyObject **cpy_r_r85;
+    PyObject **cpy_r_r83;
+    PyObject *cpy_r_r84;
+    CPyTagged cpy_r_r85;
     PyObject *cpy_r_r86;
-    int32_t cpy_r_r87;
-    char cpy_r_r88;
-    char cpy_r_r89;
-    char cpy_r_r90;
-    tuple_T3OOO cpy_r_r91;
-    tuple_T3OOO cpy_r_r92;
-    tuple_T3OOO cpy_r_r93;
-    PyObject *cpy_r_r94;
-    PyObject **cpy_r_r96;
-    PyObject *cpy_r_r97;
-    char cpy_r_r98;
+    PyObject *cpy_r_r87;
+    PyObject *cpy_r_r88;
+    PyObject *cpy_r_r89;
+    double cpy_r_r90;
+    char cpy_r_r91;
+    CPyTagged cpy_r_r92;
+    PyObject *cpy_r_r93;
+    CPyTagged cpy_r_r94;
+    PyObject *cpy_r_r95;
+    PyObject *cpy_r_r96;
+    CPyTagged cpy_r_r97;
+    int64_t cpy_r_r98;
     char cpy_r_r99;
-    if (cpy_r_previous != NULL) goto CPyL63;
+    int64_t cpy_r_r100;
+    char cpy_r_r101;
+    char cpy_r_r102;
+    char cpy_r_r103;
+    CPyTagged cpy_r_r104;
+    PyObject *cpy_r_r105;
+    PyObject *cpy_r_r106;
+    int32_t cpy_r_r107;
+    char cpy_r_r108;
+    PyObject *cpy_r_r109;
+    PyObject **cpy_r_r111;
+    PyObject *cpy_r_r112;
+    PyObject *cpy_r_r113;
+    PyObject *cpy_r_r114;
+    int32_t cpy_r_r115;
+    char cpy_r_r116;
+    tuple_T3OOO cpy_r_r117;
+    tuple_T3OOO cpy_r_r118;
+    PyObject *cpy_r_r119;
+    PyObject *cpy_r_r120;
+    PyObject *cpy_r_r121;
+    PyObject **cpy_r_r123;
+    PyObject *cpy_r_r124;
+    int32_t cpy_r_r125;
+    char cpy_r_r126;
+    char cpy_r_r127;
+    char cpy_r_r128;
+    tuple_T3OOO cpy_r_r129;
+    tuple_T3OOO cpy_r_r130;
+    tuple_T3OOO cpy_r_r131;
+    PyObject *cpy_r_r132;
+    PyObject **cpy_r_r134;
+    PyObject *cpy_r_r135;
+    char cpy_r_r136;
+    char cpy_r_r137;
+    if (cpy_r_previous != NULL) goto CPyL83;
     cpy_r_r0 = Py_None;
     cpy_r_previous = cpy_r_r0;
 CPyL2: ;
     cpy_r_r1 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r2 = cpy_r_previous != cpy_r_r1;
-    if (!cpy_r_r2) goto CPyL64;
+    if (!cpy_r_r2) goto CPyL84;
     cpy_r_r3 = cpy_r_previous;
     cpy_r_r4 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'join' */
     PyObject *cpy_r_r5[1] = {cpy_r_r3};
@@ -131528,7 +131566,7 @@ CPyL2: ;
     cpy_r_r7 = PyObject_VectorcallMethod(cpy_r_r4, cpy_r_r6, 9223372036854775809ULL, 0);
     if (unlikely(cpy_r_r7 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL65;
+        goto CPyL85;
     }
     CPy_DECREF(cpy_r_r3);
     if (unlikely(cpy_r_r7 != Py_None)) {
@@ -131538,28 +131576,28 @@ CPyL2: ;
     CPy_DECREF(cpy_r_r7);
     if (unlikely(cpy_r_r8 == 2)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL62;
+        goto CPyL82;
     }
 CPyL6: ;
     cpy_r_r9 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_undo_lock' */
     cpy_r_r10 = CPyObject_GetAttr(cpy_r_self, cpy_r_r9);
     if (unlikely(cpy_r_r10 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL62;
+        goto CPyL82;
     }
     cpy_r_r11 = CPy_TYPE(cpy_r_r10);
     cpy_r_r12 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__exit__' */
     cpy_r_r13 = CPyObject_GetAttr(cpy_r_r11, cpy_r_r12);
     if (unlikely(cpy_r_r13 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL66;
+        goto CPyL86;
     }
     cpy_r_r14 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__enter__' */
     cpy_r_r15 = CPyObject_GetAttr(cpy_r_r11, cpy_r_r14);
     CPy_DECREF(cpy_r_r11);
     if (unlikely(cpy_r_r15 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL67;
+        goto CPyL87;
     }
     PyObject *cpy_r_r16[1] = {cpy_r_r10};
     cpy_r_r17 = (PyObject **)&cpy_r_r16;
@@ -131567,16 +131605,16 @@ CPyL6: ;
     CPy_DECREF(cpy_r_r15);
     if (unlikely(cpy_r_r18 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL67;
+        goto CPyL87;
     } else
-        goto CPyL68;
+        goto CPyL88;
 CPyL10: ;
     cpy_r_r19 = 1;
     cpy_r_r20 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_confirmed' */
     cpy_r_r21 = CPyObject_GetAttr(cpy_r_tx, cpy_r_r20);
     if (unlikely(cpy_r_r21 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     }
     cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'wait' */
     PyObject *cpy_r_r23[1] = {cpy_r_r21};
@@ -131584,28 +131622,28 @@ CPyL10: ;
     cpy_r_r25 = PyObject_VectorcallMethod(cpy_r_r22, cpy_r_r24, 9223372036854775809ULL, 0);
     if (unlikely(cpy_r_r25 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL69;
+        goto CPyL89;
     } else
-        goto CPyL70;
+        goto CPyL90;
 CPyL13: ;
     CPy_DECREF(cpy_r_r21);
     cpy_r_r26 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_undo_buffer' */
     cpy_r_r27 = CPyObject_GetAttr(cpy_r_self, cpy_r_r26);
     if (unlikely(cpy_r_r27 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     }
     if (likely(PyList_Check(cpy_r_r27)))
         cpy_r_r28 = cpy_r_r27;
     else {
         CPy_TypeErrorTraceback("brownie/network/state.py", "_add_to_undo_buffer", 421, CPyStatic_state___globals, "list", cpy_r_r27);
-        goto CPyL41;
+        goto CPyL61;
     }
     cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_current_id' */
     cpy_r_r30 = CPyObject_GetAttr(cpy_r_self, cpy_r_r29);
     if (unlikely(cpy_r_r30 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL71;
+        goto CPyL91;
     }
     if (PyLong_Check(cpy_r_r30))
         cpy_r_r31 = cpy_r_r30;
@@ -131626,7 +131664,7 @@ CPyL13: ;
     }
     if (cpy_r_r31 != NULL) goto __LL437;
     CPy_TypeErrorTraceback("brownie/network/state.py", "_add_to_undo_buffer", 422, CPyStatic_state___globals, "union[int, str, None]", cpy_r_r30);
-    goto CPyL71;
+    goto CPyL91;
 __LL437: ;
     CPy_INCREF(cpy_r_fn);
     CPy_INCREF(cpy_r_args);
@@ -131652,19 +131690,19 @@ __LL437: ;
     cpy_r_r35 = cpy_r_r34 >= 0;
     if (unlikely(!cpy_r_r35)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     }
     cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_redo_buffer' */
     cpy_r_r37 = CPyObject_GetAttr(cpy_r_self, cpy_r_r36);
     if (unlikely(cpy_r_r37 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     }
     if (likely(PyList_Check(cpy_r_r37)))
         cpy_r_r38 = cpy_r_r37;
     else {
         CPy_TypeErrorTraceback("brownie/network/state.py", "_add_to_undo_buffer", 424, CPyStatic_state___globals, "list", cpy_r_r37);
-        goto CPyL41;
+        goto CPyL61;
     }
     cpy_r_r39 = (CPyPtr)&((PyVarObject *)cpy_r_r38)->ob_size;
     cpy_r_r40 = *(int64_t *)cpy_r_r39;
@@ -131680,7 +131718,7 @@ __LL437: ;
     cpy_r_r44 = CPyList_GetItemShort(cpy_r_r38, -2);
     if (unlikely(cpy_r_r44 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL72;
+        goto CPyL92;
     }
     PyObject *__tmp442;
     if (unlikely(!(PyTuple_Check(cpy_r_r44) && PyTuple_GET_SIZE(cpy_r_r44) == 3))) {
@@ -131735,7 +131773,7 @@ __LL443: ;
     CPy_DECREF(cpy_r_r44);
     if (unlikely(cpy_r_r45.f0 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL72;
+        goto CPyL92;
     }
     cpy_r_r46 = cpy_r_r43.f0;
     CPy_INCREF(cpy_r_r46);
@@ -131760,46 +131798,46 @@ __LL443: ;
     CPy_DECREF(cpy_r_r49);
     if (unlikely(cpy_r_r52 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL73;
+        goto CPyL93;
     }
     cpy_r_r53 = PyObject_IsTrue(cpy_r_r52);
     CPy_DECREF(cpy_r_r52);
     cpy_r_r54 = cpy_r_r53 >= 0;
     if (unlikely(!cpy_r_r54)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL73;
+        goto CPyL93;
     }
     cpy_r_r55 = cpy_r_r53;
-    if (!cpy_r_r55) goto CPyL74;
+    if (!cpy_r_r55) goto CPyL94;
     cpy_r_r56 = PyObject_RichCompare(cpy_r_r47, cpy_r_r50, 2);
     CPy_DECREF(cpy_r_r47);
     CPy_DECREF(cpy_r_r50);
     if (unlikely(cpy_r_r56 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL75;
+        goto CPyL95;
     }
     cpy_r_r57 = PyObject_IsTrue(cpy_r_r56);
     CPy_DECREF(cpy_r_r56);
     cpy_r_r58 = cpy_r_r57 >= 0;
     if (unlikely(!cpy_r_r58)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL75;
+        goto CPyL95;
     }
     cpy_r_r59 = cpy_r_r57;
-    if (!cpy_r_r59) goto CPyL76;
+    if (!cpy_r_r59) goto CPyL96;
     cpy_r_r60 = PyObject_RichCompare(cpy_r_r48, cpy_r_r51, 2);
     CPy_DECREF(cpy_r_r48);
     CPy_DECREF(cpy_r_r51);
     if (unlikely(cpy_r_r60 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL77;
+        goto CPyL97;
     }
     cpy_r_r61 = PyObject_IsTrue(cpy_r_r60);
     CPy_DECREF(cpy_r_r60);
     cpy_r_r62 = cpy_r_r61 >= 0;
     if (unlikely(!cpy_r_r62)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL77;
+        goto CPyL97;
     }
     cpy_r_r63 = cpy_r_r61;
     if (cpy_r_r63) goto CPyL33;
@@ -131815,7 +131853,7 @@ CPyL34: ;
     CPy_DECREF_NO_IMM(cpy_r_r38);
     if (unlikely(cpy_r_r64 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     }
     PyObject *__tmp450;
     if (unlikely(!(PyTuple_Check(cpy_r_r64) && PyTuple_GET_SIZE(cpy_r_r64) == 3))) {
@@ -131870,260 +131908,405 @@ __LL451: ;
     CPy_DECREF(cpy_r_r64);
     if (unlikely(cpy_r_r65.f0 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     } else
-        goto CPyL78;
+        goto CPyL98;
 CPyL36: ;
     cpy_r_r66 = CPyList_Clear(cpy_r_r38);
     CPy_DECREF_NO_IMM(cpy_r_r38);
     if (unlikely(!cpy_r_r66)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     }
 CPyL37: ;
-    cpy_r_r67 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_set_time_offset_from_block' */
-    PyObject *cpy_r_r68[1] = {cpy_r_self};
-    cpy_r_r69 = (PyObject **)&cpy_r_r68;
-    cpy_r_r70 = PyObject_VectorcallMethod(cpy_r_r67, cpy_r_r69, 9223372036854775809ULL, 0);
-    if (unlikely(cpy_r_r70 == NULL)) {
+    cpy_r_r67 = CPyStatic_state___globals;
+    cpy_r_r68 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'web3' */
+    cpy_r_r69 = CPyDict_GetItem(cpy_r_r67, cpy_r_r68);
+    if (unlikely(cpy_r_r69 == NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
-    } else
-        goto CPyL79;
-CPyL38: ;
-    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_take_snapshot' */
-    PyObject *cpy_r_r72[1] = {cpy_r_self};
-    cpy_r_r73 = (PyObject **)&cpy_r_r72;
-    cpy_r_r74 = PyObject_VectorcallMethod(cpy_r_r71, cpy_r_r73, 9223372036854775809ULL, 0);
-    if (unlikely(cpy_r_r74 == NULL)) {
-        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL41;
+        goto CPyL61;
     }
-    if (PyLong_Check(cpy_r_r74))
-        cpy_r_r75 = cpy_r_r74;
+    cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'eth' */
+    cpy_r_r71 = CPyObject_GetAttr(cpy_r_r69, cpy_r_r70);
+    CPy_DECREF(cpy_r_r69);
+    if (unlikely(cpy_r_r71 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL61;
+    }
+    cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'latest' */
+    cpy_r_r73 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_block' */
+    PyObject *cpy_r_r74[2] = {cpy_r_r71, cpy_r_r72};
+    cpy_r_r75 = (PyObject **)&cpy_r_r74;
+    cpy_r_r76 = PyObject_VectorcallMethod(cpy_r_r73, cpy_r_r75, 9223372036854775810ULL, 0);
+    if (unlikely(cpy_r_r76 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL99;
+    }
+    CPy_DECREF(cpy_r_r71);
+    cpy_r_block = cpy_r_r76;
+    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'timestamp' */
+    cpy_r_r78 = cpy_r_block;
+    cpy_r_r79 = PyObject_GetItem(cpy_r_r78, cpy_r_r77);
+    CPy_DECREF(cpy_r_r78);
+    if (unlikely(cpy_r_r79 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL61;
+    }
+    cpy_r_r80 = cpy_r_r79;
+    cpy_r_r81 = (PyObject *)&PyLong_Type;
+    PyObject *cpy_r_r82[1] = {cpy_r_r80};
+    cpy_r_r83 = (PyObject **)&cpy_r_r82;
+    cpy_r_r84 = PyObject_Vectorcall(cpy_r_r81, cpy_r_r83, 1, 0);
+    if (unlikely(cpy_r_r84 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL100;
+    }
+    CPy_DECREF(cpy_r_r80);
+    if (likely(PyLong_Check(cpy_r_r84)))
+        cpy_r_r85 = CPyTagged_FromObject(cpy_r_r84);
     else {
-        cpy_r_r75 = NULL;
+        CPy_TypeError("int", cpy_r_r84); cpy_r_r85 = CPY_INT_TAG;
     }
-    if (cpy_r_r75 != NULL) goto __LL458;
-    if (PyUnicode_Check(cpy_r_r74))
-        cpy_r_r75 = cpy_r_r74;
-    else {
-        cpy_r_r75 = NULL;
-    }
-    if (cpy_r_r75 != NULL) goto __LL458;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "_add_to_undo_buffer", 431, CPyStatic_state___globals, "union[int, str]", cpy_r_r74);
-    goto CPyL41;
-__LL458: ;
-    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_current_id' */
-    cpy_r_r77 = PyObject_SetAttr(cpy_r_self, cpy_r_r76, cpy_r_r75);
-    CPy_DECREF(cpy_r_r75);
-    cpy_r_r78 = cpy_r_r77 >= 0;
-    if (unlikely(!cpy_r_r78)) {
+    CPy_DECREF(cpy_r_r84);
+    if (unlikely(cpy_r_r85 == CPY_INT_TAG)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL61;
+    }
+    cpy_r_r86 = CPyModule_time;
+    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'time' */
+    cpy_r_r88 = CPyObject_GetAttr(cpy_r_r86, cpy_r_r87);
+    if (unlikely(cpy_r_r88 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL101;
+    }
+    cpy_r_r89 = PyObject_Vectorcall(cpy_r_r88, 0, 0, 0);
+    CPy_DECREF(cpy_r_r88);
+    if (unlikely(cpy_r_r89 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL101;
+    }
+    cpy_r_r90 = PyFloat_AsDouble(cpy_r_r89);
+    if (cpy_r_r90 == -1.0 && PyErr_Occurred()) {
+        CPy_TypeError("float", cpy_r_r89); cpy_r_r90 = -113.0;
+    }
+    CPy_DECREF(cpy_r_r89);
+    cpy_r_r91 = cpy_r_r90 == -113.0;
+    if (unlikely(cpy_r_r91)) goto CPyL48;
+CPyL47: ;
+    cpy_r_r92 = CPyTagged_FromFloat(cpy_r_r90);
+    if (unlikely(cpy_r_r92 == CPY_INT_TAG)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL101;
     } else
         goto CPyL49;
-CPyL41: ;
-    cpy_r_r79 = CPy_CatchError();
-    cpy_r_r19 = 0;
-    cpy_r_r80 = CPy_GetExcInfo();
-    cpy_r_r81 = cpy_r_r80.f0;
-    CPy_INCREF(cpy_r_r81);
-    cpy_r_r82 = cpy_r_r80.f1;
-    CPy_INCREF(cpy_r_r82);
-    cpy_r_r83 = cpy_r_r80.f2;
-    CPy_INCREF(cpy_r_r83);
-    CPy_DecRef(cpy_r_r80.f0);
-    CPy_DecRef(cpy_r_r80.f1);
-    CPy_DecRef(cpy_r_r80.f2);
-    PyObject *cpy_r_r84[4] = {cpy_r_r10, cpy_r_r81, cpy_r_r82, cpy_r_r83};
-    cpy_r_r85 = (PyObject **)&cpy_r_r84;
-    cpy_r_r86 = PyObject_Vectorcall(cpy_r_r13, cpy_r_r85, 4, 0);
-    if (unlikely(cpy_r_r86 == NULL)) {
-        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL80;
-    }
-    CPy_DecRef(cpy_r_r81);
-    CPy_DecRef(cpy_r_r82);
-    CPy_DecRef(cpy_r_r83);
-    cpy_r_r87 = PyObject_IsTrue(cpy_r_r86);
-    CPy_DecRef(cpy_r_r86);
-    cpy_r_r88 = cpy_r_r87 >= 0;
-    if (unlikely(!cpy_r_r88)) {
-        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL47;
-    }
-    cpy_r_r89 = cpy_r_r87;
-    if (cpy_r_r89) goto CPyL46;
-    CPy_Reraise();
-    if (!0) {
-        goto CPyL47;
-    } else
-        goto CPyL81;
-CPyL45: ;
-    CPy_Unreachable();
-CPyL46: ;
-    CPy_RestoreExcInfo(cpy_r_r79);
-    CPy_DecRef(cpy_r_r79.f0);
-    CPy_DecRef(cpy_r_r79.f1);
-    CPy_DecRef(cpy_r_r79.f2);
-    goto CPyL49;
-CPyL47: ;
-    CPy_RestoreExcInfo(cpy_r_r79);
-    CPy_DecRef(cpy_r_r79.f0);
-    CPy_DecRef(cpy_r_r79.f1);
-    CPy_DecRef(cpy_r_r79.f2);
-    cpy_r_r90 = CPy_KeepPropagating();
-    if (!cpy_r_r90) {
-        goto CPyL50;
-    } else
-        goto CPyL82;
 CPyL48: ;
-    CPy_Unreachable();
-CPyL49: ;
-    tuple_T3OOO __tmp459 = { NULL, NULL, NULL };
-    cpy_r_r91 = __tmp459;
-    cpy_r_r92 = cpy_r_r91;
-    goto CPyL51;
-CPyL50: ;
-    cpy_r_r93 = CPy_CatchError();
-    cpy_r_r92 = cpy_r_r93;
-CPyL51: ;
-    if (!cpy_r_r19) goto CPyL83;
-    cpy_r_r94 = (PyObject *)&_Py_NoneStruct;
-    PyObject *cpy_r_r95[4] = {cpy_r_r10, cpy_r_r94, cpy_r_r94, cpy_r_r94};
-    cpy_r_r96 = (PyObject **)&cpy_r_r95;
-    cpy_r_r97 = PyObject_Vectorcall(cpy_r_r13, cpy_r_r96, 4, 0);
-    CPy_DECREF(cpy_r_r13);
-    if (unlikely(cpy_r_r97 == NULL)) {
+    cpy_r_r93 = PyErr_Occurred();
+    if (unlikely(cpy_r_r93 != NULL)) {
         CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
-        goto CPyL84;
+        goto CPyL101;
     } else
-        goto CPyL85;
+        goto CPyL47;
+CPyL49: ;
+    cpy_r_r94 = CPyTagged_Subtract(cpy_r_r85, cpy_r_r92);
+    CPyTagged_DECREF(cpy_r_r85);
+    CPyTagged_DECREF(cpy_r_r92);
+    cpy_r_r95 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_time_offset' */
+    cpy_r_r96 = CPyObject_GetAttr(cpy_r_self, cpy_r_r95);
+    if (unlikely(cpy_r_r96 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL102;
+    }
+    if (likely(PyLong_Check(cpy_r_r96)))
+        cpy_r_r97 = CPyTagged_FromObject(cpy_r_r96);
+    else {
+        CPy_TypeError("int", cpy_r_r96); cpy_r_r97 = CPY_INT_TAG;
+    }
+    CPy_DECREF(cpy_r_r96);
+    if (unlikely(cpy_r_r97 == CPY_INT_TAG)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL102;
+    }
+    cpy_r_r98 = cpy_r_r94 & 1;
+    cpy_r_r99 = cpy_r_r98 != 0;
+    if (cpy_r_r99) goto CPyL53;
+    cpy_r_r100 = cpy_r_r97 & 1;
+    cpy_r_r101 = cpy_r_r100 != 0;
+    if (!cpy_r_r101) goto CPyL54;
 CPyL53: ;
-    CPy_DECREF(cpy_r_r10);
+    cpy_r_r102 = CPyTagged_IsLt_(cpy_r_r97, cpy_r_r94);
+    if (cpy_r_r102) {
+        goto CPyL103;
+    } else
+        goto CPyL104;
 CPyL54: ;
-    if (cpy_r_r92.f0 == NULL) goto CPyL61;
+    cpy_r_r103 = (Py_ssize_t)cpy_r_r94 > (Py_ssize_t)cpy_r_r97;
+    if (cpy_r_r103) {
+        goto CPyL103;
+    } else
+        goto CPyL104;
+CPyL55: ;
+    cpy_r_r104 = cpy_r_r94;
+    goto CPyL57;
+CPyL56: ;
+    cpy_r_r104 = cpy_r_r97;
+CPyL57: ;
+    cpy_r_r105 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_time_offset' */
+    cpy_r_r106 = CPyTagged_StealAsObject(cpy_r_r104);
+    cpy_r_r107 = PyObject_SetAttr(cpy_r_self, cpy_r_r105, cpy_r_r106);
+    CPy_DECREF(cpy_r_r106);
+    cpy_r_r108 = cpy_r_r107 >= 0;
+    if (unlikely(!cpy_r_r108)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL61;
+    }
+    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_take_snapshot' */
+    PyObject *cpy_r_r110[1] = {cpy_r_self};
+    cpy_r_r111 = (PyObject **)&cpy_r_r110;
+    cpy_r_r112 = PyObject_VectorcallMethod(cpy_r_r109, cpy_r_r111, 9223372036854775809ULL, 0);
+    if (unlikely(cpy_r_r112 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL61;
+    }
+    if (PyLong_Check(cpy_r_r112))
+        cpy_r_r113 = cpy_r_r112;
+    else {
+        cpy_r_r113 = NULL;
+    }
+    if (cpy_r_r113 != NULL) goto __LL458;
+    if (PyUnicode_Check(cpy_r_r112))
+        cpy_r_r113 = cpy_r_r112;
+    else {
+        cpy_r_r113 = NULL;
+    }
+    if (cpy_r_r113 != NULL) goto __LL458;
+    CPy_TypeErrorTraceback("brownie/network/state.py", "_add_to_undo_buffer", 433, CPyStatic_state___globals, "union[int, str]", cpy_r_r112);
+    goto CPyL61;
+__LL458: ;
+    cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_current_id' */
+    cpy_r_r115 = PyObject_SetAttr(cpy_r_self, cpy_r_r114, cpy_r_r113);
+    CPy_DECREF(cpy_r_r113);
+    cpy_r_r116 = cpy_r_r115 >= 0;
+    if (unlikely(!cpy_r_r116)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+    } else
+        goto CPyL69;
+CPyL61: ;
+    cpy_r_r117 = CPy_CatchError();
+    cpy_r_r19 = 0;
+    cpy_r_r118 = CPy_GetExcInfo();
+    cpy_r_r119 = cpy_r_r118.f0;
+    CPy_INCREF(cpy_r_r119);
+    cpy_r_r120 = cpy_r_r118.f1;
+    CPy_INCREF(cpy_r_r120);
+    cpy_r_r121 = cpy_r_r118.f2;
+    CPy_INCREF(cpy_r_r121);
+    CPy_DecRef(cpy_r_r118.f0);
+    CPy_DecRef(cpy_r_r118.f1);
+    CPy_DecRef(cpy_r_r118.f2);
+    PyObject *cpy_r_r122[4] = {cpy_r_r10, cpy_r_r119, cpy_r_r120, cpy_r_r121};
+    cpy_r_r123 = (PyObject **)&cpy_r_r122;
+    cpy_r_r124 = PyObject_Vectorcall(cpy_r_r13, cpy_r_r123, 4, 0);
+    if (unlikely(cpy_r_r124 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL105;
+    }
+    CPy_DecRef(cpy_r_r119);
+    CPy_DecRef(cpy_r_r120);
+    CPy_DecRef(cpy_r_r121);
+    cpy_r_r125 = PyObject_IsTrue(cpy_r_r124);
+    CPy_DecRef(cpy_r_r124);
+    cpy_r_r126 = cpy_r_r125 >= 0;
+    if (unlikely(!cpy_r_r126)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL67;
+    }
+    cpy_r_r127 = cpy_r_r125;
+    if (cpy_r_r127) goto CPyL66;
     CPy_Reraise();
     if (!0) {
-        goto CPyL57;
+        goto CPyL67;
     } else
-        goto CPyL86;
-CPyL56: ;
+        goto CPyL106;
+CPyL65: ;
     CPy_Unreachable();
-CPyL57: ;
-    if (cpy_r_r92.f0 == NULL) goto CPyL59;
-    CPy_RestoreExcInfo(cpy_r_r92);
-    CPy_XDECREF(cpy_r_r92.f0);
-    CPy_XDECREF(cpy_r_r92.f1);
-    CPy_XDECREF(cpy_r_r92.f2);
-CPyL59: ;
-    cpy_r_r98 = CPy_KeepPropagating();
-    if (!cpy_r_r98) goto CPyL62;
+CPyL66: ;
+    CPy_RestoreExcInfo(cpy_r_r117);
+    CPy_DecRef(cpy_r_r117.f0);
+    CPy_DecRef(cpy_r_r117.f1);
+    CPy_DecRef(cpy_r_r117.f2);
+    goto CPyL69;
+CPyL67: ;
+    CPy_RestoreExcInfo(cpy_r_r117);
+    CPy_DecRef(cpy_r_r117.f0);
+    CPy_DecRef(cpy_r_r117.f1);
+    CPy_DecRef(cpy_r_r117.f2);
+    cpy_r_r128 = CPy_KeepPropagating();
+    if (!cpy_r_r128) {
+        goto CPyL70;
+    } else
+        goto CPyL107;
+CPyL68: ;
     CPy_Unreachable();
-CPyL61: ;
+CPyL69: ;
+    tuple_T3OOO __tmp459 = { NULL, NULL, NULL };
+    cpy_r_r129 = __tmp459;
+    cpy_r_r130 = cpy_r_r129;
+    goto CPyL71;
+CPyL70: ;
+    cpy_r_r131 = CPy_CatchError();
+    cpy_r_r130 = cpy_r_r131;
+CPyL71: ;
+    if (!cpy_r_r19) goto CPyL108;
+    cpy_r_r132 = (PyObject *)&_Py_NoneStruct;
+    PyObject *cpy_r_r133[4] = {cpy_r_r10, cpy_r_r132, cpy_r_r132, cpy_r_r132};
+    cpy_r_r134 = (PyObject **)&cpy_r_r133;
+    cpy_r_r135 = PyObject_Vectorcall(cpy_r_r13, cpy_r_r134, 4, 0);
+    CPy_DECREF(cpy_r_r13);
+    if (unlikely(cpy_r_r135 == NULL)) {
+        CPy_AddTraceback("brownie/network/state.py", "_add_to_undo_buffer", DIFFCHECK_PLACEHOLDER, CPyStatic_state___globals);
+        goto CPyL109;
+    } else
+        goto CPyL110;
+CPyL73: ;
+    CPy_DECREF(cpy_r_r10);
+CPyL74: ;
+    if (cpy_r_r130.f0 == NULL) goto CPyL81;
+    CPy_Reraise();
+    if (!0) {
+        goto CPyL77;
+    } else
+        goto CPyL111;
+CPyL76: ;
+    CPy_Unreachable();
+CPyL77: ;
+    if (cpy_r_r130.f0 == NULL) goto CPyL79;
+    CPy_RestoreExcInfo(cpy_r_r130);
+    CPy_XDECREF(cpy_r_r130.f0);
+    CPy_XDECREF(cpy_r_r130.f1);
+    CPy_XDECREF(cpy_r_r130.f2);
+CPyL79: ;
+    cpy_r_r136 = CPy_KeepPropagating();
+    if (!cpy_r_r136) goto CPyL82;
+    CPy_Unreachable();
+CPyL81: ;
     return 1;
-CPyL62: ;
-    cpy_r_r99 = 2;
-    return cpy_r_r99;
-CPyL63: ;
+CPyL82: ;
+    cpy_r_r137 = 2;
+    return cpy_r_r137;
+CPyL83: ;
     CPy_INCREF(cpy_r_previous);
     goto CPyL2;
-CPyL64: ;
+CPyL84: ;
     CPy_DECREF(cpy_r_previous);
     goto CPyL6;
-CPyL65: ;
+CPyL85: ;
     CPy_DecRef(cpy_r_r3);
-    goto CPyL62;
-CPyL66: ;
+    goto CPyL82;
+CPyL86: ;
     CPy_DecRef(cpy_r_r10);
     CPy_DecRef(cpy_r_r11);
-    goto CPyL62;
-CPyL67: ;
+    goto CPyL82;
+CPyL87: ;
     CPy_DecRef(cpy_r_r10);
     CPy_DecRef(cpy_r_r13);
-    goto CPyL62;
-CPyL68: ;
+    goto CPyL82;
+CPyL88: ;
     CPy_DECREF(cpy_r_r18);
     goto CPyL10;
-CPyL69: ;
+CPyL89: ;
     CPy_DecRef(cpy_r_r21);
-    goto CPyL41;
-CPyL70: ;
+    goto CPyL61;
+CPyL90: ;
     CPy_DECREF(cpy_r_r25);
     goto CPyL13;
-CPyL71: ;
+CPyL91: ;
     CPy_DecRef(cpy_r_r28);
-    goto CPyL41;
-CPyL72: ;
+    goto CPyL61;
+CPyL92: ;
     CPy_DecRef(cpy_r_r38);
     CPy_DecRef(cpy_r_r43.f0);
     CPy_DecRef(cpy_r_r43.f1);
     CPy_DecRef(cpy_r_r43.f2);
-    goto CPyL41;
-CPyL73: ;
+    goto CPyL61;
+CPyL93: ;
     CPy_DecRef(cpy_r_r38);
     CPy_DecRef(cpy_r_r47);
     CPy_DecRef(cpy_r_r48);
     CPy_DecRef(cpy_r_r50);
     CPy_DecRef(cpy_r_r51);
-    goto CPyL41;
-CPyL74: ;
+    goto CPyL61;
+CPyL94: ;
     CPy_DECREF(cpy_r_r47);
     CPy_DECREF(cpy_r_r48);
     CPy_DECREF(cpy_r_r50);
     CPy_DECREF(cpy_r_r51);
     goto CPyL32;
-CPyL75: ;
+CPyL95: ;
     CPy_DecRef(cpy_r_r38);
     CPy_DecRef(cpy_r_r48);
     CPy_DecRef(cpy_r_r51);
-    goto CPyL41;
-CPyL76: ;
+    goto CPyL61;
+CPyL96: ;
     CPy_DECREF(cpy_r_r48);
     CPy_DECREF(cpy_r_r51);
     goto CPyL32;
-CPyL77: ;
+CPyL97: ;
     CPy_DecRef(cpy_r_r38);
-    goto CPyL41;
-CPyL78: ;
+    goto CPyL61;
+CPyL98: ;
     CPy_DECREF(cpy_r_r65.f0);
     CPy_DECREF(cpy_r_r65.f1);
     CPy_DECREF(cpy_r_r65.f2);
     goto CPyL37;
-CPyL79: ;
-    CPy_DECREF(cpy_r_r70);
-    goto CPyL38;
-CPyL80: ;
-    CPy_DecRef(cpy_r_r81);
-    CPy_DecRef(cpy_r_r82);
-    CPy_DecRef(cpy_r_r83);
-    goto CPyL47;
-CPyL81: ;
+CPyL99: ;
+    CPy_DecRef(cpy_r_r71);
+    goto CPyL61;
+CPyL100: ;
+    CPy_DecRef(cpy_r_r80);
+    goto CPyL61;
+CPyL101: ;
+    CPyTagged_DecRef(cpy_r_r85);
+    goto CPyL61;
+CPyL102: ;
+    CPyTagged_DecRef(cpy_r_r94);
+    goto CPyL61;
+CPyL103: ;
+    CPyTagged_DECREF(cpy_r_r97);
+    goto CPyL55;
+CPyL104: ;
+    CPyTagged_DECREF(cpy_r_r94);
+    goto CPyL56;
+CPyL105: ;
+    CPy_DecRef(cpy_r_r119);
+    CPy_DecRef(cpy_r_r120);
+    CPy_DecRef(cpy_r_r121);
+    goto CPyL67;
+CPyL106: ;
     CPy_DecRef(cpy_r_r10);
     CPy_DecRef(cpy_r_r13);
-    CPy_DecRef(cpy_r_r79.f0);
-    CPy_DecRef(cpy_r_r79.f1);
-    CPy_DecRef(cpy_r_r79.f2);
-    goto CPyL45;
-CPyL82: ;
+    CPy_DecRef(cpy_r_r117.f0);
+    CPy_DecRef(cpy_r_r117.f1);
+    CPy_DecRef(cpy_r_r117.f2);
+    goto CPyL65;
+CPyL107: ;
     CPy_DecRef(cpy_r_r10);
     CPy_DecRef(cpy_r_r13);
-    goto CPyL48;
-CPyL83: ;
+    goto CPyL68;
+CPyL108: ;
     CPy_DECREF(cpy_r_r10);
     CPy_DECREF(cpy_r_r13);
-    goto CPyL54;
-CPyL84: ;
+    goto CPyL74;
+CPyL109: ;
     CPy_DecRef(cpy_r_r10);
-    goto CPyL57;
-CPyL85: ;
-    CPy_DECREF(cpy_r_r97);
-    goto CPyL53;
-CPyL86: ;
-    CPy_XDECREF(cpy_r_r92.f0);
-    CPy_XDECREF(cpy_r_r92.f1);
-    CPy_XDECREF(cpy_r_r92.f2);
-    goto CPyL56;
+    goto CPyL77;
+CPyL110: ;
+    CPy_DECREF(cpy_r_r135);
+    goto CPyL73;
+CPyL111: ;
+    CPy_XDECREF(cpy_r_r130.f0);
+    CPy_XDECREF(cpy_r_r130.f1);
+    CPy_XDECREF(cpy_r_r130.f2);
+    goto CPyL76;
 }
 
 PyObject *CPyPy_state____add_to_undo_buffer_Chain_obj_____call__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames) {
@@ -132428,7 +132611,7 @@ char CPyDef_state____network_disconnected_Chain_obj_____call__(PyObject *cpy_r__
     if (likely(PyList_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_network_disconnected", 442, CPyStatic_state___globals, "list", cpy_r_r1);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_network_disconnected", 444, CPyStatic_state___globals, "list", cpy_r_r1);
         goto CPyL16;
     }
     cpy_r_r3 = CPyList_Clear(cpy_r_r2);
@@ -132446,7 +132629,7 @@ char CPyDef_state____network_disconnected_Chain_obj_____call__(PyObject *cpy_r__
     if (likely(PyList_Check(cpy_r_r5)))
         cpy_r_r6 = cpy_r_r5;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_network_disconnected", 443, CPyStatic_state___globals, "list", cpy_r_r5);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_network_disconnected", 445, CPyStatic_state___globals, "list", cpy_r_r5);
         goto CPyL16;
     }
     cpy_r_r7 = CPyList_Clear(cpy_r_r6);
@@ -132488,7 +132671,7 @@ char CPyDef_state____network_disconnected_Chain_obj_____call__(PyObject *cpy_r__
     if (likely(PyDict_Check(cpy_r_r21)))
         cpy_r_r22 = cpy_r_r21;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_network_disconnected", 448, CPyStatic_state___globals, "dict", cpy_r_r21);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_network_disconnected", 450, CPyStatic_state___globals, "dict", cpy_r_r21);
         goto CPyL16;
     }
     cpy_r_r23 = CPyDict_Clear(cpy_r_r22);
@@ -132636,7 +132819,7 @@ PyObject *CPyDef_state___get_transaction_Chain_obj_____call__(PyObject *cpy_r___
     if (likely(PyBytes_Check(cpy_r_txid) || PyByteArray_Check(cpy_r_txid)))
         cpy_r_r1 = cpy_r_txid;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 458, CPyStatic_state___globals, "bytes", cpy_r_txid);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 460, CPyStatic_state___globals, "bytes", cpy_r_txid);
         goto CPyL29;
     }
     cpy_r_r2 = CPyStatic_brownie___utils___bytes_to_hexstring;
@@ -132664,7 +132847,7 @@ CPyL5: ;
     if (likely(PyUnicode_Check(cpy_r_r6)))
         cpy_r_r7 = cpy_r_r6;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 458, CPyStatic_state___globals, "str", cpy_r_r6);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 460, CPyStatic_state___globals, "str", cpy_r_r6);
         goto CPyL29;
     }
     cpy_r_txid = cpy_r_r7;
@@ -132678,7 +132861,7 @@ CPyL8: ;
     if (likely(Py_TYPE(cpy_r_r9) == CPyType_state___TxHistory))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 459, CPyStatic_state___globals, "brownie.network.state.TxHistory", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 461, CPyStatic_state___globals, "brownie.network.state.TxHistory", cpy_r_r9);
         goto CPyL33;
     }
     cpy_r_r11 = PyObject_GetIter(cpy_r_r10);
@@ -132699,14 +132882,14 @@ CPyL11: ;
     if (likely(PyUnicode_Check(cpy_r_r14)))
         cpy_r_r15 = cpy_r_r14;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 459, CPyStatic_state___globals, "str", cpy_r_r14);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 461, CPyStatic_state___globals, "str", cpy_r_r14);
         goto CPyL35;
     }
     CPy_INCREF(cpy_r_txid);
     if (likely(PyUnicode_Check(cpy_r_txid)))
         cpy_r_r16 = cpy_r_txid;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 459, CPyStatic_state___globals, "str", cpy_r_txid);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 461, CPyStatic_state___globals, "str", cpy_r_txid);
         goto CPyL36;
     }
     cpy_r_r17 = CPyStr_Equal(cpy_r_r15, cpy_r_r16);
@@ -132753,7 +132936,7 @@ CPyL24: ;
     if (likely(PyUnicode_Check(cpy_r_txid)))
         cpy_r_r28 = cpy_r_txid;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 460, CPyStatic_state___globals, "str", cpy_r_txid);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "get_transaction", 462, CPyStatic_state___globals, "str", cpy_r_txid);
         goto CPyL29;
     }
     cpy_r_r29 = CPyStatic_state___globals;
@@ -133294,7 +133477,7 @@ CPyL21: ;
     if (likely(PyList_Check(cpy_r_r49)))
         cpy_r_r50 = cpy_r_r49;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "sleep", 488, CPyStatic_state___globals, "list", cpy_r_r49);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "sleep", 490, CPyStatic_state___globals, "list", cpy_r_r49);
         goto CPyL28;
     }
     cpy_r_r51 = CPyList_Clear(cpy_r_r50);
@@ -133323,7 +133506,7 @@ CPyL21: ;
         cpy_r_r56 = NULL;
     }
     if (cpy_r_r56 != NULL) goto __LL462;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "sleep", 489, CPyStatic_state___globals, "union[int, str]", cpy_r_r55);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "sleep", 491, CPyStatic_state___globals, "union[int, str]", cpy_r_r55);
     goto CPyL28;
 __LL462: ;
     cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_current_id' */
@@ -134231,7 +134414,7 @@ CPyL79: ;
     if (likely(PyList_Check(cpy_r_r135)))
         cpy_r_r136 = cpy_r_r135;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "mine", 539, CPyStatic_state___globals, "list", cpy_r_r135);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "mine", 541, CPyStatic_state___globals, "list", cpy_r_r135);
         goto CPyL90;
     }
     cpy_r_r137 = CPyList_Clear(cpy_r_r136);
@@ -134260,7 +134443,7 @@ CPyL79: ;
         cpy_r_r142 = NULL;
     }
     if (cpy_r_r142 != NULL) goto __LL464;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "mine", 540, CPyStatic_state___globals, "union[int, str]", cpy_r_r141);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "mine", 542, CPyStatic_state___globals, "union[int, str]", cpy_r_r141);
     goto CPyL90;
 __LL464: ;
     cpy_r_r143 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_current_id' */
@@ -134826,7 +135009,7 @@ CPyL5: ;
     if (likely(PyList_Check(cpy_r_r16)))
         cpy_r_r17 = cpy_r_r16;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "snapshot", 551, CPyStatic_state___globals, "list", cpy_r_r16);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "snapshot", 553, CPyStatic_state___globals, "list", cpy_r_r16);
         goto CPyL16;
     }
     cpy_r_r18 = CPyList_Clear(cpy_r_r17);
@@ -134844,7 +135027,7 @@ CPyL5: ;
     if (likely(PyList_Check(cpy_r_r20)))
         cpy_r_r21 = cpy_r_r20;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "snapshot", 552, CPyStatic_state___globals, "list", cpy_r_r20);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "snapshot", 554, CPyStatic_state___globals, "list", cpy_r_r20);
         goto CPyL16;
     }
     cpy_r_r22 = CPyList_Clear(cpy_r_r21);
@@ -134873,7 +135056,7 @@ CPyL5: ;
         cpy_r_r27 = NULL;
     }
     if (cpy_r_r27 != NULL) goto __LL468;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "snapshot", 553, CPyStatic_state___globals, "union[int, str]", cpy_r_r26);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "snapshot", 555, CPyStatic_state___globals, "union[int, str]", cpy_r_r26);
     goto CPyL16;
 __LL468: ;
     cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_snapshot_id' */
@@ -135210,7 +135393,7 @@ CPyTagged CPyDef_state___revert_Chain_obj_____call__(PyObject *cpy_r___mypyc_sel
         cpy_r_r2 = NULL;
     }
     if (cpy_r_r2 != NULL) goto __LL470;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 566, CPyStatic_state___globals, "union[int, str, None]", cpy_r_r1);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 568, CPyStatic_state___globals, "union[int, str, None]", cpy_r_r1);
     goto CPyL55;
 __LL470: ;
     cpy_r_r3 = (PyObject *)&_Py_NoneStruct;
@@ -135291,7 +135474,7 @@ CPyL12: ;
     if (likely(PyList_Check(cpy_r_r28)))
         cpy_r_r29 = cpy_r_r28;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 570, CPyStatic_state___globals, "list", cpy_r_r28);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 572, CPyStatic_state___globals, "list", cpy_r_r28);
         goto CPyL30;
     }
     cpy_r_r30 = CPyList_Clear(cpy_r_r29);
@@ -135309,7 +135492,7 @@ CPyL12: ;
     if (likely(PyList_Check(cpy_r_r32)))
         cpy_r_r33 = cpy_r_r32;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 571, CPyStatic_state___globals, "list", cpy_r_r32);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 573, CPyStatic_state___globals, "list", cpy_r_r32);
         goto CPyL30;
     }
     cpy_r_r34 = CPyList_Clear(cpy_r_r33);
@@ -135336,7 +135519,7 @@ CPyL12: ;
         cpy_r_r37 = NULL;
     }
     if (cpy_r_r37 != NULL) goto __LL471;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 572, CPyStatic_state___globals, "union[int, str]", cpy_r_r36);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 574, CPyStatic_state___globals, "union[int, str]", cpy_r_r36);
     goto CPyL30;
 __LL471: ;
     cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_revert' */
@@ -135360,7 +135543,7 @@ __LL471: ;
         cpy_r_r42 = NULL;
     }
     if (cpy_r_r42 != NULL) goto __LL472;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 572, CPyStatic_state___globals, "union[int, str]", cpy_r_r41);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "revert", 574, CPyStatic_state___globals, "union[int, str]", cpy_r_r41);
     goto CPyL30;
 __LL472: ;
     cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_snapshot_id' */
@@ -135795,7 +135978,7 @@ CPyL5: ;
     if (likely(PyList_Check(cpy_r_r20)))
         cpy_r_r21 = cpy_r_r20;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 589, CPyStatic_state___globals, "list", cpy_r_r20);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 591, CPyStatic_state___globals, "list", cpy_r_r20);
         goto CPyL32;
     }
     cpy_r_r22 = CPyList_Clear(cpy_r_r21);
@@ -135813,7 +135996,7 @@ CPyL5: ;
     if (likely(PyList_Check(cpy_r_r24)))
         cpy_r_r25 = cpy_r_r24;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 590, CPyStatic_state___globals, "list", cpy_r_r24);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 592, CPyStatic_state___globals, "list", cpy_r_r24);
         goto CPyL32;
     }
     cpy_r_r26 = CPyList_Clear(cpy_r_r25);
@@ -135846,7 +136029,7 @@ CPyL5: ;
         cpy_r_r29 = NULL;
     }
     if (cpy_r_r29 != NULL) goto __LL474;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 591, CPyStatic_state___globals, "union[int, str, None]", cpy_r_r28);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 593, CPyStatic_state___globals, "union[int, str, None]", cpy_r_r28);
     goto CPyL61;
 __LL474: ;
     cpy_r_r30 = (PyObject *)&_Py_NoneStruct;
@@ -135873,7 +136056,7 @@ __LL474: ;
         cpy_r_r36 = NULL;
     }
     if (cpy_r_r36 != NULL) goto __LL475;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 592, CPyStatic_state___globals, "union[int, str]", cpy_r_r35);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 594, CPyStatic_state___globals, "union[int, str]", cpy_r_r35);
     goto CPyL32;
 __LL475: ;
     cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_reset_id' */
@@ -135917,7 +136100,7 @@ CPyL21: ;
         cpy_r_r47 = NULL;
     }
     if (cpy_r_r47 != NULL) goto __LL476;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 595, CPyStatic_state___globals, "union[int, str]", cpy_r_r46);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 597, CPyStatic_state___globals, "union[int, str]", cpy_r_r46);
     goto CPyL32;
 __LL476: ;
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_revert' */
@@ -135941,7 +136124,7 @@ __LL476: ;
         cpy_r_r52 = NULL;
     }
     if (cpy_r_r52 != NULL) goto __LL477;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 595, CPyStatic_state___globals, "union[int, str]", cpy_r_r51);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "reset", 597, CPyStatic_state___globals, "union[int, str]", cpy_r_r51);
     goto CPyL32;
 __LL477: ;
     cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_reset_id' */
@@ -136420,7 +136603,7 @@ CPyL7: ;
     if (likely(PyList_Check(cpy_r_r17)))
         cpy_r_r18 = cpy_r_r17;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "undo", 614, CPyStatic_state___globals, "list", cpy_r_r17);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "undo", 616, CPyStatic_state___globals, "list", cpy_r_r17);
         goto CPyL89;
     }
     cpy_r_r19 = cpy_r_num & 1;
@@ -136705,7 +136888,7 @@ __LL484: ;
     if (likely(PyList_Check(cpy_r_r84)))
         cpy_r_r85 = cpy_r_r84;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "undo", 624, CPyStatic_state___globals, "list", cpy_r_r84);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "undo", 626, CPyStatic_state___globals, "list", cpy_r_r84);
         goto CPyL100;
     }
     cpy_r_r86.f0 = cpy_r_r80;
@@ -136784,7 +136967,7 @@ CPyL51: ;
         cpy_r_r98 = NULL;
     }
     if (cpy_r_r98 != NULL) goto __LL494;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "undo", 626, CPyStatic_state___globals, "union[int, str]", cpy_r_r96);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "undo", 628, CPyStatic_state___globals, "union[int, str]", cpy_r_r96);
     goto CPyL58;
 __LL494: ;
     cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_current_id' */
@@ -137318,7 +137501,7 @@ CPyL7: ;
     if (likely(PyList_Check(cpy_r_r16)))
         cpy_r_r17 = cpy_r_r16;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "redo", 645, CPyStatic_state___globals, "list", cpy_r_r16);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "redo", 647, CPyStatic_state___globals, "list", cpy_r_r16);
         goto CPyL79;
     }
     cpy_r_r18 = cpy_r_num & 1;
@@ -138035,7 +138218,7 @@ CPyL5: ;
         cpy_r_r14 = NULL;
     }
     if (cpy_r_r14 != NULL) goto __LL505;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "_notify_registry", 670, CPyStatic_state___globals, "int or None", cpy_r_r13);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "_notify_registry", 672, CPyStatic_state___globals, "int or None", cpy_r_r13);
     goto CPyL31;
 __LL505: ;
     cpy_r_height = cpy_r_r14;
@@ -138315,7 +138498,7 @@ CPyL2: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r3 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 685, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 687, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL40;
     }
     cpy_r_r4 = CPyStatic_state___globals;
@@ -138337,7 +138520,7 @@ CPyL2: ;
     if (likely(PyUnicode_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 685, CPyStatic_state___globals, "str", cpy_r_r9);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 687, CPyStatic_state___globals, "str", cpy_r_r9);
         goto CPyL40;
     }
     cpy_r_address = cpy_r_r10;
@@ -138345,7 +138528,7 @@ CPyL2: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r11 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 686, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 688, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL42;
     }
     cpy_r_r12 = CPyStatic_state____contract_map;
@@ -138388,7 +138571,7 @@ CPyL15: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r19 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 687, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 689, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL40;
     }
     cpy_r_r20 = CPyDict_GetItem(cpy_r_r17, cpy_r_r19);
@@ -138423,7 +138606,7 @@ CPyL21: ;
     if (likely(PyDict_Check(cpy_r_r25)))
         cpy_r_r26 = cpy_r_r25;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 688, CPyStatic_state___globals, "dict", cpy_r_r25);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 690, CPyStatic_state___globals, "dict", cpy_r_r25);
         goto CPyL42;
     }
     cpy_r_r27 = PyDict_Contains(cpy_r_r26, cpy_r_r21);
@@ -138457,7 +138640,7 @@ CPyL26: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r36 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 694, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_find_contract", 696, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL32;
     }
     cpy_r_r37 = CPyStatic_state___globals;
@@ -138677,7 +138860,7 @@ CPyL5: ;
     if (likely(PyUnicode_Check(cpy_r_r11)))
         cpy_r_r12 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_current_dependencies", 700, CPyStatic_state___globals, "str", cpy_r_r11);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_current_dependencies", 702, CPyStatic_state___globals, "str", cpy_r_r11);
         goto CPyL30;
     }
     cpy_r_r13 = PySet_Add(cpy_r_r0, cpy_r_r12);
@@ -138739,7 +138922,7 @@ CPyL15: ;
     if (likely(PyDict_Check(cpy_r_r27)))
         cpy_r_r28 = cpy_r_r27;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_current_dependencies", 702, CPyStatic_state___globals, "dict", cpy_r_r27);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_current_dependencies", 704, CPyStatic_state___globals, "dict", cpy_r_r27);
         goto CPyL34;
     }
     cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dependencies' */
@@ -138758,7 +138941,7 @@ CPyL15: ;
     if (likely(PyList_Check(cpy_r_r31)))
         cpy_r_r32 = cpy_r_r31;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_current_dependencies", 702, CPyStatic_state___globals, "list", cpy_r_r31);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_current_dependencies", 704, CPyStatic_state___globals, "list", cpy_r_r31);
         goto CPyL34;
     }
     cpy_r_r33 = _PySet_Update(cpy_r_r0, cpy_r_r32);
@@ -138866,7 +139049,7 @@ CPyL3: ;
     if (likely(PyUnicode_Check(cpy_r_r3)))
         cpy_r_r4 = cpy_r_r3;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_contract", 707, CPyStatic_state___globals, "str", cpy_r_r3);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_contract", 709, CPyStatic_state___globals, "str", cpy_r_r3);
         goto CPyL7;
     }
     cpy_r_r5 = CPyDict_SetItem(cpy_r_r0, cpy_r_r4, cpy_r_contract);
@@ -138932,7 +139115,7 @@ CPyL3: ;
     if (likely(PyUnicode_Check(cpy_r_r3)))
         cpy_r_r4 = cpy_r_r3;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_contract", 711, CPyStatic_state___globals, "str", cpy_r_r3);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_contract", 713, CPyStatic_state___globals, "str", cpy_r_r3);
         goto CPyL7;
     }
     cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pop' */
@@ -139209,7 +139392,7 @@ CPyL4: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r5 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 715, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 717, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL146;
     }
     cpy_r_r6 = CPyStr_IsTrue(cpy_r_r5);
@@ -139222,7 +139405,7 @@ CPyL4: ;
     if (likely(cpy_r_alias != Py_None))
         cpy_r_r9 = cpy_r_alias;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 716, CPyStatic_state___globals, "str", cpy_r_alias);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 718, CPyStatic_state___globals, "str", cpy_r_alias);
         goto CPyL146;
     }
     cpy_r_r10 = CPyStr_IsTrue(cpy_r_r9);
@@ -139264,7 +139447,7 @@ CPyL14: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r20 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 715, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 717, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL146;
     }
     cpy_r_r21 = CPyStr_IsTrue(cpy_r_r20);
@@ -139277,7 +139460,7 @@ CPyL17: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r22 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 721, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 723, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL143;
     }
     cpy_r_r23 = CPyStatic_state___globals;
@@ -139299,7 +139482,7 @@ CPyL17: ;
     if (likely(PyUnicode_Check(cpy_r_r28)))
         cpy_r_r29 = cpy_r_r28;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 721, CPyStatic_state___globals, "str", cpy_r_r28);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 723, CPyStatic_state___globals, "str", cpy_r_r28);
         goto CPyL143;
     }
     cpy_r_address = cpy_r_r29;
@@ -139307,7 +139490,7 @@ CPyL17: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r31 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 722, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 724, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL143;
     }
     cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* "'" */
@@ -139327,7 +139510,7 @@ CPyL24: ;
     if (likely(cpy_r_alias != Py_None))
         cpy_r_r36 = cpy_r_alias;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 716, CPyStatic_state___globals, "str", cpy_r_alias);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 718, CPyStatic_state___globals, "str", cpy_r_alias);
         goto CPyL152;
     }
     cpy_r_r37 = CPyStr_IsTrue(cpy_r_r36);
@@ -139341,7 +139524,7 @@ CPyL27: ;
     if (likely(cpy_r_alias != Py_None))
         cpy_r_r39 = cpy_r_alias;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 724, CPyStatic_state___globals, "str", cpy_r_alias);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 726, CPyStatic_state___globals, "str", cpy_r_alias);
         goto CPyL143;
     }
     cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* "'" */
@@ -139377,7 +139560,7 @@ CPyL33: ;
     if (likely(PyDict_Check(cpy_r_r46)))
         cpy_r_r47 = cpy_r_r46;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 727, CPyStatic_state___globals, "dict", cpy_r_r46);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 729, CPyStatic_state___globals, "dict", cpy_r_r46);
         goto CPyL155;
     }
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'chainid' */
@@ -139545,7 +139728,7 @@ CPyL66: ;
     if (likely(cpy_r_row != Py_None))
         cpy_r_r82 = cpy_r_row;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 731, CPyStatic_state___globals, "tuple", cpy_r_row);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 733, CPyStatic_state___globals, "tuple", cpy_r_row);
         goto CPyL162;
     }
     cpy_r_r83 = (CPyPtr)&((PyVarObject *)cpy_r_r82)->ob_size;
@@ -139927,7 +140110,7 @@ __LL529: ;
     if (likely(cpy_r_row != Py_None))
         cpy_r_r99 = cpy_r_row;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 738, CPyStatic_state___globals, "tuple", cpy_r_row);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 740, CPyStatic_state___globals, "tuple", cpy_r_row);
         goto CPyL164;
     }
     cpy_r_r100 = CPyModule_builtins;
@@ -140256,7 +140439,7 @@ CPyL114: ;
     if (likely(PyUnicode_Check(cpy_r_r164)))
         cpy_r_r165 = cpy_r_r164;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 749, CPyStatic_state___globals, "str", cpy_r_r164);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 751, CPyStatic_state___globals, "str", cpy_r_r164);
         goto CPyL187;
     }
     cpy_r_r166 = CPyDict_GetItem(cpy_r_r114, cpy_r_r165);
@@ -140363,7 +140546,7 @@ CPyL120: ;
         cpy_r_r179 = NULL;
     }
     if (cpy_r_r179 != NULL) goto __LL591;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 750, CPyStatic_state___globals, "dict or None", cpy_r_r178);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 752, CPyStatic_state___globals, "dict or None", cpy_r_r178);
     goto CPyL190;
 __LL591: ;
     cpy_r_r180 = PyDict_Check(cpy_r_r179);
@@ -140377,7 +140560,7 @@ __LL591: ;
     if (likely(cpy_r_r179 != Py_None))
         cpy_r_r182 = cpy_r_r179;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 752, CPyStatic_state___globals, "dict", cpy_r_r179);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 754, CPyStatic_state___globals, "dict", cpy_r_r179);
         goto CPyL193;
     }
     cpy_r_r183 = 0;
@@ -140408,7 +140591,7 @@ CPyL128: ;
         cpy_r_r190 = NULL;
     }
     if (cpy_r_r190 != NULL) goto __LL592;
-    CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 752, CPyStatic_state___globals, "union[int, str]", cpy_r_r189);
+    CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 754, CPyStatic_state___globals, "union[int, str]", cpy_r_r189);
     goto CPyL196;
 __LL592: ;
     cpy_r_r191 = (PyObject *)&PyLong_Type;
@@ -140460,7 +140643,7 @@ __LL592: ;
     if (likely(cpy_r_r179 != Py_None))
         cpy_r_r204 = cpy_r_r179;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 752, CPyStatic_state___globals, "dict", cpy_r_r179);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 754, CPyStatic_state___globals, "dict", cpy_r_r179);
         goto CPyL200;
     }
     cpy_r_r205 = CPyDict_GetItem(cpy_r_r204, cpy_r_r190);
@@ -140473,7 +140656,7 @@ __LL592: ;
     if (likely(PyDict_Check(cpy_r_r205)))
         cpy_r_r206 = cpy_r_r205;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 752, CPyStatic_state___globals, "dict", cpy_r_r205);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_get_deployment", 754, CPyStatic_state___globals, "dict", cpy_r_r205);
         goto CPyL201;
     }
     cpy_r_r207 = CPyTagged_StealAsObject(cpy_r_r203);
@@ -141108,7 +141291,7 @@ CPyL5: ;
     if (likely(PyDict_Check(cpy_r_r5)))
         cpy_r_r6 = cpy_r_r5;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 761, CPyStatic_state___globals, "dict", cpy_r_r5);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 763, CPyStatic_state___globals, "dict", cpy_r_r5);
         goto CPyL107;
     }
     cpy_r_r7 = PyDict_Contains(cpy_r_r6, cpy_r_r1);
@@ -141136,7 +141319,7 @@ CPyL10: ;
     if (likely(PyUnicode_Check(cpy_r_r12)))
         cpy_r_r13 = cpy_r_r12;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 764, CPyStatic_state___globals, "str", cpy_r_r12);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 766, CPyStatic_state___globals, "str", cpy_r_r12);
         goto CPyL107;
     }
     cpy_r_r14 = CPyStatic_state___globals;
@@ -141158,7 +141341,7 @@ CPyL10: ;
     if (likely(PyUnicode_Check(cpy_r_r19)))
         cpy_r_r20 = cpy_r_r19;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 764, CPyStatic_state___globals, "str", cpy_r_r19);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 766, CPyStatic_state___globals, "str", cpy_r_r19);
         goto CPyL107;
     }
     cpy_r_r21 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'chain' */
@@ -141185,7 +141368,7 @@ CPyL18: ;
     if (likely(PyDict_Check(cpy_r_r25)))
         cpy_r_r26 = cpy_r_r25;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 765, CPyStatic_state___globals, "dict", cpy_r_r25);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 767, CPyStatic_state___globals, "dict", cpy_r_r25);
         goto CPyL111;
     }
     cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'chainid' */
@@ -141310,7 +141493,7 @@ CPyL29: ;
     if (likely(PyDict_Check(cpy_r_r45)))
         cpy_r_r46 = cpy_r_r45;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 772, CPyStatic_state___globals, "dict", cpy_r_r45);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 774, CPyStatic_state___globals, "dict", cpy_r_r45);
         goto CPyL114;
     }
     cpy_r_r47 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'compiler' */
@@ -141371,7 +141554,7 @@ CPyL39: ;
     if (likely(cpy_r_r60 != Py_None))
         cpy_r_r63 = cpy_r_r60;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 775, CPyStatic_state___globals, "tuple", cpy_r_r60);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 777, CPyStatic_state___globals, "tuple", cpy_r_r60);
         goto CPyL119;
     }
     cpy_r_r64 = (CPyPtr)&((PyVarObject *)cpy_r_r63)->ob_size;
@@ -141383,7 +141566,7 @@ CPyL39: ;
     if (likely(cpy_r_r60 != Py_None))
         cpy_r_r68 = cpy_r_r60;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 776, CPyStatic_state___globals, "tuple", cpy_r_r60);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 778, CPyStatic_state___globals, "tuple", cpy_r_r60);
         goto CPyL115;
     }
     cpy_r_r69 = CPySequenceTuple_GetItem(cpy_r_r68, 0);
@@ -141427,7 +141610,7 @@ CPyL50: ;
     if (likely(PyDict_Check(cpy_r_r76)))
         cpy_r_r77 = cpy_r_r76;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 780, CPyStatic_state___globals, "dict", cpy_r_r76);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 782, CPyStatic_state___globals, "dict", cpy_r_r76);
         goto CPyL121;
     }
     cpy_r_r78 = PyDict_Size(cpy_r_r77);
@@ -141443,7 +141626,7 @@ CPyL50: ;
     if (likely(PyDict_Check(cpy_r_r82)))
         cpy_r_r83 = cpy_r_r82;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 782, CPyStatic_state___globals, "dict", cpy_r_r82);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 784, CPyStatic_state___globals, "dict", cpy_r_r82);
         goto CPyL123;
     }
     cpy_r_r84 = 0;
@@ -141505,7 +141688,7 @@ CPyL61: ;
     if (likely(PyUnicode_Check(cpy_r_r104)))
         cpy_r_r105 = cpy_r_r104;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 786, CPyStatic_state___globals, "str", cpy_r_r104);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 788, CPyStatic_state___globals, "str", cpy_r_r104);
         goto CPyL126;
     }
     cpy_r_source = cpy_r_r105;
@@ -141556,7 +141739,7 @@ CPyL71: ;
     if (likely(PyUnicode_Check(cpy_r_r120)))
         cpy_r_r121 = cpy_r_r120;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 787, CPyStatic_state___globals, "str", cpy_r_r120);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 789, CPyStatic_state___globals, "str", cpy_r_r120);
         goto CPyL133;
     }
     cpy_r_r122 = CPyStatic_state___cur;
@@ -141690,7 +141873,7 @@ CPyL90: ;
     if (likely(PyUnicode_Check(cpy_r_r154)))
         cpy_r_r155 = cpy_r_r154;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 791, CPyStatic_state___globals, "str", cpy_r_r154);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_add_deployment", 793, CPyStatic_state___globals, "str", cpy_r_r154);
         goto CPyL140;
     }
     cpy_r_r156 = CPyDict_GetWithNone(cpy_r_r46, cpy_r_r155);
@@ -142279,7 +142462,7 @@ CPyL4: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r5 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 796, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 798, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL101;
     }
     cpy_r_r6 = CPyStr_IsTrue(cpy_r_r5);
@@ -142292,7 +142475,7 @@ CPyL4: ;
     if (likely(cpy_r_alias != Py_None))
         cpy_r_r9 = cpy_r_alias;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 797, CPyStatic_state___globals, "str", cpy_r_alias);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 799, CPyStatic_state___globals, "str", cpy_r_alias);
         goto CPyL101;
     }
     cpy_r_r10 = CPyStr_IsTrue(cpy_r_r9);
@@ -142334,7 +142517,7 @@ CPyL14: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r20 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 796, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 798, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL101;
     }
     cpy_r_r21 = CPyStr_IsTrue(cpy_r_r20);
@@ -142347,7 +142530,7 @@ CPyL17: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r22 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 802, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 804, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL104;
     }
     cpy_r_r23 = CPyStatic_state___globals;
@@ -142369,7 +142552,7 @@ CPyL17: ;
     if (likely(PyUnicode_Check(cpy_r_r28)))
         cpy_r_r29 = cpy_r_r28;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 802, CPyStatic_state___globals, "str", cpy_r_r28);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 804, CPyStatic_state___globals, "str", cpy_r_r28);
         goto CPyL104;
     }
     cpy_r_address = cpy_r_r29;
@@ -142378,7 +142561,7 @@ CPyL17: ;
     if (likely(cpy_r_address != Py_None))
         cpy_r_r31 = cpy_r_address;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 803, CPyStatic_state___globals, "str", cpy_r_address);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 805, CPyStatic_state___globals, "str", cpy_r_address);
         goto CPyL106;
     }
     cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* "'" */
@@ -142398,7 +142581,7 @@ CPyL24: ;
     if (likely(cpy_r_alias != Py_None))
         cpy_r_r36 = cpy_r_alias;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 797, CPyStatic_state___globals, "str", cpy_r_alias);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 799, CPyStatic_state___globals, "str", cpy_r_alias);
         goto CPyL101;
     }
     cpy_r_r37 = CPyStr_IsTrue(cpy_r_r36);
@@ -142413,7 +142596,7 @@ CPyL27: ;
     if (likely(cpy_r_alias != Py_None))
         cpy_r_r39 = cpy_r_alias;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 805, CPyStatic_state___globals, "str", cpy_r_alias);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 807, CPyStatic_state___globals, "str", cpy_r_alias);
         goto CPyL106;
     }
     cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* "'" */
@@ -142449,7 +142632,7 @@ CPyL33: ;
     if (likely(PyDict_Check(cpy_r_r46)))
         cpy_r_r47 = cpy_r_r46;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 808, CPyStatic_state___globals, "dict", cpy_r_r46);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 810, CPyStatic_state___globals, "dict", cpy_r_r46);
         goto CPyL109;
     }
     cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'chainid' */
@@ -142608,7 +142791,7 @@ CPyL56: ;
     if (likely(PyDict_Check(cpy_r_r83)))
         cpy_r_r84 = cpy_r_r83;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 817, CPyStatic_state___globals, "dict", cpy_r_r83);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 819, CPyStatic_state___globals, "dict", cpy_r_r83);
         goto CPyL118;
     }
     cpy_r_r85 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'allSourcePaths' */
@@ -142627,7 +142810,7 @@ CPyL56: ;
     if (likely(PyDict_Check(cpy_r_r87)))
         cpy_r_r88 = cpy_r_r87;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 817, CPyStatic_state___globals, "dict", cpy_r_r87);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 819, CPyStatic_state___globals, "dict", cpy_r_r87);
         goto CPyL118;
     }
     cpy_r_r89 = 0;
@@ -142652,7 +142835,7 @@ CPyL70: ;
     if (likely(PyUnicode_Check(cpy_r_r95)))
         cpy_r_r97 = cpy_r_r95;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 817, CPyStatic_state___globals, "str", cpy_r_r95);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 819, CPyStatic_state___globals, "str", cpy_r_r95);
         goto CPyL123;
     }
     CPy_DECREF(cpy_r_r97);
@@ -142668,7 +142851,7 @@ CPyL70: ;
     if (likely(PyDict_Check(cpy_r_r100)))
         cpy_r_r101 = cpy_r_r100;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 818, CPyStatic_state___globals, "dict", cpy_r_r100);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 820, CPyStatic_state___globals, "dict", cpy_r_r100);
         goto CPyL124;
     }
     cpy_r_r102 = CPyDict_GetWithNone(cpy_r_r101, cpy_r_r96);
@@ -142713,7 +142896,7 @@ CPyL77: ;
     if (likely(PyUnicode_Check(cpy_r_r114)))
         cpy_r_r115 = cpy_r_r114;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 820, CPyStatic_state___globals, "str", cpy_r_r114);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 822, CPyStatic_state___globals, "str", cpy_r_r114);
         goto CPyL128;
     }
     cpy_r_source = cpy_r_r115;
@@ -142763,7 +142946,7 @@ CPyL87: ;
     if (likely(PyUnicode_Check(cpy_r_r130)))
         cpy_r_r131 = cpy_r_r130;
     else {
-        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 821, CPyStatic_state___globals, "str", cpy_r_r130);
+        CPy_TypeErrorTraceback("brownie/network/state.py", "_remove_deployment", 823, CPyStatic_state___globals, "str", cpy_r_r130);
         goto CPyL128;
     }
     cpy_r_r132 = CPyStatic_state___cur;
