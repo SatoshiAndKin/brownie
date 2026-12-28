@@ -919,27 +919,38 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *_w3;
-} brownie___network___middlewares___BrownieMiddlewareABCObject;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares_____init___3_BrownieMiddlewareABC_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *_w3;
-    uint32_t bitmap;
-    PyObject *_table_key;
-    PyObject *_cur;
-    PyObject *_lock;
-    PyObject *_event;
-    PyObject *m__stop_event;
-    PyObject *_loop_thread;
-    char _is_killed;
-    PyObject *_last_block;
-    PyObject *_last_block_seen;
-    double _last_request;
-    PyObject *_block_cache;
-    PyObject *_block_filter;
-} brownie___network___middlewares___caching___RequestCachingMiddlewareObject;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___get_layer_BrownieMiddlewareABC_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___wrap_make_request_BrownieMiddlewareABC_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___wrap_make_batch_request_BrownieMiddlewareABC_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___process_request_BrownieMiddlewareABC_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___uninstall_BrownieMiddlewareABC_objObject;
 
 typedef struct {
     PyObject_HEAD
@@ -950,26 +961,98 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *_w3;
-} brownie___network___middlewares___catch_tx_revert___TxRevertCatcherMiddlewareObject;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching_____init___3_RequestCachingMiddleware_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *_w3;
-} brownie___network___middlewares___ganache7___Ganache7MiddleWareObject;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching___start_block_filter_loop_RequestCachingMiddleware_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *_w3;
-} brownie___network___middlewares___geth_poa___GethPOAMiddlewareObject;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching___get_layer_RequestCachingMiddleware_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-    PyObject *_w3;
-} brownie___network___middlewares___hardhat___HardhatMiddleWareObject;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching___time_since_RequestCachingMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching___loop_exception_handler_RequestCachingMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching___block_filter_loop_RequestCachingMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching___process_request_RequestCachingMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___caching___uninstall_RequestCachingMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___catch_tx_revert___get_layer_TxRevertCatcherMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___catch_tx_revert___process_request_TxRevertCatcherMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___ganache7___get_layer_Ganache7MiddleWare_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___ganache7___process_request_Ganache7MiddleWare_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___geth_poa___get_layer_GethPOAMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___geth_poa___process_request_GethPOAMiddleware_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___hardhat___get_layer_HardhatMiddleWare_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} brownie___network___middlewares___hardhat___process_request_HardhatMiddleWare_objObject;
 
 typedef struct {
     PyObject_HEAD
