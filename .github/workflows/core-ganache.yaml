@@ -130,8 +130,10 @@ jobs:
         shell: bash
         env:
           WEB3_INFURA_PROJECT_ID: ${{ matrix.infura-key }}
-          CC: ccache gcc
         run: |
+          if [[ "$RUNNER_OS" != "Windows" ]]; then
+            export CC="ccache gcc"
+          fi
           toxenv="py${{ matrix.python-version }}"
           toxenv="${toxenv//./}"
           uv run --locked --only-group dev tox -e "$toxenv" -- --network ganache-cli --backend ganache

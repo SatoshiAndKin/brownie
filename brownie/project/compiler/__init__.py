@@ -319,9 +319,10 @@ def generate_build_json(
 
     Returns: build json dict"""
 
-    language: Language | None = input_json["language"]
-    if language not in ("Solidity", "Vyper"):
-        raise UnsupportedLanguage(language)
+    raw_language: object = input_json["language"]
+    if raw_language not in ("Solidity", "Vyper"):
+        raise UnsupportedLanguage(raw_language)
+    language = cast(Language, raw_language)
 
     if not silent:
         print("Generating build data...")
