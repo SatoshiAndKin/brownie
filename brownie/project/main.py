@@ -11,7 +11,7 @@ from base64 import b64encode
 from collections.abc import Iterator, KeysView
 from io import BytesIO
 from types import ModuleType
-from typing import Any, Final, Literal, TypeAlias
+from typing import Any, Final, Literal, TypeAlias, cast
 from urllib.parse import quote
 
 import requests
@@ -409,7 +409,9 @@ class Project(_ProjectBase):
         build = self._build
         dep_build_path = self._build_path.joinpath("contracts/dependencies/")
         for path in list(dep_build_path.glob("**/*.json")):
-            contract_alias = path.relative_to(dep_build_path).with_suffix("").as_posix()
+            contract_alias = ContractName(
+                path.relative_to(dep_build_path).with_suffix("").as_posix()
+            )
             if build.get_dependents(contract_alias):
                 with path.open() as fp:
                     build_json = ujson_load(fp)
@@ -442,11 +444,12 @@ class Project(_ProjectBase):
             if contract_name not in self._containers:
                 build_json.unlink()
                 continue
+            address = cast(ChecksumAddress, build_json.stem)
             if "pcMap" in build:
-                contract = ProjectContract(self, build, build_json.stem)
+                contract = ProjectContract(self, build, address)
             else:
                 contract = Contract.from_abi(  # type: ignore [assignment]
-                    contract_name, build_json.stem, build["abi"]
+                    contract_name, address, build["abi"]
                 )
                 contract._project = self
             container = self._containers[contract_name]
@@ -455,9 +458,9 @@ class Project(_ProjectBase):
 
             # update deployment map for the current chain
             instances = deployment_map.setdefault(chainid, {}).setdefault(contract_name, [])
-            if build_json.stem in instances:
-                instances.remove(build_json.stem)
-            instances.insert(0, build_json.stem)
+            if address in instances:
+                instances.remove(address)
+            instances.insert(0, address)
 
         self._save_deployment_map(deployment_map)
 
