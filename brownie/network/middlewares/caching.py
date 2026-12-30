@@ -5,6 +5,7 @@ from collections import OrderedDict
 from typing import Any, Final, final
 
 import faster_hexbytes
+from mypy_extensions import mypyc_attr
 from web3 import Web3
 from web3.types import LogReceipt, RPCEndpoint
 
@@ -99,6 +100,7 @@ def _new_filter(w3: Web3) -> Any:
 
 
 @final
+@mypyc_attr(native_class=False)
 class RequestCachingMiddleware(BrownieMiddlewareABC):
     """
     Web3 middleware for request caching.
