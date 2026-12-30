@@ -3,6 +3,7 @@ from abc import ABC, abstractmethod
 from collections.abc import Callable, Sequence
 from typing import Any, Final, TypeAlias
 
+from mypy_extensions import mypyc_attr
 from typing_extensions import override
 from web3 import Web3
 from web3.middleware import Web3Middleware
@@ -18,6 +19,8 @@ MakeBatchRequestFn: TypeAlias = Callable[[BatchRequest], BatchResponse]
 partial: Final = functools.partial
 
 
+# Web3 is absent from the Windows build environment.
+@mypyc_attr(native_class=False)
 class BrownieMiddlewareABC(Web3Middleware, ABC):
     """
     Base ABC for all middlewares.

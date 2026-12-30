@@ -319,7 +319,7 @@ def generate_build_json(
 
     Returns: build json dict"""
 
-    language = input_json["language"]
+    language: str | None = input_json["language"]
     if language not in ("Solidity", "Vyper"):
         raise UnsupportedLanguage(language)
 
