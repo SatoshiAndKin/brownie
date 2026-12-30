@@ -409,7 +409,9 @@ class Project(_ProjectBase):
         build = self._build
         dep_build_path = self._build_path.joinpath("contracts/dependencies/")
         for path in list(dep_build_path.glob("**/*.json")):
-            contract_alias = ContractName(path.relative_to(dep_build_path).with_suffix("").as_posix())
+            contract_alias = ContractName(
+                path.relative_to(dep_build_path).with_suffix("").as_posix()
+            )
             if build.get_dependents(contract_alias):
                 with path.open() as fp:
                     build_json = ujson_load(fp)

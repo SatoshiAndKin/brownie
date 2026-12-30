@@ -104,7 +104,7 @@ jobs:
           path: |
             .tox
             .hypothesis
-          key: ${{ runner.os }}-tox-${{ matrix.python-version }}-${{ matrix.architecture }}-${{ hashFiles('pyproject.toml', 'setup.py', 'requirements.txt', 'uv.lock', 'tox.ini', '.python-version') }}
+          key: ${{ runner.os }}-tox-${{ matrix.python-version }}-${{ runner.arch }}-${{ hashFiles('pyproject.toml', 'setup.py', 'requirements.txt', 'uv.lock', 'tox.ini', '.python-version') }}
 
       - name: Restore ccache cache
         if: runner.os != 'Windows'
@@ -125,6 +125,12 @@ jobs:
       - name: Show ccache config and stats before build
         if: runner.os != 'Windows'
         run: ccache --version && ccache -p -s
+
+      - name: Set up MSVC for the Windows 3.15 ckzg build
+        if: runner.os == 'Windows' && matrix.python-version == '3.15'
+        uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1.13.0
+        with:
+          arch: x64
 
       - name: Run Tox
         shell: bash
