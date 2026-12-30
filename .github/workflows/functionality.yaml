@@ -44,7 +44,7 @@ jobs:
     needs: build-wheel
     runs-on: ubuntu-latest
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         job: [plugintest, pmtest]
 
