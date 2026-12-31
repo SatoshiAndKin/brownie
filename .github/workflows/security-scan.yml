@@ -15,4 +15,4 @@ concurrency:
 
 jobs:
   scan:
-    uses: SatoshiAndKin/brownie/.github/workflows/security-scan-reviewed-linux.yml@40d782195af00e2883fa7c27d0087643f251f6b5
+    uses: SatoshiAndKin/brownie/.github/workflows/security-scan-reviewed-linux.yml@717acf896539a57d0262aaa0671f97b0159a7db0
