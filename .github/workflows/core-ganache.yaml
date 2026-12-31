@@ -32,7 +32,7 @@ jobs:
       matrix:
         # Ganache 7.0.2 uses node-gyp 10, which cannot detect Visual Studio 18.
         os: [ubuntu-latest, macos-latest, windows-2022]
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
         include:
           - python-version: "3.10"
             infura-key: ddddf0c53f254d36aa76ce4e3a6a390e
@@ -44,6 +44,8 @@ jobs:
             infura-key: ddddf0c53f254d36aa76ce4e3a6a390e
           - python-version: "3.14"
             infura-key: 1668fecbc9c242d58253476103a42ce9
+          - python-version: "3.15"
+            infura-key: 21317ddb5ded42ce8d40c7d78f90474f
           - os: ubuntu-latest
             ccache-dir: ~/.cache/ccache
           - os: macos-latest
@@ -102,7 +104,7 @@ jobs:
           path: |
             .tox
             .hypothesis
-          key: ${{ runner.os }}-tox-${{ matrix.python-version }}-${{ matrix.architecture }}-${{ hashFiles('pyproject.toml', 'setup.py', 'requirements.txt', 'uv.lock', 'tox.ini', '.python-version') }}
+          key: ${{ runner.os }}-tox-${{ matrix.python-version }}-${{ runner.arch }}-${{ hashFiles('pyproject.toml', 'setup.py', 'requirements.txt', 'uv.lock', 'tox.ini', '.python-version') }}
 
       - name: Restore ccache cache
         if: runner.os != 'Windows'
@@ -124,12 +126,20 @@ jobs:
         if: runner.os != 'Windows'
         run: ccache --version && ccache -p -s
 
+      - name: Set up MSVC for the Windows 3.15 ckzg build
+        if: runner.os == 'Windows' && matrix.python-version == '3.15'
+        uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1.13.0
+        with:
+          arch: x64
+
       - name: Run Tox
         shell: bash
         env:
           WEB3_INFURA_PROJECT_ID: ${{ matrix.infura-key }}
-          CC: ccache gcc
         run: |
+          if [[ "$RUNNER_OS" != "Windows" ]]; then
+            export CC="ccache gcc"
+          fi
           toxenv="py${{ matrix.python-version }}"
           toxenv="${toxenv//./}"
           uv run --locked --only-group dev tox -e "$toxenv" -- --network ganache-cli --backend ganache
